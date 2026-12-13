@@ -27,7 +27,7 @@ Kungen не заявляет древнюю генеалогию или офиц
 
 - [Идентичность и основание школы](docs/school/identity.md)
 - [Додзё-кун Kungen](docs/school/dojo-kun.md)
-- [SHIN-GI-TAI — единый узнаваемый стиль KUNGEN](docs/school/shin-gi-tai-standard.md) — единый методический эталон Kungen и стандарт качества движения.
+- [KUNGEN SHIN-GI-TAI — единый методический стандарт](docs/school/shin-gi-tai-standard.md) — авторское применение традиционного принципа 心技体 — единства сознания, техники и тела — в методике KUNGEN.
 - [Историческая основа Окинавы и Shotokan](docs/school/history.md)
 - [Визуальная система и эмблема](docs/design/visual-identity.md)
 - [KUNGEN — SYSTEM SPECIFICATION v2.0](docs/design/brand-system-spec-v2.md) — действующий брендбук: Violet / Grey / White / Raven Black, Point Field и Prism Facets.
