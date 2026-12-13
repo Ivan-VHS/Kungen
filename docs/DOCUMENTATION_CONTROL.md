@@ -24,7 +24,8 @@
 | Motaseta | motaseta.md | только материалы с соответствующим допуском |
 | Терминология | reference/glossary.md | README, подписи, схемы и видео |
 | История и заимствованные источники | history.md и reference/sources.md | исторические справки и сравнительные анализы |
-| Функциональные модели | school/five-functional-pillars.md, method/nine-functional-profiles.md | критерии и учебные функции без биографий или персональных ролей |
+| Функциональные модели | school/five-functional-pillars.md, method/nine-functional-profiles.md |
+| Преемственность и передача знаний | school/continuity-and-transmission.md | curriculum, education/competency-framework.md, safety и governance | критерии и учебные функции без биографий или персональных ролей |
 
 ## Обязательная синхронизация
 
