@@ -37,7 +37,7 @@ KUNGEN не использует персонажей, сюжеты, фирме�
 - [Каталог одиночных техник](docs/method/technique-library.md)
 - [Ката и bunkai](docs/method/kata-and-bunkai.md)
 - [Каталог KCS](docs/method/combination-catalog.md)
-- [Адаптивная методика движения](docs/method/adaptive-taijutsu.md)
+- [Адаптивная методика движения](docs/method/adaptive-movement.md)
 - [Дистанция и инициатива](docs/method/maai-and-initiative.md)
 - [Ближняя дистанция: баланс и безопасность](docs/method/close-range-principles.md)
 - [Метод бамбука](docs/method/bamboo-principle.md)
