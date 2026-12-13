@@ -14,10 +14,10 @@
   --kungen-grid-unit: 8px;
   --kungen-divider: 1px;
   --kungen-motion: 180ms;
-  --kungen-font-ui: "Inter Tight", "Neue Haas Grotesk", Arial, sans-serif;
-  --kungen-font-display: "Inter Tight ExtraBold", "Monument Extended", "Arial Black", sans-serif;
-  --kungen-font-editorial: "Noto Serif", Georgia, serif;
-  --kungen-font-mono: "JetBrains Mono", "IBM Plex Mono", ui-monospace, Consolas, monospace;
+  --kungen-font-ui: "Segoe UI", Arial, sans-serif;
+  --kungen-font-display: "Arial Black", "Segoe UI", Arial, sans-serif;
+  --kungen-font-editorial: Georgia, serif;
+  --kungen-font-mono: "Cascadia Mono", Consolas, "Courier New", monospace;
 
   --md-default-bg-color: var(--kungen-porcelain-white);
   --md-default-fg-color: var(--kungen-raven-black);
