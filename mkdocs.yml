@@ -98,7 +98,7 @@ nav:
       - Годовая программа на 52 недели: curriculum/annual-program.md
       - Вводный цикл на 12 недель: curriculum/12-week-plan.md
   - Управление и признание:
-      - Карта соответствия: ../CONFORMANCE.md
+      - Обзор и текущий статус: recognition/index.md
       - Дорожная карта признания: recognition/recognition-roadmap.md
       - Матрица доказательств: recognition/conformance-matrix.md
       - Устав управления: governance/governance-charter.md
