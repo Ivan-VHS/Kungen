@@ -43,6 +43,7 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [Motaseta и борьба](docs/method/motaseta.md)
 - [Кумитэ и ведение поединка](docs/method/kumite.md)
 - [Mono no aware](docs/philosophy/mono-no-aware.md)
+- [Практический комплекс упражнений](docs/practice/practical-complex.md) — пять блоков: тихая стойка, Бамбук и Игла, минимальная амплитуда, короткое перемещение и восстановление.
 - [Домашняя практика](docs/practice/home-practice.md)
 - [Учебная карта](docs/curriculum/learning-map.md)
 - [12-недельный вводный цикл](docs/curriculum/12-week-plan.md)
