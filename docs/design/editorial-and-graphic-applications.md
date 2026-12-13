@@ -230,6 +230,7 @@ Prismatic Spectrum ограничен четырьмя плоскими гран
 | kungen-avatar.svg | Аватар/иконка цифрового канала | SVG |
 | kungen-gi-patch.svg | Одноцветная нашивка доги | SVG |
 | kungen-video-cover-template.svg | Обложка видео и аудиовыпуска | SVG, 16:9 |
+| kungen-channel-banner.svg | Мастер-баннер YouTube-канала и широких digital-площадок | SVG, 16:9 |
 | lesson-card-template.svg | Учебная карточка и методический разбор | SVG, вертикальный |
 | schedule-board-template.svg | Расписание и стенд зала | SVG, широкий |
 | event-poster-template.svg | Афиша семинара, сбора или аттестации | SVG, вертикальный |
