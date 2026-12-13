@@ -5,8 +5,10 @@
   "identity": {
     "primary_name": "KUNGEN",
     "full_name": "KUNGEN KARATE-DŌ",
-    "method_standard": "PLAGUE FLYTE",
-    "editorial_series": "KUNGEN QUIET PRISM"
+    "method_standard": "KUNGEN SHIN-GI-TAI",
+    "editorial_series": "KUNGEN QUIET PRISM",
+    "method_standard_japanese": "心技体",
+    "method_standard_meaning": "mind-spirit, technique, body"
   },
   "palette": {
     "CLR-CORE-01": {
@@ -187,8 +189,9 @@
     "primary_single_color": true,
     "gradients_forbidden": true,
     "textures_under_mark_forbidden": true,
-    "plague_flyte": "docs/assets/identity/plague-flyte.svg",
-    "legacy_quiet_form": "docs/assets/identity/quiet-form.svg"
+    "legacy_quiet_form": "docs/assets/identity/quiet-form.svg",
+    "shin_gi_tai": "docs/assets/identity/shin-gi-tai.svg",
+    "legacy_plague_flyte": "docs/assets/identity/plague-flyte.svg"
   },
   "typography": {
     "primary": {
