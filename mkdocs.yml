@@ -73,6 +73,7 @@ nav:
       - Archive — System Specification v1.0: design/brand-system-spec-v1.md
   - Метод:
       - Полная методология Kungen: method/core-methodology.md
+      - Имплозивная собранность — управляемое внутреннее уплотнение: method/implosive-organization.md
       - Архитектура системы: method/architecture.md
       - Каталог одиночных техник: method/technique-library.md
       - Ката и bunkai: method/kata-and-bunkai.md
