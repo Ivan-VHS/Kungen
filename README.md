@@ -27,7 +27,7 @@ Kungen не заявляет древнюю генеалогию или офиц
 
 - [Идентичность и основание школы](docs/school/identity.md)
 - [Додзё-кун Kungen](docs/school/dojo-kun.md)
-- [Plague Flyte — стандарт Plague Flyte](docs/school/plague-flyte-standard.md) — единый методический эталон Kungen и стандарт качества движения.
+- [Plague Flyte — стандарт качества движения](docs/school/plague-flyte-standard.md) — сквозной методический фильтр KUNGEN.
 - [Историческая основа Окинавы и Shotokan](docs/school/history.md)
 - [Визуальная система и эмблема](docs/design/visual-identity.md)
 - [KUNGEN — SYSTEM SPECIFICATION v2.0](docs/design/brand-system-spec-v2.md) — действующий брендбук: Violet / Grey / White / Raven Black, Point Field и Prism Facets.
