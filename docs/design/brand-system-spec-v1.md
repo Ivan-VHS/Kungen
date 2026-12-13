@@ -4,7 +4,7 @@
 **Статус:** нормативная редакция v1.0  
 **Направление:** Okinawan Neo-Modern / Infernal Minimalism  
 **Применение:** digital, print, signage, dōgi, educational media  
-**Источник токенов:** [data/brand-tokens.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/brand-tokens.json)  
+**Источник токенов:** [data/brand-tokens.json](../../data/archive/brand-tokens-v1.json)  
 **Основной знак:** [kungen-mark.svg](../assets/identity/kungen-mark.svg)  
 **Обратная версия:** [kungen-mark-reverse.svg](../assets/identity/kungen-mark-reverse.svg)
 

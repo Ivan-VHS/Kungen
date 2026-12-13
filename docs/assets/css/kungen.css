@@ -1,43 +1,43 @@
 :root {
-  --kungen-ryukyu-indigo: #1B263B;
-  --kungen-limestone-grey: #E5E1DA;
-  --kungen-kime-ochre: #C45D3E;
-  --kungen-zanshin-black: #0A0A0A;
+  --kungen-sumi: #252622;
+  --kungen-kinari: #F2EEE5;
+  --kungen-shu: #AD432F;
+  --kungen-ishi: #686B65;
   --kungen-fault-red: #D93025;
 
   --kungen-grid-unit: 8px;
   --kungen-divider: 1px;
   --kungen-motion: 180ms;
-  --kungen-font-ui: "Inter Tight", "Neue Haas Grotesk", Arial, sans-serif;
-  --kungen-font-display: "Monument Extended", "Druk Wide", "Arial Black", sans-serif;
+  --kungen-font-ui: "Lato", "Inter", Arial, sans-serif;
+  --kungen-font-display: "Lato", "Inter", Arial, sans-serif;
   --kungen-font-mono: "JetBrains Mono", "IBM Plex Mono", ui-monospace, Consolas, monospace;
 
-  --md-default-bg-color: var(--kungen-limestone-grey);
-  --md-default-fg-color: var(--kungen-zanshin-black);
-  --md-primary-fg-color: var(--kungen-ryukyu-indigo);
-  --md-primary-fg-color--dark: var(--kungen-ryukyu-indigo);
-  --md-accent-fg-color: var(--kungen-kime-ochre);
-  --md-typeset-a-color: var(--kungen-ryukyu-indigo);
+  --md-default-bg-color: var(--kungen-kinari);
+  --md-default-fg-color: var(--kungen-sumi);
+  --md-primary-fg-color: var(--kungen-sumi);
+  --md-primary-fg-color--dark: var(--kungen-sumi);
+  --md-accent-fg-color: var(--kungen-shu);
+  --md-typeset-a-color: var(--kungen-sumi);
 }
 
 [data-md-color-scheme="slate"] {
-  --md-default-bg-color: var(--kungen-ryukyu-indigo);
-  --md-default-fg-color: var(--kungen-limestone-grey);
-  --md-default-fg-color--light: #C9C6C0;
-  --md-primary-fg-color: var(--kungen-ryukyu-indigo);
+  --md-default-bg-color: var(--kungen-sumi);
+  --md-default-fg-color: var(--kungen-kinari);
+  --md-default-fg-color--light: #D8D5CE;
+  --md-primary-fg-color: var(--kungen-sumi);
   --md-primary-fg-color--dark: #121B2D;
-  --md-accent-fg-color: var(--kungen-kime-ochre);
-  --md-typeset-a-color: var(--kungen-limestone-grey);
+  --md-accent-fg-color: var(--kungen-shu);
+  --md-typeset-a-color: var(--kungen-kinari);
 }
 
 [data-md-color-scheme="default"] {
-  --md-default-bg-color: var(--kungen-limestone-grey);
-  --md-default-fg-color: var(--kungen-zanshin-black);
-  --md-default-fg-color--light: #45423F;
-  --md-primary-fg-color: var(--kungen-ryukyu-indigo);
+  --md-default-bg-color: var(--kungen-kinari);
+  --md-default-fg-color: var(--kungen-sumi);
+  --md-default-fg-color--light: #686B65;
+  --md-primary-fg-color: var(--kungen-sumi);
   --md-primary-fg-color--dark: #121B2D;
-  --md-accent-fg-color: var(--kungen-kime-ochre);
-  --md-typeset-a-color: var(--kungen-ryukyu-indigo);
+  --md-accent-fg-color: var(--kungen-shu);
+  --md-typeset-a-color: var(--kungen-sumi);
 }
 
 html {
@@ -54,17 +54,17 @@ html {
 .md-header,
 .md-tabs,
 .md-footer {
-  background: var(--kungen-ryukyu-indigo);
-  color: var(--kungen-limestone-grey);
+  background: var(--kungen-sumi);
+  color: var(--kungen-kinari);
 }
 
 .md-header,
 .md-tabs {
-  border-bottom: var(--kungen-divider) solid var(--kungen-kime-ochre);
+  border-bottom: var(--kungen-divider) solid var(--kungen-shu);
 }
 
 .md-footer {
-  border-top: var(--kungen-divider) solid var(--kungen-kime-ochre);
+  border-top: var(--kungen-divider) solid var(--kungen-shu);
 }
 
 .md-content__inner {
@@ -80,7 +80,7 @@ html {
   font-weight: 750;
   letter-spacing: 0.02em;
   text-transform: uppercase;
-  line-height: 0.95;
+  line-height: 1.18;
   overflow-wrap: normal;
   hyphens: none;
 }
@@ -101,7 +101,7 @@ html {
   font-style: normal;
   font-weight: 800;
   letter-spacing: 0.02em;
-  line-height: 0.9;
+  line-height: 1.0;
   text-transform: uppercase;
   white-space: nowrap;
 }
@@ -134,50 +134,50 @@ html {
 }
 
 .md-typeset a:hover {
-  color: var(--kungen-zanshin-black);
-  background: var(--kungen-kime-ochre);
+  color: var(--kungen-sumi);
+  background: var(--kungen-shu);
   text-decoration: none;
 }
 
 .md-typeset a:focus-visible,
 .md-nav__link:focus-visible,
 .md-header__button:focus-visible {
-  outline: 2px solid var(--kungen-kime-ochre);
+  outline: 2px solid var(--kungen-shu);
   outline-offset: 3px;
 }
 
 .md-typeset blockquote {
-  border-left-color: var(--kungen-kime-ochre);
+  border-left-color: var(--kungen-shu);
 }
 
 .md-typeset table:not([class]) th {
-  background: var(--kungen-ryukyu-indigo);
-  color: var(--kungen-limestone-grey);
+  background: var(--kungen-sumi);
+  color: var(--kungen-kinari);
 }
 
 .md-typeset table:not([class]) td {
-  border-color: var(--kungen-ryukyu-indigo);
+  border-color: var(--kungen-sumi);
 }
 
 .md-typeset .admonition,
 .md-typeset details {
   border-radius: 0;
-  border-left-color: var(--kungen-kime-ochre);
+  border-left-color: var(--kungen-shu);
 }
 
 .md-button,
 .md-typeset .md-button {
-  border-color: var(--kungen-ryukyu-indigo);
-  color: var(--kungen-ryukyu-indigo);
+  border-color: var(--kungen-sumi);
+  color: var(--kungen-sumi);
   border-radius: 0;
   transition: color var(--kungen-motion) linear, background-color var(--kungen-motion) linear, border-color var(--kungen-motion) linear;
 }
 
 .md-button:hover,
 .md-typeset .md-button:hover {
-  background: var(--kungen-kime-ochre);
-  border-color: var(--kungen-kime-ochre);
-  color: var(--kungen-zanshin-black);
+  background: var(--kungen-shu);
+  border-color: var(--kungen-shu);
+  color: var(--kungen-sumi);
 }
 
 .kungen-error,
@@ -225,9 +225,9 @@ html {
   .md-header,
   .md-tabs,
   .md-footer {
-    background: var(--kungen-limestone-grey) !important;
-    color: var(--kungen-ryukyu-indigo) !important;
-    border-color: var(--kungen-ryukyu-indigo) !important;
+    background: var(--kungen-kinari) !important;
+    color: var(--kungen-sumi) !important;
+    border-color: var(--kungen-sumi) !important;
   }
 
   .md-content__inner {

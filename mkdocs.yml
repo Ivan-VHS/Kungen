@@ -1,4 +1,5 @@
 site_name: Kungen — учебник школы
+favicon: assets/identity/kungen-mark-v2.svg
 site_description: Методика, философия и справочник авторской системы карате Kungen
 site_url: https://ivan-vhs.github.io/Kungen/
 repo_url: https://github.com/Ivan-VHS/Kungen
@@ -12,7 +13,7 @@ theme:
   name: material
   language: ru
   font: false
-  logo: assets/identity/kungen-mark.svg
+  logo: assets/identity/kungen-mark-v2.svg
   favicon: assets/identity/kungen-mark.svg
   features:
     - navigation.sections
@@ -24,7 +25,7 @@ theme:
   palette:
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: indigo
+      primary: black
       accent: deep orange
     - media: "(prefers-color-scheme: light)"
       scheme: default
@@ -64,7 +65,8 @@ nav:
       - Историческая основа: school/history.md
   - Айдентика:
       - Визуальная система: design/visual-identity.md
-      - System Specification v1.0: design/brand-system-spec-v1.md
+      - System Specification v2.0: design/brand-system-spec-v2.md
+      - Архив: System Specification v1.0: design/brand-system-spec-v1.md
   - Метод:
       - Полная методология Kungen: method/core-methodology.md
       - Архитектура системы: method/architecture.md
