@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "system": "Kungen",
+  "status": "draft-catalog",
+  "editorial_note": "Все записи — кандидаты номенклатуры. Требуется преподавательская проверка названий, формы и допуска. Это структурированный индекс, не инструкция для опасной контактной практики.",
+  "principles": [
+    "individual_technique_before_combination",
+    "broad_technique_catalogue",
+    "short_feathers_of_4_to_7_actions",
+    "traditional_terms_separate_from_author_terms",
+    "safety_and_control_before_speed"
+  ],
+  "items": [
+    {
+      "id": "KUN-ST-001",
+      "category": "stance",
+      "name_ru": "Стойка heisoku-dachi",
+      "term": "heisoku-dachi",
+      "practice": "instructor_review",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Базовое положение стоп; уточнить контекст применения."
+    },
+    {
+      "id": "KUN-ST-002",
+      "category": "stance",
+      "name_ru": "Стойка musubi-dachi",
+      "term": "musubi-dachi",
+      "practice": "instructor_review",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Формальное положение; отрабатывать по принятому стандарту додзё."
+    },
+    {
+      "id": "KUN-ST-003",
+      "category": "stance",
+      "name_ru": "Передняя стойка",
+      "term": "zenkutsu-dachi",
+      "practice": "instructor_review",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Следить за согласованием колена и стопы."
+    },
+    {
+      "id": "KUN-ST-004",
+      "category": "stance",
+      "name_ru": "Задняя стойка",
+      "term": "kokutsu-dachi",
+      "practice": "instructor_review",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Распределение веса проверяется преподавателем."
+    },
+    {
+      "id": "KUN-ST-005",
+      "category": "stance",
+      "name_ru": "Конная стойка",
+      "term": "kiba-dachi",
+      "practice": "instructor_review",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Глубина стойки не форсируется."
+    },
+    {
+      "id": "KUN-ST-006",
+      "category": "stance",
+      "name_ru": "Кошачья стойка",
+      "term": "neko-ashi-dachi",
+      "practice": "instructor_review",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Баланс и положение стоп проверяются очно."
+    },
+    {
+      "id": "KUN-TS-001",
+      "category": "hand-technique",
+      "name_ru": "Прямой удар с шагом",
+      "term": "oi-zuki",
+      "practice": "solo_non_contact_after_instruction",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Начинать с медленной координации."
+    },
+    {
+      "id": "KUN-TS-002",
+      "category": "hand-technique",
+      "name_ru": "Обратный прямой удар",
+      "term": "gyaku-zuki",
+      "practice": "solo_non_contact_after_instruction",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Не проваливать корпус и плечо."
+    },
+    {
+      "id": "KUN-TS-003",
+      "category": "hand-technique",
+      "name_ru": "Передний прямой удар",
+      "term": "kizami-zuki",
+      "practice": "solo_non_contact_after_instruction",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Контролировать дистанцию и возврат."
+    },
+    {
+      "id": "KUN-UC-001",
+      "category": "striking-technique",
+      "name_ru": "Удар тыльной стороной кулака",
+      "term": "uraken-uchi",
+      "practice": "solo_non_contact_after_instruction",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Без контакта с твёрдой поверхностью."
+    },
+    {
+      "id": "KUN-UC-002",
+      "category": "striking-technique",
+      "name_ru": "Удар ребром ладони",
+      "term": "shuto-uchi",
+      "practice": "instructor_review",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Проверять форму кисти и траекторию."
+    },
+    {
+      "id": "KUN-UC-003",
+      "category": "striking-technique",
+      "name_ru": "Удар локтем",
+      "term": "empi-uchi",
+      "practice": "instructor_only",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Партнёрское применение не входит в домашнюю практику."
+    },
+    {
+      "id": "KUN-UK-001",
+      "category": "defense",
+      "name_ru": "Верхнее блокирующее действие",
+      "term": "age-uke",
+      "practice": "solo_non_contact_after_instruction",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Изучать как элемент конкретного контекста."
+    },
+    {
+      "id": "KUN-UK-002",
+      "category": "defense",
+      "name_ru": "Наружное блокирующее действие",
+      "term": "soto-uke",
+      "practice": "solo_non_contact_after_instruction",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Контролировать плечо и положение корпуса."
+    },
+    {
+      "id": "KUN-UK-003",
+      "category": "defense",
+      "name_ru": "Внутреннее блокирующее действие",
+      "term": "uchi-uke",
+      "practice": "solo_non_contact_after_instruction",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Не путать название с универсальной функцией."
+    },
+    {
+      "id": "KUN-UK-004",
+      "category": "defense",
+      "name_ru": "Нижнее отбивающее действие",
+      "term": "gedan-barai",
+      "practice": "solo_non_contact_after_instruction",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Начинать с медленного исполнения."
+    },
+    {
+      "id": "KUN-GR-001",
+      "category": "kick",
+      "name_ru": "Прямой удар ногой",
+      "term": "mae-geri",
+      "practice": "instructor_review",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Низкая амплитуда и равновесие имеют приоритет."
+    },
+    {
+      "id": "KUN-GR-002",
+      "category": "kick",
+      "name_ru": "Боковой удар ногой",
+      "term": "yoko-geri",
+      "practice": "instructor_only",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Требуется очная проверка биомеханики."
+    },
+    {
+      "id": "KUN-GR-003",
+      "category": "kick",
+      "name_ru": "Круговой удар ногой",
+      "term": "mawashi-geri",
+      "practice": "instructor_only",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Не форсировать высоту, скорость и поворот."
+    },
+    {
+      "id": "KUN-GR-004",
+      "category": "kick",
+      "name_ru": "Удар ногой назад",
+      "term": "ushiro-geri",
+      "practice": "instructor_only",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Требует пространства и преподавательского допуска."
+    },
+    {
+      "id": "KUN-MV-001",
+      "category": "movement",
+      "name_ru": "Перемещение ног",
+      "term": "ashi-sabaki",
+      "practice": "solo_safe_low_amplitude",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Ровная нескользкая поверхность."
+    },
+    {
+      "id": "KUN-MV-002",
+      "category": "movement",
+      "name_ru": "Управление движением тела",
+      "term": "tai-sabaki",
+      "practice": "solo_safe_low_amplitude",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Небольшая амплитуда; без силового скручивания колена."
+    },
+    {
+      "id": "KUN-MV-003",
+      "category": "distance",
+      "name_ru": "Дистанция",
+      "term": "maai",
+      "practice": "theory_and_instructor",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Пространственно-временное отношение, не фиксированное число."
+    },
+    {
+      "id": "KUN-MO-001",
+      "category": "grappling-principle",
+      "name_ru": "Нарушение равновесия",
+      "term": "kuzushi",
+      "practice": "instructor_only",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Только на матах и под контролем."
+    },
+    {
+      "id": "KUN-MO-002",
+      "category": "falling",
+      "name_ru": "Безопасное падение",
+      "term": "ukemi",
+      "practice": "instructor_only",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Не осваивать на бытовом покрытии."
+    },
+    {
+      "id": "KUN-MO-003",
+      "category": "throw-category",
+      "name_ru": "Бросковые техники",
+      "term": "nage-waza",
+      "practice": "instructor_only",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Категория для методического описания; не домашнее упражнение."
+    }
+  ]
+}
