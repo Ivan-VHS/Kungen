@@ -58,3 +58,9 @@ The earlier handbook build run failed in strict mode with 29 missing-link warnin
 ## Security policy
 
 Added `SECURITY.md` on this audit branch for repository, GitHub Actions and public handbook publishing vulnerabilities. It explicitly keeps cyber reporting separate from the school's safeguarding, medical and sport-event procedures, and does not invent a contact address or response-time SLA.
+
+
+## Security and publication status
+
+- Added `SECURITY.md` in this audit branch for GitHub Pages, repository and workflow vulnerabilities. It keeps cyber reporting separate from dojo safeguarding, medical and sport-event procedures.
+- [PR #22](https://github.com/Ivan-VHS/Kungen/pull/22) has a successful strict documentation validation check on its head. The `main` branch still needs the reference fix merged before the main handbook validation can be considered closed.
