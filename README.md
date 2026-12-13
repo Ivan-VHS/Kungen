@@ -72,6 +72,7 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [Реестр интеграции материалов](docs/reference/material-integration.md)
 - [Единый стандарт документации](docs/UNIFIED_DOCUMENTATION_STANDARD.md)
 - [Контроль документации](docs/DOCUMENTATION_CONTROL.md)
+- [Стандарт уплотнения документации](docs/DOCUMENTATION_COMPRESSION_STANDARD.md)
 
 ## Онлайн- и офлайн-учебник
 
