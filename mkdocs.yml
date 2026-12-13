@@ -28,8 +28,8 @@ theme:
       accent: deep orange
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: amber
-      accent: amber
+      primary: indigo
+      accent: deep orange
 
 plugins:
   - search:
