@@ -14,7 +14,7 @@
   </g>
   <text x="700" y="112" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="18" letter-spacing="4" fill="#66656F">KUNGEN / EDITION 02</text>
   <text x="78" y="370" font-family="Inter Tight, Arial, sans-serif" font-size="94" font-weight="800" letter-spacing="2" fill="#111116">KUNGEN</text>
-  <text x="82" y="420" font-family="Inter, Arial, sans-serif" font-size="22" letter-spacing="4" fill="#3A2454">KUNGEN QUIET PRISM</text>
+  <text x="82" y="420" font-family="Inter, Arial, sans-serif" font-size="22" letter-spacing="4" fill="#3A2454">KUNGEN PRISM FIELD</text>
   <path d="M78 474 H762" stroke="#A6A5AE" stroke-width="2"/>
   <g transform="translate(78 520)">
     <rect width="684" height="390" fill="#3A2454"/>
@@ -31,5 +31,5 @@
   </g>
   <text x="78" y="1000" font-family="Inter, Arial, sans-serif" font-size="18" letter-spacing="2" fill="#66656F">OKINAWAN NEW-SCHOOL SHOTOKAN</text>
   <text x="78" y="1040" font-family="Inter, Arial, sans-serif" font-size="18" letter-spacing="2" fill="#66656F">KARATE-DŌ / VISUAL &amp; METHOD SERIES</text>
-  <text x="762" y="1110" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="15" fill="#66656F">V2.0 / QUIET PRISM</text>
+  <text x="762" y="1110" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="15" fill="#66656F">V2.0 / PRISM FIELD</text>
 </svg>
