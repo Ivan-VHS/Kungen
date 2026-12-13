@@ -122,10 +122,7 @@
           "minLength": 10
         },
         "practice": {
-          "type": "const",
-          "enum": [
-            "S"
-          ]
+          "const": "S"
         },
         "status": {
           "const": "candidate"
