@@ -47,7 +47,6 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [«Перья»](docs/method/feathers.md)
 - [Каталог 100 учебных связок](docs/method/combination-catalog.md) — 50 линейных «Перьев» и 50 расширенных учебных форм.
 - [Адаптивное тайдзюцу](docs/method/adaptive-taijutsu.md) — чтение движения, экономия усилия, maai и методика расширенных форм.
-- [Plague Flyte](docs/school/plague-flyte-standard.md) — действующий сквозной стандарт качества движения.
 - [Selective Combat Synthesis](docs/method/selective-combat-synthesis.md) — протокол отбора и адаптации принципов других боевых искусств.
 - [Сравнительный анализ 150 систем](docs/research/comparative-martial-arts-150.md) — исследовательская матрица и ограничения сравнения.
 - [Пять предельных условий KUNGEN](docs/method/five-boundary-conditions.md) — пять авторских бесконтактных этюдов: граница, импульс, обзор, автономия и ресурс.
