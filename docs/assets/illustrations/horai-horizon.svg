@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
-  <title id="title">HŌRAI Horizonless Field</title>
-  <desc id="desc">An abstract field where sea and sky visually meet without a drawn horizon. Sparse points, silver ripples and discreet prismatic facets convey depth and refraction.</desc>
+  <title id="title">KUNGEN Quiet Horizon Field</title>
+  <desc id="desc">An original Kungen field composition: open spatial planes, sparse points, measured ripples and restrained prismatic facets convey depth, direction and visual pause.</desc>
   <rect width="1200" height="560" fill="#3A2454"/>
   <path d="M0 0 H1200 V214 C1020 246 850 222 620 238 C390 255 192 226 0 255 Z" fill="#281A3C"/>
   <path d="M0 284 C220 252 395 301 604 277 C820 251 1010 281 1200 250 V560 H0 Z" fill="#F6F5F2"/>
