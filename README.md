@@ -27,7 +27,7 @@ Kungen не заявляет древнюю генеалогию или офиц
 
 - [Идентичность и основание школы](docs/school/identity.md)
 - [Додзё-кун Kungen](docs/school/dojo-kun.md)
-- [THE QUIET FORM — эталон тихой формы](docs/school/quiet-form-standard.md) — обезличенный дизайн-архетип Kungen и методический визуальный слой.
+- [THE QUIET FORM — эталон тихой формы](docs/school/quiet-form-standard.md) — единый методический эталон Kungen и стандарт качества движения.
 - [Историческая основа Окинавы и Shotokan](docs/school/history.md)
 - [Визуальная система и эмблема](docs/design/visual-identity.md)
 - [KUNGEN — SYSTEM SPECIFICATION v1.0](docs/design/brand-system-spec-v1.md) — технический брендбук и контракты айдентики.
