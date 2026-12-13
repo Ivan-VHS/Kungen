@@ -32,7 +32,6 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [Ката и bunkai](docs/method/kata-and-bunkai.md)
 - [«Перья»](docs/method/feathers.md)
 - [Каталог 100 учебных связок](docs/method/combination-catalog.md) — 50 линейных «Перьев» и 50 расширенных учебных форм.
-- [Каталог 100 учебных связок](docs/method/combination-catalog.md)
 - [Kuse](docs/method/kuse.md)
 - [Torikomu](docs/method/torikomu.md)
 - [Motaseta и борьба](docs/method/motaseta.md)
