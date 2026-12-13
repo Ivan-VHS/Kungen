@@ -57,3 +57,21 @@ Prismatic Spectrum (#8D74B8, #6C8DB7, #79AEB2, #BA83A2) используется
 ## 7. Нормативные файлы
 
 Параметры палитры и компонентов находятся в [brand-tokens.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/brand-tokens.json). Правила рисунка, атлас образов и приёмка — в [Hōrai Graphic Language](horai-graphic-language.md). Все прежние цветовые токены v1.0 считаются архивными.
+
+
+## 8. Прикладная редакционная система v2.1
+
+Нормативная палитра, геометрия логомарка и графические режимы остаются v2.0. Для полного применения айдентики на всех носителях действует дополнение [Редакционная архитектура и графические применения v2.1](editorial-and-graphic-applications.md).
+
+Новые векторные исходники:
+- [Горизонтальный wordmark](../assets/identity/kungen-wordmark-horizontal.svg)
+- [Аватар](../assets/identity/kungen-avatar.svg)
+- [Нашивка доги](../assets/identity/kungen-gi-patch.svg)
+- [Обложка видео](../assets/editorial/kungen-video-cover-template.svg)
+- [Учебная карточка](../assets/editorial/lesson-card-template.svg)
+- [Расписание](../assets/editorial/schedule-board-template.svg)
+- [Афиша события](../assets/editorial/event-poster-template.svg)
+- [Сертификат участия](../assets/editorial/certificate-template.svg)
+- [Навигация додзё](../assets/environment/dojo-wayfinding-template.svg)
+
+Внешняя редакционная логика POLITLAB используется только как референс структурирования длинной информации: заголовок, метаданные, главы, таймкоды и связанные материалы. Его оформление не копируется.
