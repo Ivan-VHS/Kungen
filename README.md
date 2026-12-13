@@ -27,7 +27,7 @@ Kungen не заявляет древнюю генеалогию или офиц
 
 - [Идентичность и основание школы](docs/school/identity.md)
 - [Додзё-кун Kungen](docs/school/dojo-kun.md)
-- [Plague Flyte — единый методический стандарт качества](docs/school/plague-flyte-standard.md) — авторское применение традиционного принципа 心技体 — единства сознания, техники и тела — в методике KUNGEN.
+- [Plague Flyte — единый методический стандарт качества](docs/school/plague-flyte-standard.md) — неперсонифицированный авторский стандарт качества движения и преподавания; традиционная триада SHIN–GI–TAI используется внутри него как вспомогательная педагогическая оптика.
 - [Историческая основа Окинавы и Shotokan](docs/school/history.md)
 - [Визуальная система и эмблема](docs/design/visual-identity.md)
 - [KUNGEN — SYSTEM SPECIFICATION v2.0](docs/design/brand-system-spec-v2.md) — действующий брендбук: Violet / Grey / White / Raven Black, Point Field и Prism Facets.
