@@ -68,10 +68,10 @@ nav:
   - Айдентика:
       - Визуальная система: design/visual-identity.md
       - System Specification v2.0: design/brand-system-spec-v2.md
-      - KUNGEN QUIET PRISM: design/kungen-quiet-prism.md
+      - KUNGEN PRISM FIELD: design/kungen-prism-field.md
       - Редакционная архитектура: design/editorial-and-graphic-applications.md
       - Семиузор KUNGEN: design/kungen-semiuzor-editorial-system.md
-      - Архив QUIET PRISM: design/kungen-quiet-prism-archive.md
+      - Архив QUIET PRISM: design/kungen-prism-field-archive.md
       - Archive — System Specification v1.0: design/brand-system-spec-v1.md
   - UI/UX и цифровая система: UTKA_UNIFIED_UI_UX_2026.md
   - Метод:
@@ -79,7 +79,7 @@ nav:
       - Архитектура системы: method/architecture.md
       - Каталог одиночных техник: method/technique-library.md
       - Ката и bunkai: method/kata-and-bunkai.md
-      - «Перья»: method/feathers.md
+      - Renkei: method/renkei.md
       - Каталог 100 учебных связок: method/combination-catalog.md
       - Kuse: method/kuse.md
       - Maai, taisabaki и инициатива: method/maai-and-initiative.md
