@@ -17,6 +17,7 @@
 |---|---|---|
 | Иерархия школы | method/okinawan-new-school-shotokan.md | README, архитектура и карта обучения |
 | Принципы и качество движения | PLAGUE FLYTE и core-methodology.md | практические комплексы и комментарии |
+| Имплозивная собранность | method/implosive-organization.md | PLAGUE FLYTE, Torikomu, maai, домашняя практика и безопасность |
 | Техника | technique-library.md | ката, bunkai, «Перья», учебные карты |
 | Ката и bunkai | kata-and-bunkai.md | методические занятия и аттестация |
 | Комбинации | feathers.md и combination-catalog.md | упражнения и учебные модули |
