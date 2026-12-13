@@ -2,11 +2,11 @@
   "schema_version": 1,
   "system": "Kungen",
   "status": "draft-catalog",
-  "editorial_note": "Все записи — кандидаты номенклатуры. Требуется преподавательская проверка названий, формы и допуска. Это структурированный индекс, не инструкция для опасной контактной практики.",
+  "editorial_note": "All entries are candidate terminology for instructor review. Traditional terms are not claimed as KUNGEN property. This is a structured index, not an instruction for unsafe contact practice.",
   "principles": [
     "individual_technique_before_combination",
     "broad_technique_catalogue",
-    "short_feathers_of_4_to_7_actions",
+    "short_compact_sequences_of_4_to_7_actions",
     "traditional_terms_separate_from_author_terms",
     "safety_and_control_before_speed"
   ],
