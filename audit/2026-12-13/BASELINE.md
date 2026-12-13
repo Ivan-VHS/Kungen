@@ -39,3 +39,12 @@ The CSV lists every tracked file in the captured tree. The owner area and role a
 3. For Kungen, add documentation build, link, schema and editorial validation as required checks; verify release artifacts before publication.
 4. Keep production and archival code roles explicit; no broad source rewrite based only on directory names.
 5. Finish IP, licensing, safety and external-claim verification before creating a versioned release.
+
+
+## Main-branch protection remediation
+
+- P1: [#17 — enforce default-branch review and required CI protection](https://github.com/Ivan-VHS/Kungen/issues/17). This issue is an administrator action; branch protection/ruleset writes are not available through the connected GitHub integration in this session.
+
+## Post-snapshot documentation validation note
+
+The earlier handbook build run failed in strict mode with 29 missing-link warnings. Subsequent main commits on 2026-12-13 updated navigation and replaced legacy references (including functional-profile and Kungen Soft Power Contour names). The latest documentation validation run observed during this pass was queued, not completed; therefore the fix is not yet counted as verified.
