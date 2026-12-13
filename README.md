@@ -25,7 +25,7 @@ Kungen не заявляет древнюю генеалогию или офиц
 
 - [Идентичность и основание школы](docs/school/identity.md)
 - [Додзё-кун Kungen](docs/school/dojo-kun.md)
-- [Cripple / The Quiet Form](docs/school/cripple.md) — обезличенный дизайн-архетип Kungen и методический визуальный слой.
+- [THE QUIET FORM — эталон тихой формы](docs/school/quiet-form-standard.md) — обезличенный дизайн-архетип Kungen и методический визуальный слой.
 - [Историческая основа Окинавы и Shotokan](docs/school/history.md)
 - [Визуальная система и эмблема](docs/design/visual-identity.md)
 - [Полная методология Kungen — Пустота и Бамбук](docs/method/core-methodology.md)
@@ -38,7 +38,7 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [Девять боевых архетипов](docs/method/nine-combat-archetypes.md) — сравнительная оптика Shotokan, учебные этюды и интеграция в метод Kungen.
 - [Метод бамбука](docs/method/bamboo-principle.md) — тихая стойка, минимальная амплитуда, короткий шаг, бамбуковая ось и игольчатое внимание.
 - [Годзю-рю «Скрытый» / Кагэ-Годзю](docs/method/hidden-goju-ryu.md) — авторская ветвь мягкого перехода, короткого действия и интеграции в геометрию Сётокан.
-- [Cripple: средняя дистанция и 50 расширенных форм](docs/method/cripple-midrange.md) — комментарии к X-01—X-50 и сравнительная методика средней дистанции.
+- [THE QUIET FORM: средняя дистанция и 50 расширенных форм](docs/method/quiet-form-midrange.md) — комментарии к X-01—X-50 и сравнительная методика средней дистанции.
 - [Kuse](docs/method/kuse.md)
 - [Maai, taisabaki и инициатива](docs/method/maai-and-initiative.md)
 - [Torikomu](docs/method/torikomu.md)
