@@ -17,9 +17,9 @@
 |---|---|---|
 | Иерархия школы | method/okinawan-new-school-shotokan.md | README, архитектура и карта обучения |
 | Принципы и качество движения | Plague Flyte и core-methodology.md | практические комплексы и комментарии |
-| Техника | technique-library.md | ката, bunkai, «Перья», учебные карты |
+| Техника | technique-library.md | ката, bunkai, Renkei, учебные карты |
 | Ката и bunkai | kata-and-bunkai.md | методические занятия и аттестация |
-| Комбинации | feathers.md и combination-catalog.md | упражнения и учебные модули |
+| Комбинации | Renkei.md и combination-catalog.md | упражнения и учебные модули |
 | Маай и перемещения | maai-and-initiative.md, torikomu.md | кумитэ и учебная программа |
 | Motaseta | motaseta.md | только материалы с соответствующим допуском |
 | Терминология | reference/glossary.md | README, подписи, схемы и видео |
