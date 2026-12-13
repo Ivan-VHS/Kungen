@@ -190,8 +190,7 @@
     "gradients_forbidden": true,
     "textures_under_mark_forbidden": true,
     "legacy_quiet_form": "docs/assets/identity/quiet-form.svg",
-    "shin_gi_tai": "docs/assets/identity/shin-gi-tai.svg",
-    "legacy_plague_flyte": "docs/assets/identity/plague-flyte.svg"
+    "shin_gi_tai": "docs/assets/identity/shin-gi-tai.svg"
   },
   "typography": {
     "primary": {
