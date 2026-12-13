@@ -31,7 +31,7 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [Историческая основа Окинавы и Shotokan](docs/school/history.md)
 - [Визуальная система и эмблема](docs/design/visual-identity.md)
 - [KUNGEN — SYSTEM SPECIFICATION v2.0](docs/design/brand-system-spec-v2.md) — действующий брендбук: Violet / Grey / White / Raven Black, Point Field и Prism Facets.
-- [Hōrai Graphic Language](docs/design/horai-graphic-language.md) — атлас мотивов сказаний, иллюстрационные стили и графические компоненты.
+- [KUNGEN QUIET PRISM — авторский графический язык](docs/design/kungen-quiet-prism.md) — атлас мотивов сказаний, иллюстрационные стили и графические компоненты.
 - [Редакционная архитектура и полный прикладной графический пакет v2.1](docs/design/editorial-and-graphic-applications.md) — единые шаблоны видео, учебных карточек, расписания, афиш, сертификатов, навигации додзё и формы.
 - [KUNGEN Visual OS — Structural Inversion v1.0](docs/design/kungen-visual-os-inversion.md) — медиаязык YouTube, шаблоны KATA/BUNKAI/MOKUSO, монтаж, звук, редакционный голос и контроль выпуска.
 - [KUNGEN horizontal wordmark](docs/assets/identity/kungen-wordmark-horizontal.svg) · [Avatar](docs/assets/identity/kungen-avatar.svg) · [Gi patch](docs/assets/identity/kungen-gi-patch.svg)
@@ -39,7 +39,7 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [KUNGEN channel banner master](docs/assets/editorial/kungen-channel-banner.svg) — широкая обложка канала в действующей палитре.
 - [KUNGEN Visual Board v2.0](docs/assets/editorial/kungen-brandboard-v2.svg) — векторный обзор палитры, основного знака, точечной и призматической систем.
 - [KATA thumbnail](docs/assets/editorial/kungen-thumbnail-kata.svg) · [BUNKAI thumbnail](docs/assets/editorial/kungen-thumbnail-bunkai.svg) · [MOKUSO thumbnail](docs/assets/editorial/kungen-thumbnail-mokuso.svg) · [Video lower third](docs/assets/editorial/kungen-video-lower-third.svg) — специализированные медиамастера.
-- [Hōrai Cover Template](docs/assets/editorial/horai-cover-template.svg) — образец редакционной обложки серии.
+- [KUNGEN Quiet Cover Template](docs/assets/editorial/kungen-quiet-cover-template.svg) — образец редакционной обложки серии.
 - [Полная методология Kungen — Пустота и Бамбук](docs/method/core-methodology.md)
 - [Архитектура метода](docs/method/architecture.md)
 - [Каталог одиночных техник](docs/method/technique-library.md)
@@ -48,7 +48,7 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [Каталог 100 учебных связок](docs/method/combination-catalog.md) — 50 линейных «Перьев» и 50 расширенных учебных форм.
 - [Адаптивное тайдзюцу](docs/method/adaptive-taijutsu.md) — чтение движения, экономия усилия, maai и методика расширенных форм.
 - [Пять предельных условий Kungen](docs/method/five-calamity-principles.md) — пять авторских бесконтактных этюдов: граница, импульс, обзор, автономия и ресурс.
-- [Кайдан — учебные этюды и связки](docs/method/kaidan-no-waza.md) — 18 японских сказаний как источник 36 авторских учебных форм KDN и 18 координационных фишек.
+- [KUNGEN-18 — учебные формы](docs/method/kungen-18-forms.md) — 18 авторских принципов, 36 учебных форм и 18 координационных этюдов.
 - [Метод бамбука](docs/method/bamboo-principle.md) — тихая стойка, минимальная амплитуда, короткий шаг, бамбуковая ось и игольчатое внимание.
 - [Годзю-рю «Скрытый» / Кагэ-Годзю](docs/method/hidden-goju-ryu.md) — авторская ветвь мягкого перехода, короткого действия и интеграции в геометрию Сётокан.
 - [THE QUIET FORM: средняя дистанция и 50 расширенных форм](docs/method/quiet-form-midrange.md) — комментарии к X-01—X-50 и сравнительная методика средней дистанции.
@@ -65,10 +65,10 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [12-недельный вводный цикл](docs/curriculum/12-week-plan.md)
 - [Глоссарий](docs/reference/glossary.md)
 - [Источники и редакционные примечания](docs/reference/sources.md)
-- [Интеграция Хёрай в Kungen](docs/method/herai-kungen-integration.md) — восемнадцать литературных мотивов, преобразованных в этику и методику школы.
-- [Совет десяти перспектив: Хёрай через критерии превосходства](docs/method/herai-character-council.md) — десять перспектив, семь критериев качества и бесконтактный этюд.
-- [Тематический цикл Хёрай на 18 недель](docs/curriculum/herai-18-week-cycle.md) — дополнительная программа с адаптациями для детей, подростков и взрослых.
-- [Визуальное применение мотивов Хёрай](docs/design/horai-graphic-language.md) — атлас мотивов и графическая система, согласованная с палитрой v2.0.
+- [KUNGEN-18 — принципы](docs/method/kungen-18-principles.md) — восемнадцать авторских принципов, встроенных в этику и методику школы.
+- [Десять осей качества KUNGEN](docs/method/ten-quality-axes.md) — десять неперсонифицированных критериев наблюдения и коррекции.
+- [Учебный цикл KUNGEN-18 на 18 недель](docs/curriculum/kungen-18-week-cycle.md) — дополнительная программа с адаптациями для детей, подростков и взрослых.
+- [Визуальная система KUNGEN QUIET PRISM](docs/design/kungen-quiet-prism.md) — атлас мотивов и графическая система, согласованная с палитрой v2.0.
 - [Реестр интеграции материалов](docs/reference/material-integration.md)
 - [Единый стандарт документации](docs/UNIFIED_DOCUMENTATION_STANDARD.md)
 - [Контроль документации](docs/DOCUMENTATION_CONTROL.md)
@@ -83,6 +83,11 @@ python tools/build_offline.py
 
 Результат появится в `dist/offline` и в архиве `dist/kungen-offline.zip`. После распаковки открой `index.html`.
 
+
+## Авторская номенклатура
+
+- [Стандарт авторской номенклатуры KUNGEN](docs/reference/naming-standard.md).
+- [Семиузор KUNGEN](docs/design/editorial-and-graphic-applications.md) — собственная семипольная модель подачи учебных материалов.
 
 ## Принципы редакции
 
@@ -116,9 +121,9 @@ python tools/build_offline.py
 
 Машиночитаемый статус документов находится в `data/governance/readiness.json`; CI проверяет соответствие реестра YAML-frontmatter документов.
 
-## Дополнительные ветви и персонажи
+## Дополнительные функциональные модули
 
-- [Jinkaku-roku](docs/school/jinkaku-roku.md) — система записей о персонажах и методических архетипах.
+- [Пятиосие KUNGEN](docs/school/five-functional-pillars.md) — пять неперсонифицированных функциональных опор методики.
 - [«Кромка океана» и хвойная тропа](docs/method/shoreline-and-conifer.md) — пляжная практика и природоведческая линия.
-- [Кумитэ «Баграм» и «Уси»](docs/method/kumite-bagram-ushi.md) — авторские режимы ритма и устойчивого давления.
-- [Inoshishi-ha](docs/method/inoshishi-ha.md) — кабанья ветвь решительности и контроля импульса.
+- [Kumite — ритм-контур и опорное давление](docs/method/kumite-pressure-rhythm.md) — два авторских формата партнёрской координации.
+- [Контур решимости](docs/method/resolve-control.md) — ясное намерение, короткая линия, собранная защита и торможение.
