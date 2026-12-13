@@ -1,12 +1,11 @@
 :root {
   --kungen-violet: #3A2454;
   --kungen-haze-grey: #A6A5AE;
-  --kungen-horai-white: #F6F5F2;
+  --kungen-porcelain-white: #F6F5F2;
   --kungen-raven-black: #111116;
   --kungen-graphite: #66656F;
   --kungen-mist: #D8D7DE;
   --kungen-deep-violet: #281A3C;
-
   --kungen-prism-lilac: #8D74B8;
   --kungen-prism-blue: #6C8DB7;
   --kungen-prism-sea-glass: #79AEB2;
@@ -20,7 +19,7 @@
   --kungen-font-editorial: "Noto Serif", Georgia, serif;
   --kungen-font-mono: "JetBrains Mono", "IBM Plex Mono", ui-monospace, Consolas, monospace;
 
-  --md-default-bg-color: var(--kungen-horai-white);
+  --md-default-bg-color: var(--kungen-porcelain-white);
   --md-default-fg-color: var(--kungen-raven-black);
   --md-default-fg-color--light: var(--kungen-graphite);
   --md-primary-fg-color: var(--kungen-violet);
@@ -31,16 +30,16 @@
 
 [data-md-color-scheme="slate"] {
   --md-default-bg-color: var(--kungen-raven-black);
-  --md-default-fg-color: var(--kungen-horai-white);
+  --md-default-fg-color: var(--kungen-porcelain-white);
   --md-default-fg-color--light: var(--kungen-haze-grey);
   --md-primary-fg-color: var(--kungen-deep-violet);
   --md-primary-fg-color--dark: var(--kungen-raven-black);
   --md-accent-fg-color: var(--kungen-haze-grey);
-  --md-typeset-a-color: var(--kungen-horai-white);
+  --md-typeset-a-color: var(--kungen-porcelain-white);
 }
 
 [data-md-color-scheme="default"] {
-  --md-default-bg-color: var(--kungen-horai-white);
+  --md-default-bg-color: var(--kungen-porcelain-white);
   --md-default-fg-color: var(--kungen-raven-black);
   --md-default-fg-color--light: var(--kungen-graphite);
   --md-primary-fg-color: var(--kungen-violet);
@@ -58,22 +57,18 @@ html {
 .md-tabs,
 .md-footer {
   background: var(--kungen-violet);
-  color: var(--kungen-horai-white);
+  color: var(--kungen-porcelain-white);
+  border-bottom: var(--kungen-divider) solid var(--kungen-haze-grey);
+}
+
+.md-footer {
+  border-top: var(--kungen-divider) solid var(--kungen-haze-grey);
 }
 
 [data-md-color-scheme="slate"] .md-header,
 [data-md-color-scheme="slate"] .md-tabs,
 [data-md-color-scheme="slate"] .md-footer {
   background: var(--kungen-deep-violet);
-}
-
-.md-header,
-.md-tabs {
-  border-bottom: var(--kungen-divider) solid var(--kungen-haze-grey);
-}
-
-.md-footer {
-  border-top: var(--kungen-divider) solid var(--kungen-haze-grey);
 }
 
 .md-content__inner {
@@ -131,7 +126,7 @@ html {
 }
 
 .kungen-point-field {
-  background-color: var(--kungen-horai-white);
+  background-color: var(--kungen-porcelain-white);
   background-image: url("../patterns/point-field.svg");
   background-repeat: no-repeat;
   background-position: center;
@@ -143,20 +138,7 @@ html {
   background-repeat: no-repeat;
   background-position: center;
   background-size: contain;
-  background-color: var(--kungen-horai-white);
-}
-
-.kungen-horai-field {
-  background-image: url("../illustrations/horai-horizon.svg");
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;
-  color: var(--kungen-horai-white);
-}
-
-.kungen-series-mark {
-  max-width: 12rem;
-  color: var(--kungen-violet);
+  background-color: var(--kungen-porcelain-white);
 }
 
 .md-typeset a {
@@ -190,7 +172,7 @@ html {
 
 .md-typeset table:not([class]) th {
   background: var(--kungen-violet);
-  color: var(--kungen-horai-white);
+  color: var(--kungen-porcelain-white);
 }
 
 .md-typeset table:not([class]) td {
@@ -199,7 +181,7 @@ html {
 
 [data-md-color-scheme="slate"] .md-typeset table:not([class]) th {
   background: var(--kungen-deep-violet);
-  color: var(--kungen-horai-white);
+  color: var(--kungen-porcelain-white);
 }
 
 [data-md-color-scheme="slate"] .md-typeset table:not([class]) td {
@@ -224,12 +206,11 @@ html {
 .md-typeset .md-button:hover {
   background: var(--kungen-violet);
   border-color: var(--kungen-violet);
-  color: var(--kungen-horai-white);
+  color: var(--kungen-porcelain-white);
 }
 
 .kungen-point-field img,
-.kungen-prism-facets img,
-.kungen-horai-field img {
+.kungen-prism-facets img {
   display: block;
   max-width: 100%;
   height: auto;
@@ -264,7 +245,7 @@ html {
   .md-header,
   .md-tabs,
   .md-footer {
-    background: var(--kungen-horai-white) !important;
+    background: var(--kungen-porcelain-white) !important;
     color: var(--kungen-violet) !important;
     border-color: var(--kungen-violet) !important;
   }
@@ -275,8 +256,7 @@ html {
   }
 
   .kungen-point-field,
-  .kungen-prism-facets,
-  .kungen-horai-field {
+  .kungen-prism-facets {
     background-image: none !important;
   }
 }
