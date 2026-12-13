@@ -48,3 +48,8 @@ The CSV lists every tracked file in the captured tree. The owner area and role a
 ## Post-snapshot documentation validation note
 
 The earlier handbook build run failed in strict mode with 29 missing-link warnings. Subsequent main commits on 2026-12-13 updated navigation and replaced legacy references (including functional-profile and Kungen Soft Power Contour names). The latest documentation validation run observed during this pass was queued, not completed; therefore the fix is not yet counted as verified.
+
+
+## Strict documentation validation
+
+- [PR #22](https://github.com/Ivan-VHS/Kungen/pull/22) replaces the last stale `five-calamity-principles.md` link with the current `five-boundary-conditions.md` source. Its strict documentation check passed on the PR head. The change remains unmerged, so `main` is not yet considered fixed; no handbook release was published.
