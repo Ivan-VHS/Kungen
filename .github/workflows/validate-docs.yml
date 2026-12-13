@@ -25,6 +25,14 @@ on:
       - main
     paths:
       - "docs/**"
+      - "README.md"
+      - "CHANGELOG.md"
+      - "CONFORMANCE.md"
+      - "REPOSITORY_ORDER.md"
+      - "templates/**"
+      - "data/document-register.json"
+      - "data/repository-inventory.json"
+      - "tools/validate_documentation.py"
       - "data/governance/**"
       - "data/schemas/**"
       - "tools/validate_governance.py"
