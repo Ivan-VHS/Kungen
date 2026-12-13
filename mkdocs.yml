@@ -145,3 +145,4 @@ nav:
       - Стандарт уплотнения документации: DOCUMENTATION_COMPRESSION_STANDARD.md
       - Источники: reference/sources.md
       - Интеграция материалов: reference/material-integration.md
+      - Инженерная полнота репозитория: REPOSITORY_ENGINEERING_COMPLETENESS_V1.md
