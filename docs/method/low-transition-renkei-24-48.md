@@ -19,6 +19,8 @@ status: draft
 - **Transition Links RL-01—RL-48** — короткие мосты из 2–4 фаз для связывания отдельных элементов Kihon.
 - Все названия являются авторскими рабочими обозначениями KUNGEN; это не традиционные японские наименования.
 
+Машиночитаемый реестр: `data/low-transition-renkei.json`; JSON Schema: `data/schemas/low-transition-renkei.schema.json`. Проверка точного состава и уникальности ID выполняется `tools/validate_method_catalogs.py`.
+
 ## 2. Условные обозначения
 
 - **S** — самостоятельная бесконтактная практика в малой амплитуде.
