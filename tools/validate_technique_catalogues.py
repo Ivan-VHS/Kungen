@@ -78,12 +78,22 @@ def main() -> int:
             raise ValueError(f"Expected representative Renkei diagrams {sorted(diagram_ids)}, found {sorted(indexed_diagrams)}")
 
         assets = [
-            "docs/assets/techniques/01-punch-mechanics.svg",
-            "docs/assets/techniques/02-lead-leg-kick.svg",
-            "docs/assets/techniques/03-footwork-and-lines.svg",
-            "docs/assets/techniques/04-renkei-sequence-atlas.svg",
-            "docs/assets/techniques/05-renkei-catalogue-map.svg",
-        ]
+        "docs/assets/techniques/01-punch-mechanics.svg",
+        "docs/assets/techniques/02-lead-leg-kick.svg",
+        "docs/assets/techniques/03-footwork-and-lines.svg",
+        "docs/assets/techniques/04-renkei-sequence-atlas.svg",
+        "docs/assets/techniques/05-renkei-catalogue-map.svg",
+        "docs/assets/techniques/06-renkei-f-hand-sequences.svg",
+        "docs/assets/techniques/07-renkei-f-defense-sequences.svg",
+        "docs/assets/techniques/08-renkei-f-keri-sequences.svg",
+        "docs/assets/techniques/09-renkei-f-rhythm-sequences.svg",
+        "docs/assets/techniques/10-renkei-f-exit-sequences.svg",
+        "docs/assets/techniques/11-renkei-x-axis-sequences.svg",
+        "docs/assets/techniques/12-renkei-x-movement-sequences.svg",
+        "docs/assets/techniques/13-renkei-x-motaseta-sequences.svg",
+        "docs/assets/techniques/14-renkei-x-recovery-sequences.svg",
+        "docs/assets/techniques/15-renkei-x-tempo-sequences.svg"
+]
         missing_assets = [asset for asset in assets if not (ROOT / asset).is_file()]
         if missing_assets:
             raise ValueError(f"Missing visual atlas assets: {missing_assets}")
