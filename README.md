@@ -32,6 +32,8 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [Визуальная система и эмблема](docs/design/visual-identity.md)
 - [KUNGEN — SYSTEM SPECIFICATION v2.0](docs/design/brand-system-spec-v2.md) — действующий брендбук: Violet / Grey / White / Raven Black, Point Field и Prism Facets.
 - [Hōrai Graphic Language](docs/design/horai-graphic-language.md) — атлас мотивов сказаний, иллюстрационные стили и графические компоненты.
+- [KUNGEN Visual Board v2.0](docs/assets/editorial/kungen-brandboard-v2.svg) — векторный обзор палитры, основного знака, точечной и призматической систем.
+- [Hōrai Cover Template](docs/assets/editorial/horai-cover-template.svg) — образец редакционной обложки серии.
 - [Полная методология Kungen — Пустота и Бамбук](docs/method/core-methodology.md)
 - [Архитектура метода](docs/method/architecture.md)
 - [Каталог одиночных техник](docs/method/technique-library.md)
