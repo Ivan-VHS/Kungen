@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13",
+  "overall_status": "foundation",
+  "recognition_route": "undecided",
+  "external_status": {
+    "ukraine_register": {
+      "status": "not_listed_in_snapshot",
+      "checked_on": "2026-10-27",
+      "evidence_url": "https://mms.gov.ua/npas/pro-zatverdzhennya-reyestru-viznanih-vidiv-sportu-v-ukrayini"
+    },
+    "national_federation_status": "not_confirmed_in_repository",
+    "international_federation_status": "not_confirmed_in_repository",
+    "ioc_recognition": "not_claimed",
+    "wada_signatory": "not_claimed"
+  },
+  "documents": [
+    {
+      "id": "KNGN-GOV-001",
+      "path": "docs/governance/governance-charter.md",
+      "status": "draft"
+    },
+    {
+      "id": "KNGN-GOV-002",
+      "path": "docs/governance/change-control.md",
+      "status": "draft"
+    },
+    {
+      "id": "KNGN-REC-001",
+      "path": "docs/recognition/recognition-roadmap.md",
+      "status": "draft"
+    },
+    {
+      "id": "KNGN-REC-002",
+      "path": "docs/recognition/conformance-matrix.md",
+      "status": "draft"
+    },
+    {
+      "id": "KNGN-RULE-001",
+      "path": "docs/rules/competition-framework.md",
+      "status": "draft"
+    },
+    {
+      "id": "KNGN-SAFE-001",
+      "path": "docs/safety/safeguarding.md",
+      "status": "draft"
+    },
+    {
+      "id": "KNGN-EDU-001",
+      "path": "docs/education/competency-framework.md",
+      "status": "draft"
+    }
+  ]
+}
