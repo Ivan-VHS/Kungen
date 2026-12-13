@@ -97,6 +97,16 @@ nav:
       - Порядок освоения: curriculum/learning-map.md
       - Годовая программа на 52 недели: curriculum/annual-program.md
       - Вводный цикл на 12 недель: curriculum/12-week-plan.md
+  - Спортивная стандартизация:
+      - Обзор и нормативная архитектура: sport/index.md
+      - Дорожная карта признания в Украине: sport/ukraine-recognition-roadmap.md
+      - Управление нормативными документами: sport/document-control.md
+      - Матрица готовности: sport/readiness-matrix.md
+      - Рамка правил соревнований: sport/competition-rules-framework.md
+      - Безопасность и safeguarding: sport/safety-and-safeguarding.md
+      - Подготовка тренеров и судей: sport/coach-and-judge-accreditation.md
+      - Проверка пилотами: sport/event-validation.md
+      - Программа развития: sport/development-program.md
   - Справочник:
       - Глоссарий: reference/glossary.md
       - Стандарт редакции: reference/editorial-standard.md
