@@ -183,10 +183,10 @@ Shotokan остаётся техническим и учебным ядром. �
 
 ## 11. Источники правды и контроль изменений
 
-- одиночные техники: [data/technique-catalog.json](../../data/technique-catalog.json);
-- классификационная модель: [data/technique-taxonomy.json](../../data/technique-taxonomy.json);
+- одиночные техники: [data/technique-catalog.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/technique-catalog.json);
+- классификационная модель: [data/technique-taxonomy.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/technique-taxonomy.json);
 - связки Renkei: [docs/method/combination-catalog.md](combination-catalog.md);
-- индекс 100 форм: [data/renkei-index.json](../../data/renkei-index.json);
+- индекс 100 форм: [data/renkei-index.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/renkei-index.json);
 - визуальный атлас: [visual-technique-atlas.md](visual-technique-atlas.md);
 - методологическая архитектура: [architecture.md](architecture.md).
 
