@@ -145,7 +145,7 @@ Bunkai не следует превращать в утверждение, бу�
 ## Связанные разделы
 
 - [Архитектура метода](architecture.md)
-- [KCS-последовательности](feathers.md)
+- [KCS-последовательности](kcs.md)
 - [смена направления](maai-and-initiative.md)
 - [ближняя дистанция](close-range-principles.md)
 - [короткий шаг и перенос веса](five-training-conditions.md)
