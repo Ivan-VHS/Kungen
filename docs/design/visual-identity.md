@@ -3,7 +3,8 @@
 **Действующий норматив:** [KUNGEN — SYSTEM SPECIFICATION v2.0](brand-system-spec-v2.md).  
 **Изобразительный атлас:** [Hōrai Graphic Language](horai-graphic-language.md).  
 **Версия:** 2.1 (прикладное расширение; основные токены и знак — v2.0).  
-**Основной эталон:** THE QUIET FORM.
+**Основной эталон:** THE QUIET FORM.  
+**Медиасистема:** [KUNGEN Visual OS — Structural Inversion](kungen-visual-os-inversion.md).
 
 ## 1. Позиционирование
 
@@ -75,3 +76,5 @@ Prismatic Spectrum (#8D74B8, #6C8DB7, #79AEB2, #BA83A2) используется
 - [Навигация додзё](../assets/environment/dojo-wayfinding-template.svg)
 
 Внешняя редакционная логика POLITLAB используется только как референс структурирования длинной информации: заголовок, метаданные, главы, таймкоды и связанные материалы. Его оформление не копируется.
+
+Для видеопроизводства и медианосителей действует отдельное расширение [KUNGEN Visual OS — Structural Inversion v1.0](kungen-visual-os-inversion.md). Оно раскрывает три типа превью, монтаж, звуковую идентичность и редакционные форматы без изменения токенов v2.0.
