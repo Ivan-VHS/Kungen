@@ -234,6 +234,6 @@
 Созданы новые исходники:
 - [kungen-mark.svg](../assets/identity/kungen-mark.svg) — основной вертикальный знак, формат 1:2, диагональ 45°, отношение вертикального и диагонального штрихов 3:1.
 - [kungen-mark-reverse.svg](../assets/identity/kungen-mark-reverse.svg) — обратная одноцветная версия.
-- [brand-tokens.json](../../data/brand-tokens.json) — машинно-читаемые токены v1.0.
+- [brand-tokens.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/brand-tokens.json) — машинно-читаемые токены v1.0.
 
 Визуальная документация и CSS-переменные синхронизированы с палитрой Ryukyu Indigo / Limestone Grey / Kime Ochre / Zanshin Black / Fault Red. Прежняя чёрно-бело-жёлтая система и круглый эскиз из трёх перьев больше не являются нормативными компонентами нового брендбука. Архивная история остаётся в Git.

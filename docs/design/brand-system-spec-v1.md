@@ -46,7 +46,7 @@ Shu–Ha–Ri используется как **педагогическая м�
 
 ---
 
-## 1. Знаковая система — LOGOMARK ARCHITECTURE
+## 1. Знаковая система — LOGOMARK ARCHITECTURE {#logomark-architecture}
 
 ### 1.1. Основной знак
 
@@ -291,7 +291,7 @@ Sanchin-dachi, Gyaku-zuki, Gusuku, ensō и Shu–Ha–Ri не использу�
 
 ---
 
-## 7. Контроль качества — VERIFICATION SUITE
+## 7. Контроль качества — VERIFICATION SUITE {#verification-suite}
 
 Перед экспортом любого макета дизайнер проверяет:
 

@@ -24,7 +24,7 @@
 
 - [Основной SVG-знак](../assets/identity/kungen-mark.svg) — Ryukyu Indigo.
 - [Обратный SVG-знак](../assets/identity/kungen-mark-reverse.svg) — Limestone Grey.
-- [Спецификация геометрии, пропорций и clear space](brand-system-spec-v1.md#1-знаковая-система--logomark-architecture).
+- [Спецификация геометрии, пропорций и clear space](brand-system-spec-v1.md#logomark-architecture).
 
 Знак плоский и одноцветный. Под ним запрещены градиенты, фотографии, фактуры, зерно, тени, обводочные эффекты, свечение и перспективное искажение. Свободное поле вокруг знака не меньше толщины главного вертикального штриха.
 
@@ -82,6 +82,6 @@ Samue или модернизированный karate-gi; без крупног
 
 ## 9. Приёмка
 
-Каждый макет проверяется по полной [Verification Suite](brand-system-spec-v1.md#7-контроль-качества--verification-suite). Ключевые проверки: пропорции 1:2, угол 45°, вес штрихов 3:1, clear space, однотонный фон, цветовой баланс, сетка 8 px, контраст и читаемость в монохроме.
+Каждый макет проверяется по полной [Verification Suite](brand-system-spec-v1.md#verification-suite). Ключевые проверки: пропорции 1:2, угол 45°, вес штрихов 3:1, clear space, однотонный фон, цветовой баланс, сетка 8 px, контраст и читаемость в монохроме.
 
 **Подробная нормативная редакция:** [KUNGEN — SYSTEM SPECIFICATION v1.0](brand-system-spec-v1.md).
