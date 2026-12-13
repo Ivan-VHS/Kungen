@@ -1,47 +1,72 @@
 {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
   "brand": "KUNGEN",
-  "version": "1.0.0",
-  "direction": "Okinawan Neo-Modern / Infernal Minimalism",
+  "version": "2.0.0",
+  "direction": "Okinawan Neo-Modern Shotokan",
   "palette": {
     "CLR-BASE-01": {
-      "name": "Ryukyu Indigo",
-      "hex": "#1B263B",
+      "name": "Sumi",
+      "hex": "#252622",
       "rgb": [
-        27,
+        37,
         38,
-        59
+        34
       ],
-      "role": "primary_dark_base"
+      "cmyk": [
+        3,
+        0,
+        11,
+        85
+      ],
+      "role": "primary_dark_structure"
     },
     "CLR-BASE-02": {
-      "name": "Limestone Grey",
-      "hex": "#E5E1DA",
+      "name": "Kinari",
+      "hex": "#F2EEE5",
       "rgb": [
-        229,
-        225,
-        218
+        242,
+        238,
+        229
       ],
-      "role": "light_base"
+      "cmyk": [
+        0,
+        2,
+        5,
+        5
+      ],
+      "role": "primary_light_surface"
     },
     "CLR-ACCENT-01": {
-      "name": "Kime Ochre",
-      "hex": "#C45D3E",
+      "name": "Shu",
+      "hex": "#AD432F",
       "rgb": [
-        196,
-        93,
-        62
+        173,
+        67,
+        47
       ],
-      "role": "accent_focus"
+      "cmyk": [
+        0,
+        61,
+        73,
+        32
+      ],
+      "role": "restrained_kinovari_accent"
     },
-    "CLR-ACCENT-02": {
-      "name": "Zanshin Black",
-      "hex": "#0A0A0A",
+    "CLR-SYS-01": {
+      "name": "Ishi",
+      "hex": "#686B65",
       "rgb": [
-        10,
-        10,
-        10
+        104,
+        107,
+        101
       ],
-      "role": "print_and_high_contrast_neutral"
+      "cmyk": [
+        3,
+        0,
+        6,
+        58
+      ],
+      "role": "supporting_slate_and_grid"
     },
     "CLR-SYS-ERR": {
       "name": "Fault Red",
@@ -51,73 +76,128 @@
         48,
         37
       ],
-      "role": "system_error_stop_only"
+      "role": "error_stop_only"
     }
   },
   "color_ratio": {
-    "base_primary_percent": 60,
-    "base_secondary_percent": 30,
-    "accent_percent": 10,
-    "fault_red": "status_only",
-    "black": "functional_neutral"
+    "base_neutral_percent": 70,
+    "secondary_contrast_percent": 20,
+    "accent_max_percent": 10,
+    "supporting_gray": "hierarchy_and_rules",
+    "error_red": "status_only"
   },
   "mark": {
-    "primary": "docs/assets/identity/kungen-mark.svg",
-    "reverse": "docs/assets/identity/kungen-mark-reverse.svg",
-    "aspect_ratio": "1:2",
+    "primary": "docs/assets/identity/kungen-mark-v2.svg",
+    "reverse": "docs/assets/identity/kungen-mark-v2-reverse.svg",
+    "accent": "docs/assets/identity/kungen-mark-v2-shu.svg",
     "view_box": [
       0,
       0,
-      96,
-      192
+      100,
+      100
     ],
-    "tatami_reference_module": [
+    "module_step": 10,
+    "stroke_width": 10,
+    "stroke": "constant",
+    "geometry": {
+      "vertical_axis": {
+        "from": [
+          20,
+          10
+        ],
+        "to": [
+          20,
+          90
+        ]
+      },
+      "transverse_link": {
+        "from": [
+          20,
+          50
+        ],
+        "to": [
+          55,
+          50
+        ]
+      },
+      "angular_vector": {
+        "from": [
+          55,
+          50
+        ],
+        "to": [
+          85,
+          20
+        ],
+        "angle_degrees": 45
+      }
+    },
+    "corner_system": [
       90,
-      180
+      45
     ],
-    "vertical_stroke": 12,
-    "diagonal_stroke": 4,
-    "stroke_ratio": "3:1",
-    "diagonal_angle_degrees": 45,
-    "minimum_clearance": 12,
-    "allowed_backgrounds": [
-      "#1B263B",
-      "#E5E1DA",
-      "#C45D3E"
+    "clear_space_factor": 0.5,
+    "minimum_reproduction": {
+      "print_mm": 20,
+      "digital_px": 24
+    },
+    "allowed_pairs": [
+      "Sumi on Kinari",
+      "Kinari on Sumi",
+      "Shu on Kinari"
     ],
     "forbid_gradient": true,
     "forbid_texture_under_mark": true,
     "forbid_shadow": true,
     "forbid_glow": true,
-    "forbid_outline_effect": true
+    "forbid_perspective": true,
+    "forbid_manual_proportion_changes": true
   },
   "typography": {
     "primary": {
       "preferred": [
-        "Inter Tight",
-        "Neue Haas Grotesk"
+        "Lato",
+        "Lato Medium"
+      ],
+      "display": [
+        "Lato Bold",
+        "Lato Semibold"
       ],
       "fallback": [
+        "Inter",
         "Arial",
         "sans-serif"
       ],
-      "tracking_headline_em": [
-        0.02,
-        0.04
-      ]
+      "headline_line_height": [
+        1.15,
+        1.25
+      ],
+      "tracking": "moderate"
     },
-    "display": {
+    "body": {
       "preferred": [
-        "Monument Extended",
-        "Druk Wide"
+        "Lato Regular",
+        "Lato Medium"
       ],
       "fallback": [
-        "Arial Black",
+        "Inter",
+        "Arial",
         "sans-serif"
       ],
-      "case": "uppercase",
-      "line_height_ratio": 0.9,
-      "wrap_words": false
+      "line_height": [
+        1.45,
+        1.6
+      ],
+      "line_length_chars": [
+        55,
+        75
+      ]
+    },
+    "japanese": {
+      "preferred": [
+        "Noto Sans JP"
+      ],
+      "usage": "kana_and_kanji_when_required"
     },
     "mono": {
       "preferred": [
@@ -134,13 +214,13 @@
   },
   "layout": {
     "base_unit_px": 8,
+    "mark_grid_base_step": 10,
     "columns": {
       "desktop": 12,
       "tablet": 8,
       "print": 6,
       "mobile": 4
     },
-    "left_margin_extra_units": 1,
     "divider_px": 1,
     "max_grid_breaks_per_screen_or_spread": 1
   },
@@ -149,17 +229,8 @@
       3,
       5
     ],
-    "default_enabled": true,
-    "forbid_under_mark": true,
-    "apply_to": [
-      "solid_surface_backgrounds"
-    ],
-    "exclude": [
-      "logomark",
-      "small_text",
-      "technical_diagrams",
-      "data_visualizations"
-    ]
+    "default_enabled": false,
+    "forbid_under_mark": true
   },
   "motion": {
     "duration_ms": [
@@ -172,24 +243,37 @@
   },
   "uniform": {
     "silhouette": [
-      "Samue",
-      "modernized karate-gi"
+      "dense_cotton_karate-gi",
+      "matte_cotton_t-shirt"
     ],
-    "chest_logo": "none",
+    "logo_scale": "compact",
     "mark_placement": [
-      "nape",
-      "back_collar",
-      "inside_pocket"
+      "left_chest_compact",
+      "lapel_edge",
+      "sleeve"
     ],
-    "patch_method": "embroidery"
+    "forbid_large_chest_or_back_print": true,
+    "patch_method": [
+      "embroidery",
+      "matte_silkscreen"
+    ]
   },
   "print": {
-    "paper": "unbleached heavy stock",
-    "ochre_foil_allowed_only": [
-      "business_cards",
-      "certificates"
-    ],
-    "pantone_requires_proof": true
+    "paper": "Kinari_warm_neutral_uncoated_stock",
+    "cmyk_is_process_estimate": true,
+    "pantone_requires_proof": true,
+    "surface": "matte",
+    "shu_use": "spot_accent_only"
   },
-  "format_version": "1.0.0"
+  "accessibility": {
+    "wcag_small_text_minimum": "4.5:1",
+    "wcag_large_text_and_graphic_minimum": "3:1",
+    "measured_contrast": {
+      "Sumi_on_Kinari": 13.15,
+      "Shu_on_Kinari": 5.01,
+      "Ishi_on_Kinari": 4.67,
+      "Sumi_on_Shu": 2.92
+    },
+    "note": "Do not use Sumi on Shu for small text."
+  }
 }
