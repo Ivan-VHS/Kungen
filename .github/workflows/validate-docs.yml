@@ -8,12 +8,12 @@ on:
       - "docs/**"
       - "slices/**"
       - "data/comparative/**"
-      - "data/governance/**"
-      - "data/schemas/**"
       - "templates/slice-*"
       - "templates/invariant-record.yml"
-      - "tools/validate_governance.py"
       - "tools/validate_comparative_analysis.py"
+      - "data/governance/**"
+      - "data/schemas/**"
+      - "tools/validate_governance.py"
       - "mkdocs.yml"
       - "requirements.txt"
       - ".github/workflows/validate-docs.yml"
@@ -24,12 +24,12 @@ on:
       - "docs/**"
       - "slices/**"
       - "data/comparative/**"
-      - "data/governance/**"
-      - "data/schemas/**"
       - "templates/slice-*"
       - "templates/invariant-record.yml"
-      - "tools/validate_governance.py"
       - "tools/validate_comparative_analysis.py"
+      - "data/governance/**"
+      - "data/schemas/**"
+      - "tools/validate_governance.py"
       - "mkdocs.yml"
       - "requirements.txt"
       - ".github/workflows/validate-docs.yml"
@@ -62,3 +62,6 @@ jobs:
 
       - name: Build handbook with strict navigation checks
         run: mkdocs build --strict
+
+      - name: Build offline handbook
+        run: python tools/build_offline.py
