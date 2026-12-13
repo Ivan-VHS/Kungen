@@ -4,14 +4,6 @@ on:
   pull_request:
     branches:
       - main
-    paths:
-      - "docs/**"
-      - "data/governance/**"
-      - "data/schemas/**"
-      - "tools/validate_governance.py"
-      - "mkdocs.yml"
-      - "requirements.txt"
-      - ".github/workflows/validate-docs.yml"
   push:
     branches:
       - main
@@ -49,3 +41,6 @@ jobs:
 
       - name: Build handbook with strict navigation checks
         run: mkdocs build --strict
+
+      - name: Build offline handbook
+        run: python tools/build_offline.py
