@@ -1,12 +1,12 @@
 {
   "brand": "KUNGEN",
   "version": "2.0.0",
-  "direction": "Okinawan Neo-Modern / Hōrai Quiet Prism",
+  "direction": "Okinawan Neo-Modern / KUNGEN QUIET PRISM",
   "identity": {
     "primary_name": "KUNGEN",
     "full_name": "KUNGEN KARATE-DŌ",
     "method_standard": "THE QUIET FORM",
-    "editorial_series": "HŌRAI"
+    "editorial_series": "KUNGEN QUIET PRISM"
   },
   "palette": {
     "CLR-CORE-01": {
@@ -30,7 +30,7 @@
       "role": "mid_neutral_surface_and_graphic"
     },
     "CLR-CORE-03": {
-      "name": "Hōrai White",
+      "name": "Kungen White",
       "hex": "#F6F5F2",
       "rgb": [
         246,
@@ -170,7 +170,7 @@
     "primary": "docs/assets/identity/kungen-mark.svg",
     "reverse": "docs/assets/identity/kungen-mark-reverse.svg",
     "quiet_form": "docs/assets/identity/quiet-form.svg",
-    "horai_series": "docs/assets/identity/horai-series-mark.svg",
+    "kungen_series": "docs/assets/identity/kungen-series-mark.svg",
     "primary_geometry": {
       "view_box": [
         0,
@@ -256,7 +256,7 @@
   },
   "uniform": {
     "base_options": [
-      "Hōrai White karate-gi",
+      "Kungen White karate-gi",
       "Raven Black karate-gi"
     ],
     "violet_use": "belt_patch_or_small_structural_detail",
