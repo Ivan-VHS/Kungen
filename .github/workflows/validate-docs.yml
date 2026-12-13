@@ -10,8 +10,12 @@ on:
     paths:
       - "docs/**"
       - "data/governance/**"
+      - "data/technique-catalog.json"
+      - "data/technique-taxonomy.json"
+      - "data/renkei-index.json"
       - "data/schemas/**"
       - "tools/validate_governance.py"
+      - "tools/validate_technique_catalogues.py"
       - "mkdocs.yml"
       - "requirements.txt"
       - ".github/workflows/validate-docs.yml"
@@ -38,6 +42,9 @@ jobs:
 
       - name: Validate governance metadata
         run: python tools/validate_governance.py
+
+      - name: Validate technique and Renkei catalogues
+        run: python tools/validate_technique_catalogues.py
 
       - name: Build handbook with strict navigation checks
         run: mkdocs build --strict
