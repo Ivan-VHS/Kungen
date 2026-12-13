@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://kungen.example/schema/comparative-register.schema.json",
+  "$id": "urn:kungen:schema:comparative-register:v1",
   "title": "Kungen comparative analysis register",
   "type": "object",
   "additionalProperties": false,
