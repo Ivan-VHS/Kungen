@@ -27,7 +27,7 @@ Kungen не заявляет древнюю генеалогию или офиц
 
 - [Идентичность и основание школы](docs/school/identity.md)
 - [Додзё-кун Kungen](docs/school/dojo-kun.md)
-- [SHIN-GI-TAI — единый узнаваемый стиль KUNGEN](docs/school/shin-gi-tai-standard.md) — единый методический эталон Kungen и стандарт качества движения.
+- [KUNGEN SHIN-GI-TAI — единый методический стандарт](docs/school/shin-gi-tai-standard.md) — авторское применение традиционного принципа 心技体 — единства сознания, техники и тела — в методике KUNGEN.
 - [Историческая основа Окинавы и Shotokan](docs/school/history.md)
 - [Визуальная система и эмблема](docs/design/visual-identity.md)
 - [KUNGEN — SYSTEM SPECIFICATION v2.0](docs/design/brand-system-spec-v2.md) — действующий брендбук: Violet / Grey / White / Raven Black, Point Field и Prism Facets.
@@ -106,6 +106,10 @@ python tools/build_offline.py
 
 Исходная лицензия репозитория — Apache License 2.0. Название Kungen, эмблема и фирменная символика не становятся свободными для использования только в силу лицензии на тексты и код.
 
+
+## Управление документацией
+
+Операционная модель, карта канонических владельцев, реестры файлов и условия выпуска собраны в [модели управления документацией](docs/DOCUMENTATION_OPERATING_MODEL.md). Общий регламент репозитория — [REPOSITORY_ORDER.md](https://github.com/Ivan-VHS/Kungen/blob/main/REPOSITORY_ORDER.md). Снимок состава и состояния CI — в [отчёте исходного аудита](docs/audit/repository-baseline-2026-12-13.md).
 
 ## Управление и спортивное развитие
 
