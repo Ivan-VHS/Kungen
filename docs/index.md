@@ -76,4 +76,4 @@ Kungen — авторская школа карате с собственной 
 ## Сравнительное развитие
 
 - [Сравнительный анализ 150 боевых систем](research/comparative-martial-arts-150.md)
-- [Selective Combat Synthesis](method/selective-combat-synthesis.md)
+- [Selective Combat Synthesis — селективный боевой синтез](method/selective-combat-synthesis.md)
