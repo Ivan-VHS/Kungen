@@ -4,14 +4,6 @@ on:
   pull_request:
     branches:
       - main
-    paths:
-      - "docs/**"
-      - "data/governance/**"
-      - "data/schemas/**"
-      - "tools/validate_governance.py"
-      - "mkdocs.yml"
-      - "requirements.txt"
-      - ".github/workflows/validate-docs.yml"
   push:
     branches:
       - main
