@@ -100,6 +100,6 @@
 ## 6. Связанные документы
 
 - [KUNGEN-18 — восемнадцать принципов](kungen-18-principles.md)
-- [Пятиосие KUNGEN](five-functional-pillars.md)
+- [Пятиосие KUNGEN](../school/five-functional-pillars.md)
 - [THE QUIET FORM](../school/quiet-form-standard.md)
 - [Единый стандарт Okinawan New-School Shotokan Kungen](okinawan-new-school-shotokan.md)
