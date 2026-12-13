@@ -1,5 +1,5 @@
-site_name: Kungen — учебник школы
-site_description: Методика, философия и справочник авторской системы карате Kungen
+site_name: KUNGEN — учебник школы
+site_description: Самостоятельная методика, история, практика и справочник школы карате KUNGEN
 site_url: https://ivan-vhs.github.io/Kungen/
 repo_url: https://github.com/Ivan-VHS/Kungen
 repo_name: Ivan-VHS/Kungen
@@ -56,49 +56,43 @@ extra:
 nav:
   - Об учебнике: index.md
   - Школа:
-      - Ядро — нео-модерн окинавский Shotokan: method/okinawan-new-school-shotokan.md
-      - Идентичность Kungen: school/identity.md
+      - Единая доктрина: method/okinawan-new-school-shotokan.md
+      - Идентичность: school/identity.md
       - Додзё-кун: school/dojo-kun.md
-      - THE QUIET FORM — эталон тихой формы: school/quiet-form-standard.md
-      - Jinkaku-roku — реестр характеров: school/jinkaku-roku.md
+      - THE QUIET FORM: school/quiet-form-standard.md
       - Историческая основа: school/history.md
   - Айдентика:
       - Визуальная система: design/visual-identity.md
-      - System Specification v2.0: design/brand-system-spec-v2.md
-      - Hōrai Graphic Language: design/horai-graphic-language.md
-      - Archive — System Specification v1.0: design/brand-system-spec-v1.md
+      - Quiet Prism: design/quiet-prism-graphic-language.md
+      - Архивная система v1: design/brand-system-spec-v1.md
   - Метод:
-      - Полная методология Kungen: method/core-methodology.md
-      - Архитектура системы: method/architecture.md
-      - Каталог одиночных техник: method/technique-library.md
+      - Полная методология: method/core-methodology.md
+      - Архитектура: method/architecture.md
+      - Одиночные техники: method/technique-library.md
       - Ката и bunkai: method/kata-and-bunkai.md
-      - «Перья»: method/feathers.md
-      - Каталог 100 учебных связок: method/combination-catalog.md
-      - Kuse: method/kuse.md
-      - Maai, taisabaki и инициатива: method/maai-and-initiative.md
-      - Адаптивное тайдзюцу: method/adaptive-taijutsu.md
-      - Девять функциональных архетипов: method/functional-archetypes.md
-      - Девять боевых архетипов: method/nine-combat-archetypes.md
+      - Каталог комбинаций: method/combination-catalog.md
+      - Адаптивное движение: method/adaptive-taijutsu.md
+      - Пять условий действия: method/five-training-conditions.md
+      - Десять критериев обзора: method/ten-review-criteria.md
+      - Матрица двигательных качеств: method/movement-quality-matrix.md
+      - Учебные этюды: method/training-studies.md
+      - Дистанция и инициатива: method/maai-and-initiative.md
+      - Ближняя дистанция: method/close-range-principles.md
       - Метод бамбука: method/bamboo-principle.md
-      - Годзю-рю «Скрытый»: method/hidden-goju-ryu.md
-      - THE QUIET FORM — средняя дистанция и комментарии: method/quiet-form-midrange.md
-      - Torikomu: method/torikomu.md
-      - Motaseta: method/motaseta.md
       - Кумитэ: method/kumite.md
-      - Кумитэ «Баграм» и «Уси»: method/kumite-bagram-ushi.md
-      - «Кромка океана» и хвойная тропа: method/shoreline-and-conifer.md
-      - Inoshishi-ha: method/inoshishi-ha.md
   - Философия:
       - Mono no aware: philosophy/mono-no-aware.md
   - Практика:
-      - Домашняя практика и безопасность: practice/home-practice.md
+      - Домашняя практика: practice/home-practice.md
       - Практический комплекс: practice/practical-complex.md
-  - Учебная карта:
-      - Порядок освоения: curriculum/learning-map.md
-      - Годовая программа на 52 недели: curriculum/annual-program.md
-      - Вводный цикл на 12 недель: curriculum/12-week-plan.md
+  - Учебные программы:
+      - Учебная карта: curriculum/learning-map.md
+      - Годовая программа: curriculum/annual-program.md
+      - 12-недельный цикл: curriculum/12-week-plan.md
+      - 18-недельный цикл: curriculum/18-week-foundation.md
   - Справочник:
       - Глоссарий: reference/glossary.md
       - Стандарт редакции: reference/editorial-standard.md
+      - Стандарт самостоятельности и прав: governance/originality-standard.md
       - Источники: reference/sources.md
-      - Интеграция материалов: reference/material-integration.md
+      - Реестр интеграции: reference/material-integration.md
