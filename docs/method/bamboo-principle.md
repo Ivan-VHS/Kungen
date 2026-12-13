@@ -264,7 +264,7 @@ Kungen сокращает прежде всего **подготовительн
 ## Связанные главы
 
 - [Архитектура метода](architecture.md)
-- [Адаптивное тайдзюцу](adaptive-taijutsu.md)
+- [Адаптивное тайдзюцу](adaptive-movement.md)
 - [короткий шаг и перенос веса](five-training-conditions.md)
 - [Maai, taisabaki и инициатива](maai-and-initiative.md)
 - [Ката и bunkai](kata-and-bunkai.md)
