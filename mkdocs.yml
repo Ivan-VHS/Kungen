@@ -64,6 +64,9 @@ nav:
   - Айдентика:
       - Визуальная система: design/visual-identity.md
       - Quiet Prism: design/quiet-prism-graphic-language.md
+      - System Specification v3.0: design/brand-system-spec-v3.md
+      - Редакционная система: design/editorial-and-graphic-applications.md
+      - Медиапроизводство: design/kungen-visual-os-inversion.md
       - Архивная система v1: design/brand-system-spec-v1.md
   - Метод:
       - Полная методология: method/core-methodology.md
