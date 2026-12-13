@@ -63,9 +63,9 @@ Kungen — авторская школа карате с собственной 
 
 - [Операционная модель KUNGEN](DOCUMENTATION_OPERATING_MODEL.md) — baseline, канонизация, консолидация, синхронизация и release gate.
 - [Исходный аудит репозитория](audit/repository-baseline-2026-12-13.md) — зафиксированный состав и границы завершённости.
-- [Реестр Markdown-документов](../data/document-register.json) и [инвентаризация файлов](../data/repository-inventory.json) — проверка полноты и владельцев.
+- [Реестр Markdown-документов](https://github.com/Ivan-VHS/Kungen/blob/main/data/document-register.json) и [инвентаризация файлов](https://github.com/Ivan-VHS/Kungen/blob/main/data/repository-inventory.json) — проверка полноты и владельцев.
 - [Единый стандарт документации](UNIFIED_DOCUMENTATION_STANDARD.md) — единые термины и структура.
 - [Контроль документации](DOCUMENTATION_CONTROL.md) — владельцы тем и обязательная синхронизация.
 - [Стандарт уплотнения и целостности](DOCUMENTATION_COMPRESSION_STANDARD.md) — сокращение дублей без потери содержания и безопасности.
 - [Стандарт подготовки материалов](reference/editorial-standard.md) — формат, достоверность и рецензирование.
-- [Общий регламент наведения порядка](../REPOSITORY_ORDER.md) — инвентаризация, проверки и release gate.
+- [Общий регламент наведения порядка](https://github.com/Ivan-VHS/Kungen/blob/main/REPOSITORY_ORDER.md) — инвентаризация, проверки и release gate.
