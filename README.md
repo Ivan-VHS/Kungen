@@ -1,5 +1,8 @@
 # Kungen — школа, методика и цифровой учебник
 
+**Главный центр приложения:** [Control Center](control-center/) · [Карта системы](CONTROL_CENTER.md).
+
+
 > **Product system:** [PRODUCT_SYSTEM.md](PRODUCT_SYSTEM.md)
 
 ![Kungen unified UI/UX hero](docs/uiux/hero.svg)
