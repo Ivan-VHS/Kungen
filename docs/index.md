@@ -15,7 +15,7 @@ KUNGEN — современная авторская школа карате. У
 - [Каталог одиночных техник](method/technique-library.md)
 - [Ката и bunkai](method/kata-and-bunkai.md)
 - [Каталог коротких последовательностей KCS](method/combination-catalog.md)
-- [Адаптивная методика движения](method/adaptive-taijutsu.md)
+- [Адаптивная методика движения](method/adaptive-movement.md)
 - [Пять условий действия: опора, линия, момент, доза, возврат](method/five-training-conditions.md)
 - [Десять критериев технического обзора](method/ten-review-criteria.md)
 - [Матрица двигательных качеств](method/movement-quality-matrix.md)
