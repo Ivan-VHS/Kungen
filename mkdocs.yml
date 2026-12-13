@@ -60,12 +60,12 @@ nav:
       - Идентичность Kungen: school/identity.md
       - Додзё-кун: school/dojo-kun.md
       - THE QUIET FORM — эталон тихой формы: school/quiet-form-standard.md
-      - Jinkaku-roku — реестр характеров: school/jinkaku-roku.md
+      - Пятиосие KUNGEN: school/five-functional-pillars.md
       - Историческая основа: school/history.md
   - Айдентика:
       - Визуальная система: design/visual-identity.md
       - System Specification v2.0: design/brand-system-spec-v2.md
-      - Hōrai Graphic Language: design/horai-graphic-language.md
+      - KUNGEN QUIET PRISM: design/kungen-quiet-prism.md
       - Archive — System Specification v1.0: design/brand-system-spec-v1.md
   - Метод:
       - Полная методология Kungen: method/core-methodology.md
@@ -85,9 +85,9 @@ nav:
       - Torikomu: method/torikomu.md
       - Motaseta: method/motaseta.md
       - Кумитэ: method/kumite.md
-      - Кумитэ «Баграм» и «Уси»: method/kumite-bagram-ushi.md
+      - Kumite — ритм-контур и опорное давление: method/kumite-pressure-rhythm.md
       - «Кромка океана» и хвойная тропа: method/shoreline-and-conifer.md
-      - Inoshishi-ha: method/inoshishi-ha.md
+      - Контур решимости: method/resolve-control.md
   - Философия:
       - Mono no aware: philosophy/mono-no-aware.md
   - Практика:
@@ -107,6 +107,7 @@ nav:
       - Безопасность и safeguarding: safety/safeguarding.md
       - Компетенции инструкторов и судей: education/competency-framework.md
   - Справочник:
+      - Стандарт авторской номенклатуры: reference/naming-standard.md
       - Глоссарий: reference/glossary.md
       - Стандарт редакции: reference/editorial-standard.md
       - Единый стандарт документации: UNIFIED_DOCUMENTATION_STANDARD.md
