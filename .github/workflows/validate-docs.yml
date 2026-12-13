@@ -4,17 +4,6 @@ on:
   pull_request:
     branches:
       - main
-  push:
-    branches:
-      - main
-    paths:
-      - "docs/**"
-      - "data/governance/**"
-      - "data/schemas/**"
-      - "tools/validate_governance.py"
-      - "mkdocs.yml"
-      - "requirements.txt"
-      - ".github/workflows/validate-docs.yml"
   workflow_dispatch:
   schedule:
     - cron: "47 04 * * 2"
