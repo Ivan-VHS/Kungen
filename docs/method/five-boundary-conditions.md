@@ -213,7 +213,7 @@
 
 ## Связанные материалы
 
-- [SHIN-GI-TAI — эталон тихой формы](../school/shin-gi-tai-standard.md)
+- [SHIN-GI-TAI — единство сознания, техники и тела](../school/shin-gi-tai-standard.md)
 - [Полная методология Kungen — Пустота и Бамбук](core-methodology.md)
 - [Адаптивное тайдзюцу](adaptive-taijutsu.md)
 - [Каталог одиночных техник](technique-library.md)
