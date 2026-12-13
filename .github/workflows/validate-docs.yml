@@ -6,9 +6,14 @@ on:
       - main
     paths:
       - "docs/**"
+      - "slices/**"
+      - "data/comparative/**"
       - "data/governance/**"
       - "data/schemas/**"
+      - "templates/slice-*"
+      - "templates/invariant-record.yml"
       - "tools/validate_governance.py"
+      - "tools/validate_comparative_analysis.py"
       - "mkdocs.yml"
       - "requirements.txt"
       - ".github/workflows/validate-docs.yml"
@@ -17,9 +22,14 @@ on:
       - main
     paths:
       - "docs/**"
+      - "slices/**"
+      - "data/comparative/**"
       - "data/governance/**"
       - "data/schemas/**"
+      - "templates/slice-*"
+      - "templates/invariant-record.yml"
       - "tools/validate_governance.py"
+      - "tools/validate_comparative_analysis.py"
       - "mkdocs.yml"
       - "requirements.txt"
       - ".github/workflows/validate-docs.yml"
@@ -46,6 +56,9 @@ jobs:
 
       - name: Validate governance metadata
         run: python tools/validate_governance.py
+
+      - name: Validate comparative analysis register
+        run: python tools/validate_comparative_analysis.py
 
       - name: Build handbook with strict navigation checks
         run: mkdocs build --strict
