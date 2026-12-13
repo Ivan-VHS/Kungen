@@ -1,49 +1,89 @@
 :root {
-  --kungen-ink: #151515;
-  --kungen-paper: #f2eee5;
-  --kungen-gold: #c7a44a;
+  --kungen-ink: #000000;
+  --kungen-paper: #F5F5F5;
+  --kungen-accent: #FFD800;
+  --kungen-concrete: #6B6B6B;
 }
 
 [data-md-color-scheme="slate"] {
-  --md-default-bg-color: #111214;
-  --md-default-fg-color: #e8e5dd;
-  --md-primary-fg-color: #17191c;
-  --md-accent-fg-color: #d4b45f;
+  --md-default-bg-color: #000000;
+  --md-default-fg-color: #F5F5F5;
+  --md-default-fg-color--light: #D8D8D8;
+  --md-primary-fg-color: #000000;
+  --md-primary-fg-color--dark: #000000;
+  --md-accent-fg-color: #FFD800;
+  --md-typeset-a-color: #FFD800;
 }
 
 [data-md-color-scheme="default"] {
-  --md-default-bg-color: #f2eee5;
-  --md-default-fg-color: #22221f;
-  --md-primary-fg-color: #17191c;
-  --md-accent-fg-color: #9d7927;
+  --md-default-bg-color: #F5F5F5;
+  --md-default-fg-color: #000000;
+  --md-default-fg-color--light: #404040;
+  --md-primary-fg-color: #000000;
+  --md-primary-fg-color--dark: #000000;
+  --md-accent-fg-color: #FFD800;
+  --md-typeset-a-color: #151515;
 }
 
-.md-header {
-  border-bottom: 1px solid rgba(199, 164, 74, 0.4);
+.md-header,
+.md-tabs {
+  background: #000000;
+  color: #F5F5F5;
+  border-bottom: 1px solid #FFD800;
+}
+
+.md-typeset a {
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.18em;
+}
+
+.md-typeset a:hover {
+  color: #000000;
+  background: #FFD800;
+  text-decoration: none;
 }
 
 .md-typeset h1,
-.md-typeset h2 {
+.md-typeset h2,
+.md-typeset h3 {
   letter-spacing: -0.025em;
-}
-
-.md-typeset h1 {
   font-weight: 700;
 }
 
 .md-typeset blockquote {
-  border-left-color: var(--kungen-gold);
+  border-left-color: #FFD800;
 }
 
 .md-typeset table:not([class]) th {
-  background: rgba(199, 164, 74, 0.13);
+  background: #FFD800;
+  color: #000000;
+}
+
+.md-typeset table:not([class]) td {
+  border-color: #6B6B6B;
 }
 
 .md-typeset .admonition,
 .md-typeset details {
-  border-radius: 0.25rem;
+  border-radius: 0.2rem;
+  border-left-color: #FFD800;
+}
+
+.md-button,
+.md-typeset .md-button {
+  border-color: #000000;
+  color: #000000;
+}
+
+.md-button:hover,
+.md-typeset .md-button:hover {
+  background: #FFD800;
+  border-color: #FFD800;
+  color: #000000;
 }
 
 .md-footer {
-  border-top: 1px solid rgba(199, 164, 74, 0.28);
+  background: #000000;
+  color: #F5F5F5;
+  border-top: 1px solid #FFD800;
 }
