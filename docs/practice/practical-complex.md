@@ -280,6 +280,6 @@
 - [Полная методология Kungen](../method/core-methodology.md)
 - [Метод Бамбука](../method/bamboo-principle.md)
 - [Домашняя практика и безопасность](home-practice.md)
-- [короткий шаг и перенос веса](five-training-conditions.md)
+- [короткий шаг и перенос веса](../method/five-training-conditions.md)
 - [Maai, taisabaki и инициатива](../method/maai-and-initiative.md)
 - [Учебная карта](../curriculum/learning-map.md)
