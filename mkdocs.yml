@@ -145,3 +145,11 @@ nav:
       - Стандарт уплотнения документации: DOCUMENTATION_COMPRESSION_STANDARD.md
       - Источники: reference/sources.md
       - Интеграция материалов: reference/material-integration.md
+  - Руководство по репозиторию:
+      - Навигация и обзор: handbook/index.md
+      - Учебный маршрут: handbook/LEARNING_PATH.md
+      - Архитектура учебного корпуса: handbook/ARCHITECTURE_MAP.md
+      - Ветки и версии: handbook/BRANCHES_AND_VERSIONING.md
+      - Качество и доказательства: handbook/QUALITY_AND_COMPLETION.md
+      - Дополнительные материалы: handbook/SUPPLEMENTARY_MATERIALS.md
+      - Дизайн-система: handbook/DESIGN_SYSTEM.md
