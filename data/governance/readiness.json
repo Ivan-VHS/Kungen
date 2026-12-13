@@ -49,6 +49,11 @@
       "id": "KNGN-EDU-001",
       "path": "docs/education/competency-framework.md",
       "status": "draft"
+    },
+    {
+      "id": "KNGN-SCH-001",
+      "path": "docs/school/continuity-and-transmission.md",
+      "status": "draft"
     }
   ]
 }

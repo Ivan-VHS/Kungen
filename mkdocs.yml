@@ -59,19 +59,19 @@ nav:
   - Школа:
       - Ядро — нео-модерн окинавский Shotokan: method/okinawan-new-school-shotokan.md
       - Идентичность Kungen: school/identity.md
+      - Преемственность и развитие KUNGEN: school/continuity-and-transmission.md
       - Додзё-кун: school/dojo-kun.md
       - Plague Flyte — единый стандарт качества KUNGEN: school/plague-flyte-standard.md
-      - "Архив: THE QUIET FORM": school/quiet-form-standard.md
       - "Архив: SHIN-GI-TAI": school/shin-gi-tai-standard.md
       - Пятиосие KUNGEN: school/five-functional-pillars.md
       - Историческая основа: school/history.md
   - Айдентика:
       - Визуальная система: design/visual-identity.md
       - System Specification v2.0: design/brand-system-spec-v2.md
-      - KUNGEN QUIET PRISM: design/kungen-quiet-prism.md
+      - KUNGEN PRISM FIELD: design/kungen-prism-field.md
       - Редакционная архитектура: design/editorial-and-graphic-applications.md
       - Семиузор KUNGEN: design/kungen-semiuzor-editorial-system.md
-      - Архив QUIET PRISM: design/kungen-quiet-prism-archive.md
+      - Архив PRISM FIELD: design/kungen-prism-field-archive.md
       - Archive — System Specification v1.0: design/brand-system-spec-v1.md
   - UI/UX и цифровая система: UTKA_UNIFIED_UI_UX_2026.md
   - Метод:
@@ -79,7 +79,7 @@ nav:
       - Архитектура системы: method/architecture.md
       - Каталог одиночных техник: method/technique-library.md
       - Ката и bunkai: method/kata-and-bunkai.md
-      - «Перья»: method/feathers.md
+      - Renkei: method/renkei.md
       - Каталог 100 учебных связок: method/combination-catalog.md
       - Kuse: method/kuse.md
       - Maai, taisabaki и инициатива: method/maai-and-initiative.md
@@ -98,6 +98,7 @@ nav:
       - Motaseta: method/motaseta.md
       - Кумитэ: method/kumite.md
       - Kumite — ритм-контур и опорное давление: method/kumite-pressure-rhythm.md
+      - Главный ритм KUNGEN: method/master-rhythm.md
       - «Кромка океана» и хвойная тропа: method/shoreline-and-conifer.md
       - Контур решимости: method/resolve-control.md
   - Философия:
