@@ -73,7 +73,7 @@
 
 ## 6. Связанные документы
 
-- [Десять осей качества](ten-quality-axes.md)
+- [Десять осей качества](../method/ten-quality-axes.md)
 - [KUNGEN-18 — восемнадцать принципов](../method/kungen-18-principles.md)
 - [THE QUIET FORM](quiet-form-standard.md)
 - [Ядро школы](../method/okinawan-new-school-shotokan.md)
