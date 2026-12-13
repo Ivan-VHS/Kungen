@@ -56,4 +56,4 @@ Prismatic Spectrum (#8D74B8, #6C8DB7, #79AEB2, #BA83A2) используется
 
 ## 7. Нормативные файлы
 
-Параметры палитры и компонентов находятся в [brand-tokens.json](../../data/brand-tokens.json). Правила рисунка, атлас образов и приёмка — в [Hōrai Graphic Language](horai-graphic-language.md). Все прежние цветовые токены v1.0 считаются архивными.
+Параметры палитры и компонентов находятся в [brand-tokens.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/brand-tokens.json). Правила рисунка, атлас образов и приёмка — в [Hōrai Graphic Language](horai-graphic-language.md). Все прежние цветовые токены v1.0 считаются архивными.
