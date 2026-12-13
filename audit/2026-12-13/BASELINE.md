@@ -53,3 +53,8 @@ The earlier handbook build run failed in strict mode with 29 missing-link warnin
 ## Strict documentation validation
 
 - [PR #22](https://github.com/Ivan-VHS/Kungen/pull/22) replaces the last stale `five-calamity-principles.md` link with the current `five-boundary-conditions.md` source. Its strict documentation check passed on the PR head. The change remains unmerged, so `main` is not yet considered fixed; no handbook release was published.
+
+
+## Security policy
+
+Added `SECURITY.md` on this audit branch for repository, GitHub Actions and public handbook publishing vulnerabilities. It explicitly keeps cyber reporting separate from the school's safeguarding, medical and sport-event procedures, and does not invent a contact address or response-time SLA.
