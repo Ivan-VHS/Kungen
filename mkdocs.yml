@@ -62,6 +62,7 @@ nav:
   - Айдентика:
       - Визуальная система: design/visual-identity.md
   - Метод:
+      - Полная методология Kungen: method/core-methodology.md
       - Архитектура системы: method/architecture.md
       - Каталог одиночных техник: method/technique-library.md
       - Ката и bunkai: method/kata-and-bunkai.md
