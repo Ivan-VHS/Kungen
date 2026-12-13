@@ -53,9 +53,13 @@ jobs:
           test -s dist/kungen-offline.zip
           python -m zipfile -t dist/kungen-offline.zip
 
+      - name: Read source commit timestamp
+        id: source_time
+        run: echo "source_date_epoch=$(git log -1 --format=%ct "$GITHUB_SHA")" >> "$GITHUB_OUTPUT"
+
       - name: Repack with stable metadata and installation note
         env:
-          SOURCE_DATE_EPOCH: ${{ github.event.repository.pushed_at || github.run_id }}
+          SOURCE_DATE_EPOCH: ${{ steps.source_time.outputs.source_date_epoch }}
         run: |
           python - <<'PY'
           import os
