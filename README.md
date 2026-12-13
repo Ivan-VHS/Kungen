@@ -25,7 +25,7 @@ Kungen не заявляет древнюю генеалогию или офиц
 
 - [Идентичность и основание школы](docs/school/identity.md)
 - [Додзё-кун Kungen](docs/school/dojo-kun.md)
-- [Cripple — хранитель тихой формы](docs/school/cripple.md) — персонаж-наставник и его личный кодекс додзё.
+- [Cripple / The Quiet Form](docs/school/cripple.md) — обезличенный дизайн-архетип Kungen и методический визуальный слой.
 - [Историческая основа Окинавы и Shotokan](docs/school/history.md)
 - [Визуальная система и эмблема](docs/design/visual-identity.md)
 - [Полная методология Kungen — Пустота и Бамбук](docs/method/core-methodology.md)
