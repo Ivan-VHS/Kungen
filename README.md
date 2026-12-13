@@ -1,5 +1,10 @@
 # Kungen — школа, методика и цифровой учебник
 
+**Главный центр приложения:** [Control Center](control-center/) · [Карта системы](CONTROL_CENTER.md).
+
+
+> **Product system:** [PRODUCT_SYSTEM.md](PRODUCT_SYSTEM.md)
+
 ![Kungen unified UI/UX hero](docs/uiux/hero.svg)
 
 **Unified UI/UX 2026:** shared components, accessibility and motion contract; [50-pattern product UX specification](docs/UTKA_UNIFIED_UI_UX_2026.md) (design inventory, not an implementation-status claim).
@@ -14,13 +19,13 @@ Kungen не заявляет древнюю генеалогию или офиц
 - **Кихон (基本)** — отдельная техника и основа движения.
 - **Ката (形)** — формализованная последовательность для изучения формы, ритма и принципов; её разбор ведётся через bunkai.
 - **Кумитэ (組手)** — партнёрская работа с постепенным допуском и контролем.
-- **«Перья» / Feathers** — главная авторская система комбинаций: компактные последовательности из 4–7 действий по ясной линии.
-- **Каталог связок** — 50 линейных «Перьев» и 50 расширенных учебных форм; подробные принципы интеграции собраны в главе об адаптивном тайдзюцу.
+- **Renkei** — главная авторская система комбинаций: компактные последовательности из 4–7 действий по ясной линии.
+- **Каталог связок** — 50 линейных Renkei-композиций и 50 расширенных учебных форм; подробные принципы интеграции собраны в главе об адаптивном тайдзюцу.
 - **Kuse** — авторская генеалогия вращательных последовательностей.
 - **Torikomu** — авторская система шагов, постановки стоп и переноса веса.
 - **Motaseta** — авторская область бросковой культуры, падений и безопасной партнёрской работы.
 
-Приоритет школы: **сначала широкий и качественный словарь отдельных техник, затем небольшая, отобранная библиотека связок**. «Перья» — центральный формат комбинаций, но не замена кихон и ката. Расширенные формы не превращают каждую комбинацию в обязательный боевой сценарий.
+Приоритет школы: **сначала широкий и качественный словарь отдельных техник, затем небольшая, отобранная библиотека связок**. Renkei — центральный формат комбинаций, но не замена кихон и ката. Расширенные формы не превращают каждую комбинацию в обязательный боевой сценарий.
 
 ## Японское имя и терминология
 
@@ -31,12 +36,13 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [Единый стандарт: Okinawan New-School Shotokan Kungen](docs/method/okinawan-new-school-shotokan.md) — главный норматив школы для методики, терминологии и допуска.
 
 - [Идентичность и основание школы](docs/school/identity.md)
+- [Преемственность, проверка и развитие KUNGEN](docs/school/continuity-and-transmission.md) — единый порядок передачи знаний, проверки практики и обновления школы.
 - [Додзё-кун Kungen](docs/school/dojo-kun.md)
 - [Plague Flyte — единый методический стандарт качества](docs/school/plague-flyte-standard.md) — неперсонифицированный авторский стандарт качества движения и преподавания; традиционная триада SHIN–GI–TAI используется внутри него как вспомогательная педагогическая оптика.
 - [Историческая основа Окинавы и Shotokan](docs/school/history.md)
 - [Визуальная система и эмблема](docs/design/visual-identity.md)
 - [KUNGEN — SYSTEM SPECIFICATION v2.0](docs/design/brand-system-spec-v2.md) — действующий брендбук: Violet / Grey / White / Raven Black, Point Field и Prism Facets.
-- [KUNGEN QUIET PRISM — авторский графический язык](docs/design/kungen-quiet-prism.md) — оригинальная геометрическая система, иллюстрационные стили и графические компоненты.
+- [KUNGEN PRISM FIELD — авторский графический язык](docs/design/kungen-prism-field.md) — оригинальная геометрическая система, иллюстрационные стили и графические компоненты.
 - [Редакционная архитектура и полный прикладной графический пакет v2.1](docs/design/editorial-and-graphic-applications.md) — единые шаблоны видео, учебных карточек, расписания, афиш, сертификатов, навигации додзё и формы.
 - [KUNGEN Visual OS — Structural Inversion v1.0](docs/design/kungen-semiuzor-editorial-system.md) — медиаязык YouTube, шаблоны KATA/BUNKAI/MOKUSO, монтаж, звук, редакционный голос и контроль выпуска.
 - [KUNGEN horizontal wordmark](docs/assets/identity/kungen-wordmark-horizontal.svg) · [Avatar](docs/assets/identity/kungen-avatar.svg) · [Gi patch](docs/assets/identity/kungen-gi-patch.svg)
@@ -44,13 +50,13 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [KUNGEN channel banner master](docs/assets/editorial/kungen-channel-banner.svg) — широкая обложка канала в действующей палитре.
 - [KUNGEN Visual Board v2.0](docs/assets/editorial/kungen-brandboard-v2.svg) — векторный обзор палитры, основного знака, точечной и призматической систем.
 - [KATA thumbnail](docs/assets/editorial/kungen-thumbnail-kata.svg) · [BUNKAI thumbnail](docs/assets/editorial/kungen-thumbnail-bunkai.svg) · [MOKUSO thumbnail](docs/assets/editorial/kungen-thumbnail-mokuso.svg) · [Video lower third](docs/assets/editorial/kungen-video-lower-third.svg) — специализированные медиамастера.
-- [KUNGEN Quiet Cover Template](docs/assets/editorial/kungen-quiet-cover-template.svg) — образец редакционной обложки серии.
+- [KUNGEN Editorial Cover Template](docs/assets/editorial/kungen-editorial-cover-template.svg) — образец редакционной обложки серии.
 - [Полная методология Kungen — Пустота и Бамбук](docs/method/core-methodology.md)
 - [Архитектура метода](docs/method/architecture.md)
 - [Каталог одиночных техник](docs/method/technique-library.md)
 - [Ката и bunkai](docs/method/kata-and-bunkai.md)
-- [«Перья»](docs/method/feathers.md)
-- [Каталог 100 учебных связок](docs/method/combination-catalog.md) — 50 линейных «Перьев» и 50 расширенных учебных форм.
+- [Renkei](docs/method/renkei.md)
+- [Каталог 100 учебных связок](docs/method/combination-catalog.md) — 50 линейных Renkei-композиций и 50 расширенных учебных форм.
 - [Адаптивное тайдзюцу](docs/method/adaptive-taijutsu.md) — чтение движения, экономия усилия, maai и методика расширенных форм.
 - [Selective Combat Synthesis](docs/method/selective-combat-synthesis.md) — протокол отбора и адаптации принципов внешних систем.
 - [Сравнительный анализ 150 боевых систем](docs/research/comparative-martial-arts-150.md) — единая матрица и границы выводов.
@@ -75,7 +81,7 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [KUNGEN-18 — принципы](docs/method/kungen-18-principles.md) — восемнадцать авторских принципов, встроенных в этику и методику школы.
 - [Десять осей качества KUNGEN](docs/method/ten-quality-axes.md) — десять неперсонифицированных критериев наблюдения и коррекции.
 - [Учебный цикл KUNGEN-18 на 18 недель](docs/curriculum/kungen-18-week-cycle.md) — дополнительная программа с адаптациями для детей, подростков и взрослых.
-- [Визуальная система KUNGEN QUIET PRISM](docs/design/kungen-quiet-prism.md) — атлас мотивов и графическая система, согласованная с палитрой v2.0.
+- [Визуальная система KUNGEN PRISM FIELD](docs/design/kungen-prism-field.md) — атлас мотивов и графическая система, согласованная с палитрой v2.0.
 - [Реестр интеграции материалов](docs/reference/material-integration.md)
 - [Единый стандарт документации](docs/UNIFIED_DOCUMENTATION_STANDARD.md)
 - [Контроль документации](docs/DOCUMENTATION_CONTROL.md)
