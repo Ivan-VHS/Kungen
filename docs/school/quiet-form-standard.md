@@ -145,7 +145,7 @@ Rei, согласие партнёра, самоконтроль, порядок
 - [Dōjō kun Kungen](dojo-kun.md)
 - [Визуальная система Kungen](../design/visual-identity.md)
 - [Адаптивное тайдзюцу](../method/adaptive-taijutsu.md)
-- [Пять предельных условий Kungen](../method/five-calamity-principles.md) — применение THE QUIET FORM к пяти учебным задачам.
+- - [Пять условий качественного действия](../method/five-training-conditions.md) — общая методическая рамка.
 - [THE QUIET FORM: средняя дистанция и 50 расширенных форм](../method/quiet-form-midrange.md)
 - [Каталог 100 учебных связок](../method/combination-catalog.md)
 - [Maai, taisabaki и инициатива](../method/maai-and-initiative.md)
