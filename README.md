@@ -27,7 +27,7 @@ Kungen не заявляет древнюю генеалогию или офиц
 
 - [Идентичность и основание школы](docs/school/identity.md)
 - [Додзё-кун Kungen](docs/school/dojo-kun.md)
-- [THE QUIET FORM — эталон тихой формы](docs/school/quiet-form-standard.md) — единый методический эталон Kungen и стандарт качества движения.
+- [Plague Flyte — стандарт Plague Flyte](docs/school/plague-flyte-standard.md) — единый методический эталон Kungen и стандарт качества движения.
 - [Историческая основа Окинавы и Shotokan](docs/school/history.md)
 - [Визуальная система и эмблема](docs/design/visual-identity.md)
 - [KUNGEN — SYSTEM SPECIFICATION v2.0](docs/design/brand-system-spec-v2.md) — действующий брендбук: Violet / Grey / White / Raven Black, Point Field и Prism Facets.
@@ -47,11 +47,14 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [«Перья»](docs/method/feathers.md)
 - [Каталог 100 учебных связок](docs/method/combination-catalog.md) — 50 линейных «Перьев» и 50 расширенных учебных форм.
 - [Адаптивное тайдзюцу](docs/method/adaptive-taijutsu.md) — чтение движения, экономия усилия, maai и методика расширенных форм.
+- [Plague Flyte](docs/school/plague-flyte-standard.md) — действующий сквозной стандарт качества движения.
+- [Selective Combat Synthesis](docs/method/selective-combat-synthesis.md) — протокол отбора и адаптации принципов других боевых искусств.
+- [Сравнительный анализ 150 систем](docs/research/comparative-martial-arts-150.md) — исследовательская матрица и ограничения сравнения.
 - [Пять предельных условий KUNGEN](docs/method/five-boundary-conditions.md) — пять авторских бесконтактных этюдов: граница, импульс, обзор, автономия и ресурс.
 - [KUNGEN-18 — учебные формы](docs/method/kungen-18-forms.md) — 18 авторских принципов, 36 учебных форм и 18 координационных этюдов.
 - [Метод бамбука](docs/method/bamboo-principle.md) — тихая стойка, минимальная амплитуда, короткий шаг, бамбуковая ось и игольчатое внимание.
 - [Контур мягкой силы KUNGEN](docs/method/soft-power-contour.md) — авторская ветвь мягкого перехода, краткой технической собранности и дыхания.
-- [THE QUIET FORM: средняя дистанция и 50 расширенных форм](docs/method/quiet-form-midrange.md) — комментарии к X-01—X-50 и сравнительная методика средней дистанции.
+- [Plague Flyte: средняя дистанция и 50 расширенных форм](docs/method/plague-flyte-midrange.md) — комментарии к X-01—X-50 и сравнительная методика средней дистанции.
 - [Kuse](docs/method/kuse.md)
 - [Maai, taisabaki и инициатива](docs/method/maai-and-initiative.md)
 - [Torikomu](docs/method/torikomu.md)
