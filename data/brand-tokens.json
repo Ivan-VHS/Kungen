@@ -149,8 +149,17 @@
       3,
       5
     ],
-    "default_enabled": false,
-    "forbid_under_mark": true
+    "default_enabled": true,
+    "forbid_under_mark": true,
+    "apply_to": [
+      "solid_surface_backgrounds"
+    ],
+    "exclude": [
+      "logomark",
+      "small_text",
+      "technical_diagrams",
+      "data_visualizations"
+    ]
   },
   "motion": {
     "duration_ms": [
