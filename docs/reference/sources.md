@@ -102,3 +102,12 @@
     https://www.japandict.com/%E7%8C%AA
 
 Редакционное разграничение: сведения о лесных породах и ландшафтах поддерживают природоведческую часть «Хвойной тропы». Значения слов 牛 и 猪 поддерживают только корректность имён. Ни один из этих источников не подтверждает «Баграм», «Уси» или Inoshishi-ha как исторические боевые системы. Все их учебные значения являются авторской разработкой Kungen.
+
+## Нормативные источники для единого стандарта
+
+- **Japan Karate Association — Techniques:** взаимосвязь kihon, kata и kumite. https://www.jka.or.jp/en/about-jka/techniques/
+- **Okinawa Karate Kaikan:** культурный контекст Окинавы и история карате. https://www.okinawa-karate.jp/en/
+- **IOGKF International — Goju-Ryu History:** отдельная история Goju-ryu и роль Тёдзюна Мияги. https://iogkf.com/goju-ryu-history/
+- **World Karate Federation — Documents:** первоисточник актуальных правил соревнований WKF; перед турниром проверяется действующая редакция. https://www.wkf.net/documents
+
+Подробная иерархия и принципы применения источников изложены в [едином стандарте Kungen](../method/okinawan-new-school-shotokan.md).
