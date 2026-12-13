@@ -109,5 +109,7 @@ nav:
   - Справочник:
       - Глоссарий: reference/glossary.md
       - Стандарт редакции: reference/editorial-standard.md
+      - Единый стандарт документации: UNIFIED_DOCUMENTATION_STANDARD.md
+      - Контроль документации: DOCUMENTATION_CONTROL.md
       - Источники: reference/sources.md
       - Интеграция материалов: reference/material-integration.md
