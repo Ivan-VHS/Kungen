@@ -61,6 +61,9 @@ KUNGEN не использует персонажей, сюжеты, фирме�
 - [Горизонтальное написание](docs/assets/identity/kungen-wordmark-horizontal.svg)
 - [Нашивка](docs/assets/identity/kungen-gi-patch.svg)
 - [Графический стандарт](docs/design/quiet-prism-graphic-language.md)
+- [Техническая спецификация v3.0](docs/design/brand-system-spec-v3.md)
+- [Векторный брендборд v3.0](docs/assets/editorial/kungen-brandboard-v3.svg)
+- [Шаблон обложки v3.0](docs/assets/editorial/kungen-cover-template-v3.svg)
 
 ## Онлайн- и офлайн-учебник
 
