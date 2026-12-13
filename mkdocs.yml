@@ -24,8 +24,8 @@ theme:
   palette:
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: indigo
-      accent: deep orange
+      primary: purple
+      accent: indigo
     - media: "(prefers-color-scheme: light)"
       scheme: default
       primary: indigo
@@ -64,7 +64,9 @@ nav:
       - Историческая основа: school/history.md
   - Айдентика:
       - Визуальная система: design/visual-identity.md
-      - System Specification v1.0: design/brand-system-spec-v1.md
+      - System Specification v2.0: design/brand-system-spec-v2.md
+      - Hōrai Graphic Language: design/horai-graphic-language.md
+      - Archive — System Specification v1.0: design/brand-system-spec-v1.md
   - Метод:
       - Полная методология Kungen: method/core-methodology.md
       - Архитектура системы: method/architecture.md
