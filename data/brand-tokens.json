@@ -1,5 +1,4 @@
 {
-  "$schema": "https://json-schema.org/draft/2020-12/schema",
   "brand": "KUNGEN",
   "version": "1.0.0",
   "direction": "Okinawan Neo-Modern / Infernal Minimalism",
@@ -182,5 +181,6 @@
       "certificates"
     ],
     "pantone_requires_proof": true
-  }
+  },
+  "format_version": "1.0.0"
 }
