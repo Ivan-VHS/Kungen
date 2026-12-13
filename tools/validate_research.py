@@ -15,7 +15,9 @@ from jsonschema import Draft202012Validator, FormatChecker
 ROOT = Path(__file__).resolve().parents[1]
 SLICE_SCHEMA_PATH = Path("data/schemas/research-slice.schema.json")
 INVARIANT_SCHEMA_PATH = Path("data/schemas/research-invariant.schema.json")
+ONTOLOGY_SCHEMA_PATH = Path("data/schemas/research-ontology.schema.json")
 ANCHORS_PATH = Path("data/research/anchors.json")
+ONTOLOGY_PATH = Path("data/research/ontology.json")
 PROPOSALS_DIR = Path("research/slices/proposals")
 ANALYSIS_DIR = Path("research/slices/analysis")
 VERIFIED_DIR = Path("research/slices/verified")
@@ -100,22 +102,46 @@ def load_anchor_ids(anchors_data: dict[str, Any]) -> set[str]:
     return set(ids)
 
 
+def load_ontology_entities(ontology_data: dict[str, Any]) -> dict[str, str]:
+    entities = ontology_data.get("entities")
+    if not isinstance(entities, list):
+        raise ValueError("data/research/ontology.json: 'entities' must be an array")
+
+    registry: dict[str, str] = {}
+    for index, entity in enumerate(entities):
+        if not isinstance(entity, dict) or not isinstance(entity.get("id"), str):
+            raise ValueError(f"data/research/ontology.json: entities[{index}] must have a string id")
+        entity_id = entity["id"]
+        if entity_id in registry:
+            raise ValueError(f"data/research/ontology.json: duplicate entity id {entity_id!r}")
+        registry[entity_id] = entity.get("status", "")
+    return registry
+
+
 def validate_repository(root: Path) -> list[str]:
     """Return all research-validation errors found below root."""
     errors: list[str] = []
     try:
         anchors_data = read_json(root, ANCHORS_PATH)
+        ontology_data = read_json(root, ONTOLOGY_PATH)
         slice_schema = read_json(root, SLICE_SCHEMA_PATH)
         invariant_schema = read_json(root, INVARIANT_SCHEMA_PATH)
+        ontology_schema = read_json(root, ONTOLOGY_SCHEMA_PATH)
         anchor_ids = load_anchor_ids(anchors_data)
         Draft202012Validator.check_schema(slice_schema)
         Draft202012Validator.check_schema(invariant_schema)
+        Draft202012Validator.check_schema(ontology_schema)
+        ontology_errors = schema_errors(ontology_data, ontology_schema, ONTOLOGY_PATH.as_posix())
+        if ontology_errors:
+            return ontology_errors
+        ontology_entities = load_ontology_entities(ontology_data)
     except Exception as exc:
         return [f"Research schema or registry error: {exc}"]
 
     proposals: dict[str, dict[str, Any]] = {}
     source_index: dict[str, set[str]] = {}
     proposal_files = sorted((root / PROPOSALS_DIR).glob("*.yaml"))
+    seen_questions: dict[tuple[str, tuple[str, ...]], str] = {}
 
     for path in proposal_files:
         relative = path.relative_to(root).as_posix()
@@ -143,6 +169,18 @@ def validate_repository(root: Path) -> list[str]:
             for anchor_id in item_anchors:
                 if anchor_id not in anchor_ids:
                     errors.append(f"{relative}: unknown anchor id {anchor_id!r}")
+
+        question = item.get("question")
+        if isinstance(question, str) and isinstance(item_anchors, list):
+            question_key = (" ".join(question.split()).casefold(), tuple(sorted(item_anchors)))
+            previous_id = seen_questions.get(question_key)
+            if previous_id is not None:
+                errors.append(
+                    f"{relative}: duplicate research question for the same anchors; "
+                    f"already proposed in {previous_id}"
+                )
+            else:
+                seen_questions[question_key] = slice_id
 
         item_sources = item.get("sources", [])
         ids: list[str] = []
@@ -245,6 +283,14 @@ def validate_repository(root: Path) -> list[str]:
                     referenced_sources.add(source_id)
                     if isinstance(slice_id, str) and source_id not in source_index.get(slice_id, set()):
                         errors.append(f"{relative}: source {source_id} is not registered for slice {slice_id}")
+
+        ontology_reference = invariant.get("ontology_reference")
+        if isinstance(ontology_reference, str):
+            ontology_status = ontology_entities.get(ontology_reference)
+            if ontology_status is None:
+                errors.append(f"{relative}: unknown ontology entity {ontology_reference!r}")
+            elif ontology_status == "deprecated":
+                errors.append(f"{relative}: ontology entity {ontology_reference!r} is deprecated")
 
         status = invariant.get("verification_status")
         if status == "partially_verified" and (not referenced_slices or not referenced_sources):
