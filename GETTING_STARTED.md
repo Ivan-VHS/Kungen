@@ -81,3 +81,13 @@ When adding or renaming a chapter, update `mkdocs.yml` in the same change. Prese
 5. Record the repository-level change in `CHANGELOG.md`.
 
 The pull request checks are the final shared verification layer; a successful documentation build is not a claim of sporting recognition, historical lineage or technical qualification.
+
+## Local knowledge map
+
+Validate the document graph, learning paths and glossary, then explore the handbook locally:
+
+~~~sh
+python tools/repository_knowledge.py verify
+python tools/repository_knowledge.py paths
+python tools/repository_knowledge.py search "kata"
+~~~
