@@ -5,7 +5,7 @@
   "identity": {
     "primary_name": "KUNGEN",
     "full_name": "KUNGEN KARATE-DŌ",
-    "method_standard": "THE QUIET FORM",
+    "method_standard": "PLAGUE FLYTE",
     "editorial_series": "KUNGEN QUIET PRISM"
   },
   "palette": {
@@ -169,7 +169,6 @@
   "marks": {
     "primary": "docs/assets/identity/kungen-mark.svg",
     "reverse": "docs/assets/identity/kungen-mark-reverse.svg",
-    "quiet_form": "docs/assets/identity/quiet-form.svg",
     "kungen_series": "docs/assets/identity/kungen-series-mark.svg",
     "primary_geometry": {
       "view_box": [
@@ -187,7 +186,9 @@
     },
     "primary_single_color": true,
     "gradients_forbidden": true,
-    "textures_under_mark_forbidden": true
+    "textures_under_mark_forbidden": true,
+    "plague_flyte": "docs/assets/identity/plague-flyte.svg",
+    "legacy_quiet_form": "docs/assets/identity/quiet-form.svg"
   },
   "typography": {
     "primary": {
