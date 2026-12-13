@@ -270,6 +270,66 @@
       "status": "candidate",
       "language_status": "requires_lineage_review",
       "note": "Категория для методического описания; не домашнее упражнение."
+    },
+    {
+      "id": "KUN-MV-004",
+      "category": "movement",
+      "name_ru": "Короткий диагональный выход со сменой уровня",
+      "term": null,
+      "practice": "solo_safe_low_amplitude",
+      "status": "candidate",
+      "language_status": "authorial_kungen_term_no_japanese_claim",
+      "note": "Авторский элемент по эскизу от 2026-12-13: короткий выход с линии и неглубокое изменение высоты при сохранении опоры."
+    },
+    {
+      "id": "KUN-UK-005",
+      "category": "defense",
+      "name_ru": "Собранная низкая защитная рамка",
+      "term": null,
+      "practice": "solo_non_contact_after_instruction",
+      "status": "candidate",
+      "language_status": "authorial_kungen_term_no_japanese_claim",
+      "note": "Авторская бесконтактная форма рук для низкого уровня; не универсальная защита и не традиционное японское название."
+    },
+    {
+      "id": "KUN-GR-005",
+      "category": "kick-preparation",
+      "name_ru": "Сборка колена с контролем опоры",
+      "term": null,
+      "practice": "solo_safe_low_amplitude",
+      "status": "candidate",
+      "language_status": "authorial_kungen_term_no_japanese_claim",
+      "note": "Координационное упражнение на невысокий подъём колена и мягкую постановку стопы; не удар по партнёру."
+    },
+    {
+      "id": "KUN-MV-005",
+      "category": "movement",
+      "name_ru": "Поворот с переносом опоры",
+      "term": null,
+      "practice": "solo_safe_low_amplitude",
+      "status": "candidate",
+      "language_status": "authorial_kungen_term_no_japanese_claim",
+      "note": "Изменение направления через перестановку стоп; исключить силовое скручивание на зафиксированном колене."
+    },
+    {
+      "id": "KUN-MV-006",
+      "category": "movement",
+      "name_ru": "Возврат из низкого положения",
+      "term": null,
+      "practice": "instructor_only",
+      "status": "candidate",
+      "language_status": "authorial_kungen_term_no_japanese_claim",
+      "note": "Базовая трактовка ограничена неглубокой стойкой; варианты с касанием пола или перекатом только на матах под контролем инструктора."
+    },
+    {
+      "id": "KUN-MV-007",
+      "category": "movement",
+      "name_ru": "Ритмическая смена уровня",
+      "term": null,
+      "practice": "solo_safe_low_amplitude",
+      "status": "candidate",
+      "language_status": "authorial_kungen_term_no_japanese_claim",
+      "note": "Авторская трёхфазная координация: собранное положение, неглубокое снижение и спокойное восстановление стойки."
     }
   ]
 }
