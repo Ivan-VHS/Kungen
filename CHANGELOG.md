@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added the local knowledge graph, project-specific learning paths, glossary and offline knowledge CLI; the repository-completeness workflow now validates these contracts.
+
 Все значимые изменения нормативных и организационных материалов Kungen фиксируются здесь. Записи не означают государственное или международное признание.
 
 ## Unreleased — 2026-12-13
