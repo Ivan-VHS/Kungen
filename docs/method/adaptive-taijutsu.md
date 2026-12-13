@@ -190,7 +190,7 @@ F-формы остаются «Перьями» по своей линейно�
 - [Kuse](kuse.md)
 - [Maai, taisabaki и инициатива](maai-and-initiative.md)
 - [Пять предельных условий Kungen](five-calamity-principles.md) — бесконтактные этюды чтения границы, импульса, двух направлений, автономии и ресурса.
-- [Девять функциональных архетипов Kungen](functional-archetypes.md) — матрица чтения движения, ритма, опоры и дистанции.
+- [Девять функциональных профилей KUNGEN](nine-functional-profiles.md) — матрица чтения движения, ритма, опоры и дистанции.
 - [Motaseta](motaseta.md)
 - [Torikomu](torikomu.md)
 - [Домашняя практика и безопасность](../practice/home-practice.md)
