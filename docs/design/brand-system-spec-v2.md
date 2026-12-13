@@ -5,7 +5,7 @@
 **Направление:** Okinawan Neo-Modern / Hōrai Quiet Prism  
 **Методический эталон:** THE QUIET FORM  
 **Литературная оптика:** сборник «Хёрай. Японские сказания о вещах не совсем обычных»  
-**Токены:** [brand-tokens.json](../../data/brand-tokens.json)  
+**Токены:** [brand-tokens.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/brand-tokens.json)  
 **Векторный обзор:** [KUNGEN Visual Board v2.0](../assets/editorial/kungen-brandboard-v2.svg)  
 **Шаблон обложки:** [Hōrai Cover](../assets/editorial/horai-cover-template.svg)  
 **Основной знак:** [KUNGEN Mark](../assets/identity/kungen-mark.svg)
