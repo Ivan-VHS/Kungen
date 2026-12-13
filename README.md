@@ -50,6 +50,7 @@ KUNGEN не использует персонажей, сюжеты, фирме�
 - [18-недельный вводный цикл](docs/curriculum/18-week-foundation.md)
 - [Глоссарий](docs/reference/glossary.md)
 - [Источники](docs/reference/sources.md)
+- [Реестр прав и происхождения материалов](docs/reference/rights-register.md)
 - [Реестр интеграции и редакционных решений](docs/reference/material-integration.md)
 
 ## Айдентика
