@@ -279,6 +279,7 @@ Shotokan в этой сравнительной рамке служит язык
 - [Полная методология Kungen — Пустота и Бамбук](core-methodology.md)
 - [Адаптивное тайдзюцу](adaptive-taijutsu.md)
 - [Maai, taisabaki и инициатива](maai-and-initiative.md)
+- [Функциональная матрица девяти архетипов](functional-archetypes.md) — дополнительный слой перевода наблюдений в учебные задачи.
 - [Метод Бамбука](bamboo-principle.md)
 - [Кихон и каталог одиночных техник](technique-library.md)
 - [«Перья»](feathers.md)
