@@ -113,6 +113,22 @@ nav:
       - Каркас правил соревнований: rules/competition-framework.md
       - Безопасность и safeguarding: safety/safeguarding.md
       - Компетенции инструкторов и судей: education/competency-framework.md
+  - Спортивный контур — проект внутренних пилотов:
+      - Обзор и ограничения допуска: sport/index.md
+      - Регламент пилотных мероприятий: sport/competition-regulations.md
+      - Протоколы судейства: sport/judging-protocols.md
+      - Протесты и апелляции: sport/protests-and-appeals.md
+      - Независимая медицинская экспертиза: sport/medical-independent-review.md
+      - Формы и приложения: sport/competition-forms.md
+      - Проверка пилотных мероприятий: sport/event-validation.md
+      - Безопасность и safeguarding: sport/safety-and-safeguarding.md
+      - Компетенции тренеров и судей: sport/coach-and-judge-accreditation.md
+      - Управление спортивными документами: sport/document-control.md
+      - Матрица готовности: sport/readiness-matrix.md
+      - Программа развития: sport/development-program.md
+      - Нормативные источники: sport/references-and-basis.md
+      - Рамка правил — обоснование: sport/competition-rules-framework.md
+      - Правовой обзор и резервный маршрут: sport/ukraine-recognition-roadmap.md
   - Справочник:
       - Стандарт авторской номенклатуры: reference/naming-standard.md
       - Глоссарий: reference/glossary.md
