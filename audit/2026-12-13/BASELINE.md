@@ -64,3 +64,8 @@ Added `SECURITY.md` on this audit branch for repository, GitHub Actions and publ
 
 - Added `SECURITY.md` in this audit branch for GitHub Pages, repository and workflow vulnerabilities. It keeps cyber reporting separate from dojo safeguarding, medical and sport-event procedures.
 - [PR #22](https://github.com/Ivan-VHS/Kungen/pull/22) has a successful strict documentation validation check on its head. The `main` branch still needs the reference fix merged before the main handbook validation can be considered closed.
+
+
+## Technical debt register
+
+See [`DEBT_REGISTER.md`](DEBT_REGISTER.md) for confirmed P1 blockers, P2 follow-up work and the evidence boundary for P0/P3 classification.
