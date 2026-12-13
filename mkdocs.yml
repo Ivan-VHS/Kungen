@@ -85,6 +85,7 @@ nav:
       - KUNGEN-18 — 36 учебных форм: method/kungen-18-forms.md
       - Пять предельных условий KUNGEN: method/five-boundary-conditions.md
       - Десять осей качества: method/ten-quality-axes.md
+      - Имплозивная собранность: method/implosive-organization.md
       - Метод бамбука: method/bamboo-principle.md
       - Контур мягкой силы KUNGEN: method/soft-power-contour.md
       - THE QUIET FORM — средняя дистанция и комментарии: method/quiet-form-midrange.md
@@ -130,6 +131,8 @@ nav:
       - Рамка правил — обоснование: sport/competition-rules-framework.md
       - Правовой обзор и резервный маршрут: sport/ukraine-recognition-roadmap.md
   - Справочник:
+      - Операционная модель документации: DOCUMENTATION_OPERATING_MODEL.md
+      - Исходный аудит репозитория: audit/repository-baseline-2026-12-13.md
       - Стандарт авторской номенклатуры: reference/naming-standard.md
       - Глоссарий: reference/glossary.md
       - Стандарт редакции: reference/editorial-standard.md
