@@ -39,3 +39,13 @@
 - [ ] Источники, лицензии и авторские границы указаны.
 - [ ] Статус draft/review/ratified согласуется с реестром readiness; не выдуманы утверждающие органы и даты.
 - [ ] Все требования допуска, возрастные ограничения и предупреждения сохранены.
+
+
+## Реестр и автоматический контроль полноты
+
+- Все Markdown-документы, их классификация и канонические владельцы перечислены в [data/document-register.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/document-register.json).
+- Все отслеживаемые файлы зафиксированы в [data/repository-inventory.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/repository-inventory.json).
+- Скрипт [tools/validate_documentation.py](https://github.com/Ivan-VHS/Kungen/blob/main/tools/validate_documentation.py) проверяет полноту реестров, существование владельцев и внутренних ссылок.
+- Добавление, удаление или перенос файла требует обновить оба реестра в том же Pull Request.
+
+Статус active означает «текущий источник в репозитории», но не заменяет ратификацию, медицинскую экспертизу, правовое утверждение или внешнее спортивное признание.
