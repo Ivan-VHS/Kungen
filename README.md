@@ -30,6 +30,7 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [THE QUIET FORM — эталон тихой формы](docs/school/quiet-form-standard.md) — обезличенный дизайн-архетип Kungen и методический визуальный слой.
 - [Историческая основа Окинавы и Shotokan](docs/school/history.md)
 - [Визуальная система и эмблема](docs/design/visual-identity.md)
+- [KUNGEN — SYSTEM SPECIFICATION v1.0](docs/design/brand-system-spec-v1.md) — технический брендбук и контракты айдентики.
 - [Полная методология Kungen — Пустота и Бамбук](docs/method/core-methodology.md)
 - [Архитектура метода](docs/method/architecture.md)
 - [Каталог одиночных техник](docs/method/technique-library.md)
