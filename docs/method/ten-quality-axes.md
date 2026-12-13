@@ -101,5 +101,5 @@
 
 - [KUNGEN-18 — восемнадцать принципов](kungen-18-principles.md)
 - [Пятиосие KUNGEN](../school/five-functional-pillars.md)
-- [THE QUIET FORM](../school/quiet-form-standard.md)
+- [Plague Flyte](../school/plague-flyte-standard.md)
 - [Единый стандарт Okinawan New-School Shotokan Kungen](okinawan-new-school-shotokan.md)
