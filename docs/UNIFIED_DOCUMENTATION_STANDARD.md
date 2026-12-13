@@ -18,7 +18,7 @@
 | Предмет | Основной документ |
 |---|---|
 | Доктрина и иерархия школы | method/okinawan-new-school-shotokan.md |
-| Общая методология и PLAGUE FLYTE | method/core-methodology.md и school/quiet-form-standard.md |
+| Общая методология и PLAGUE FLYTE | method/core-methodology.md и school/plague-flyte-standard.md |
 | Одиночная техника | method/technique-library.md |
 | Ката и интерпретация | method/kata-and-bunkai.md |
 | Комбинации | method/feathers.md и method/combination-catalog.md |
