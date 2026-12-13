@@ -3,7 +3,7 @@
 **Действующий норматив:** [KUNGEN — SYSTEM SPECIFICATION v2.0](brand-system-spec-v2.md).  
 **Изобразительный атлас:** [KUNGEN QUIET PRISM](kungen-quiet-prism.md).  
 **Версия:** 2.1 (прикладное расширение; основные токены и знак — v2.0).  
-**Основной эталон:** PLAGUE FLYTE.  
+**Основной эталон:** SHIN-GI-TAI.  
 **Медиасистема:** [KUNGEN Visual OS — Семиузор](kungen-semiuzor-editorial-system.md).
 
 ## 1. Позиционирование
@@ -29,7 +29,7 @@ Prismatic Spectrum (#8D74B8, #6C8DB7, #79AEB2, #BA83A2) используется
 
 - [Основной знак Kungen](../assets/identity/kungen-mark.svg) — геометрия v1 сохранена, цвет v2: Kungen Violet.
 - [Инверсный знак](../assets/identity/kungen-mark-reverse.svg) — Kungen White.
-- [PLAGUE FLYTE](../assets/identity/plague-flyte.svg) — вторичный методический стандарт.
+- [SHIN-GI-TAI](../assets/identity/shin-gi-tai.svg) — вторичный методический стандарт.
 - [KUNGEN Series Mark](../assets/identity/kungen-series-mark.svg) — дополнительный знак редакционной серии KUNGEN, не заменяет Kungen Mark.
 
 Основной знак остаётся плоским, одноцветным и защищённым свободным полем. Никакая точечная или призматическая заливка не помещается внутрь его геометрии.
