@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Kungen Mon</title>
+  <desc id="desc">Original circular crest with three abstract feathers converging at a shared centre.</desc>
+  <circle cx="128" cy="128" r="112" fill="none" stroke="#FFD800" stroke-width="8"/>
+  <g fill="none" stroke="#FFD800" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <path d="M128 128 C99 107 89 76 128 40 C167 76 157 107 128 128 Z"/>
+      <path d="M128 119 C128 98 128 79 128 58"/>
+      <path d="M116 91 L128 101 L140 91"/>
+    </g>
+    <g transform="rotate(120 128 128)">
+      <path d="M128 128 C99 107 89 76 128 40 C167 76 157 107 128 128 Z"/>
+      <path d="M128 119 C128 98 128 79 128 58"/>
+      <path d="M116 91 L128 101 L140 91"/>
+    </g>
+    <g transform="rotate(240 128 128)">
+      <path d="M128 128 C99 107 89 76 128 40 C167 76 157 107 128 128 Z"/>
+      <path d="M128 119 C128 98 128 79 128 58"/>
+      <path d="M116 91 L128 101 L140 91"/>
+    </g>
+  </g>
+  <circle cx="128" cy="128" r="9" fill="#FFD800"/>
+</svg>
