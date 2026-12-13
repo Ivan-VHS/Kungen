@@ -56,6 +56,7 @@ extra:
 nav:
   - Об учебнике: index.md
   - Школа:
+      - Ядро — нео-модерн окинавский Shotokan: method/okinawan-new-school-shotokan.md
       - Идентичность Kungen: school/identity.md
       - Додзё-кун: school/dojo-kun.md
       - THE QUIET FORM — эталон тихой формы: school/quiet-form-standard.md
@@ -67,7 +68,6 @@ nav:
   - Метод:
       - Полная методология Kungen: method/core-methodology.md
       - Архитектура системы: method/architecture.md
-      - Единый стандарт Okinawan New-School Shotokan: method/okinawan-new-school-shotokan.md
       - Каталог одиночных техник: method/technique-library.md
       - Ката и bunkai: method/kata-and-bunkai.md
       - «Перья»: method/feathers.md
