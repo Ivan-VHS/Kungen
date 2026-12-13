@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1360" role="img" aria-labelledby="t d">
+<title id="t">KUNGEN — четыре примера последовательностей Renkei</title>
+<desc id="d">Графическая карта F-01, F-06, F-21 и F-36 с шагами, направлением и контрольными точками.</desc>
+<defs>
+ <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#8D74B8"/></marker>
+ <style>.bg{fill:#F6F5F2}.panel{fill:#fff;stroke:#D8D7DE;stroke-width:2}.title{font:700 43px Arial,sans-serif;fill:#111116}.sub{font:18px Arial,sans-serif;fill:#66656F}.h{font:700 27px Arial,sans-serif;fill:#3A2454}.meta{font:700 16px Arial,sans-serif;fill:#6C8DB7;letter-spacing:1px}.txt{font:18px Arial,sans-serif;fill:#111116}.small{font:15px Arial,sans-serif;fill:#66656F}.path{fill:none;stroke:#8D74B8;stroke-width:8;stroke-linecap:round;marker-end:url(#a)}.dashed{fill:none;stroke:#A6A5AE;stroke-width:4;stroke-dasharray:9 8}.node{fill:#3A2454}.num{font:700 16px Arial,sans-serif;fill:#fff}.foot{fill:#D8D7DE;stroke:#111116;stroke-width:2}.arm{stroke:#3A2454;stroke-width:8;stroke-linecap:round;fill:none}.leg{stroke:#6C8DB7;stroke-width:8;stroke-linecap:round;fill:none}</style>
+</defs>
+<rect class="bg" width="1800" height="1360"/>
+<text x="70" y="80" class="title">KUNGEN / RENKEI — ЧЕТЫРЕ РАЗБОРА</text>
+<text x="72" y="118" class="sub">Последовательность = действие + опора + направление + возврат</text>
+
+<g transform="translate(70 160)">
+ <rect class="panel" width="800" height="520" rx="20"/>
+ <text x="34" y="54" class="meta">F-01 / HAND LINE</text><text x="34" y="91" class="h">Классическая пара</text>
+ <g transform="translate(70 150)">
+  <circle class="node" cx="0" cy="0" r="17"/><text class="num" x="-5" y="6">0</text><path class="dashed" d="M0 0 L120 0"/>
+  <circle class="node" cx="150" cy="0" r="17"/><text class="num" x="-5" y="6">1</text><path class="path" d="M175 0 L258 0"/>
+  <circle class="node" cx="292" cy="0" r="17"/><text class="num" x="-5" y="6">2</text><path class="path" d="M318 0 L398 0"/>
+  <circle class="node" cx="432" cy="0" r="17"/><text class="num" x="-5" y="6">3</text><path class="dashed" d="M458 0 L530 0"/>
+  <circle class="node" cx="565" cy="0" r="17"/><text class="num" x="-5" y="6">4</text>
+  <text class="small" x="-12" y="48">kamae</text><text class="small" x="125" y="48">KZ</text><text class="small" x="262" y="48">GZ</text><text class="small" x="390" y="48">выход</text><text class="small" x="538" y="48">Z</text>
+ </g>
+ <g transform="translate(80 265)">
+  <path class="arm" d="M0 0 L80 0"/><path class="arm" d="M0 24 L-28 24"/>
+  <path class="leg" d="M0 48 L-18 95 M0 48 L26 95"/>
+  <text class="txt" x="125" y="10">Передняя рука — первая фаза.</text><text class="txt" x="125" y="44">Задняя рука — вторая фаза.</text>
+  <text class="small" x="125" y="82">Не сливать в один рывок; между ними сохраняется управляемый возврат.</text>
+ </g>
+ <rect x="34" y="425" width="730" height="62" rx="12" fill="#281A3C"/>
+ <text x="54" y="463" font="17px Arial" fill="#F6F5F2">КРИТЕРИЙ: ясная линия + устойчивая база + возврат</text>
+</g>
+
+<g transform="translate(930 160)">
+ <rect class="panel" width="800" height="520" rx="20"/>
+ <text x="34" y="54" class="meta">F-06 / DIAGONAL EXIT</text><text x="34" y="91" class="h">Щуп с уходом</text>
+ <g transform="translate(100 170)">
+  <line class="dashed" x1="180" y1="-85" x2="180" y2="180"/>
+  <circle class="node" cx="180" cy="120" r="18"/><text class="num" x="175" y="126">0</text>
+  <path class="path" d="M180 120 L180 54"/><circle class="node" cx="180" cy="35" r="18"/><text class="num" x="175" y="41">1</text>
+  <path class="path" d="M180 35 L250 -35"/><circle class="node" cx="265" cy="-50" r="18"/><text class="num" x="260" y="-44">2</text>
+  <path class="dashed" d="M265 -50 L335 -50"/><circle class="node" cx="360" cy="-50" r="18"/><text class="num" x="355" y="-44">3</text>
+  <path class="path" d="M360 -50 L430 -50"/><circle class="node" cx="455" cy="-50" r="18"/><text class="num" x="450" y="-44">4</text>
+  <text class="small" x="140" y="158">0 kamae</text><text class="small" x="148" y="8">1 KZ</text><text class="small" x="212" y="-84">2 шаг</text><text class="small" x="325" y="-88">3 опора</text><text class="small" x="425" y="-84">4 GZ</text>
+ </g>
+ <text class="txt" x="34" y="378">Шаг показан отдельно от траектории руки.</text>
+ <text class="small" x="34" y="410">После смены позиции сначала восстанови опору, затем продолжай форму.</text>
+ <rect x="34" y="445" width="730" height="42" rx="10" fill="#E9E7EE"/>
+ <text class="small" x="54" y="472">КРИТЕРИЙ: диагональ без скручивания колена и без скрещивания стоп</text>
+</g>
+
+<g transform="translate(70 720)">
+ <rect class="panel" width="800" height="520" rx="20"/>
+ <text x="34" y="54" class="meta">F-21 / LEG TO HAND</text><text x="34" y="91" class="h">Нога — рука</text>
+ <g transform="translate(100 155)">
+  <circle class="node" cx="0" cy="0" r="18"/><text class="num" x="-5" y="6">0</text><path class="path" d="M25 0 L115 0"/>
+  <circle class="node" cx="150" cy="0" r="18"/><text class="num" x="-5" y="6">1</text><path class="path" d="M175 0 L265 0"/>
+  <circle class="node" cx="300" cy="0" r="18"/><text class="num" x="-5" y="6">2</text><path class="path" d="M325 0 L415 0"/>
+  <circle class="node" cx="450" cy="0" r="18"/><text class="num" x="-5" y="6">3</text><path class="dashed" d="M475 0 L560 0"/>
+  <circle class="node" cx="595" cy="0" r="18"/><text class="num" x="-5" y="6">4</text>
+  <text class="small" x="-18" y="48">kamae</text><text class="small" x="130" y="48">L1</text><text class="small" x="267" y="48">R</text><text class="small" x="415" y="48">H1</text><text class="small" x="572" y="48">Z</text>
+ </g>
+ <g transform="translate(70 275)">
+  <path class="leg" d="M0 0 L45 -25 L102 -25"/><path class="dashed" d="M102 -25 Q130 -55 145 -18"/>
+  <path class="arm" d="M0 35 L65 35"/>
+  <text class="txt" x="190" y="0">Mae-geri → полный возврат стопы → gyaku-zuki.</text>
+  <text class="small" x="190" y="34">Нельзя начинать следующую фазу, пока нога не контролируется.</text>
+ </g>
+ <rect x="34" y="425" width="730" height="62" rx="12" fill="#281A3C"/>
+ <text x="54" y="463" font="17px Arial" fill="#F6F5F2">КРИТЕРИЙ: опора и возврат важнее темпа</text>
+</g>
+
+<g transform="translate(930 720)">
+ <rect class="panel" width="800" height="520" rx="20"/>
+ <text x="34" y="54" class="meta">F-36 / ANGLE CHANGE</text><text x="34" y="91" class="h">Смена угла</text>
+ <g transform="translate(100 170)">
+  <line class="dashed" x1="170" y1="-90" x2="170" y2="180"/>
+  <circle class="node" cx="170" cy="115" r="18"/><text class="num" x="165" y="121">0</text>
+  <path class="path" d="M170 115 L170 35"/><circle class="node" cx="170" cy="14" r="18"/><text class="num" x="165" y="20">1</text>
+  <path class="path" d="M170 14 L250 -50"/><circle class="node" cx="270" cy="-65" r="18"/><text class="num" x="265" y="-59">2</text>
+  <path class="dashed" d="M270 -65 L340 -65"/><circle class="node" cx="360" cy="-65" r="18"/><text class="num" x="355" y="-59">3</text>
+  <path class="path" d="M360 -65 L445 -65"/><circle class="node" cx="465" cy="-65" r="18"/><text class="num" x="460" y="-59">4</text>
+  <text class="small" x="132" y="153">0</text><text class="small" x="150" y="-12">KZ</text><text class="small" x="218" y="-99">диагональ</text><text class="small" x="333" y="-102">опора</text><text class="small" x="436" y="-102">GZ</text>
+ </g>
+ <text class="txt" x="34" y="378">Новая линия возникает после короткого шага.</text>
+ <text class="small" x="34" y="410">Не вращайся на жёстко зафиксированной стопе.</text>
+ <rect x="34" y="445" width="730" height="42" rx="10" fill="#E9E7EE"/>
+ <text class="small" x="54" y="472">КРИТЕРИЙ: направление корпуса и стоп согласованы</text>
+</g>
+<text x="72" y="1310" class="small">Схемы не являются тактической инструкцией для нанесения вреда. Это бесконтактные учебные последовательности и правила контроля.</text>
+</svg>
