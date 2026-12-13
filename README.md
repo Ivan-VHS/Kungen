@@ -33,10 +33,12 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [KUNGEN — SYSTEM SPECIFICATION v2.0](docs/design/brand-system-spec-v2.md) — действующий брендбук: Violet / Grey / White / Raven Black, Point Field и Prism Facets.
 - [Hōrai Graphic Language](docs/design/horai-graphic-language.md) — атлас мотивов сказаний, иллюстрационные стили и графические компоненты.
 - [Редакционная архитектура и полный прикладной графический пакет v2.1](docs/design/editorial-and-graphic-applications.md) — единые шаблоны видео, учебных карточек, расписания, афиш, сертификатов, навигации додзё и формы.
+- [KUNGEN Visual OS — Structural Inversion v1.0](docs/design/kungen-visual-os-inversion.md) — медиаязык YouTube, шаблоны KATA/BUNKAI/MOKUSO, монтаж, звук, редакционный голос и контроль выпуска.
 - [KUNGEN horizontal wordmark](docs/assets/identity/kungen-wordmark-horizontal.svg) · [Avatar](docs/assets/identity/kungen-avatar.svg) · [Gi patch](docs/assets/identity/kungen-gi-patch.svg)
 - [Video cover](docs/assets/editorial/kungen-video-cover-template.svg) · [Lesson card](docs/assets/editorial/lesson-card-template.svg) · [Schedule board](docs/assets/editorial/schedule-board-template.svg) · [Event poster](docs/assets/editorial/event-poster-template.svg) · [Certificate](docs/assets/editorial/certificate-template.svg) · [Dojo wayfinding](docs/assets/environment/dojo-wayfinding-template.svg)
 - [KUNGEN channel banner master](docs/assets/editorial/kungen-channel-banner.svg) — широкая обложка канала в действующей палитре.
 - [KUNGEN Visual Board v2.0](docs/assets/editorial/kungen-brandboard-v2.svg) — векторный обзор палитры, основного знака, точечной и призматической систем.
+- [KATA thumbnail](docs/assets/editorial/kungen-thumbnail-kata.svg) · [BUNKAI thumbnail](docs/assets/editorial/kungen-thumbnail-bunkai.svg) · [MOKUSO thumbnail](docs/assets/editorial/kungen-thumbnail-mokuso.svg) · [Video lower third](docs/assets/editorial/kungen-video-lower-third.svg) — специализированные медиамастера.
 - [Hōrai Cover Template](docs/assets/editorial/horai-cover-template.svg) — образец редакционной обложки серии.
 - [Полная методология Kungen — Пустота и Бамбук](docs/method/core-methodology.md)
 - [Архитектура метода](docs/method/architecture.md)
