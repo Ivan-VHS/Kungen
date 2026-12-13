@@ -268,7 +268,7 @@ Kungen сокращает прежде всего **подготовительн
 - [короткий шаг и перенос веса](five-training-conditions.md)
 - [Maai, taisabaki и инициатива](maai-and-initiative.md)
 - [Ката и bunkai](kata-and-bunkai.md)
-- [KCS-последовательности](feathers.md)
+- [KCS-последовательности](kcs.md)
 - [Домашняя практика и безопасность](../practice/home-practice.md)
 - [Учебная карта](../curriculum/learning-map.md)
 
