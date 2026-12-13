@@ -144,9 +144,9 @@ Rei, согласие партнёра, самоконтроль, порядок
 - [Идентичность Kungen](identity.md)
 - [Dōjō kun Kungen](dojo-kun.md)
 - [Визуальная система Kungen](../design/visual-identity.md)
-- [Адаптивное тайдзюцу](../method/adaptive-taijutsu.md)
+- [Адаптивная методика движения](../method/adaptive-movement.md)
 - [Пять условий качественного действия](../method/five-training-conditions.md) — общая методическая рамка.
-- [THE QUIET FORM: средняя дистанция и 50 расширенных форм](../method/quiet-form-midrange.md)
+- [THE QUIET FORM: средняя дистанция](../method/quiet-form-midrange.md)
 - [Каталог KCS-01—KCS-50](../method/combination-catalog.md)
 - [Maai, taisabaki и инициатива](../method/maai-and-initiative.md)
 
