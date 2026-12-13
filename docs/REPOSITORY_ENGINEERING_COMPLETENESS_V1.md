@@ -18,6 +18,16 @@ This profile turns the repository-wide 0→100 engineering standard into a local
 
 Build and test commands remain owned by the project getting-started guide and native CI workflows. This profile deliberately does not invent replacement commands or claim that a command was run locally.
 
+## Living knowledge engine
+
+Документация школы дополнена локальной картой знаний:
+
+- [Карта знаний](KNOWLEDGE_MAP.md) — маршруты по доктрине, методике, учебной программе и безопасности.
+- [Граф документов](../.knowledge/graph.json), [учебные маршруты](../.knowledge/curriculum.yaml) и [глоссарий](../.knowledge/glossary.toml).
+- [Knowledge CLI](../tools/repository_knowledge.py) — автономная проверка карты и поиск по учебнику.
+
+Проверка: `python tools/repository_knowledge.py verify`. Учебная программа записана в формате YAML 1.2 (JSON-подмножество), поэтому отдельная YAML-библиотека не требуется. Интерактивные упражнения и прогресс обучения добавляются только там, где они поддерживают реальные образовательные и безопасностные требования школы.
+
 ## Project map
 
 The directories below are the current architectural landmarks, not a mandate to flatten or rename the codebase:
