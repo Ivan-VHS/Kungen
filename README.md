@@ -51,6 +51,7 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [Практический комплекс упражнений](docs/practice/practical-complex.md) — пять блоков: тихая стойка, Бамбук и Игла, минимальная амплитуда, короткое перемещение и восстановление.
 - [Домашняя практика](docs/practice/home-practice.md)
 - [Учебная карта](docs/curriculum/learning-map.md)
+- [Годовая программа Kungen на 52 недели](docs/curriculum/annual-program.md) — сжатый учебный маршрут, возрастные траектории, недельный ритм и контроль компетенций.
 - [12-недельный вводный цикл](docs/curriculum/12-week-plan.md)
 - [Глоссарий](docs/reference/glossary.md)
 - [Источники и редакционные примечания](docs/reference/sources.md)
