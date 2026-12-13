@@ -49,3 +49,6 @@ jobs:
 
       - name: Build handbook with strict navigation checks
         run: mkdocs build --strict
+
+      - name: Build offline handbook
+        run: python tools/build_offline.py
