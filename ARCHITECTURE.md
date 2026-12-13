@@ -1,10 +1,10 @@
-# Kungen — THE QUIET FORM Method Architecture
+# Kungen — Karate-dō Method Architecture
 
 ## School identity
 
 **KUNGEN Okinawan New-School Shotokan** is an authorial modern synthesis, not a claim of ancient lineage, official JKA/Goju-ryu affiliation or direct succession from a named Okinawan school. Okinawan culture informs the school ethos; Shotokan supplies the technical and educational backbone; modern cross-training supports carefully defined areas without displacing that backbone.
 
-The unifying method is **THE QUIET FORM**: minimum unnecessary movement, clear structure, efficient effort, controlled distance and repeatable technical standards.
+The unifying method emphasizes economical movement, clear structure, efficient effort, controlled distance and repeatable technical standards.
 
 ## Replace the character-and-feature mindset with one method system
 
@@ -49,6 +49,11 @@ The digital handbook, lesson plans, instructor notes and assessments must draw f
 
 - No false lineage or affiliation claims.
 - Shotokan remains the technical and educational backbone.
-- THE QUIET FORM governs economy, control and clarity.
+- The Kungen method standards govern economy, control and clarity.
 - Safety, consent and progressive intensity govern partner work.
 - Original Kungen terminology is identified as original, not passed off as tradition.
+
+
+## Ivan-VHS portfolio architecture
+
+This repository follows the [Ivan-VHS System Architecture v1](https://github.com/Ivan-VHS/Reaper/blob/main/docs/IVAN_VHS_SYSTEM_ARCHITECTURE_V1.md). Its local layer and ownership map is recorded in [docs/IVAN_VHS_SYSTEM_ARCHITECTURE_V1.md](docs/IVAN_VHS_SYSTEM_ARCHITECTURE_V1.md), with the machine-readable profile at [.vhs/repository-architecture.v1.json](.vhs/repository-architecture.v1.json). These are architecture and path maps, not claims that every planned capability is already implemented.
