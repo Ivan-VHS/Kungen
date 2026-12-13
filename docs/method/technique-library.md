@@ -6,7 +6,7 @@
 
 Категория не означает автоматический допуск к исполнению. Каждая запись получает статус и условия практики.
 
-Единые поля паспорта, коды категорий, уровни допуска и правила связи с Renkei определены в [техническом стандарте KUNGEN](technique-system.md). Полный визуальный разбор см. в [атласе](visual-technique-atlas.md); текущий машинный перечень одиночных техник сохранён в [data/technique-catalog.json](../../data/technique-catalog.json).
+Единые поля паспорта, коды категорий, уровни допуска и правила связи с Renkei определены в [техническом стандарте KUNGEN](technique-system.md). Полный визуальный разбор см. в [атласе](visual-technique-atlas.md); текущий машинный перечень одиночных техник сохранён в [data/technique-catalog.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/technique-catalog.json).
 
 ## Группы каталога
 
