@@ -1,0 +1,76 @@
+site_name: Kungen — учебник школы
+site_description: Методика, философия и справочник авторской системы карате Kungen
+site_url: https://ivan-vhs.github.io/Kungen/
+repo_url: https://github.com/Ivan-VHS/Kungen
+repo_name: Ivan-VHS/Kungen
+edit_uri: edit/main/docs/
+docs_dir: docs
+site_dir: site
+strict: true
+
+theme:
+  name: material
+  language: ru
+  font: false
+  icon:
+    logo: material/feather
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.path
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: amber
+      accent: amber
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: amber
+      accent: amber
+
+plugins:
+  - search:
+      lang:
+        - ru
+        - en
+  - offline:
+      enabled: !ENV [OFFLINE, false]
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+
+extra_css:
+  - assets/css/kungen.css
+extra:
+  generator: false
+
+nav:
+  - Об учебнике: index.md
+  - Школа:
+      - Идентичность Kungen: school/identity.md
+      - Историческая основа: school/history.md
+  - Метод:
+      - Архитектура системы: method/architecture.md
+      - «Перья»: method/feathers.md
+      - Kuse: method/kuse.md
+      - Motaseta: method/motaseta.md
+      - Torikomu: method/torikomu.md
+  - Философия:
+      - Mono no aware: philosophy/mono-no-aware.md
+  - Практика:
+      - Домашняя практика и безопасность: practice/home-practice.md
+  - Учебная карта:
+      - Порядок освоения: curriculum/learning-map.md
+  - Справочник:
+      - Глоссарий: reference/glossary.md
+      - Стандарт редакции: reference/editorial-standard.md
+      - Источники: reference/sources.md

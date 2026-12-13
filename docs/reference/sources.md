@@ -1,0 +1,29 @@
+# Источники и редакционные примечания
+
+Эти материалы используются для исторического и культурного контекста. Они не подтверждают авторские технические построения Kungen.
+
+## История карате и Shotokan
+
+1. **Japan Karate Association — A Brief History of the Japan Karate Association.** Окинавское происхождение ранних форм карате, преподавание Фунакоси и создание JKA.  
+   https://www.jka.or.jp/en/about-jka/history/
+
+2. **Japan Karate Association — Supreme Master Funakoshi Gichin.** Биографические сведения, учителя Фунакоси, демонстрация 1922 года, зал Shotokan и JKA.  
+   https://www.jka.or.jp/en/about-jka/supreme-master-funakoshi-gichin/
+
+3. **Okinawa Karate — History of Okinawa Karate.** Традиции карате Окинавы и исторические региональные линии.  
+   https://www.okinawa-karate.jp/en/
+
+## Японская эстетика
+
+4. **Stanford Encyclopedia of Philosophy — Japanese Aesthetics.** Академический обзор японской эстетики; раздел Mono no aware объясняет связь понятия с переживанием преходящести вещей.  
+   https://plato.stanford.edu/entries/japanese-aesthetics/
+
+5. **Columbia University — Japanese Aesthetics teaching materials.** Учебный материал о Mono no aware как чувствительности к изменчивости и преходящей красоте.  
+   https://www.columbia.edu/cu/weai/exeas/resources/buddhism-japanese-aesthetics.html
+
+## Офлайн-документация
+
+6. **Material for MkDocs — Built-in offline plugin.** Описание локальной сборки документации, которую можно открыть из локальной папки без веб-сервера.  
+   https://squidfunk.github.io/mkdocs-material/plugins/offline/
+
+Официальный сайт организации полезен для понимания её собственной исторической версии, но не является независимой академической экспертизой. Исторические даты сопровождаются ссылкой и контекстом. Если источники расходятся, расхождение описывается. Внешний источник не подтверждает существование Kuse, Motaseta, Torikomu или «Перьев». Источники перепроверяются при существенном обновлении главы.
