@@ -52,3 +52,26 @@
     https://www.karate.ch/dokumente/111/wkf-kumite-competition-rules-2026.pdf
 
 Эти источники помогают проверить названия и отдельные спортивные границы. Они не подтверждают предложенные в каталоге авторские комбинации Kungen и не заменяют очную экспертизу преподавателя.
+
+
+## Методология: стойка, внимание и Бамбук
+
+13. **Japan Karate Association — Techniques.** Описание взаимосвязи kihon, kata и kumite, а также внимания к правильной осанке, балансу, углу движения и устранению бессмысленных движений в kata. Это позиция JKA, а не универсальная формула всех направлений карате.  
+    https://www.jka.or.jp/en/about-jka/techniques/
+
+14. **Japan Karate Association — Philosophy.** Изложение равновесия тела и ума, естественности практики, самоконтроля и этики. Используется как контекст традиции JKA, а не как доказательство авторских формул Kungen.  
+    https://www.jka.or.jp/en/about-jka/philosophy/
+
+15. **Japan Karate Association — Technical Manual for Instructors.** Номенклатура естественных и технических стоек, включая shizentai, hachiji-dachi, heiko-dachi, zenkutsu-dachi, kokutsu-dachi и kiba-dachi. Конкретную форму следует сверять с линией преподавания.  
+    https://www.jka.or.jp/wp/wp-content/uploads/2017/04/tech_manual_instructor.pdf
+
+16. **Rochester Zen Center — How to Sit.** Наставления по сидячей медитации: устойчивость, выравнивание и расслабленность; также описана возможность практики на стуле. Используется для разграничения zazen и стоек карате.  
+    https://www.rzc.org/get-started-zen/how-to-sit/
+
+17. **Tokugawa Art Museum — Bamboo: The Essence of Japanese Aesthetics.** Историко-культурный материал о применении бамбука в Японии, его гибкости и значении в ремесле и эстетике.  
+    https://www.tokugawa-art-museum.jp/en/exhibits/planned/items/7d2bb8ebe259d47d8c412c936f40e404819dd3ec.pdf
+
+18. **Fundamentals of the Design of Bamboo Structures — structural characteristics of bamboo culms.** Инженерное исследование структуры бамбукового стебля: полые междоузлия, узлы и направленное расположение волокон. Источник поддерживает только описание ботанической и механической структуры; перенос этих образов на метод Kungen является авторской метафорой.  
+    https://pure.tue.nl/ws/files/3566799/402687.pdf
+
+Редакционное разграничение: источники JKA поддерживают контекст традиционной учебной оси и стоек; наставления Zen Center описывают сидячую медитацию; музейный и инженерный материалы описывают бамбук. Ни один из них не подтверждает авторские формулы «от ничего до пусто», «от ничего до потом» или «Принцип Бамбука» как исторические японские доктрины. Их разработка и применение принадлежат методологии Kungen.
