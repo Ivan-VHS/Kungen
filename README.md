@@ -34,6 +34,7 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [«Перья»](docs/method/feathers.md)
 - [Каталог 100 учебных связок](docs/method/combination-catalog.md) — 50 линейных «Перьев» и 50 расширенных учебных форм.
 - [Адаптивное тайдзюцу](docs/method/adaptive-taijutsu.md) — чтение движения, экономия усилия, maai и методика расширенных форм.
+- [Метод бамбука](docs/method/bamboo-principle.md) — тихая стойка, минимальная амплитуда, короткий шаг, бамбуковая ось и игольчатое внимание.
 - [Cripple: средняя дистанция и 50 расширенных форм](docs/method/cripple-midrange.md) — комментарии к X-01—X-50 и сравнительная методика средней дистанции.
 - [Kuse](docs/method/kuse.md)
 - [Maai, taisabaki и инициатива](docs/method/maai-and-initiative.md)
