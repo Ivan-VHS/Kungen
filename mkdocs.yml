@@ -66,6 +66,9 @@ nav:
       - Визуальная система: design/visual-identity.md
       - System Specification v2.0: design/brand-system-spec-v2.md
       - KUNGEN QUIET PRISM: design/kungen-quiet-prism.md
+      - Редакционная архитектура: design/editorial-and-graphic-applications.md
+      - KUNGEN Visual OS — Семиузор: design/kungen-semiuzor-editorial-system.md
+      - Архив QUIET PRISM: design/kungen-quiet-prism-archive.md
       - Archive — System Specification v1.0: design/brand-system-spec-v1.md
   - Метод:
       - Полная методология Kungen: method/core-methodology.md
@@ -77,6 +80,10 @@ nav:
       - Kuse: method/kuse.md
       - Maai, taisabaki и инициатива: method/maai-and-initiative.md
       - Адаптивное тайдзюцу: method/adaptive-taijutsu.md
+      - Пять предельных условий KUNGEN: method/five-calamity-principles.md
+      - KUNGEN-18 — принципы: method/kungen-18-principles.md
+      - KUNGEN-18 — учебные формы: method/kungen-18-forms.md
+      - Десять осей качества: method/ten-quality-axes.md
       - Девять функциональных профилей KUNGEN: method/nine-functional-profiles.md
       - Метод бамбука: method/bamboo-principle.md
       - Годзю-рю «Скрытый»: method/hidden-goju-ryu.md
@@ -95,6 +102,7 @@ nav:
   - Учебная карта:
       - Порядок освоения: curriculum/learning-map.md
       - Годовая программа на 52 недели: curriculum/annual-program.md
+      - KUNGEN-18 — цикл на 18 недель: curriculum/kungen-18-week-cycle.md
       - Вводный цикл на 12 недель: curriculum/12-week-plan.md
   - Управление и признание:
       - Обзор и текущий статус: recognition/index.md
