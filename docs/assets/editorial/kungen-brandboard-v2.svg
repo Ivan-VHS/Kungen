@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
   <title id="title">KUNGEN visual identity board v2.0</title>
-  <desc id="desc">A visual overview of the Kungen Violet, Haze Grey, Kungen White and Raven Black palette, Point Field texture, Prismatic Facets and Kungen Quiet Horizon visual language.</desc>
+  <desc id="desc">A visual overview of the Kungen Violet, Haze Grey, Kungen White and Raven Black palette, Point Field texture, Prismatic Facets and Kungen HORIZON FIELD visual language.</desc>
   <rect width="1600" height="1000" fill="#F6F5F2"/>
   <text x="72" y="78" font-family="Inter, Arial, sans-serif" font-size="18" letter-spacing="5" fill="#66656F">KUNGEN / IDENTITY SYSTEM 02</text>
-  <text x="72" y="158" font-family="Inter Tight, Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="1" fill="#111116">KUNGEN QUIET PRISM</text>
+  <text x="72" y="158" font-family="Inter Tight, Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="1" fill="#111116">KUNGEN PRISM FIELD</text>
   <text x="76" y="205" font-family="Inter, Arial, sans-serif" font-size="22" letter-spacing="2" fill="#3A2454">OKINAWAN NEO-MODERN / POINT / PRISM</text>
   <g transform="translate(78 290) scale(1.1)">
     <g fill="none" stroke="#3A2454" stroke-linecap="square" stroke-linejoin="miter">
@@ -54,6 +54,6 @@
     <text x="0" y="492" font-family="IBM Plex Mono, monospace" font-size="14" fill="#66656F">OPEN FIELD / POINT / PRISM</text>
   </g>
   <path d="M72 890 H1528" stroke="#D8D7DE" stroke-width="2"/>
-  <text x="72" y="935" font-family="Inter, Arial, sans-serif" font-size="18" fill="#3A2454">THE QUIET FORM</text>
+  <text x="72" y="935" font-family="Inter, Arial, sans-serif" font-size="18" fill="#3A2454">KUNGEN CORE METHOD</text>
   <text x="1528" y="935" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="16" fill="#66656F">V2.0 / VISUAL LANGUAGE</text>
 </svg>
