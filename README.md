@@ -34,6 +34,7 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [Каталог 100 учебных связок](docs/method/combination-catalog.md) — 50 линейных «Перьев» и 50 расширенных учебных форм.
 - [Адаптивное тайдзюцу](docs/method/adaptive-taijutsu.md) — чтение движения, экономия усилия, maai и методика расширенных форм.
 - [Kuse](docs/method/kuse.md)
+- [Maai, taisabaki и инициатива](docs/method/maai-and-initiative.md)
 - [Torikomu](docs/method/torikomu.md)
 - [Motaseta и борьба](docs/method/motaseta.md)
 - [Кумитэ и ведение поединка](docs/method/kumite.md)
@@ -43,6 +44,7 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [12-недельный вводный цикл](docs/curriculum/12-week-plan.md)
 - [Глоссарий](docs/reference/glossary.md)
 - [Источники и редакционные примечания](docs/reference/sources.md)
+- [Реестр интеграции материалов](docs/reference/material-integration.md)
 
 ## Онлайн- и офлайн-учебник
 
