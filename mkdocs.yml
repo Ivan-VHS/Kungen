@@ -132,6 +132,7 @@ nav:
   - Справочник:
       - Стандарт авторской номенклатуры: reference/naming-standard.md
       - Глоссарий: reference/glossary.md
+      - Реестр интеграции и функциональной реконструкции: reference/material-integration.md
       - Стандарт редакции: reference/editorial-standard.md
       - Единый стандарт документации: UNIFIED_DOCUMENTATION_STANDARD.md
       - Контроль документации: DOCUMENTATION_CONTROL.md
