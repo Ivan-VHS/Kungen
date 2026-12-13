@@ -2,7 +2,7 @@
 
 **Действующий норматив:** [KUNGEN — SYSTEM SPECIFICATION v2.0](brand-system-spec-v2.md).  
 **Изобразительный атлас:** [Hōrai Graphic Language](horai-graphic-language.md).  
-**Версия:** 2.0.  
+**Версия:** 2.1 (прикладное расширение; основные токены и знак — v2.0).  
 **Основной эталон:** THE QUIET FORM.
 
 ## 1. Позиционирование
