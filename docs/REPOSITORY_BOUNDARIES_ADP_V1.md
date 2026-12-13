@@ -15,8 +15,9 @@
 - Runtime integrations with peer software repositories.
 
 ## Permitted collaboration
-- Consume documentation/publishing outputs through explicit, non-runtime adapters only.
-- Exchange a clearly attributed immutable educational artifact if it has a concrete use and does not change Kungen's normative source.
+- No cross-repository software integration is pre-approved.
+- A future documentation/publishing adapter requires a named producer, consumer, artifact version and new registry entry.
+- An attributed immutable educational artifact may be imported only after source and license review; Kungen's normative source remains authoritative.
 
 ## Prohibitions
 - Do not transplant foreign technical styles or software modules as authoritative Kungen doctrine.
