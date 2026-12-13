@@ -30,7 +30,8 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [THE QUIET FORM — эталон тихой формы](docs/school/quiet-form-standard.md) — единый методический эталон Kungen и стандарт качества движения.
 - [Историческая основа Окинавы и Shotokan](docs/school/history.md)
 - [Визуальная система и эмблема](docs/design/visual-identity.md)
-- [KUNGEN — SYSTEM SPECIFICATION v1.0](docs/design/brand-system-spec-v1.md) — технический брендбук и контракты айдентики.
+- [KUNGEN — SYSTEM SPECIFICATION v2.0](docs/design/brand-system-spec-v2.md) — действующий брендбук: Violet / Grey / White / Raven Black, Point Field и Prism Facets.
+- [Hōrai Graphic Language](docs/design/horai-graphic-language.md) — атлас мотивов сказаний, иллюстрационные стили и графические компоненты.
 - [Полная методология Kungen — Пустота и Бамбук](docs/method/core-methodology.md)
 - [Архитектура метода](docs/method/architecture.md)
 - [Каталог одиночных техник](docs/method/technique-library.md)
@@ -58,7 +59,7 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [Источники и редакционные примечания](docs/reference/sources.md)
 - [Интеграция Хёрай в Kungen](docs/method/herai-kungen-integration.md) — восемнадцать литературных мотивов, преобразованных в этику и методику школы.
 - [Тематический цикл Хёрай на 18 недель](docs/curriculum/herai-18-week-cycle.md) — дополнительная программа с адаптациями для детей, подростков и взрослых.
-- [Визуальное применение мотивов Хёрай](docs/design/herai-visual-language.md) — вторичная графика без изменения основного знака и палитры.
+- [Визуальное применение мотивов Хёрай](docs/design/horai-graphic-language.md) — вторичная графика без изменения основного знака и палитры.
 - [Реестр интеграции материалов](docs/reference/material-integration.md)
 
 ## Онлайн- и офлайн-учебник
