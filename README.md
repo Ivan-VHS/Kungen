@@ -31,6 +31,7 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [Единый стандарт: Okinawan New-School Shotokan Kungen](docs/method/okinawan-new-school-shotokan.md) — главный норматив школы для методики, терминологии и допуска.
 
 - [Идентичность и основание школы](docs/school/identity.md)
+- [Преемственность, проверка и развитие KUNGEN](docs/school/continuity-and-transmission.md) — единый порядок передачи знаний, проверки практики и обновления школы.
 - [Додзё-кун Kungen](docs/school/dojo-kun.md)
 - [Plague Flyte — единый методический стандарт качества](docs/school/plague-flyte-standard.md) — неперсонифицированный авторский стандарт качества движения и преподавания; традиционная триада SHIN–GI–TAI используется внутри него как вспомогательная педагогическая оптика.
 - [Историческая основа Окинавы и Shotokan](docs/school/history.md)
