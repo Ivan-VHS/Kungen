@@ -1,5 +1,4 @@
 site_name: Kungen — учебник школы
-favicon: assets/identity/kungen-mark.svg
 site_description: Методика, философия и справочник авторской системы карате Kungen
 site_url: https://ivan-vhs.github.io/Kungen/
 repo_url: https://github.com/Ivan-VHS/Kungen
@@ -14,6 +13,7 @@ theme:
   language: ru
   font: false
   logo: assets/identity/kungen-mark.svg
+  favicon: assets/identity/kungen-mark.svg
   features:
     - navigation.sections
     - navigation.top
