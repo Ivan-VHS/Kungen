@@ -12,6 +12,12 @@
 
 Название Shotokan связано с литературным именем Фунакоси — Shōtō — и словом kan, обозначающим зал. Зал Shotokan был основан в Токио в 1939 году. JKA была основана учениками Фунакоси в 1948 году.
 
+
+
+## Разграничение Goju-ryu и авторского синтеза Kungen
+
+Goju-ryu следует описывать отдельно от Shotokan: это самостоятельная традиция, связанная с развитием Naha-te и Тёдзюном Мияги. В Kungen её принципы используются как дополнительный авторский ближний модуль «Скрытый» / Kage-Goju. Это не делает Kungen продолжателем линии Goju-ryu и не превращает этот модуль в «скрытую часть» Shotokan. Подлинные формы и методики конкретной линии Goju-ryu изучаются у преподавателя этой линии.
+
 ## Что это означает для Kungen
 
 Kungen может опираться на окинавское наследие и техническую педагогику Shotokan, но не должна заявлять прямую историческую преемственность без подтверждённой линии преподавателей.
@@ -42,3 +48,7 @@ Kungen может опираться на окинавское наследие 
 - [Japan Karate Association — A Brief History](https://www.jka.or.jp/en/about-jka/history/)
 - [Japan Karate Association — Supreme Master Funakoshi Gichin](https://www.jka.or.jp/en/about-jka/supreme-master-funakoshi-gichin/)
 - [Okinawa Karate — History of Okinawa Karate](https://www.okinawa-karate.jp/en/)
+
+---
+
+> **Нормативная привязка:** [единый стандарт Kungen](../method/okinawan-new-school-shotokan.md).
