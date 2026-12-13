@@ -1,16 +1,16 @@
 # Визуальная система Kungen
 
 **Действующий норматив:** [KUNGEN — SYSTEM SPECIFICATION v2.0](brand-system-spec-v2.md).  
-**Изобразительный атлас:** [Hōrai Graphic Language](horai-graphic-language.md).  
+**Изобразительный атлас:** [KUNGEN QUIET PRISM](kungen-quiet-prism.md).  
 **Версия:** 2.1 (прикладное расширение; основные токены и знак — v2.0).  
 **Основной эталон:** THE QUIET FORM.  
 **Медиасистема:** [KUNGEN Visual OS — Structural Inversion](kungen-visual-os-inversion.md).
 
 ## 1. Позиционирование
 
-Kungen — Okinawan New-School Shotokan. Визуальная система v2.0 — **Okinawan Neo-Modern / Hōrai Quiet Prism**: строгая геометрия, пространство, внимание, точечный ритм и сдержанное преломление света.
+Kungen — Okinawan New-School Shotokan. Визуальная система v2.0 — **Okinawan Neo-Modern / KUNGEN QUIET PRISM**: строгая геометрия, пространство, внимание, точечный ритм и сдержанное преломление света.
 
-Хёрай используется как литературная оптика. Главный образ — море и небо без видимого горизонта; вспомогательные — каменная дорожка, зеркало, колокол, парные птицы, сакура, ива, снег, кедр, муравьи и звук бивы.
+KUNGEN QUIET PRISM — самостоятельная геометрическая система из точечного поля, открытого горизонта, осевого разрыва и ограниченных призматических плоскостей. Её элементы не зависят от литературных сюжетов и внешних персонажей.
 
 ## 2. Цветовая основа
 
@@ -18,7 +18,7 @@ Kungen — Okinawan New-School Shotokan. Визуальная система v2.
 |---|---|---|
 | Kungen Violet | #3A2454 | Основной цвет |
 | Haze Grey | #A6A5AE | Средний нейтральный |
-| Hōrai White | #F6F5F2 | Светлая база |
+| Kungen White | #F6F5F2 | Светлая база |
 | Raven Black | #111116 | Глубокий контраст |
 | Graphite | #66656F | Текст и подписи |
 | Mist | #D8D7DE | Поверхности |
@@ -28,9 +28,9 @@ Prismatic Spectrum (#8D74B8, #6C8DB7, #79AEB2, #BA83A2) используется
 ## 3. Знаки
 
 - [Основной знак Kungen](../assets/identity/kungen-mark.svg) — геометрия v1 сохранена, цвет v2: Kungen Violet.
-- [Инверсный знак](../assets/identity/kungen-mark-reverse.svg) — Hōrai White.
+- [Инверсный знак](../assets/identity/kungen-mark-reverse.svg) — Kungen White.
 - [THE QUIET FORM](../assets/identity/quiet-form.svg) — вторичный методический стандарт.
-- [Hōrai Series Mark](../assets/identity/horai-series-mark.svg) — дополнительный знак литературной коллекции, не заменяет Kungen Mark.
+- [KUNGEN Series Mark](../assets/identity/kungen-series-mark.svg) — дополнительный знак редакционной серии KUNGEN, не заменяет Kungen Mark.
 
 Основной знак остаётся плоским, одноцветным и защищённым свободным полем. Никакая точечная или призматическая заливка не помещается внутрь его геометрии.
 
@@ -57,7 +57,7 @@ Prismatic Spectrum (#8D74B8, #6C8DB7, #79AEB2, #BA83A2) используется
 
 ## 7. Нормативные файлы
 
-Параметры палитры и компонентов находятся в [brand-tokens.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/brand-tokens.json). Правила рисунка, атлас образов и приёмка — в [Hōrai Graphic Language](horai-graphic-language.md). Все прежние цветовые токены v1.0 считаются архивными.
+Параметры палитры и компонентов находятся в [brand-tokens.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/brand-tokens.json). Правила рисунка, геометрическая грамматика и приёмка — в [KUNGEN QUIET PRISM](kungen-quiet-prism.md). Все прежние цветовые токены v1.0 считаются архивными.
 
 
 ## 8. Прикладная редакционная система v2.1
@@ -75,6 +75,6 @@ Prismatic Spectrum (#8D74B8, #6C8DB7, #79AEB2, #BA83A2) используется
 - [Сертификат участия](../assets/editorial/certificate-template.svg)
 - [Навигация додзё](../assets/environment/dojo-wayfinding-template.svg)
 
-Внешняя редакционная логика POLITLAB используется только как референс структурирования длинной информации: заголовок, метаданные, главы, таймкоды и связанные материалы. Его оформление не копируется.
+Подача длинных материалов организуется по авторской модели «Семиузор KUNGEN»: Фокус, Контекст, Паспорт, Маршрут, Метод, Проверка и Продолжение. Это самостоятельная информационная архитектура школы.
 
 Для видеопроизводства и медианосителей действует отдельное расширение [KUNGEN Visual OS — Structural Inversion v1.0](kungen-visual-os-inversion.md). Оно раскрывает три типа превью, монтаж, звуковую идентичность и редакционные форматы без изменения токенов v2.0.
