@@ -134,6 +134,7 @@ nav:
   - Философия:
       - Mono no aware: philosophy/mono-no-aware.md
   - Практика:
+      - Дневник практики: practice/training-notes.md
       - Домашняя практика и безопасность: practice/home-practice.md
       - Практический комплекс: practice/practical-complex.md
   - Учебная карта:
@@ -167,6 +168,7 @@ nav:
       - Рамка правил — обоснование: sport/competition-rules-framework.md
       - Правовой обзор и резервный маршрут: sport/ukraine-recognition-roadmap.md
   - Справочник:
+      - Практический стандарт KUNGEN: reference/practitioner-standard.md
       - Стандарт авторской номенклатуры: reference/naming-standard.md
       - Глоссарий: reference/glossary.md
       - Стандарт редакции: reference/editorial-standard.md
