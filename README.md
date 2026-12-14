@@ -144,3 +144,9 @@ python tools/build_offline.py
 - [«Кромка океана» и хвойная тропа](docs/method/shoreline-and-conifer.md) — пляжная практика и природоведческая линия.
 - [Kumite — ритм-контур и опорное давление](docs/method/kumite-pressure-rhythm.md) — два авторских формата партнёрской координации.
 - [Контур решимости](docs/method/resolve-control.md) — ясное намерение, короткая линия, собранная защита и торможение.
+
+
+## Application consolidation
+
+- [Application consolidation contract](docs/APP_CONSOLIDATION_V1.md)
+- [Machine-readable application manifest](docs/application-consolidation.v1.json)
