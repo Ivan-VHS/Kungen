@@ -78,7 +78,37 @@ nav:
       - Полная методология Kungen: method/core-methodology.md
       - Архитектура системы: method/architecture.md
       - Каталог одиночных техник: method/technique-library.md
+      - Визуальный атлас техники и Renkei: method/visual-atlas.md
       - Ката и bunkai: method/kata-and-bunkai.md
+      - Каталог 26 ката KUNGEN: method/kata-catalog.md
+      - Стандарт точной записи переходов ката: method/kata-transition-standard.md
+      - Индивидуальные программы ката:
+          - Heian Shodan: method/kata/heian-shodan.md
+          - Heian Nidan: method/kata/heian-nidan.md
+          - Heian Sandan: method/kata/heian-sandan.md
+          - Heian Yondan: method/kata/heian-yondan.md
+          - Heian Godan: method/kata/heian-godan.md
+          - Tekki Shodan: method/kata/tekki-shodan.md
+          - Tekki Nidan: method/kata/tekki-nidan.md
+          - Tekki Sandan: method/kata/tekki-sandan.md
+          - Bassai Dai: method/kata/bassai-dai.md
+          - Bassai Sho: method/kata/bassai-sho.md
+          - Kanku Dai: method/kata/kanku-dai.md
+          - Kanku Sho: method/kata/kanku-sho.md
+          - Jion: method/kata/jion.md
+          - Jiin: method/kata/jiin.md
+          - Jitte: method/kata/jitte.md
+          - Empi: method/kata/empi.md
+          - Hangetsu: method/kata/hangetsu.md
+          - Gankaku: method/kata/gankaku.md
+          - Sochin: method/kata/sochin.md
+          - Nijushiho: method/kata/nijushiho.md
+          - Chinte: method/kata/chinte.md
+          - Unsu: method/kata/unsu.md
+          - Meikyo: method/kata/meikyo.md
+          - Wankan: method/kata/wankan.md
+          - Gojushiho Dai: method/kata/gojushiho-dai.md
+          - Gojushiho Sho: method/kata/gojushiho-sho.md
       - Renkei: method/renkei.md
       - Каталог 100 учебных связок: method/combination-catalog.md
       - Kuse: method/kuse.md
