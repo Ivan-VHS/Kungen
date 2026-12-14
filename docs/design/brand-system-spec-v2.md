@@ -7,7 +7,7 @@
 **Авторская визуальная система:** KUNGEN PRISM FIELD  
 **Токены:** [brand-tokens.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/brand-tokens.json)  
 **Векторный обзор:** [KUNGEN Visual Board v2.0](../assets/editorial/kungen-brandboard-v2.svg)  
-**Шаблон обложки:** [KUNGEN PRISM FIELD Cover](../assets/editorial/kungen-quiet-cover-template.svg)  
+**Шаблон обложки:** [KUNGEN PRISM FIELD Cover](../assets/editorial/kungen-editorial-cover-template.svg)  
 **Основной знак:** [KUNGEN Mark](../assets/identity/kungen-mark.svg)
 **Основная палитра:** фиолетовый, серый, белый, вороновый чёрный  
 **Графические режимы:** точечный / spot, призматический / prismatic
