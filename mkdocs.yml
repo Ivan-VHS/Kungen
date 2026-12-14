@@ -67,9 +67,11 @@ nav:
       - Историческая основа: school/history.md
   - Айдентика:
       - Визуальная система: design/visual-identity.md
-      - System Specification v2.0: design/brand-system-spec-v2.md
-      - KUNGEN PRISM FIELD: design/kungen-prism-field.md
-      - Редакционная архитектура: design/editorial-and-graphic-applications.md
+      - Полный брендбук v3.0: design/brand-system-spec-v3.md
+      - Визуальная система: design/visual-identity.md
+      - Архив — System Specification v2.0: design/brand-system-spec-v2.md
+      - Архив — PRISM FIELD v2.0: design/kungen-prism-field.md
+      - Редакционная архитектура v3.0: design/editorial-and-graphic-applications.md
       - Семиузор KUNGEN: design/kungen-semiuzor-editorial-system.md
       - Архив PRISM FIELD: design/kungen-prism-field-archive.md
       - Archive — System Specification v1.0: design/brand-system-spec-v1.md
