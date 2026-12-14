@@ -25,7 +25,7 @@ Shotokan исторически оформился в Японии на осно
 
 ## Визуальная система
 
-Визуальная идентичность школы закреплена в [KUNGEN — SYSTEM SPECIFICATION v2.0](../design/brand-system-spec-v2.md) и [KUNGEN PRISM FIELD](../design/kungen-quiet-prism.md): Okinawan Neo-Modern / KUNGEN PRISM FIELD, основной геометрический знак, палитра Violet / Grey / White / Raven Black, точечная и призматическая графика, типографика и правила носителей. Это современная авторская система, не заявляющая древнюю окинавскую генеалогию.
+Визуальная идентичность школы закреплена в [KUNGEN — SYSTEM SPECIFICATION v2.0](../design/brand-system-spec-v2.md) и [KUNGEN PRISM FIELD](../design/kungen-prism-field.md): Okinawan Neo-Modern / KUNGEN PRISM FIELD, основной геометрический знак, палитра Violet / Grey / White / Raven Black, точечная и призматическая графика, типографика и правила носителей. Это современная авторская система, не заявляющая древнюю окинавскую генеалогию.
 
 **Plague Flyte** задаёт единый авторский стандарт качества движения и обучения. Традиционная оптика SHIN–GI–TAI (心技体) помогает описывать взаимосвязь внимания, техники и тела, но не является отдельным фирменным стандартом KUNGEN.
 
