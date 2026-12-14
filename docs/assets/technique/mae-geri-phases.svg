@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200" role="img" aria-label="KIHON · MAE-GERI">
+<title>KIHON · MAE-GERI</title><desc>Пять фаз прямого удара ногой: подготовка → chamber → контролируемое разгибание → возврат → постановка стопы.</desc>
+<defs>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.7" fill="#3A2454" opacity=".24"/></pattern>
+ <marker id="arr" markerWidth="12" markerHeight="12" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#3A2454"/></marker>
+ <marker id="arrGrey" markerWidth="12" markerHeight="12" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#66656F"/></marker>
+ <style>
+  .brand{font:700 34px 'Inter Tight',Arial,sans-serif;letter-spacing:5px;fill:#F6F5F2}
+  .eyebrow{font:700 14px 'Inter Tight',Arial,sans-serif;letter-spacing:3px;fill:#8D74B8}
+  .title{font:800 40px 'Inter Tight',Arial,sans-serif;letter-spacing:1px;fill:#111116}
+  .subtitle{font:400 19px 'Inter Tight',Arial,sans-serif;fill:#66656F}
+  .label{font:700 20px 'Inter Tight',Arial,sans-serif;fill:#111116}
+  .small{font:400 15px 'Inter Tight',Arial,sans-serif;fill:#66656F}
+  .tiny{font:500 12px 'IBM Plex Mono',Consolas,monospace;fill:#66656F}
+  .caption{font:600 16px 'Inter Tight',Arial,sans-serif;fill:#3A2454}
+  .rule{stroke:#D8D7DE;stroke-width:2}
+  .arrow{stroke:#3A2454;stroke-width:3;fill:none;marker-end:url(#arr)}
+  .guide{stroke:#A6A5AE;stroke-width:2;stroke-dasharray:7 7;fill:none}
+  .outer{stroke:#111116;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;fill:none}
+  .limb{stroke:#F6F5F2;stroke-width:26;stroke-linecap:round;stroke-linejoin:round;fill:none}
+  .limb-outline{stroke:#111116;stroke-width:32;stroke-linecap:round;stroke-linejoin:round;fill:none}
+  .joint{fill:#3A2454;stroke:#F6F5F2;stroke-width:3}
+  .gi{fill:#F6F5F2;stroke:#111116;stroke-width:4;stroke-linejoin:round}
+  .belt{fill:#3A2454;stroke:#111116;stroke-width:2}
+  .foot{fill:#F6F5F2;stroke:#111116;stroke-width:4;stroke-linejoin:round}
+  .point{fill:#3A2454}
+ </style>
+</defs>
+<rect width="1800" height="1200" fill="#F6F5F2"/>
+<rect x="0" y="0" width="1800" height="126" fill="#111116"/>
+<path d="M0 126 H1800" stroke="#3A2454" stroke-width="8"/>
+<text x="72" y="56" class="brand">KUNGEN</text><text x="74" y="88" class="eyebrow">METHOD ATLAS</text>
+<text x="72" y="196" class="title">KIHON · MAE-GERI</text>
+<text x="72" y="232" class="subtitle">Пять фаз прямого удара ногой: подготовка → chamber → контролируемое разгибание → возврат → постановка стопы.</text>
+<path d="M1490 126 L1610 126 L1550 208 Z" fill="#3A2454" opacity=".10"/>
+<path d="M1610 126 L1710 126 L1650 195 Z" fill="#8D74B8" opacity=".18"/>
+<rect x="1570" y="145" width="180" height="78" fill="url(#dots)"/>
+<g transform="translate(72 285)">
+ <rect width="310" height="625" rx="14" fill="#F6F5F2" stroke="#D8D7DE" stroke-width="2"/><rect width="310" height="10" rx="5" fill="#3A2454"/><circle cx="34" cy="45" r="18" fill="#3A2454"/><text x="34" y="52" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#F6F5F2">1</text><text x="66" y="50" class="label">Kamae</text><text x="25" y="80" class="small">две стопы на опоре</text>
+ <g transform="translate(35 108)">
+  <path d="M82 198 L57 262 L37 350 M118 198 L143 260 L157 350" class="outer" stroke-width="32"/><path d="M82 198 L57 262 L37 350 M118 198 L143 260 L157 350" class="limb"/>
+  <path d="M76 82 Q100 72 124 82 L133 160 Q127 187 121 202 L79 202 Q73 182 67 160 Z" class="gi"/><path d="M79 186 Q100 192 121 186 L122 198 Q100 204 78 198 Z" class="belt"/>
+  <ellipse cx="100" cy="48" rx="22" ry="28" fill="#F6F5F2" stroke="#111116" stroke-width="4"/>
+  <path d="M74 94 L56 126 L80 145 M126 94 L151 119 L143 145" class="outer" stroke-width="24"/><path d="M74 94 L56 126 L80 145 M126 94 L151 119 L143 145" class="limb" stroke-width="18"/>
+  <circle cx="56" cy="126" r="7" class="joint"/><circle cx="151" cy="119" r="7" class="joint"/><circle cx="57" cy="262" r="8" class="joint"/><circle cx="143" cy="260" r="8" class="joint"/>
+  <path d="M37 350 H75 M157 350 H196" stroke="#111116" stroke-width="9" stroke-linecap="round"/><circle cx="100" cy="164" r="6" fill="#8D74B8"/><path d="M100 170 V373" class="guide"/>
+ </g>
+</g>
+<g transform="translate(412 285)">
+ <rect width="310" height="625" rx="14" fill="#F6F5F2" stroke="#D8D7DE" stroke-width="2"/><rect width="310" height="10" rx="5" fill="#3A2454"/><circle cx="34" cy="45" r="18" fill="#3A2454"/><text x="34" y="52" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#F6F5F2">2</text><text x="66" y="50" class="label">Chamber</text><text x="25" y="80" class="small">колено согнуто; опорная стопа устойчива</text>
+ <g transform="translate(35 108)">
+  <path d="M82 198 L57 262 L37 350 M118 198 L176 198 L176 142" class="outer" stroke-width="32"/><path d="M82 198 L57 262 L37 350 M118 198 L176 198 L176 142" class="limb"/>
+  <path d="M76 82 Q100 72 124 82 L133 160 Q127 187 121 202 L79 202 Q73 182 67 160 Z" class="gi"/><path d="M79 186 Q100 192 121 186 L122 198 Q100 204 78 198 Z" class="belt"/>
+  <ellipse cx="100" cy="48" rx="22" ry="28" fill="#F6F5F2" stroke="#111116" stroke-width="4"/>
+  <path d="M74 94 L57 125 L78 145 M126 94 L154 118 L145 145" class="outer" stroke-width="24"/><path d="M74 94 L57 125 L78 145 M126 94 L154 118 L145 145" class="limb" stroke-width="18"/>
+  <circle cx="176" cy="198" r="9" class="joint"/><circle cx="57" cy="262" r="8" class="joint"/>
+  <path d="M37 350 H75" stroke="#111116" stroke-width="9" stroke-linecap="round"/><path d="M176 142 L199 139" stroke="#111116" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="100" cy="164" r="6" fill="#8D74B8"/><path d="M100 170 V373" class="guide"/>
+ </g>
+</g>
+<g transform="translate(752 285)">
+ <rect width="310" height="625" rx="14" fill="#F6F5F2" stroke="#D8D7DE" stroke-width="2"/><rect width="310" height="10" rx="5" fill="#3A2454"/><circle cx="34" cy="45" r="18" fill="#3A2454"/><text x="34" y="52" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#F6F5F2">3</text><text x="66" y="50" class="label">Extension</text><text x="25" y="80" class="small">умеренная амплитуда; без переразгибания</text>
+ <g transform="translate(35 108)">
+  <path d="M82 198 L57 262 L37 350 M118 198 L180 194 L242 206" class="outer" stroke-width="32"/><path d="M82 198 L57 262 L37 350 M118 198 L180 194 L242 206" class="limb"/>
+  <path d="M76 82 Q100 72 124 82 L133 160 Q127 187 121 202 L79 202 Q73 182 67 160 Z" class="gi"/><path d="M79 186 Q100 192 121 186 L122 198 Q100 204 78 198 Z" class="belt"/>
+  <ellipse cx="100" cy="48" rx="22" ry="28" fill="#F6F5F2" stroke="#111116" stroke-width="4"/>
+  <path d="M74 94 L57 125 L78 145 M126 94 L154 118 L145 145" class="outer" stroke-width="24"/><path d="M74 94 L57 125 L78 145 M126 94 L154 118 L145 145" class="limb" stroke-width="18"/>
+  <circle cx="180" cy="194" r="9" class="joint"/><circle cx="57" cy="262" r="8" class="joint"/>
+  <path d="M37 350 H75" stroke="#111116" stroke-width="9" stroke-linecap="round"/><path d="M242 206 H277" stroke="#111116" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="100" cy="164" r="6" fill="#8D74B8"/><path d="M100 170 V373" class="guide"/>
+ </g>
+</g>
+<g transform="translate(1092 285)">
+ <rect width="310" height="625" rx="14" fill="#F6F5F2" stroke="#D8D7DE" stroke-width="2"/><rect width="310" height="10" rx="5" fill="#3A2454"/><circle cx="34" cy="45" r="18" fill="#3A2454"/><text x="34" y="52" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#F6F5F2">4</text><text x="66" y="50" class="label">Re-chamber</text><text x="25" y="80" class="small">сначала вернуть сгибание колена</text>
+ <g transform="translate(35 108)">
+  <path d="M82 198 L57 262 L37 350 M118 198 L174 198 L164 142" class="outer" stroke-width="32"/><path d="M82 198 L57 262 L37 350 M118 198 L174 198 L164 142" class="limb"/>
+  <path d="M76 82 Q100 72 124 82 L133 160 Q127 187 121 202 L79 202 Q73 182 67 160 Z" class="gi"/><path d="M79 186 Q100 192 121 186 L122 198 Q100 204 78 198 Z" class="belt"/>
+  <ellipse cx="100" cy="48" rx="22" ry="28" fill="#F6F5F2" stroke="#111116" stroke-width="4"/>
+  <path d="M74 94 L57 125 L78 145 M126 94 L154 118 L145 145" class="outer" stroke-width="24"/><path d="M74 94 L57 125 L78 145 M126 94 L154 118 L145 145" class="limb" stroke-width="18"/>
+  <circle cx="174" cy="198" r="9" class="joint"/><circle cx="57" cy="262" r="8" class="joint"/>
+  <path d="M37 350 H75" stroke="#111116" stroke-width="9" stroke-linecap="round"/><path d="M164 142 L186 138" stroke="#111116" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="100" cy="164" r="6" fill="#8D74B8"/><path d="M100 170 V373" class="guide"/>
+ </g>
+</g>
+<g transform="translate(1432 285)">
+ <rect width="310" height="625" rx="14" fill="#F6F5F2" stroke="#D8D7DE" stroke-width="2"/><rect width="310" height="10" rx="5" fill="#3A2454"/><circle cx="34" cy="45" r="18" fill="#3A2454"/><text x="34" y="52" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#F6F5F2">5</text><text x="66" y="50" class="label">Set down</text><text x="25" y="80" class="small">поставить стопу под контроль</text>
+ <g transform="translate(35 108)">
+  <path d="M82 198 L57 262 L37 350 M118 198 L143 260 L157 350" class="outer" stroke-width="32"/><path d="M82 198 L57 262 L37 350 M118 198 L143 260 L157 350" class="limb"/>
+  <path d="M76 82 Q100 72 124 82 L133 160 Q127 187 121 202 L79 202 Q73 182 67 160 Z" class="gi"/><path d="M79 186 Q100 192 121 186 L122 198 Q100 204 78 198 Z" class="belt"/>
+  <ellipse cx="100" cy="48" rx="22" ry="28" fill="#F6F5F2" stroke="#111116" stroke-width="4"/>
+  <path d="M74 94 L56 126 L80 145 M126 94 L151 119 L143 145" class="outer" stroke-width="24"/><path d="M74 94 L56 126 L80 145 M126 94 L151 119 L143 145" class="limb" stroke-width="18"/>
+  <circle cx="57" cy="262" r="8" class="joint"/><circle cx="143" cy="260" r="8" class="joint"/>
+  <path d="M37 350 H75 M157 350 H196" stroke="#111116" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="100" cy="164" r="6" fill="#8D74B8"/><path d="M100 170 V373" class="guide"/>
+ </g>
+</g>
+<path d="M370 740 H420 M710 740 H760 M1050 740 H1100 M1390 740 H1440" class="arrow"/>
+<text x="72" y="972" class="caption">БИОМЕХАНИКА ОПОРЫ</text>
+<text x="72" y="1005" class="small">Колено опорной ноги следует направлению стопы; таз не разворачивается насильно; корпус остаётся управляемым.</text>
+<text x="72" y="1034" class="small">Высота выбирается по мобильности и балансу. Сначала медленно и без контакта; работа по лапе — после проверки инструктора.</text>
+<line x1="72" y1="1128" x2="1728" y2="1128" class="rule"/>
+<text x="72" y="1162" class="tiny">PLAGUE FLYTE · KUNGEN PRISM FIELD</text>
+<text x="1728" y="1162" text-anchor="end" class="tiny">СХЕМА ДВИЖЕНИЯ · НЕ ЗАМЕНЯЕТ ОЧНУЮ ПРОВЕРКУ</text>
+</svg>
