@@ -301,7 +301,7 @@ KUNGEN не использует комментарии как замену оч
 
 - [KUNGEN SYSTEM SPECIFICATION v2.0](brand-system-spec-v2.md)
 - [Визуальная система Kungen](visual-identity.md)
-- [KUNGEN PRISM FIELD](kungen-quiet-prism.md)
-- [Kungen core method](../school/quiet-form-standard.md)
+- [KUNGEN PRISM FIELD](kungen-prism-field.md)
+- [Kungen core method](../school/plague-flyte-standard.md)
 - [Доктрина Okinawan New-School Shotokan](../method/okinawan-new-school-shotokan.md)
 - [Реестр интеграции материалов](../reference/material-integration.md)
