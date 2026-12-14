@@ -1,4 +1,4 @@
-# Kungen — System Control Center
+## KUNGEN brandbook v3.0\n\nThe current identity standard is [docs/design/brand-system-spec-v3.md](docs/design/brand-system-spec-v3.md); the design tokens are in [data/brand-tokens.json](data/brand-tokens.json).\n\n---\n\n# Kungen — System Control Center
 
 **Главное приложение-навигатор:** `control-center/index.html`
 
