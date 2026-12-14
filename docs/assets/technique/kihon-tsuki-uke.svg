@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200" role="img" aria-label="KIHON · TSUKI / UKE">
+<title>KIHON · TSUKI / UKE</title><desc>Базовые положения рук: прямая траектория, работа корпуса, защита и возвращение в kamae.</desc>
+<defs>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.7" fill="#3A2454" opacity=".24"/></pattern>
+ <marker id="arr" markerWidth="12" markerHeight="12" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#3A2454"/></marker>
+ <marker id="arrGrey" markerWidth="12" markerHeight="12" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#66656F"/></marker>
+ <style>
+  .brand{font:700 34px 'Inter Tight',Arial,sans-serif;letter-spacing:5px;fill:#F6F5F2}
+  .eyebrow{font:700 14px 'Inter Tight',Arial,sans-serif;letter-spacing:3px;fill:#8D74B8}
+  .title{font:800 40px 'Inter Tight',Arial,sans-serif;letter-spacing:1px;fill:#111116}
+  .subtitle{font:400 19px 'Inter Tight',Arial,sans-serif;fill:#66656F}
+  .label{font:700 20px 'Inter Tight',Arial,sans-serif;fill:#111116}
+  .small{font:400 15px 'Inter Tight',Arial,sans-serif;fill:#66656F}
+  .tiny{font:500 12px 'IBM Plex Mono',Consolas,monospace;fill:#66656F}
+  .caption{font:600 16px 'Inter Tight',Arial,sans-serif;fill:#3A2454}
+  .rule{stroke:#D8D7DE;stroke-width:2}
+  .arrow{stroke:#3A2454;stroke-width:3;fill:none;marker-end:url(#arr)}
+  .guide{stroke:#A6A5AE;stroke-width:2;stroke-dasharray:7 7;fill:none}
+  .outer{stroke:#111116;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;fill:none}
+  .limb{stroke:#F6F5F2;stroke-width:26;stroke-linecap:round;stroke-linejoin:round;fill:none}
+  .limb-outline{stroke:#111116;stroke-width:32;stroke-linecap:round;stroke-linejoin:round;fill:none}
+  .joint{fill:#3A2454;stroke:#F6F5F2;stroke-width:3}
+  .gi{fill:#F6F5F2;stroke:#111116;stroke-width:4;stroke-linejoin:round}
+  .belt{fill:#3A2454;stroke:#111116;stroke-width:2}
+  .foot{fill:#F6F5F2;stroke:#111116;stroke-width:4;stroke-linejoin:round}
+  .point{fill:#3A2454}
+ </style>
+</defs>
+<rect width="1800" height="1200" fill="#F6F5F2"/>
+<rect x="0" y="0" width="1800" height="126" fill="#111116"/>
+<path d="M0 126 H1800" stroke="#3A2454" stroke-width="8"/>
+<text x="72" y="56" class="brand">KUNGEN</text><text x="74" y="88" class="eyebrow">METHOD ATLAS</text>
+<text x="72" y="196" class="title">KIHON · TSUKI / UKE</text>
+<text x="72" y="232" class="subtitle">Базовые положения рук: прямая траектория, работа корпуса, защита и возвращение в kamae.</text>
+<path d="M1490 126 L1610 126 L1550 208 Z" fill="#3A2454" opacity=".10"/>
+<path d="M1610 126 L1710 126 L1650 195 Z" fill="#8D74B8" opacity=".18"/>
+<rect x="1570" y="145" width="180" height="78" fill="url(#dots)"/>
+<g transform="translate(72 285)">
+      <rect width="310" height="625" rx="14" fill="#F6F5F2" stroke="#D8D7DE" stroke-width="2"/>
+      <rect x="0" y="0" width="310" height="10" rx="5" fill="#3A2454"/>
+      <circle cx="34" cy="45" r="18" fill="#3A2454"/><text x="34" y="52" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#F6F5F2">1</text>
+      <text x="66" y="50" class="label">Kamae</text><text x="25" y="80" class="small">исходная защита</text>
+      <g transform="translate(35 108)">
+       <path d="M82 198 L57 262 M57 262 L37 350 M118 198 L143 260 M143 260 L157 350" class="outer" stroke-width="32"/>
+       <path d="M82 198 L57 262 M57 262 L37 350 M118 198 L143 260 M143 260 L157 350" class="limb"/>
+       <path d="M76 82 Q100 72 124 82 L133 160 Q127 187 121 202 L79 202 Q73 182 67 160 Z" class="gi"/>
+       <path d="M79 186 Q100 192 121 186 L122 198 Q100 204 78 198 Z" class="belt"/>
+       <ellipse cx="100" cy="48" rx="22" ry="28" fill="#F6F5F2" stroke="#111116" stroke-width="4"/>
+       <path d="M74 94 L56 126 L80 145 M126 94 L151 119 L143 145" class="outer" stroke-width="24"/>
+       <path d="M74 94 L56 126 L80 145 M126 94 L151 119 L143 145" class="limb" stroke-width="18"/>
+       <g fill="#3A2454"><circle cx="56" cy="126" r="7"/><circle cx="151" cy="119" r="7"/><circle cx="57" cy="262" r="8"/><circle cx="143" cy="260" r="8"/></g>
+       <path d="M37 350 H75 M157 350 H196" stroke="#111116" stroke-width="9" stroke-linecap="round"/>
+       <circle cx="100" cy="164" r="6" fill="#8D74B8"/><path d="M100 170 V373" class="guide"/>
+      </g>
+    </g>
+<g transform="translate(412 285)">
+      <rect width="310" height="625" rx="14" fill="#F6F5F2" stroke="#D8D7DE" stroke-width="2"/><rect width="310" height="10" rx="5" fill="#3A2454"/>
+      <circle cx="34" cy="45" r="18" fill="#3A2454"/><text x="34" y="52" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#F6F5F2">2</text>
+      <text x="66" y="50" class="label">Kizami-zuki</text><text x="25" y="80" class="small">передняя рука; корпус не проваливается</text>
+      <g transform="translate(35 108)">
+       <path d="M82 198 L57 262 M57 262 L37 350 M118 198 L143 260 M143 260 L157 350" class="outer" stroke-width="32"/><path d="M82 198 L57 262 M57 262 L37 350 M118 198 L143 260 M143 260 L157 350" class="limb"/>
+       <path d="M76 82 Q100 72 124 82 L133 160 Q127 187 121 202 L79 202 Q73 182 67 160 Z" class="gi"/><path d="M79 186 Q100 192 121 186 L122 198 Q100 204 78 198 Z" class="belt"/>
+       <ellipse cx="100" cy="48" rx="22" ry="28" fill="#F6F5F2" stroke="#111116" stroke-width="4"/>
+       <path d="M74 94 L88 116 L79 145 M126 94 L173 92 L220 101" class="outer" stroke-width="24"/><path d="M74 94 L88 116 L79 145 M126 94 L173 92 L220 101" class="limb" stroke-width="18"/>
+       <circle cx="173" cy="92" r="7" class="joint"/><circle cx="88" cy="116" r="7" class="joint"/>
+       <path d="M37 350 H75 M157 350 H196" stroke="#111116" stroke-width="9" stroke-linecap="round"/>
+       <circle cx="100" cy="164" r="6" fill="#8D74B8"/><path d="M100 170 V373" class="guide"/>
+      </g>
+    </g>
+<g transform="translate(752 285)">
+      <rect width="310" height="625" rx="14" fill="#F6F5F2" stroke="#D8D7DE" stroke-width="2"/><rect width="310" height="10" rx="5" fill="#3A2454"/>
+      <circle cx="34" cy="45" r="18" fill="#3A2454"/><text x="34" y="52" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#F6F5F2">3</text>
+      <text x="66" y="50" class="label">Gyaku-zuki</text><text x="25" y="80" class="small">обратная рука; поворот таза согласован</text>
+      <g transform="translate(35 108)">
+       <path d="M82 198 L57 262 M57 262 L37 350 M118 198 L143 260 M143 260 L157 350" class="outer" stroke-width="32"/><path d="M82 198 L57 262 M57 262 L37 350 M118 198 L143 260 M143 260 L157 350" class="limb"/>
+       <path d="M76 82 Q100 72 124 82 L133 160 Q127 187 121 202 L79 202 Q73 182 67 160 Z" class="gi"/><path d="M79 186 Q100 192 121 186 L122 198 Q100 204 78 198 Z" class="belt"/>
+       <ellipse cx="100" cy="48" rx="22" ry="28" fill="#F6F5F2" stroke="#111116" stroke-width="4"/>
+       <path d="M74 94 L119 119 L218 110 M126 94 L153 124 L149 149" class="outer" stroke-width="24"/><path d="M74 94 L119 119 L218 110 M126 94 L153 124 L149 149" class="limb" stroke-width="18"/>
+       <circle cx="119" cy="119" r="7" class="joint"/><circle cx="153" cy="124" r="7" class="joint"/>
+       <path d="M37 350 H75 M157 350 H196" stroke="#111116" stroke-width="9" stroke-linecap="round"/>
+       <circle cx="100" cy="164" r="6" fill="#8D74B8"/><path d="M100 170 V373" class="guide"/>
+      </g>
+    </g>
+<g transform="translate(1092 285)">
+      <rect width="310" height="625" rx="14" fill="#F6F5F2" stroke="#D8D7DE" stroke-width="2"/><rect width="310" height="10" rx="5" fill="#3A2454"/>
+      <circle cx="34" cy="45" r="18" fill="#3A2454"/><text x="34" y="52" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#F6F5F2">4</text>
+      <text x="66" y="50" class="label">Soto-uke</text><text x="25" y="80" class="small">отводящая траектория; плечо не зажимается</text>
+      <g transform="translate(35 108)">
+       <path d="M82 198 L57 262 M57 262 L37 350 M118 198 L143 260 M143 260 L157 350" class="outer" stroke-width="32"/><path d="M82 198 L57 262 M57 262 L37 350 M118 198 L143 260 M143 260 L157 350" class="limb"/>
+       <path d="M76 82 Q100 72 124 82 L133 160 Q127 187 121 202 L79 202 Q73 182 67 160 Z" class="gi"/><path d="M79 186 Q100 192 121 186 L122 198 Q100 204 78 198 Z" class="belt"/>
+       <ellipse cx="100" cy="48" rx="22" ry="28" fill="#F6F5F2" stroke="#111116" stroke-width="4"/>
+       <path d="M74 94 L55 127 L91 152 M126 94 L162 119 L145 73" class="outer" stroke-width="24"/><path d="M74 94 L55 127 L91 152 M126 94 L162 119 L145 73" class="limb" stroke-width="18"/>
+       <circle cx="55" cy="127" r="7" class="joint"/><circle cx="162" cy="119" r="7" class="joint"/>
+       <path d="M37 350 H75 M157 350 H196" stroke="#111116" stroke-width="9" stroke-linecap="round"/>
+       <circle cx="100" cy="164" r="6" fill="#8D74B8"/><path d="M100 170 V373" class="guide"/>
+      </g>
+    </g>
+<g transform="translate(1432 285)">
+      <rect width="310" height="625" rx="14" fill="#F6F5F2" stroke="#D8D7DE" stroke-width="2"/><rect width="310" height="10" rx="5" fill="#3A2454"/>
+      <circle cx="34" cy="45" r="18" fill="#3A2454"/><text x="34" y="52" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#F6F5F2">5</text>
+      <text x="66" y="50" class="label">Gedan-barai</text><text x="25" y="80" class="small">нижняя форма; корпус остаётся над опорой</text>
+      <g transform="translate(35 108)">
+       <path d="M82 198 L57 262 M57 262 L37 350 M118 198 L143 260 M143 260 L157 350" class="outer" stroke-width="32"/><path d="M82 198 L57 262 M57 262 L37 350 M118 198 L143 260 M143 260 L157 350" class="limb"/>
+       <path d="M76 82 Q100 72 124 82 L133 160 Q127 187 121 202 L79 202 Q73 182 67 160 Z" class="gi"/><path d="M79 186 Q100 192 121 186 L122 198 Q100 204 78 198 Z" class="belt"/>
+       <ellipse cx="100" cy="48" rx="22" ry="28" fill="#F6F5F2" stroke="#111116" stroke-width="4"/>
+       <path d="M74 94 L89 122 L91 151 M126 94 L165 140 L184 205" class="outer" stroke-width="24"/><path d="M74 94 L89 122 L91 151 M126 94 L165 140 L184 205" class="limb" stroke-width="18"/>
+       <circle cx="89" cy="122" r="7" class="joint"/><circle cx="165" cy="140" r="7" class="joint"/>
+       <path d="M37 350 H75 M157 350 H196" stroke="#111116" stroke-width="9" stroke-linecap="round"/>
+       <circle cx="100" cy="164" r="6" fill="#8D74B8"/><path d="M100 170 V373" class="guide"/>
+      </g>
+    </g>
+<text x="72" y="972" class="caption">КОНТРОЛЬ</text>
+<text x="72" y="1005" class="small">Кулак собран без чрезмерного сжатия · запястье продолжает линию предплечья · локоть не блокируется в гиперразгибании.</text>
+<text x="72" y="1034" class="small">После каждого действия рука возвращается в управляемое положение; плечи не поднимаются к ушам, дыхание не задерживается.</text>
+<line x1="72" y1="1128" x2="1728" y2="1128" class="rule"/>
+<text x="72" y="1162" class="tiny">PLAGUE FLYTE · KUNGEN PRISM FIELD</text>
+<text x="1728" y="1162" text-anchor="end" class="tiny">СХЕМА ДВИЖЕНИЯ · НЕ ЗАМЕНЯЕТ ОЧНУЮ ПРОВЕРКУ</text>
+</svg>
