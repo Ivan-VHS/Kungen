@@ -55,6 +55,7 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [Архитектура метода](docs/method/architecture.md)
 - [Каталог одиночных техник](docs/method/technique-library.md)
 - [Ката и bunkai](docs/method/kata-and-bunkai.md)
+- [Каталог 26 ката KUNGEN](docs/method/kata-catalog.md) — схемы стоек и маршрутов, точная запись переходов и индивидуальная программа каждой формы.
 - [Renkei](docs/method/renkei.md)
 - [Каталог 100 учебных связок](docs/method/combination-catalog.md) — 50 линейных Renkei-композиций и 50 расширенных учебных форм.
 - [Адаптивное тайдзюцу](docs/method/adaptive-taijutsu.md) — чтение движения, экономия усилия, maai и методика расширенных форм.
