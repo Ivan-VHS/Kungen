@@ -506,5 +506,9 @@
       "transition_lock": "pending_instructor_line_selection",
       "special_control": "Не форсировать мелкую работу кистей; сохранять свободное дыхание и нейтральное положение запястья."
     }
-  ]
+  ],
+  "rhythm_reference": "docs/method/master-rhythm.md",
+  "footwork_reference": "docs/method/torikomu.md",
+  "quality_standard_reference": "docs/school/plague-flyte-standard.md",
+  "movement_principle_reference": "docs/method/bamboo-principle.md"
 }
