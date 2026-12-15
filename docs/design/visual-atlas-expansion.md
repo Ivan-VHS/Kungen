@@ -30,7 +30,7 @@
 
 **Опора, ось и биомеханика — реальная стойка**
 
-![Практикующий в Kokutsu-dachi](${kokutsu})
+![Практикующий в Kokutsu-dachi](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Rafael_Serrano_-_KokutsuDachi.jpg/960px-Rafael_Serrano_-_KokutsuDachi.jpg)
 
 Фото показывает реального практикующего в позиции Kokutsu-dachi. Оно не заменяет измерение оси и центра массы: механические критерии и ограничения даны в [фотоатласе техники](../method/visual-atlas.md).
 
