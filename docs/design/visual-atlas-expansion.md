@@ -87,6 +87,6 @@
 - [System Specification v2.0](brand-system-spec-v2.md)
 - [KUNGEN PRISM FIELD](kungen-prism-field.md)
 - [Карта репозитория](../reference/repository-map.md)
-- [Архитектура KUNGEN](../../ARCHITECTURE.md)
+- [Архитектура KUNGEN](https://github.com/Ivan-VHS/Kungen/blob/main/ARCHITECTURE.md)
 
 Набор не меняет методику, допуски, учебную программу, спортивный статус или юридическую силу проектных документов.
