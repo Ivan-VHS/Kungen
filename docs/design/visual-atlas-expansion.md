@@ -1,23 +1,72 @@
 # KUNGEN — расширенный визуальный атлас
 
-Набор самостоятельных крупноформатных векторных материалов для репозитория, учебника и цифровой системы KUNGEN. Исходники SVG масштабируются без потери резкости и созданы специально под действующую систему KUNGEN PRISM FIELD.
+Самостоятельный комплект крупноформатных векторных материалов для репозитория, учебника и цифровой системы KUNGEN. SVG-файлы масштабируются без потери резкости и созданы в действующей системе KUNGEN PRISM FIELD.
 
-## Материалы
+## 01. Вход в систему
 
-- [Social Preview 1280×640 — карточка репозитория](../assets/visual-atlas/kungen-social-preview.svg)
-- [Hero 2400×1400 — главная обложка](../assets/visual-atlas/kungen-hero.svg)
-- [Карта анатомии репозитория](../assets/visual-atlas/repository-atlas.svg)
-- [Основной учебный цикл и обратная связь](../assets/visual-atlas/curriculum-architecture.svg)
-- [Опора, ось и биомеханика](../assets/visual-atlas/movement-physics.svg)
-- [Torikomu и Kuse — две модели перемещения](../assets/visual-atlas/torikomu-kuse.svg)
-- [От ката к анализу bunkai](../assets/visual-atlas/kata-bunkai-path.svg)
-- [Renkei — грамматика учебной связки](../assets/visual-atlas/renkei-grammar.svg)
-- [Maai — контекст дистанции](../assets/visual-atlas/maai-map.svg)
-- [Главный ритм KUNGEN](../assets/visual-atlas/master-rhythm.svg)
-- [Домашняя бесконтактная практика и безопасность](../assets/visual-atlas/home-practice-safety.svg)
-- [Учебная карта KUNGEN — этапы 0–6](../assets/visual-atlas/learning-map.svg)
-- [Исторический контекст, авторские модели и цифровой учебник](../assets/visual-atlas/identity-and-ecosystem.svg)
-- [Матрица редакционных носителей](../assets/visual-atlas/editorial-matrix.svg)
+**Social Preview · 1280 × 640**
+
+![KUNGEN Social Preview](../assets/visual-atlas/kungen-social-preview.svg)
+
+**Главная обложка · 2400 × 1400**
+
+![KUNGEN Hero](../assets/visual-atlas/kungen-hero.svg)
+
+## 02. Навигация и архитектура
+
+**Карта репозитория**
+
+![Repository Atlas](../assets/visual-atlas/repository-atlas.svg)
+
+**Основной учебный цикл**
+
+![Curriculum Architecture](../assets/visual-atlas/curriculum-architecture.svg)
+
+**Цифровая экосистема и границы происхождения материалов**
+
+![Identity and Ecosystem](../assets/visual-atlas/identity-and-ecosystem.svg)
+
+## 03. Методика и двигательная система
+
+**Опора, ось и биомеханика**
+
+![Movement Physics](../assets/visual-atlas/movement-physics.svg)
+
+**Torikomu и Kuse**
+
+![Torikomu and Kuse](../assets/visual-atlas/torikomu-kuse.svg)
+
+**Ката и bunkai**
+
+![Kata and Bunkai](../assets/visual-atlas/kata-bunkai-path.svg)
+
+**Renkei**
+
+![Renkei Grammar](../assets/visual-atlas/renkei-grammar.svg)
+
+**Maai**
+
+![Maai Map](../assets/visual-atlas/maai-map.svg)
+
+**Главный ритм**
+
+![Master Rhythm](../assets/visual-atlas/master-rhythm.svg)
+
+## 04. Практика, безопасность и развитие
+
+**Домашняя практика и её границы**
+
+![Home Practice and Safety](../assets/visual-atlas/home-practice-safety.svg)
+
+**Учебная карта 0–6**
+
+![Learning Map](../assets/visual-atlas/learning-map.svg)
+
+## 05. Редакционная система
+
+**Матрица носителей**
+
+![Editorial Matrix](../assets/visual-atlas/editorial-matrix.svg)
 
 ## Визуальная дисциплина
 
