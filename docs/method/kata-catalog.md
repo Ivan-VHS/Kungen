@@ -56,7 +56,7 @@ reviewed_on: 2026-12-14
 
 ![Реальный пример Kumite-no-Kamae](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Karate%2C_pr%C3%A1ctica_de_Kumite-no-Kamae_%28guardia_de_combate%29.jpg/1280px-Karate%2C_pr%C3%A1ctica_de_Kumite-no-Kamae_%28guardia_de_combate%29.jpg)
 
-Фотографии показывают людей в реальных положениях тела; они не заменяют стойковую карту сверху и не устанавливают единый норматив для всех линий карате. Указанные авторами контексты — Kyokushinkai и Kyokushin-Kan. Авторство и лицензии см. в [реестре фотоисточников](../../reference/karate-photo-credits.md).
+Фотографии показывают людей в реальных положениях тела; они не заменяют стойковую карту сверху и не устанавливают единый норматив для всех линий карате. Указанные авторами контексты — Kyokushinkai и Kyokushin-Kan. Авторство и лицензии см. в [реестре фотоисточников](../reference/karate-photo-credits.md).
 
 
 
