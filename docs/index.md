@@ -28,7 +28,7 @@
 
 Подробности — в [практическом стандарте KUNGEN](reference/practitioner-standard.md), [стандарте подготовки материалов](reference/editorial-standard.md) и [карте репозитория](reference/repository-map.md).
 
-Новые крупноформатные схемы собраны в [расширенном визуальном атласе KUNGEN](design/visual-atlas-expansion.md).
+Новые крупноформатные схемы собраны в [расширенном визуальном атласе KUNGEN](design/visual-atlas-expansion.md) и в [каталоге готовых SVG-материалов](visual-atlas/index.md).
 
 ## Безопасность
 
@@ -38,6 +38,7 @@
 
 ## Другие разделы
 
+- [Визуальный атлас KUNGEN — схемы и крупные иллюстрации](visual-atlas/index.md)
 - [Идентичность KUNGEN](school/identity.md)
 - [Историческая основа](school/history.md)
 - [Полная методология](method/core-methodology.md)
