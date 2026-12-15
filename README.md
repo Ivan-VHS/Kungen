@@ -2,7 +2,7 @@
 
 ![KUNGEN](docs/visual-atlas/assets/kungen-hero.svg)
 
-[Открыть новый крупноформатный визуальный атлас](docs/visual-atlas/index.md) · [Фотоатлас реальной техники](docs/method/visual-atlas.md) · [Источники фотографий и лицензии](docs/reference/karate-photo-credits.md) · [Существующая система визуального стиля](docs/design/visual-atlas-expansion.md)
+[Открыть новый крупноформатный визуальный атлас](docs/visual-atlas/index.md) · [Фотоатлас реальной техники](docs/method/visual-atlas.md) · [Источники фотографий и лицензии](docs/reference/karate-photo-credits.md) · [Существующая система визуального стиля](docs/design/visual-atlas-expansion.md) · [Competitive readiness](COMPETITIVE_READINESS.md)
 
 Я веду этот репозиторий как личную рабочую систему: собираю здесь основу карате, свои методические идеи, тренировочные заметки, справочные материалы и то, что ещё предстоит проверить. Это не федерация, не заявление о древней линии передачи и не готовая официальная программа аттестации.
 
