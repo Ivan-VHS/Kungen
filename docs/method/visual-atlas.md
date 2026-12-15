@@ -14,7 +14,7 @@
 
 ### Kihon — базовые действия
 
-![Практика Kihon и прямого удара Tsuki](${tsuki})
+![Практика Kihon и прямого удара Tsuki](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Karate%2C_entrenamiento_de_Kihon_%28t%C3%A9cnicas_b%C3%A1sicas%29_y_Tsuki_%28golpes%29_en_Musha_Dojo.jpg/1280px-Karate%2C_entrenamiento_de_Kihon_%28t%C3%A9cnicas_b%C3%A1sicas%29_y_Tsuki_%28golpes%29_en_Musha_Dojo.jpg)
 
 Фотография показывает группу практикующих во время Kihon/Tsuki. Это реальный пример выполнения прямого удара в учебном зале; фотография не задаёт единственную форму стойки или положение кулака для всех школ.
 
@@ -22,31 +22,31 @@
 
 ### Стойки и положение готовности
 
-![Практикующий в Kokutsu-dachi](${kokutsu})
+![Практикующий в Kokutsu-dachi](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Rafael_Serrano_-_KokutsuDachi.jpg/960px-Rafael_Serrano_-_KokutsuDachi.jpg)
 
-![Практикующий в Kumite-no-Kamae](${kamae})
+![Практикующий в Kumite-no-Kamae](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Karate%2C_pr%C3%A1ctica_de_Kumite-no-Kamae_%28guardia_de_combate%29.jpg/1280px-Karate%2C_pr%C3%A1ctica_de_Kumite-no-Kamae_%28guardia_de_combate%29.jpg)
 
 Это фотографии реальных положений тела. Первая подписана автором как Kokutsu-dachi в Kyokushinkai; вторая показывает боевую готовность в контексте Kyokushin-Kan. Их не следует переносить механически на любую линию карате: ширина базы, распределение веса и высота стойки сверяются с конкретной техникой и преподавателем.
 
 ### Прямые удары и защитные траектории
 
-![Групповая практика Tsuki](${tsuki})
+![Групповая практика Tsuki](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Karate%2C_entrenamiento_de_Kihon_%28t%C3%A9cnicas_b%C3%A1sicas%29_y_Tsuki_%28golpes%29_en_Musha_Dojo.jpg/1280px-Karate%2C_entrenamiento_de_Kihon_%28t%C3%A9cnicas_b%C3%A1sicas%29_y_Tsuki_%28golpes%29_en_Musha_Dojo.jpg)
 
-![Практика Uke — защитные блокирующие действия](${uke})
+![Практика Uke — защитные блокирующие действия](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Karate%2C_entrenamiento_t%C3%A9cnico_de_Uke_%28bloqueos%29_y_Kihon_en_Musha_Dojo%2C.jpg/1280px-Karate%2C_entrenamiento_t%C3%A9cnico_de_Uke_%28bloqueos%29_y_Kihon_en_Musha_Dojo%2C.jpg)
 
 Фотографии заменяют условные фигуры в листе TSUKI / UKE. Они показывают реальных людей во время Kihon. Технический разбор остаётся прежним: кисть продолжает линию предплечья; локоть не фиксируется в переразгибании; плечо не поднимается к уху; после действия сохраняется путь возврата в защитное положение. Контакт с партнёром не подразумевается.
 
 ### Mae-geri — фазы и возврат ноги
 
-![Mae-geri в трёх последовательных положениях](${maeSeq})
+![Mae-geri в трёх последовательных положениях](https://upload.wikimedia.org/wikipedia/commons/6/69/EVD-kumite-119.jpg)
 
-![Контролируемый Mae-geri по учебной цели](${mae})
+![Контролируемый Mae-geri по учебной цели](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Horst_Espeloer_2014-01-17_Mae-geri.jpg/1280px-Horst_Espeloer_2014-01-17_Mae-geri.jpg)
 
 Первое фото показывает три ключевых состояния Mae-geri: исходное положение, chamber и разгибание. Второе — реальное выполнение Mae-geri в парном учебном упражнении. Возврат в chamber и контролируемая постановка стопы остаются обязательными фазами, даже если они не представлены отдельными фотографиями. Важен не максимальный вынос ноги, а управляемое возвращение без падения вперёд. Высота и амплитуда ограничиваются доступной мобильностью и стабильностью опорной ноги. Работа по лапе допускается только после проверки инструктором.
 
 ### Torikomu — постановка стоп и смена линии
 
-![Практика равновесия и Kihon](${balance})
+![Практика равновесия и Kihon](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Karate%2C_pr%C3%A1ctica_de_equilibrio_y_Kihon_%28t%C3%A9cnicas_b%C3%A1sicas%29_en_Musha_Dojo.jpg/960px-Karate%2C_pr%C3%A1ctica_de_equilibrio_y_Kihon_%28t%C3%A9cnicas_b%C3%A1sicas%29_en_Musha_Dojo.jpg)
 
 [Открыть план-схему перемещения стоп ASHI-SABAKI](../assets/technique/torikomu-ashi-sabaki.svg)
 
@@ -54,7 +54,7 @@
 
 ### Renkei — парная работа и контроль дистанции
 
-![Контролируемая парная практика Kumite](${kumite})
+![Контролируемая парная практика Kumite](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Karate%2C_entrenamiento_de_combate_en_Musha_Dojo.jpg/1280px-Karate%2C_entrenamiento_de_combate_en_Musha_Dojo.jpg)
 
 Фотография показывает контролируемое кумитэ с защитным снаряжением. Это пример реальной парной практики, а не иллюстрация конкретной формы F-01, F-11 или другого ID. Последовательности шести разобранных форм, их учебный темп и режимы S/I/P сверяются с [каталогом 100 связок](combination-catalog.md); фото не обещает универсального результата в реальном столкновении.
 
