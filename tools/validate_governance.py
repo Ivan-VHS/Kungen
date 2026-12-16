@@ -5,7 +5,7 @@ from __future__ import annotations
 
 import json
 import sys
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 from typing import Any
 
 import yaml
@@ -47,6 +47,27 @@ def read_frontmatter(path: Path) -> dict[str, Any]:
     return metadata
 
 
+
+def repository_file(relative_path: str) -> Path | None:
+    """Resolve a registered document without allowing absolute or escaping paths."""
+    if (
+        not relative_path
+        or "\\" in relative_path
+        or "\0" in relative_path
+        or PurePosixPath(relative_path).is_absolute()
+        or any(part in ("", ".", "..") for part in relative_path.split("/"))
+    ):
+        return None
+
+    root = ROOT.resolve()
+    try:
+        candidate = (root / relative_path).resolve()
+        candidate.relative_to(root)
+    except (OSError, RuntimeError, ValueError):
+        return None
+    return candidate if candidate.is_file() else None
+
+
 def main() -> int:
     try:
         schema = read_json(SCHEMA_PATH)
@@ -78,9 +99,12 @@ def main() -> int:
         seen_ids.add(doc_id)
         seen_paths.add(relative_path)
 
-        path = ROOT / relative_path
-        if not path.is_file():
-            print(f"ERROR: registered document does not exist: {relative_path}", file=sys.stderr)
+        path = repository_file(relative_path)
+        if path is None:
+            print(
+                f"ERROR: registered document is missing or escapes the repository: {relative_path}",
+                file=sys.stderr,
+            )
             return 1
 
         try:
