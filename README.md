@@ -2,7 +2,7 @@
 
 ![KUNGEN](docs/visual-atlas/assets/kungen-hero.svg)
 
-[Открыть новый крупноформатный визуальный атлас](docs/visual-atlas/index.md) · [Фотоатлас реальной техники](docs/method/visual-atlas.md) · [Источники фотографий и лицензии](docs/reference/karate-photo-credits.md) · [Существующая система визуального стиля](docs/design/visual-atlas-expansion.md)
+[Открыть новый крупноформатный визуальный атлас](docs/visual-atlas/index.md) · [Фотоатлас реальной техники](docs/method/visual-atlas.md) · [Источники фотографий и лицензии](docs/reference/karate-photo-credits.md) · [Существующая система визуального стиля](docs/design/visual-atlas-expansion.md) · [Competitive readiness](COMPETITIVE_READINESS.md)
 
 Я веду этот репозиторий как личную рабочую систему: собираю здесь основу карате, свои методические идеи, тренировочные заметки, справочные материалы и то, что ещё предстоит проверить. Это не федерация, не заявление о древней линии передачи и не готовая официальная программа аттестации.
 
@@ -44,6 +44,7 @@
 
 - [История карате и Shotokan](docs/school/history.md) — исторический контекст с источниками и оговорками.
 - [Глоссарий](docs/reference/glossary.md) — термины и их рабочие значения.
+- [Стандарт анонимизации](docs/reference/anonymization-standard.md) — нейтральные роли и подписи без именованных персонажей.
 - [Источники](docs/reference/sources.md) — литература и внешние материалы.
 - [Сравнительное исследование](docs/research/comparative-martial-arts-150.md) — справочная подборка, а не доказательство превосходства KUNGEN.
 - [Безопасность и safeguarding](docs/safety/safeguarding.md) — принципы защиты участников.
