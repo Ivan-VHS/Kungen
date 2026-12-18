@@ -1,0 +1,35 @@
+# Python documentation tooling
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# MkDocs and generated site output
+site/
+build/
+.cache/
+.coverage
+htmlcov/
+
+# Temporary files and logs
+*.log
+*.tmp
+*.bak
+
+# Local environment and secret material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE and operating system state
+.idea/
+.vs/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
