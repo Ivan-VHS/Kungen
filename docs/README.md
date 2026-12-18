@@ -21,3 +21,7 @@
 - [Control Center](../control-center/) — host navigation surface.
 - [Tools](../tools/) — offline build and validation helpers.
 - [MkDocs configuration](../mkdocs.yml) — site navigation and publication settings.
+
+## Repository reorganization
+
+- [Repository-specific reorganization plan](REPOSITORY_REORGANIZATION_PLAN.md) — concrete migration priorities, canonical paths, safety boundaries and acceptance checks.
