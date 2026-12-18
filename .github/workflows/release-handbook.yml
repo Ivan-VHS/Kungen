@@ -8,7 +8,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: kungen-handbook-release-\${{ github.ref }}
+  group: kungen-handbook-release-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -37,7 +37,7 @@ jobs:
           cp -a site dist/release/site
           cp dist/kungen-offline.zip dist/release/
           cp README.md LICENSE dist/release/
-          (cd dist/release && zip -qr "../../Kungen-Handbook-\${GITHUB_REF_NAME}.zip" .)
+          (cd dist/release && zip -qr "../../Kungen-Handbook-${GITHUB_REF_NAME}.zip" .)
       - name: Generate CycloneDX source SBOM
         uses: anchore/sbom-action@f8bdd1d8ac5e901a77a92f111440fdb1b593736b # v0.20.6
         with:
@@ -50,7 +50,7 @@ jobs:
         with:
           name: kungen-handbook-release
           path: |
-            Kungen-Handbook-\${{ github.ref_name }}.zip
+            Kungen-Handbook-${{ github.ref_name }}.zip
             dist/release/SBOM.cdx.json
           if-no-files-found: error
           retention-days: 90
@@ -71,9 +71,9 @@ jobs:
           path: release-assets
       - name: Generate release manifest and SHA-256 checksums
         env:
-          SOURCE_COMMIT: \${{ github.sha }}
-          SOURCE_REF: \${{ github.ref }}
-          RELEASE_VERSION: \${{ github.ref_name }}
+          SOURCE_COMMIT: ${{ github.sha }}
+          SOURCE_REF: ${{ github.ref }}
+          RELEASE_VERSION: ${{ github.ref_name }}
         run: |
           python - <<'PY'
           import hashlib, json, os
