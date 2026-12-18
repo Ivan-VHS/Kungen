@@ -4,21 +4,16 @@ on:
   pull_request:
     branches:
       - main
-  push:
-    branches:
-      - main
-    paths:
-      - "docs/**"
-      - "data/governance/**"
-      - "data/schemas/**"
-      - "tools/validate_governance.py"
-      - "mkdocs.yml"
-      - "requirements.txt"
-      - ".github/workflows/validate-docs.yml"
   workflow_dispatch:
+  schedule:
+    - cron: "47 04 * * 2"
 
 permissions:
   contents: read
+
+concurrency:
+  group: kungen-docs-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   validate:
@@ -43,4 +38,5 @@ jobs:
         run: mkdocs build --strict
 
       - name: Build offline handbook
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: python tools/build_offline.py
