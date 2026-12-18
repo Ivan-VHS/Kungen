@@ -7,6 +7,7 @@ edit_uri: edit/main/docs/
 docs_dir: docs
 site_dir: site
 strict: true
+exclude_docs: README.md
 
 theme:
   name: material
@@ -181,3 +182,8 @@ nav:
       - Стандарт уплотнения документации: DOCUMENTATION_COMPRESSION_STANDARD.md
       - Источники: reference/sources.md
       - Интеграция материалов: reference/material-integration.md
+      - Архитектура репозитория — план реорганизации: REPOSITORY_REORGANIZATION_PLAN.md
+      - Профиль структуры репозитория: REPOSITORY_STRUCTURE_PROFILE.md
+      - Архив средней дистанции Plague Flyte: method/plague-flyte-midrange-archive.md
+      - Слои приложений: product/APPLICATION_LAYERS_2026.md
+      - Фотоисточники и атрибуция: reference/karate-photo-credits.md
