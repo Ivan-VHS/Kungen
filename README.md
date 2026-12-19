@@ -69,3 +69,7 @@ KUNGEN — авторская работа в развитии. Здесь мо�
 Личная практика дома остаётся бесконтактной. Броски, падения, подсечки, удушающие действия, болевые воздействия и свободный спарринг не осваиваются по тексту в одиночку. Для партнёрской работы нужны согласие, подходящий зал, подготовка и квалифицированный надзор.
 
 Исходная лицензия текстов и кода — Apache License 2.0. Название KUNGEN и фирменная символика не становятся свободными для использования только в силу лицензии.
+
+## Commercial 66 visual system
+
+The digital presentation layer uses the shared [COMMERCIAL 66 palette](design-system/COMMERCIAL_66_COLOR_SYSTEM_V1.md) and [machine-readable tokens](design-system/commercial-66.json). Visual balance target: **60% neutral surfaces / 25% structural contrast / 10% primary accent / 5% supporting and status accents**. KUNGEN identity accent: **Orchid** (`#8E73C4`). The palette applies to navigation, documentation chrome and identity artwork; instructional diagrams, technique distinctions, photographic evidence and safety annotations retain their original pedagogical semantics.
