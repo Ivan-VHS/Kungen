@@ -1,5 +1,7 @@
 # KUNGEN — моя рабочая тетрадь по карате
 
+> **Portfolio naming:** [Ivan-VHS Product Naming Standard](https://github.com/Ivan-VHS/Reaper/blob/main/docs/PRODUCT_NAMING_STANDARD.md)
+
 ![KUNGEN](docs/visual-atlas/assets/kungen-hero.svg)
 
 [Открыть новый крупноформатный визуальный атлас](docs/visual-atlas/index.md) · [Фотоатлас реальной техники](docs/method/visual-atlas.md) · [Источники фотографий и лицензии](docs/reference/karate-photo-credits.md) · [Существующая система визуального стиля](docs/design/visual-atlas-expansion.md) · [Competitive readiness](COMPETITIVE_READINESS.md)
