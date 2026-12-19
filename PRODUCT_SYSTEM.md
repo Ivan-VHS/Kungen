@@ -52,3 +52,5 @@ The curriculum framework owns progression and prerequisites. The technique catal
 ## Application access and writable learning state
 
 Kungen's digital learning product is not globally read-only. The handbook remains the canonical reference, while its user-facing experience and companion practice tools MUST allow users to save bookmarks, private annotations, learning progress, practice plans, session logs, timer presets and assessment preparation notes. User-owned learning state must be kept separate from the approved canonical curriculum and instructor-controlled assessment records. A reference page can be immutable while the application around it remains writable.
+
+Normative access rule: [Universal Application Access Policy v1](https://github.com/Ivan-VHS/DAK/blob/main/docs/APPLICATION_ACCESS_POLICY_V1.md) applies to this product and every application across the Ivan-VHS ecosystem. Every application must have meaningful writable application-owned state; `read-only` is operation-level only.
