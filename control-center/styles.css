@@ -462,3 +462,8 @@ html[data-theme="light"] .hero-panel {
   box-shadow:none;
 }
 .donut { box-shadow:none; }
+
+html[data-theme="light"] .brand-mark .mark-dark { display:none; }
+html[data-theme="light"] .brand-mark .mark-light { display:block; }
+html[data-theme="dark"] .brand-mark .mark-dark { display:block; }
+html[data-theme="dark"] .brand-mark .mark-light { display:none; }
