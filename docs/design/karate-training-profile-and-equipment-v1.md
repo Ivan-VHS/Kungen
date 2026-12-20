@@ -1,41 +1,43 @@
-# KUNGEN Karate Training Profile and Equipment Concepts
+# Учебный профиль и каталог карате-экипировки KUNGEN
 
-## Project scope
+## Предметная область проекта
 
-KUNGEN is a karate learning, practice, teaching, research and reference repository. This material belongs here because it supports karate pedagogy, practice, uniform, safety or dojo organisation. KUNGEN is not a general fashion label or a multi-sport combat brand.
+KUNGEN — репозиторий обучения, практики, преподавания, исследования и справочных материалов по карате. Эта страница и связанные данные существуют для поддержки карате-педагогики, практики, формы, безопасности и организации додзё.
 
-## Karate teaching profile
+## Учебный профиль Kihon–Maai Mentor
 
-The former general-purpose archetype has been reframed as the **Kihon–Maai Mentor**, a teaching profile for Shotokan and KUNGEN karate. It focuses on kihon, kata, bunkai, maai, timing, zanshin, self-control and partner safety.
+Профиль наставника относится исключительно к Shotokan и методике KUNGEN. Его темы: kihon, kata, bunkai, maai, timing, zanshin, самоконтроль и безопасность партнёра.
 
-Profile axes are qualitative design descriptors. They are not psychometric measurements, medical findings, rank assessments or verified performance scores. Individual progress must be assessed in person against explicit criteria by a qualified instructor.
+Оси профиля — качественные авторские описания, а не психометрические измерения, медицинские выводы, оценка разряда или подтверждённые спортивные результаты. Прогресс конкретного ученика оценивается очно квалифицированным инструктором по ясным критериям.
 
-## Karate equipment concept catalogue
+Структурированные данные находятся в `data/profiles/kihon-maai-mentor.v2.json`.
 
-The machine-readable catalogue is `data/karate/karate-equipment-concepts.v1.json`. It contains 60 karate-specific concepts in six groups:
+## Каталог карате-экипировки
 
-| Group | Concepts | Purpose |
+Машиночитаемый каталог `data/karate/karate-equipment-concepts.v1.json` содержит 60 концепций в шести группах:
+
+| Группа | Количество | Назначение |
 |---|---:|---|
-| Karategi jackets | 10 | Uniform fit and movement |
-| Karategi trousers | 10 | Stances, footwork and mobility |
-| Obi | 10 | Karate belt construction and fit |
-| Kumite protection | 10 | Protective equipment concepts |
-| Dojo training wear | 10 | Warm-up and karate-class use |
-| Karate training equipment | 10 | Kihon, kata, maai and teaching aids |
+| Куртки карате-ги | 10 | Посадка формы и свобода движения |
+| Брюки карате-ги | 10 | Стойки, перемещения и мобильность |
+| Obi | 10 | Пояса карате |
+| Защита для кумитэ | 10 | Концепции защитного оборудования |
+| Одежда для додзё | 10 | Разминка и занятия карате |
+| Инвентарь для карате | 10 | Kihon, kata, maai и обучение |
 
-Every item has a defined karate function and remains a concept only. None is presented as certified protective equipment, approved competition gear or a production-ready uniform. Sizing, material performance, instructor review and applicable event rules must be checked before manufacture or use.
+Все предметы имеют конкретную функцию в карате и пока являются только концепциями. Ни один предмет не заявлен как сертифицированная защита, одобренная соревновательная экипировка или готовая к производству форма. До изготовления и применения необходимы проверка размеров, материалов, безопасности, инструкторская оценка и сверка с применимыми правилами.
 
-### Uniform and safety boundaries
+## Границы формы и безопасности
 
-- Ordinary sneakers are excluded: karate training is barefoot. Protective foot guards are included only where appropriate to kumite rules.
-- Obi colours and rank meanings must follow documented KUNGEN grading rules; no invented ranks or colours are introduced.
-- Protective gear requires fit, safety and rule-set validation. A concept description is not certification.
-- Contact, impact and partner activities require suitable instruction and supervision.
+- Обычные кроссовки исключены: карате тренируют босиком. Защита стопы рассматривается отдельно и только в контексте правил кумитэ.
+- Цвета obi и значения степеней должны соответствовать документированным правилам KUNGEN; новые ранги и цвета не вводятся.
+- Защитное оборудование требует проверки посадки, безопасности и соответствия правилам. Описание концепции не является сертификацией.
+- Контактные, ударные и партнёрские упражнения требуют подходящего обучения и надзора.
 
-## Visual identity
+## Визуальная идентичность
 
-The design uses the canonical KUNGEN PRISM FIELD palette: Kungen Violet, Haze Grey, Kungen White and Raven Black. Karategi base colours remain appropriate to the documented uniform options; violet is a restrained identity detail, not a replacement uniform colour.
+Используется действующая палитра KUNGEN PRISM FIELD: Kungen Violet, Haze Grey, Kungen White и Raven Black. Основные цвета карате-ги остаются в рамках утверждённых вариантов формы; фиолетовый применяется как ограниченная деталь айдентики.
 
-## Repository content rule
+## Правило содержимого репозитория
 
-Every future page, data set, application, illustration, automation or product proposal must directly explain, preserve, teach, document or safely support karate. Publishing tools, CI and repository administration are allowed only as infrastructure for karate material. Unrelated fashion, general combat-sport product lines, unrelated software products and external brand collaborations do not belong in KUNGEN.
+Каждая будущая страница, база данных, программа, иллюстрация, автоматизация или продуктовая концепция должна объяснять, сохранять, обучать, документировать либо безопасно поддерживать карате. Сайт, CI и административные инструменты допустимы только как инфраструктура карате-материалов. Посторонняя мода, общие линейки боевой одежды, несвязанные программные продукты и внешние бренд-коллаборации не относятся к KUNGEN.
