@@ -2,7 +2,7 @@
 
 ## Psycho-passport: CRIPPLE archetype
 
-The archetype profile is stored in [`data/profiles/cripple-psychopassport.v1.json`](../../data/profiles/cripple-psychopassport.v1.json). It preserves the historical KUNGEN dossier concept: focus on discipline, emotional control, adaptability, stress resilience, tactical analysis, economy of movement, controlled risk and measured aggression.
+The archetype profile is stored in `data/profiles/cripple-psychopassport.v1.json`. It preserves the historical KUNGEN dossier concept: focus on discipline, emotional control, adaptability, stress resilience, tactical analysis, economy of movement, controlled risk and measured aggression.
 
 The values are **authored design metadata**, not psychometric measurements, medical findings, objective fighting scores or verified attributes of an individual. The profile is a teaching/identity artefact and cannot be used to certify safety, rank or combat ability.
 
@@ -16,7 +16,7 @@ The psycho-passport can use a separate dossier treatment—graphite, white, sign
 
 ## Apparel and equipment concept line
 
-[The apparel catalogue](../../data/apparel/nike-kungen-concepts.v1.json) contains 60 visual concept entries: 10 pants, 10 belts, 10 jackets, 10 hoodies, 10 tees and 10 sneakers. Its label **NIKE × KUNGEN** describes an unofficial design exploration only. It does not claim a licensed collaboration or Nike endorsement.
+The apparel catalogue `data/apparel/nike-kungen-concepts.v1.json` contains 60 visual concept entries: 10 pants, 10 belts, 10 jackets, 10 hoodies, 10 tees and 10 sneakers. Its label **NIKE × KUNGEN** describes an unofficial design exploration only. It does not claim a licensed collaboration or Nike endorsement.
 
 Each entry is a product-design starting point, not a production-ready garment. None has verified technical flats, patterns, graded sizing, bill of materials, fit testing, textile performance or factory approval. Those items must be completed before OEM sampling or manufacture. The apparel series keeps its black/white/yellow dossier profile local and does not globally recolor KUNGEN's established school identity.
 
