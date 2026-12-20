@@ -16,7 +16,7 @@ A new file, feature, data set, design, product concept, application or automatio
 
 ## Exclusion rule
 
-Do not add unrelated fashion collections, generic sportswear ranges, unrelated martial-arts/combat-sport product lines, generic shopping tools, unrelated apps, external brand collaborations or independent software products.
+Do not add unrelated fashion collections, generic sportswear ranges, unrelated non-karate product lines, generic shopping tools, unrelated apps, external brand collaborations or independent software products.
 
 Other martial arts may appear only where a page explicitly compares them with karate or carefully explains an influence on a named KUNGEN method. They must not silently replace karate as the repository's technical core.
 
