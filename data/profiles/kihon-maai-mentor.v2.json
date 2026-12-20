@@ -108,9 +108,9 @@
     "individual_assessment_requires": "in-person observation by a qualified instructor using explicit criteria and consent"
   },
   "safety_scope": {
-    "solo_practice": "basic non-contact practice only",
-    "partner_practice": "consent, agreed intensity, clear stop signal and qualified supervision",
-    "throws_falls_joint_locks_chokes_and_free_sparring": "in-person instruction and suitable training conditions required"
+    "solo_practice": "basic non-contact karate practice only",
+    "partner_practice": "karate partner practice requires consent, agreed intensity, a clear stop signal and qualified supervision",
+    "supplementary_partner_methods": "falls, throws and other advanced partner methods require in-person instruction, suitable space and an explicit KUNGEN progression"
   },
-  "source_notes": "Reframed from the former general archetype dossier into a karate-only teaching profile. No boxing, Muay Thai, generic combat persona or psychometric score is part of this profile."
+  "source_notes": "Authored qualitative descriptors for a karate teaching profile; not a personal assessment, rank or verified performance score."
 }
