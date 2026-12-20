@@ -39,8 +39,6 @@
 ## Psycho-passport and apparel concepts
 
 - [KUNGEN Psycho-passport and apparel concepts](design/psychopassport-and-apparel-concepts-v1.md) — historical CRIPPLE archetype profile and 60-item unofficial technical sportswear concept collection.
-- [Psycho-passport profile data](../data/profiles/cripple-psychopassport.v1.json) — archetype design metadata, non-clinical and non-psychometric.
-- [Apparel concept catalogue](../data/apparel/nike-kungen-concepts.v1.json) — 10 concepts each for pants, belts, jackets, hoodies, tees and sneakers.
 
 ## Другие разделы
 
