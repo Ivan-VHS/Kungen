@@ -1,0 +1,131 @@
+{
+  "schema": "kungen.psychopassport-archetype.v1",
+  "version": 1,
+  "id": "KGN-CRP-000",
+  "brand": "KUNGEN",
+  "name": "CRIPPLE",
+  "classification": "authored_training_archetype",
+  "type": "Archetype / Mentor",
+  "role": "Keeper of Kihon and Maai",
+  "status": "concept_profile",
+  "base_domains": [
+    "Shotokan karate",
+    "Boxing",
+    "Muay Thai"
+  ],
+  "focus": "Minimum necessary amplitude",
+  "operating_modes": [
+    "Teaching",
+    "Correction",
+    "Control"
+  ],
+  "distance": "Mid-range",
+  "profile_metrics": {
+    "discipline": {
+      "value": 95,
+      "unit": "percent",
+      "label": "Discipline"
+    },
+    "emotional_control": {
+      "value": 92,
+      "unit": "percent",
+      "label": "Emotional control"
+    },
+    "adaptability": {
+      "value": 90,
+      "unit": "percent",
+      "label": "Adaptability"
+    },
+    "stress_resilience": {
+      "value": 94,
+      "unit": "percent",
+      "label": "Stress resilience"
+    },
+    "combat_analysis": {
+      "value": 93,
+      "unit": "percent",
+      "label": "Tactical analysis"
+    },
+    "economy_of_movement": {
+      "value": 97,
+      "unit": "percent",
+      "label": "Economy of movement"
+    },
+    "risk_tolerance": {
+      "value": 38,
+      "unit": "percent",
+      "label": "Risk propensity"
+    },
+    "controlled_aggression": {
+      "value": 71,
+      "unit": "percent",
+      "label": "Controlled aggression"
+    }
+  },
+  "principles": [
+    {
+      "id": "rei",
+      "name": "Rei",
+      "meaning": "Respect before technique"
+    },
+    {
+      "id": "kihon",
+      "name": "Kihon",
+      "meaning": "Improve the simple"
+    },
+    {
+      "id": "kamae",
+      "name": "Kamae",
+      "meaning": "Readiness without unnecessary tension"
+    },
+    {
+      "id": "maai",
+      "name": "Maai",
+      "meaning": "Understand space and distance"
+    },
+    {
+      "id": "zanshin",
+      "name": "Zanshin",
+      "meaning": "Do not lose attention"
+    }
+  ],
+  "behavioral_vector": [
+    "Observe",
+    "Compress",
+    "Act",
+    "Exit"
+  ],
+  "visual_profile": {
+    "mode": "psychopassport_dossier",
+    "palette": {
+      "base": "#101114",
+      "surface": "#24262A",
+      "text": "#F4F4F1",
+      "muted": "#A8AAAE",
+      "signal": "#F2C400",
+      "caution": "#B84A3A"
+    },
+    "typography": [
+      "condensed display sans",
+      "technical monospace",
+      "brush accent used sparingly"
+    ],
+    "graphics": [
+      "scanline portrait crop",
+      "measurement bars",
+      "radar diagram",
+      "serial labels",
+      "monochrome film strip",
+      "yellow section markers"
+    ],
+    "kanji_policy": "Use KUNGEN and the checked katakana クンゲン. Do not present unverified 君玄 or 薫玄 variants as normative Japanese branding."
+  },
+  "interpretation_limits": {
+    "is_psychometric_test": false,
+    "is_clinical_or_diagnostic": false,
+    "is_verified_combat_performance": false,
+    "values_are": "authored archetype design parameters from historical concept work",
+    "individual_assessment_requires": "separate consent, validated method and real evidence"
+  },
+  "source_notes": "Recovered from prior KUNGEN Psycho-passport / CRIPPLE archetype concept. Values are design metadata, not measured facts about a person."
+}
