@@ -16,6 +16,13 @@ Before changing code, data, documentation, automation, CI or release behavior, r
 - For every change, preserve contracts, use bounded resources, test failure paths, keep rollback possible and update the evidence ledger.
 
 
+## Repository subject boundary — mandatory
+
+- This repository is exclusively about karate or material that directly supports karate.
+- Apply [KUNGEN Repository Scope Standard](docs/reference/project-scope-standard.md) before adding or changing any feature, document, data set, design, product concept, application or automation.
+- Do not add unrelated fashion, generic sportswear, unrelated combat-sport product lines, general shopping features or external brand collaborations.
+- Karate-related CI, site tooling, design systems and repository administration are allowed only as supporting infrastructure.
+
 ## Kungen-specific safeguards
 
 - This repository is a personal learning and reference system, not an official federation, certification authority or claim of an authenticated lineage.
