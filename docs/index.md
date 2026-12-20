@@ -36,11 +36,12 @@
 
 Партнёр — человек, а не тренажёр. Согласие и возможность остановить упражнение обязательны.
 
-## Psycho-passport and apparel concepts
+## Карате: учебный профиль и экипировка
 
-- [KUNGEN Psycho-passport and apparel concepts](design/psychopassport-and-apparel-concepts-v1.md) — historical CRIPPLE archetype profile and 60-item unofficial technical sportswear concept collection.
+- [Учебный профиль и каталог карате-экипировки KUNGEN](design/karate-training-profile-and-equipment-v1.md) — профиль наставника по kihon/maai и 60 предметов формы, защиты и инвентаря для карате.
 
 ## Другие разделы
+- [Стандарт предметной области KUNGEN](reference/project-scope-standard.md) — правило: каждый материал должен относиться к карате или непосредственно его поддерживать.
 
 - [Визуальный атлас KUNGEN — схемы и крупные иллюстрации](visual-atlas/index.md)
 - [Идентичность KUNGEN](school/identity.md)
