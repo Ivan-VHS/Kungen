@@ -71,7 +71,6 @@ nav:
       - KUNGEN PRISM FIELD: design/kungen-prism-field.md
       - Редакционная архитектура: design/editorial-and-graphic-applications.md
       - Расширенный визуальный атлас: design/visual-atlas-expansion.md
-      - Psycho-passport и каталог одежды: design/psychopassport-and-apparel-concepts-v1.md
       - Готовый графический комплект KUNGEN: visual-atlas/index.md
       - Семиузор KUNGEN: design/kungen-semiuzor-editorial-system.md
       - Архив PRISM FIELD: design/kungen-prism-field-archive.md
@@ -137,6 +136,7 @@ nav:
   - Философия:
       - Mono no aware: philosophy/mono-no-aware.md
   - Практика:
+      - Учебный профиль и экипировка карате: design/karate-training-profile-and-equipment-v1.md
       - Дневник практики: practice/training-notes.md
       - Домашняя практика и безопасность: practice/home-practice.md
       - Практический комплекс: practice/practical-complex.md
@@ -171,6 +171,7 @@ nav:
       - Рамка правил — обоснование: sport/competition-rules-framework.md
       - Правовой обзор и резервный маршрут: sport/ukraine-recognition-roadmap.md
   - Справочник:
+      - Стандарт предметной области KUNGEN: reference/project-scope-standard.md
       - Практический стандарт KUNGEN: reference/practitioner-standard.md
       - Карта репозитория: reference/repository-map.md
       - Стандарт авторской номенклатуры: reference/naming-standard.md
