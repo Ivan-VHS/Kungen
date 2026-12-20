@@ -1,0 +1,1257 @@
+{
+  "schema": "kungen.apparel-concept-catalog.v1",
+  "version": 1,
+  "collection": "NIKE × KUNGEN / PSYCHOPASS WEAR SYSTEM",
+  "collection_status": "unofficial_concept_exploration",
+  "endorsement": "No official Nike collaboration or endorsement is claimed.",
+  "design_direction": "KUNGEN psychopassport dossier meets technical sportswear: graphite, black, white, restrained yellow, serial IDs, functional panel geometry and readable technical marks.",
+  "brand_rule": "Do not replace KUNGEN's canonical violet/white/raven-black identity tokens globally. This apparel line is a separate limited visual profile.",
+  "items": [
+    {
+      "id": "kungen-cargo",
+      "code": "KUNGEN-CARGO",
+      "name": "Mid-range utility cargo",
+      "category": "pants",
+      "concept_features": [
+        "Articulated knee panels",
+        "low-profile cargo pockets",
+        "reinforced seat",
+        "yellow seam markers."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "mora-tactic",
+      "code": "MORA-TACTIC",
+      "name": "Adaptive shell trouser",
+      "category": "pants",
+      "concept_features": [
+        "Convertible ankle opening",
+        "quiet pocket geometry",
+        "articulated hip panels."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "reaper-code",
+      "code": "REAPER-CODE",
+      "name": "Technical straight pant",
+      "category": "pants",
+      "concept_features": [
+        "Precision seam map",
+        "concealed tool pocket",
+        "monospace ID tab."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "dak-utility",
+      "code": "DAK-UTILITY",
+      "name": "Modular field trouser",
+      "category": "pants",
+      "concept_features": [
+        "Removable pocket modules",
+        "reinforced belt loops",
+        "structured knee darts."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "pytyliki-field",
+      "code": "PYTYLIKI-FIELD",
+      "name": "Inspection work pant",
+      "category": "pants",
+      "concept_features": [
+        "Instrument pocket layout",
+        "abrasion panels",
+        "contrast repair stitching."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "ventu-track",
+      "code": "VENTU-TRACK",
+      "name": "Movement track pant",
+      "category": "pants",
+      "concept_features": [
+        "Tapered leg",
+        "articulated gusset",
+        "low-friction inner panels."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "moontreach",
+      "code": "MOONTREACH",
+      "name": "Transit cargo pant",
+      "category": "pants",
+      "concept_features": [
+        "Zip-secure pockets",
+        "reflective route marks",
+        "articulated calf."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "nun-tech",
+      "code": "NUN-TECH",
+      "name": "Minimal training pant",
+      "category": "pants",
+      "concept_features": [
+        "Clean silhouette",
+        "flat seams",
+        "stretch gusset",
+        "low bulk."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "sambu-ops",
+      "code": "SAMBU-OPS",
+      "name": "Modular training pant",
+      "category": "pants",
+      "concept_features": [
+        "Interchangeable pocket panels",
+        "adjustable hem",
+        "reinforced stress points."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "potreby-trn",
+      "code": "POTREBY-TRN",
+      "name": "Arena movement pant",
+      "category": "pants",
+      "concept_features": [
+        "Dynamic knee shaping",
+        "split side panel",
+        "quick-dry fabric concept."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "core-belt",
+      "code": "CORE-BELT",
+      "name": "Core hardware belt",
+      "category": "belts",
+      "concept_features": [
+        "Machined buckle concept",
+        "modular webbing",
+        "hidden size adjustment."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "kungen-belt",
+      "code": "KUNGEN-BELT",
+      "name": "Dossier identity belt",
+      "category": "belts",
+      "concept_features": [
+        "Woven dark webbing",
+        "small KUNGEN patch",
+        "restrained yellow bartacks."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "github-belt",
+      "code": "GITHUB-BELT",
+      "name": "Trace-link belt",
+      "category": "belts",
+      "concept_features": [
+        "Segmented buckle face",
+        "serial engraving area",
+        "replaceable strap."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "reaper-belt",
+      "code": "REAPER-BELT",
+      "name": "Flow-lock belt",
+      "category": "belts",
+      "concept_features": [
+        "Low-profile quick release",
+        "tactile direction marks",
+        "metal end plate."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "dak-belt",
+      "code": "DAK-BELT",
+      "name": "Utility anchor belt",
+      "category": "belts",
+      "concept_features": [
+        "Modular attachment loops",
+        "flat load path",
+        "reinforced buckle zone."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "mora-belt",
+      "code": "MORA-BELT",
+      "name": "Everyday dock belt",
+      "category": "belts",
+      "concept_features": [
+        "Minimal rounded buckle",
+        "soft-touch lining",
+        "concealed keeper."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "ventu-belt",
+      "code": "VENTU-BELT",
+      "name": "Signal-wave belt",
+      "category": "belts",
+      "concept_features": [
+        "Waveform stitch motif",
+        "compact buckle",
+        "soft flexible strap."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "nun-belt",
+      "code": "NUN-BELT",
+      "name": "Field hardware belt",
+      "category": "belts",
+      "concept_features": [
+        "Rugged webbing",
+        "tool-free adjustment",
+        "protected buckle edges."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "sambu-belt",
+      "code": "SAMBU-BELT",
+      "name": "Ops modular belt",
+      "category": "belts",
+      "concept_features": [
+        "Two-piece modular strap",
+        "detachable low-profile keeper."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "potreby-belt",
+      "code": "POTREBY-BELT",
+      "name": "Arena support belt",
+      "category": "belts",
+      "concept_features": [
+        "Flexible webbing",
+        "stable closure",
+        "movement-friendly profile."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "kungen-shell",
+      "code": "KUNGEN-SHELL",
+      "name": "Mid-range shell jacket",
+      "category": "jackets",
+      "concept_features": [
+        "Weather shell concept",
+        "offset front closure",
+        "articulated shoulders."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "mora-parka",
+      "code": "MORA-PARKA",
+      "name": "Adaptive long parka",
+      "category": "jackets",
+      "concept_features": [
+        "Layered hood",
+        "concealed placket",
+        "modular inner liner."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "reaper-jacket",
+      "code": "REAPER-JACKET",
+      "name": "Code-work jacket",
+      "category": "jackets",
+      "concept_features": [
+        "Structured collar",
+        "map-pocket chest",
+        "fine technical seam grid."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "dak-core",
+      "code": "DAK-CORE",
+      "name": "System utility jacket",
+      "category": "jackets",
+      "concept_features": [
+        "Detachable pocket panel",
+        "reinforced elbows",
+        "clean shell geometry."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "pytyliki-work",
+      "code": "PYTYLIKI-WORK",
+      "name": "Field inspection jacket",
+      "category": "jackets",
+      "concept_features": [
+        "Instrument-safe pockets",
+        "abrasion cuffs",
+        "high-visibility internal tabs."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "ventu-bomber",
+      "code": "VENTU-BOMBER",
+      "name": "Studio bomber",
+      "category": "jackets",
+      "concept_features": [
+        "Warm graphite shell",
+        "soft rib cuffs",
+        "waveform embroidery concept."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "moontreach-tech",
+      "code": "MOONTREACH-TECH",
+      "name": "Transit technical jacket",
+      "category": "jackets",
+      "concept_features": [
+        "Packable hood",
+        "reflective path markers",
+        "dual-access pockets."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "nun-engineer",
+      "code": "NUN-ENGINEER",
+      "name": "Engineer jacket",
+      "category": "jackets",
+      "concept_features": [
+        "Utility chest pockets",
+        "modular sleeve panel",
+        "reinforced seam map."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "sambu-tactic",
+      "code": "SAMBU-TACTIC",
+      "name": "Modular tactical jacket",
+      "category": "jackets",
+      "concept_features": [
+        "Removable layer system",
+        "low-profile attachment points",
+        "articulated back."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "potreby-arena",
+      "code": "POTREBY-ARENA",
+      "name": "Arena warm-up jacket",
+      "category": "jackets",
+      "concept_features": [
+        "Sport shoulder articulation",
+        "vented back",
+        "movement-first cut."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "kungen-hood",
+      "code": "KUNGEN-HOOD",
+      "name": "Dossier hoodie",
+      "category": "hoodies",
+      "concept_features": [
+        "Small KUNGEN chest mark",
+        "large back dossier graphic",
+        "double-layer hood."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "mora-hood",
+      "code": "MORA-HOOD",
+      "name": "Warm shell hoodie",
+      "category": "hoodies",
+      "concept_features": [
+        "Asymmetric shoulder panel",
+        "soft inner face",
+        "yellow cord detail."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "reaper-hood",
+      "code": "REAPER-HOOD",
+      "name": "Code hoodie",
+      "category": "hoodies",
+      "concept_features": [
+        "Minimal source-mark print",
+        "structured hood",
+        "hidden phone pocket."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "dak-hood",
+      "code": "DAK-HOOD",
+      "name": "System hoodie",
+      "category": "hoodies",
+      "concept_features": [
+        "Modular chest patch area",
+        "clean sleeve geometry",
+        "reinforced cuffs."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "pytyliki-hood",
+      "code": "PYTYLIKI-HOOD",
+      "name": "Field hoodie",
+      "category": "hoodies",
+      "concept_features": [
+        "Instrument-pocket inspired pouch layout",
+        "tonal seam grid."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "ventu-hood",
+      "code": "VENTU-HOOD",
+      "name": "Waveform hoodie",
+      "category": "hoodies",
+      "concept_features": [
+        "Sound-wave graphic panel",
+        "studio pocket layout",
+        "soft heavyweight knit."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "moontreach-hood",
+      "code": "MOONTREACH-HOOD",
+      "name": "Night route hoodie",
+      "category": "hoodies",
+      "concept_features": [
+        "Reflective path details",
+        "zip-secure pocket",
+        "articulated hood."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "nun-hood",
+      "code": "NUN-HOOD",
+      "name": "Minimal engineer hoodie",
+      "category": "hoodies",
+      "concept_features": [
+        "Monochrome front",
+        "technical back yoke",
+        "reduced hardware."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "sambu-hood",
+      "code": "SAMBU-HOOD",
+      "name": "Ops hoodie",
+      "category": "hoodies",
+      "concept_features": [
+        "Interchangeable sleeve patch",
+        "dual-density hood",
+        "reinforced pouch."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "potreby-hood",
+      "code": "POTREBY-HOOD",
+      "name": "Arena hoodie",
+      "category": "hoodies",
+      "concept_features": [
+        "Athletic cut",
+        "stretch side gussets",
+        "fighter ID label position."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "kungen-tee",
+      "code": "KUNGEN-TEE",
+      "name": "KUNGEN identity tee",
+      "category": "tees",
+      "concept_features": [
+        "Small front wordmark",
+        "monochrome back archetype plate."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "mora-tee",
+      "code": "MORA-TEE",
+      "name": "Mora motion tee",
+      "category": "tees",
+      "concept_features": [
+        "Diagonal shoulder panel and minimal motion graphic."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "reaper-tee",
+      "code": "REAPER-TEE",
+      "name": "Code language tee",
+      "category": "tees",
+      "concept_features": [
+        "Typography-led source motif",
+        "clean back print."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "dak-tee",
+      "code": "DAK-TEE",
+      "name": "System identity tee",
+      "category": "tees",
+      "concept_features": [
+        "Large geometric DAK system mark",
+        "restrained signal accent."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "pytyliki-tee",
+      "code": "PYTYLIKI-TEE",
+      "name": "Measurement tee",
+      "category": "tees",
+      "concept_features": [
+        "Technical measurement grid",
+        "small tool-series ID."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "ventu-tee",
+      "code": "VENTU-TEE",
+      "name": "Audio waveform tee",
+      "category": "tees",
+      "concept_features": [
+        "Original waveform illustration and studio-series label."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "moontreach-tee",
+      "code": "MOONTREACH-TEE",
+      "name": "Transit map tee",
+      "category": "tees",
+      "concept_features": [
+        "Abstract branching route graphic",
+        "reflective micro-mark concept."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "nun-tee",
+      "code": "NUN-TEE",
+      "name": "Minimal technical tee",
+      "category": "tees",
+      "concept_features": [
+        "Small triangular emblem and three-stroke sleeve detail."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "sambu-tee",
+      "code": "SAMBU-TEE",
+      "name": "Experimental lab tee",
+      "category": "tees",
+      "concept_features": [
+        "Modular graphic blocks and experimental series ID."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "potreby-tee",
+      "code": "POTREBY-TEE",
+      "name": "Arena series tee",
+      "category": "tees",
+      "concept_features": [
+        "Original fighter silhouette graphic",
+        "no licensed character art."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "kungen-1",
+      "code": "KUNGEN-1",
+      "name": "Mid-range trainer",
+      "category": "sneakers",
+      "concept_features": [
+        "Stable flat contact platform",
+        "reinforced lateral cage",
+        "low-profile upper."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "mora-1",
+      "code": "MORA-1",
+      "name": "Everyday adaptive sneaker",
+      "category": "sneakers",
+      "concept_features": [
+        "Flexible forefoot",
+        "cushioned heel",
+        "clean panel transitions."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "reaper-1",
+      "code": "REAPER-1",
+      "name": "Technical runner",
+      "category": "sneakers",
+      "concept_features": [
+        "Lightweight layered upper",
+        "structured heel counter",
+        "trace-line overlays."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "dak-1",
+      "code": "DAK-1",
+      "name": "Utility court sneaker",
+      "category": "sneakers",
+      "concept_features": [
+        "Durable toe wrap",
+        "stable sidewall",
+        "modular lace keeper."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "pytyliki-1",
+      "code": "PYTYLIKI-1",
+      "name": "Field inspection sneaker",
+      "category": "sneakers",
+      "concept_features": [
+        "Abrasion-resistant overlays",
+        "grippy outsole concept",
+        "protected eyelets."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "ventu-1",
+      "code": "VENTU-1",
+      "name": "Studio movement sneaker",
+      "category": "sneakers",
+      "concept_features": [
+        "Soft underfoot geometry",
+        "padded collar",
+        "waveform-inspired side panel."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "moontreach-1",
+      "code": "MOONTREACH-1",
+      "name": "Night transit sneaker",
+      "category": "sneakers",
+      "concept_features": [
+        "Reflective heel detail",
+        "secure lacing",
+        "stable tread blocks."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "nun-1",
+      "code": "NUN-1",
+      "name": "Minimal trainer",
+      "category": "sneakers",
+      "concept_features": [
+        "Reduced panel count",
+        "breathable mesh",
+        "clean outsole geometry."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "sambu-1",
+      "code": "SAMBU-1",
+      "name": "Experimental trainer",
+      "category": "sneakers",
+      "concept_features": [
+        "Layered upper panels",
+        "replaceable lace cage",
+        "modular trim."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    },
+    {
+      "id": "potreby-1",
+      "code": "POTREBY-1",
+      "name": "Arena court sneaker",
+      "category": "sneakers",
+      "concept_features": [
+        "Lateral stability structure",
+        "reinforced toe edge",
+        "quick-lock lace concept."
+      ],
+      "status": "visual_concept_only",
+      "production_status": "not_patterned_or_sampled",
+      "validation_required": [
+        "technical flats front/back/side",
+        "measured garment specifications",
+        "graded size chart",
+        "materials and trim BOM",
+        "wear and durability samples",
+        "rights and trademark review"
+      ]
+    }
+  ]
+}
