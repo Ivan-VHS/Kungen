@@ -2,7 +2,7 @@
 
 ## School identity
 
-**KUNGEN Okinawan New-School Shotokan** is an authored modern synthesis. It does not claim ancient lineage, official JKA or Goju-ryu affiliation, or direct succession from a named Okinawan school. Okinawan culture informs the school's ethos; Shotokan provides the technical and educational backbone; modern cross-training supports carefully defined areas without displacing that backbone.
+**KUNGEN Okinawan New-School Shotokan** is an authored modern synthesis. It does not claim ancient lineage, official JKA or Goju-ryu affiliation, or direct succession from a named Okinawan school. Okinawan culture informs the school's ethos; Shotokan provides the technical and educational backbone. Material from other disciplines may appear only as comparative context or when adapted to a clear karate learning objective; it does not create an independent non-karate programme.
 
 The curriculum is organized around clear structure, economical effort, controlled distance, repeatable mechanics and responsible training.
 
@@ -29,7 +29,7 @@ Japanese terms used as general technical vocabulary retain their accepted meanin
 
 ## Technical doctrine
 
-Shotokan kihon, kata and body mechanics remain the base. The method preserves the established Kungen principles: low and stable movement where the exercise calls for it; economical amplitude; short diagonal steps for positional change; a clear side-line fist action; a direct lead-leg kick connected to controlled support-leg rotation; and combinations supported by selected boxing and Muay Thai mechanics.
+Shotokan kihon, kata and body mechanics remain the base. The method preserves the established Kungen principles: low and stable movement where the exercise calls for it; economical amplitude; short diagonal steps for positional change; a clear side-line fist action; a direct lead-leg kick connected to controlled support-leg rotation; and combinations informed only by supplementary movement mechanics that have been adapted to a stated karate learning objective and reviewed within the KUNGEN curriculum.
 
 Grounded movement, balance recovery, clinch and throwing material are taught as distinct domains with explicit prerequisites and safety boundaries. No single training motif replaces the wider technical curriculum. Each mechanic must be described, demonstrated, tested and assessed independently before it is combined with another.
 
