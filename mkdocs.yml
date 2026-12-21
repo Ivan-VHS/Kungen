@@ -62,8 +62,8 @@ nav:
       - Идентичность Kungen: school/identity.md
       - Преемственность и развитие KUNGEN: school/continuity-and-transmission.md
       - Додзё-кун: school/dojo-kun.md
-      - Plague Flyte — единый стандарт качества KUNGEN: school/plague-flyte-standard.md
-      - "Архив: SHIN-GI-TAI": school/shin-gi-tai-standard.md
+      - SHIN-GI-TAI — единый стандарт KUNGEN: school/shin-gi-tai-standard.md
+      - "Архив: THE QUIET FORM": school/quiet-form-standard.md
       - Пятиосие KUNGEN: school/five-functional-pillars.md
       - Историческая основа: school/history.md
   - Айдентика:
@@ -72,6 +72,7 @@ nav:
       - Архив: System Specification v1.0: design/brand-system-spec-v1.md
   - Метод:
       - Полная методология Kungen: method/core-methodology.md
+      - "Имплозивная собранность — методическая модель SHIN-GI-TAI": method/implosive-organization.md
       - Архитектура системы: method/architecture.md
       - Каталог одиночных техник: method/technique-library.md
       - Визуальный атлас техники и Renkei: method/visual-atlas.md
