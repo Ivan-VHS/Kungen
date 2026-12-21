@@ -1,0 +1,71 @@
+from __future__ import annotations
+
+import json
+from pathlib import Path
+import tempfile
+import unittest
+
+from tools.practice_journal import append_session, load_sessions, summarize_sessions
+
+
+class PracticeJournalTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.store = Path(self.temp.name) / "practice.jsonl"
+
+    def tearDown(self):
+        self.temp.cleanup()
+
+    def test_sessions_append_and_round_trip_without_rewriting_history(self):
+        first = append_session(
+            self.store, duration_minutes=25, focus="kihon",
+            notes="stance and straight punches", session_date="2026-12-18",
+        )
+        second = append_session(
+            self.store, duration_minutes=40, focus="kata", mode="supervised",
+            notes="coach reviewed timing", session_date="2026-12-19",
+        )
+        loaded = load_sessions(self.store)
+        self.assertEqual([item["id"] for item in loaded], [first["id"], second["id"]])
+        self.assertEqual(len(self.store.read_text(encoding="utf-8").splitlines()), 2)
+        self.assertEqual(oct(self.store.stat().st_mode & 0o777), "0o600")
+
+    def test_summary_counts_minutes_by_focus(self):
+        sessions = [
+            append_session(self.store, duration_minutes=20, focus="kihon"),
+            append_session(self.store, duration_minutes=30, focus="kata"),
+            append_session(self.store, duration_minutes=10, focus="kihon"),
+        ]
+        report = summarize_sessions(sessions)
+        self.assertEqual(report["session_count"], 3)
+        self.assertEqual(report["total_minutes"], 60)
+        self.assertEqual(report["minutes_by_focus"], {"kata": 30, "kihon": 30})
+        self.assertIn("not a rank", report["interpretation"])
+
+    def test_invalid_duration_focus_and_date_are_rejected(self):
+        with self.assertRaises(ValueError):
+            append_session(self.store, duration_minutes=0, focus="kata")
+        with self.assertRaises(ValueError):
+            append_session(self.store, duration_minutes=10, focus="invented")
+        with self.assertRaises(ValueError):
+            append_session(self.store, duration_minutes=10, focus="kata", session_date="not-a-date")
+
+    def test_symlink_store_is_rejected(self):
+        target = Path(self.temp.name) / "real.jsonl"
+        target.write_text("", encoding="utf-8")
+        link = Path(self.temp.name) / "link.jsonl"
+        try:
+            link.symlink_to(target)
+        except (OSError, NotImplementedError):
+            self.skipTest("symlinks are unavailable on this platform")
+        with self.assertRaisesRegex(ValueError, "symbolic link"):
+            append_session(link, duration_minutes=10, focus="kata")
+
+    def test_corrupt_history_fails_closed(self):
+        self.store.write_text('{"broken":\n', encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "invalid JSON"):
+            load_sessions(self.store)
+
+
+if __name__ == "__main__":
+    unittest.main()
