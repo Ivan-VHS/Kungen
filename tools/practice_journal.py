@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 from collections import Counter
 from datetime import date, datetime, timezone
+import errno
 import json
 import os
 from pathlib import Path
@@ -129,7 +130,7 @@ def _read_store_bytes(path: Path) -> bytes | None:
     try:
         descriptor = os.open(path, flags)
     except OSError as error:
-        if getattr(error, "errno", None) in {getattr(os, "ELOOP", -1)}:
+        if error.errno == errno.ELOOP:
             raise ValueError("practice store must not be a symbolic link") from error
         raise
 
