@@ -467,3 +467,51 @@ html[data-theme="light"] .brand-mark .mark-dark { display:none; }
 html[data-theme="light"] .brand-mark .mark-light { display:block; }
 html[data-theme="dark"] .brand-mark .mark-dark { display:block; }
 html[data-theme="dark"] .brand-mark .mark-light { display:none; }
+
+
+/* Touch ergonomics: preserve the compact desktop rhythm, enlarge controls on touch layouts. */
+@media (max-width: 900px) {
+  .nav-link,
+  .workspace-switch,
+  .workspace-popover button,
+  .side-help,
+  .sidebar-repo {
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 640px) {
+  .mobile-toggle,
+  .icon-button,
+  .github-link,
+  .command-trigger {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .mobile-toggle,
+  .icon-button,
+  .github-link,
+  .command-trigger {
+    width: 44px;
+    height: 44px;
+  }
+
+  .nav-link { min-height: 44px; }
+  .view-switch button,
+  .segmented button,
+  .filter-chip,
+  .more-menu button,
+  .more-menu a,
+  .button-primary,
+  .button-secondary,
+  .button-quiet {
+    min-height: 44px;
+  }
+
+  .more-menu button,
+  .more-menu a {
+    display: flex;
+    align-items: center;
+  }
+}
