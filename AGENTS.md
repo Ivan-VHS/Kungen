@@ -1,25 +1,11 @@
-# Repository Agent Rules
+# Kungen repository instructions
 
-Read [README.md](README.md), [ARCHITECTURE.md](ARCHITECTURE.md), [PRODUCT_SYSTEM.md](PRODUCT_SYSTEM.md), [CONTROL_CENTER.md](CONTROL_CENTER.md) and the relevant source, safety and media-licensing records before making changes.
+Kungen is the authoritative home of KUNGEN karate-dō school doctrine, curriculum, technical vocabulary, THE QUIET FORM and school-specific governance. Follow `docs/REPOSITORY_BOUNDARIES_ADP_V1.md` and the [canonical ADP domain ownership policy](https://github.com/Ivan-VHS/Reaper/blob/adp/domain-boundaries-20261213/docs/ADAPTIVE_DISTILLATION_AND_DOMAIN_OWNERSHIP_V1.md).
 
-
-
-## Continuity Doctrine — mandatory
-
-Before changing code, data, documentation, automation, CI or release behavior, read [Continuity Doctrine v1](docs/CONTINUITY_DOCTRINE_V1.md).
-
-- Treat its ten laws and all 100 controls (C001–C100) as normative repository rules.
-- Each control must have a stack-native executable tool, validator, test, CI gate, runtime guard or equivalent verifiable mechanism, with owner and evidence. No empty controls, waivers or inapplicable status.
-- Preserve existing repository-specific architecture, ownership, security, product and AutoForge rules. The doctrine supplements them; it does not authorize cross-repository ownership changes or generic rewrites.
-- Do not use names, characters, factions, places, slogans, symbols, distinctive iconography or copied text from another fictional setting. Keep all terminology original and neutral.
-- Do not claim implementation or production readiness from a policy, roadmap, mock, manifest, catalog or unrun check. Report exact evidence and remaining gaps.
-- For every change, preserve contracts, use bounded resources, test failure paths, keep rollback possible and update the evidence ledger.
-
-
-## Kungen-specific safeguards
-
-- This repository is a personal learning and reference system, not an official federation, certification authority or claim of an authenticated lineage.
-- Separate sourced reference material, personal observations, experimental notes and instructor-dependent material.
-- Do not present unsafe solo drills as universally suitable. Clearly identify practices that require a qualified instructor, training partner or suitable training space.
-- Preserve image/video licenses, source attribution and consent boundaries. Never invent provenance or medical benefits.
-- Prefer practical, verifiable instruction over decorative claims or unsupported completeness.
+- Preserve the identity **Okinawan New-School Shotokan Kungen**: a modern authorial synthesis, not a claimed ancient lineage or official affiliation.
+- Keep historical evidence, pedagogical interpretation and original Kungen material visibly distinct.
+- THE QUIET FORM remains the impersonal method/design standard.
+- Keep curriculum, technical standards, assessment, competition and safety protocols coherent with the school's normative documents.
+- Do not turn Kungen into a generic martial-arts encyclopedia or a host for unrelated software/project material.
+- Do not import peer software modules or create runtime dependencies on software repositories.
+- Adapt external ideas only after attribution and compatibility review; the source system does not become an authoritative Kungen rule by being imported.
