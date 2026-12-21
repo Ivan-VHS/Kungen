@@ -17,6 +17,12 @@
       "title": "Системные приложения",
       "items": [
         {
+          "name": "KUNGEN Dojo Kit",
+          "path": "mini-apps/index.html",
+          "detail": "Локальное приложение-контейнер с 5 мини-приложениями этого репозитория.",
+          "status": "host"
+        },
+        {
           "name": "Digital Handbook Index",
           "path": "docs/index.md",
           "detail": "Главная точка навигации по учебнику.",
