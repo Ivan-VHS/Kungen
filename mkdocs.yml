@@ -1,4 +1,5 @@
 site_name: Kungen — учебник школы
+favicon: assets/identity/kungen-mark-v2.svg
 site_description: Методика, философия и справочник авторской системы карате Kungen
 site_url: https://ivan-vhs.github.io/Kungen/
 repo_url: https://github.com/Ivan-VHS/Kungen
@@ -12,7 +13,7 @@ theme:
   name: material
   language: ru
   font: false
-  logo: assets/identity/kungen-mark.svg
+  logo: assets/identity/kungen-mark-v2.svg
   favicon: assets/identity/kungen-mark.svg
   features:
     - navigation.sections
@@ -24,8 +25,8 @@ theme:
   palette:
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: purple
-      accent: indigo
+      primary: black
+      accent: deep orange
     - media: "(prefers-color-scheme: light)"
       scheme: default
       primary: indigo
@@ -68,12 +69,7 @@ nav:
   - Айдентика:
       - Визуальная система: design/visual-identity.md
       - System Specification v2.0: design/brand-system-spec-v2.md
-      - KUNGEN PRISM FIELD: design/kungen-prism-field.md
-      - Редакционная архитектура: design/editorial-and-graphic-applications.md
-      - Семиузор KUNGEN: design/kungen-semiuzor-editorial-system.md
-      - Архив PRISM FIELD: design/kungen-prism-field-archive.md
-      - Archive — System Specification v1.0: design/brand-system-spec-v1.md
-  - UI/UX и цифровая система: UTKA_UNIFIED_UI_UX_2026.md
+      - Архив: System Specification v1.0: design/brand-system-spec-v1.md
   - Метод:
       - Полная методология Kungen: method/core-methodology.md
       - Архитектура системы: method/architecture.md
@@ -134,6 +130,7 @@ nav:
   - Философия:
       - Mono no aware: philosophy/mono-no-aware.md
   - Практика:
+      - Дневник практики: practice/training-notes.md
       - Домашняя практика и безопасность: practice/home-practice.md
       - Практический комплекс: practice/practical-complex.md
   - Учебная карта:
@@ -167,7 +164,10 @@ nav:
       - Рамка правил — обоснование: sport/competition-rules-framework.md
       - Правовой обзор и резервный маршрут: sport/ukraine-recognition-roadmap.md
   - Справочник:
+      - Практический стандарт KUNGEN: reference/practitioner-standard.md
+      - Карта репозитория: reference/repository-map.md
       - Стандарт авторской номенклатуры: reference/naming-standard.md
+      - Стандарт анонимизации персонажей: reference/anonymization-standard.md
       - Глоссарий: reference/glossary.md
       - Стандарт редакции: reference/editorial-standard.md
       - Единый стандарт документации: UNIFIED_DOCUMENTATION_STANDARD.md

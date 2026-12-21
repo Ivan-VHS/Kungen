@@ -4,10 +4,10 @@
 
 ## История карате и Shotokan
 
-1. **Japan Karate Association — A Brief History of the Japan Karate Association.** Окинавское происхождение ранних форм карате, преподавание Фунакоси и создание JKA.  
+1. **Japan Karate Association — A Brief History of the Japan Karate Association.** Окинавское происхождение ранних форм карате, распространение карате в Японии и создание JKA.  
    https://www.jka.or.jp/en/about-jka/history/
 
-2. **Japan Karate Association — Supreme Master Funakoshi Gichin.** Биографические сведения, учителя Фунакоси, демонстрация 1922 года, зал Shotokan и JKA.  
+2. **Japan Karate Association — Historical profile of an early Shotokan teacher.** Дополнительный институциональный исторический материал о раннем преподавании карате и становлении Shotokan.   
    https://www.jka.or.jp/en/about-jka/supreme-master-funakoshi-gichin/
 
 3. **Okinawa Karate — History of Okinawa Karate.** Традиции карате Окинавы и исторические региональные линии.  
@@ -101,7 +101,7 @@
 
 - **Japan Karate Association — Techniques:** взаимосвязь kihon, kata и kumite. https://www.jka.or.jp/en/about-jka/techniques/
 - **Okinawa Karate Kaikan:** культурный контекст Окинавы и история карате. https://www.okinawa-karate.jp/en/
-- **IOGKF International — Goju-Ryu History:** отдельная история Goju-ryu и роль Тёдзюна Мияги. https://iogkf.com/goju-ryu-history/
+- **IOGKF International — Goju-Ryu History:** отдельная история Goju-ryu и основные этапы развития традиции. https://iogkf.com/goju-ryu-history/
 - **World Karate Federation — Documents:** первоисточник актуальных правил соревнований WKF; перед турниром проверяется действующая редакция. https://www.wkf.net/documents
 
 Подробная иерархия и принципы применения источников изложены в [едином стандарте Kungen](../method/okinawan-new-school-shotokan.md).
@@ -134,6 +134,6 @@
 
 ## Архивная библиографическая запись раннего исследовательского этапа
 
-**Автор неизвестен. «Хёрай. Японские сказания о вещах не совсем обычных».** Электронный FB2-сборник, предоставленный для раннего этапа разработки. В метаданных автор обозначен как неизвестный; во вступлении указано, что перевод с английского и составление сборника выполнены И. В. Макаровым.
+**Архивная запись. «Хёрай. Японские сказания о вещах не совсем обычных».** Электронный FB2-сборник, предоставленный для раннего этапа разработки. В метаданных автор обозначен как неизвестный; персональные данные переводчика и составителя в текущей редакции не воспроизводятся.
 
 Запись сохранена только для прозрачности истории редакций. Данный сборник больше не служит источником названий, системы названий и функциональных моделей, визуальной айдентики или действующей методики KUNGEN. Все оставшиеся полезные педагогические идеи переработаны в самостоятельную систему **KUNGEN-18** без имён героев, сюжетных последовательностей и узнаваемых художественных элементов. Актуальные документы: [KUNGEN-18 — принципы](../method/kungen-18-principles.md), [18-недельный цикл](../curriculum/kungen-18-week-cycle.md), [36 учебных форм](../method/kungen-18-forms.md).
