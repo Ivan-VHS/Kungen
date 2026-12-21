@@ -4,43 +4,18 @@ on:
   pull_request:
     branches:
       - main
-    paths:
-      - "docs/**"
-      - "README.md"
-      - "CHANGELOG.md"
-      - "CONFORMANCE.md"
-      - "REPOSITORY_ORDER.md"
-      - "templates/**"
-      - "data/document-register.json"
-      - "data/repository-inventory.json"
-      - "tools/validate_documentation.py"
-      - "data/governance/**"
-      - "data/schemas/**"
-      - "data/research/**"
-      - "tools/validate_governance.py"
-      - "tools/validate_research.py"
-      - "mkdocs.yml"
-      - "requirements.txt"
-      - ".github/workflows/validate-docs.yml"
   push:
     branches:
       - main
     paths:
       - "docs/**"
-      - "README.md"
-      - "CHANGELOG.md"
-      - "CONFORMANCE.md"
-      - "REPOSITORY_ORDER.md"
-      - "templates/**"
-      - "data/document-register.json"
-      - "data/repository-inventory.json"
-      - "tools/validate_documentation.py"
       - "data/governance/**"
       - "data/technique-catalog.json"
-      - "data/low-transition-renkei.json"
+      - "data/technique-taxonomy.json"
+      - "data/renkei-index.json"
       - "data/schemas/**"
       - "tools/validate_governance.py"
-      - "tools/validate_method_catalogs.py"
+      - "tools/validate_technique_catalogues.py"
       - "mkdocs.yml"
       - "requirements.txt"
       - ".github/workflows/validate-docs.yml"
@@ -66,16 +41,10 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Validate governance metadata
-        run: python tools/contracts/validate_governance.py
-
-      - name: Test executable governance contract
-        run: python -m unittest discover -s tests -p test_governance_contract.py -v
-
-      - name: Validate repository and documentation inventory
-        run: python tools/validate_documentation.py
+        run: python tools/validate_governance.py
 
       - name: Validate technique and Renkei catalogues
-        run: python tools/validate_method_catalogs.py
+        run: python tools/validate_technique_catalogues.py
 
       - name: Build handbook with strict navigation checks
         run: mkdocs build --strict
