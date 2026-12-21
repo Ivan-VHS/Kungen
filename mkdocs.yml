@@ -69,8 +69,15 @@ nav:
       - Историческая основа: school/history.md
   - Айдентика:
       - Визуальная система: design/visual-identity.md
-      - System Specification v2.0: design/brand-system-spec-v2.md
-      - Архив: System Specification v1.0: design/brand-system-spec-v1.md
+      - Полный брендбук v3.0: design/brand-system-spec-v3.md
+      - Визуальная система: design/visual-identity.md
+      - Архив — System Specification v2.0: design/brand-system-spec-v2.md
+      - Архив — PRISM FIELD v2.0: design/kungen-prism-field.md
+      - Редакционная архитектура v3.0: design/editorial-and-graphic-applications.md
+      - Семиузор KUNGEN: design/kungen-semiuzor-editorial-system.md
+      - Архив PRISM FIELD: design/kungen-prism-field-archive.md
+      - Archive — System Specification v1.0: design/brand-system-spec-v1.md
+  - UI/UX и цифровая система: UTKA_UNIFIED_UI_UX_2026.md
   - Метод:
       - Полная методология Kungen: method/core-methodology.md
       - "Имплозивная собранность — методическая модель SHIN-GI-TAI": method/implosive-organization.md

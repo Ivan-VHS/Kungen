@@ -1,4 +1,4 @@
-# KUNGEN — моя рабочая тетрадь по карате
+\n## KUNGEN Brandbook v3.0\n\nThe current visual identity, brand tokens, logo geometry, typography, application templates and accessibility rules are defined in [docs/design/brand-system-spec-v3.md](docs/design/brand-system-spec-v3.md). The canonical token source is [data/brand-tokens.json](data/brand-tokens.json).\n\n# Kungen — школа, методика и цифровой учебник
 
 ![KUNGEN](docs/visual-atlas/assets/kungen-hero.svg)
 

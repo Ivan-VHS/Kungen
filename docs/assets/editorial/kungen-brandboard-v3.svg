@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+<title id="title">KUNGEN Brandboard v3.0</title><desc id="desc">Sumi, Kinari, Shu and Ishi brand palette, geometric axis-and-angle mark, typography, grid and graphic principles.</desc>
+<rect width="1600" height="1000" fill="#F2EEE5"/>
+<text x="72" y="68" font-family="JetBrains Mono,monospace" font-size="18" letter-spacing="4" fill="#686B65">KUNGEN / BRAND SYSTEM 03.0</text>
+<text x="72" y="166" font-family="Inter Tight,Arial,sans-serif" font-size="92" font-weight="800" fill="#252622">KUNGEN</text>
+<text x="78" y="212" font-family="Inter,Arial,sans-serif" font-size="22" letter-spacing="4" fill="#686B65">KARATE-DŌ / OKINAWAN NEW-SCHOOL SHOTOKAN</text>
+<g transform="translate(95 310) scale(2.2)" fill="none" stroke="#252622" stroke-width="10" stroke-linecap="square"><path d="M20 12 V88"/><path d="M20 50 H56"/><path d="M45 68 L81 32"/></g>
+<text x="72" y="562" font-family="JetBrains Mono,monospace" font-size="16" fill="#686B65">AXIS / SHORT CONNECTION / 45° VECTOR</text>
+<g transform="translate(600 300)"><text x="0" y="0" font-family="JetBrains Mono,monospace" font-size="18" letter-spacing="3" fill="#686B65">CORE PALETTE</text>
+<rect x="0" y="28" width="210" height="145" fill="#252622"/><rect x="210" y="28" width="210" height="145" fill="#F2EEE5" stroke="#D8D4CA"/><rect x="420" y="28" width="210" height="145" fill="#AD432F"/><rect x="630" y="28" width="210" height="145" fill="#686B65"/>
+<g font-family="JetBrains Mono,monospace" font-size="17" fill="#252622"><text x="0" y="205">SUMI / #252622</text><text x="210" y="205">KINARI / #F2EEE5</text><text x="420" y="205">SHU / #AD432F</text><text x="630" y="205">ISHI / #686B65</text></g></g>
+<g transform="translate(600 600)"><text x="0" y="0" font-family="JetBrains Mono,monospace" font-size="18" letter-spacing="3" fill="#686B65">TYPE &amp; GRAPHIC GRAMMAR</text>
+<text x="0" y="66" font-family="Inter Tight,Arial,sans-serif" font-size="54" font-weight="800" fill="#252622">STRUCTURE / ANGLE</text>
+<text x="0" y="110" font-family="Inter,Arial,sans-serif" font-size="24" fill="#686B65">Clear editorial hierarchy, wide negative space.</text>
+<path d="M0 148 H840" stroke="#D8D4CA" stroke-width="2"/>
+<path d="M40 260 V180 M40 220 H112 M85 260 L165 180" stroke="#252622" stroke-width="8" fill="none" stroke-linecap="square"/>
+<path d="M190 260 H430" stroke="#AD432F" stroke-width="4"/><circle cx="190" cy="260" r="6" fill="#AD432F"/><circle cx="310" cy="260" r="6" fill="#AD432F"/><circle cx="430" cy="260" r="6" fill="#AD432F"/>
+<text x="500" y="254" font-family="JetBrains Mono,monospace" font-size="16" fill="#686B65">AXIS · 45° · POINT ROUTE · GROUND LINE</text></g>
+<path d="M72 930 H1528" stroke="#D8D4CA" stroke-width="2"/><text x="72" y="966" font-family="Inter,Arial,sans-serif" font-size="17" fill="#252622">Минимум лишнего движения. Максимум осмысленного действия.</text><text x="1528" y="966" text-anchor="end" font-family="JetBrains Mono,monospace" font-size="16" fill="#686B65">V3.0 / 2026</text>
+</svg>

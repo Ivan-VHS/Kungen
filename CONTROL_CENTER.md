@@ -1,4 +1,4 @@
-# Kungen — System Control Center
+## KUNGEN brandbook v3.0\n\nThe current identity standard is [docs/design/brand-system-spec-v3.md](docs/design/brand-system-spec-v3.md); the design tokens are in [data/brand-tokens.json](data/brand-tokens.json).\n\n---\n\n# Kungen — System Control Center
 
 **Главное приложение-навигатор:** `control-center/index.html`
 
@@ -50,7 +50,7 @@
 ### Графика и дизайн
 
 - **Visual Identity** — `docs/design/visual-identity.md`: Норматив визуальной идентичности. [docs]
-- **KUNGEN Brandboard** — `docs/assets/editorial/kungen-brandboard-v2.svg`: Векторный обзор визуальной системы. [docs]
+- **KUNGEN Brandboard** — `docs/assets/editorial/kungen-brandboard-v3.svg`: Векторный обзор визуальной системы. [docs]
 - **KUNGEN Mark** — `docs/assets/identity/kungen-mark.svg`: Основной векторный знак школы. [docs]
 - **Lesson Card Template** — `docs/assets/editorial/lesson-card-template.svg`: Шаблон учебной карточки. [docs]
 

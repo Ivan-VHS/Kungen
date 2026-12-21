@@ -1,10 +1,25 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "brand": "KUNGEN",
-  "version": "2.0.0",
-  "direction": "Okinawan Neo-Modern Shotokan",
+  "version": "3.0.0",
+  "direction": "Okinawan Neo-Modern / Axis-Angle Identity",
+  "identity": {
+    "primary_name": "KUNGEN",
+    "full_name": "KUNGEN KARATE-DŌ",
+    "spoken_name_ru": "КУНГЕН",
+    "katakana": "クンゲン",
+    "method_standard": "PLAGUE FLYTE",
+    "curriculum_core": [
+      "Kihon",
+      "Kata",
+      "Bunkai",
+      "Kumite",
+      "Dōjō Kun"
+    ],
+    "positioning": "Authorial modern school rooted in Okinawan karate and using Shotokan as its technical and educational core"
+  },
   "palette": {
-    "CLR-BASE-01": {
+    "SUMI": {
       "name": "Sumi",
       "hex": "#252622",
       "rgb": [
@@ -12,15 +27,9 @@
         38,
         34
       ],
-      "cmyk": [
-        3,
-        0,
-        11,
-        85
-      ],
-      "role": "primary_dark_structure"
+      "role": "primary_ink_and_dark_field"
     },
-    "CLR-BASE-02": {
+    "KINARI": {
       "name": "Kinari",
       "hex": "#F2EEE5",
       "rgb": [
@@ -28,15 +37,9 @@
         238,
         229
       ],
-      "cmyk": [
-        0,
-        2,
-        5,
-        5
-      ],
-      "role": "primary_light_surface"
+      "role": "primary_light_surface_and_negative_space"
     },
-    "CLR-ACCENT-01": {
+    "SHU": {
       "name": "Shu",
       "hex": "#AD432F",
       "rgb": [
@@ -44,15 +47,9 @@
         67,
         47
       ],
-      "cmyk": [
-        0,
-        61,
-        73,
-        32
-      ],
-      "role": "restrained_kinovari_accent"
+      "role": "single_functional_accent_for_focus_and_action"
     },
-    "CLR-SYS-01": {
+    "ISHI": {
       "name": "Ishi",
       "hex": "#686B65",
       "rgb": [
@@ -60,108 +57,64 @@
         107,
         101
       ],
-      "cmyk": [
-        3,
-        0,
-        6,
-        58
-      ],
-      "role": "supporting_slate_and_grid"
-    },
-    "CLR-NEUTRAL-01": {
-      "name": "Graphite",
-      "hex": "#66656F",
-      "rgb": [
-        102,
-        101,
-        111
-      ],
-      "role": "error_stop_only"
+      "role": "secondary_neutral_and_information"
     }
   },
   "color_ratio": {
-    "base_neutral_percent": 70,
-    "secondary_contrast_percent": 20,
-    "accent_max_percent": 10,
-    "supporting_gray": "hierarchy_and_rules",
-    "error_red": "status_only"
+    "kinari_percent": 70,
+    "sumi_percent": 20,
+    "ishi_percent": 7,
+    "shu_percent": 3,
+    "shu_max_percent": 10
   },
   "mark": {
-    "primary": "docs/assets/identity/kungen-mark-v2.svg",
-    "reverse": "docs/assets/identity/kungen-mark-v2-reverse.svg",
-    "accent": "docs/assets/identity/kungen-mark-v2-shu.svg",
-    "view_box": [
-      0,
-      0,
-      100,
-      100
-    ],
-    "module_step": 10,
-    "stroke_width": 10,
-    "stroke": "constant",
+    "primary": "docs/assets/identity/kungen-mark.svg",
+    "reverse": "docs/assets/identity/kungen-mark-reverse.svg",
+    "wordmark": "docs/assets/identity/kungen-wordmark-horizontal.svg",
+    "avatar": "docs/assets/identity/kungen-avatar.svg",
     "geometry": {
-      "vertical_axis": {
-        "from": [
-          20,
-          10
-        ],
-        "to": [
-          20,
-          90
-        ]
-      },
-      "transverse_link": {
-        "from": [
-          20,
-          50
-        ],
-        "to": [
-          55,
-          50
-        ]
-      },
-      "angular_vector": {
-        "from": [
-          55,
-          50
-        ],
-        "to": [
-          85,
-          20
-        ],
-        "angle_degrees": 45
-      }
+      "view_box": [
+        0,
+        0,
+        100,
+        100
+      ],
+      "base_grid": 100,
+      "module": 10,
+      "stroke": 10,
+      "axis": "vertical",
+      "connector": "short_horizontal",
+      "vector_angle_degrees": 45
     },
-    "corner_system": [
-      90,
-      45
-    ],
-    "clear_space_factor": 0.5,
-    "minimum_reproduction": {
-      "print_mm": 20,
-      "digital_px": 24
-    },
-    "allowed_pairs": [
-      "Sumi on Kinari",
-      "Kinari on Sumi",
-      "Shu on Kinari"
-    ],
-    "forbid_gradient": true,
-    "forbid_texture_under_mark": true,
-    "forbid_shadow": true,
-    "forbid_glow": true,
-    "forbid_perspective": true,
-    "forbid_manual_proportion_changes": true
+    "clear_space": "0.5H",
+    "min_print_mm": 20,
+    "min_digital_px": 24,
+    "one_color": true,
+    "effects_forbidden": [
+      "gradient",
+      "glow",
+      "shadow",
+      "texture_inside_mark",
+      "perspective_distortion",
+      "cropping"
+    ]
   },
   "typography": {
-    "primary": {
+    "display": {
       "preferred": [
-        "Lato",
-        "Lato Medium"
+        "Inter Tight ExtraBold",
+        "Unbounded Black"
       ],
-      "display": [
-        "Lato Bold",
-        "Lato Semibold"
+      "fallback": [
+        "Arial Black",
+        "sans-serif"
+      ],
+      "usage": "short headlines_and_wordmark"
+    },
+    "body": {
+      "preferred": [
+        "Inter Tight",
+        "Inter"
       ],
       "fallback": [
         "Inter",
@@ -174,37 +127,6 @@
       ],
       "tracking": "moderate"
     },
-    "body": {
-      "preferred": [
-        "Lato Regular",
-        "Lato Medium"
-      ],
-      "fallback": [
-        "Inter",
-        "Arial",
-        "sans-serif"
-      ],
-      "line_height": [
-        1.45,
-        1.6
-      ],
-      "line_length_chars": [
-        55,
-        75
-      ]
-    },
-    "japanese": {
-      "preferred": [
-        "Noto Sans JP"
-      ],
-      "usage": "kana_and_kanji_when_required"
-    },
-    "editorial": {
-      "preferred": [
-        "Noto Serif"
-      ],
-      "use": "short_literary_fragments_only"
-    },
     "mono": {
       "preferred": [
         "JetBrains Mono",
@@ -215,72 +137,75 @@
         "Consolas",
         "monospace"
       ],
-      "numeric": "tabular"
+      "usage": "IDs_dates_metrics_and_technical_labels"
     }
   },
   "layout": {
     "base_unit_px": 8,
-    "mark_grid_base_step": 10,
+    "logo_grid": 100,
+    "print_margin_mm": 8,
+    "negative_space_min_percent": 30,
     "columns": {
       "desktop": 12,
       "tablet": 8,
-      "print": 6,
       "mobile": 4
-    },
-    "divider_px": 1,
-    "max_grid_breaks_per_screen_or_spread": 1
+    }
   },
-  "texture": {
-    "grain_percent": [
-      3,
-      5
+  "graphic_language": {
+    "motifs": [
+      "axis",
+      "45_degree_vector",
+      "short_connector",
+      "measured_arc",
+      "point_route",
+      "open_space",
+      "ground_line"
     ],
-    "default_enabled": false,
-    "forbid_under_mark": true
-  },
-  "motion": {
-    "duration_ms": [
-      150,
-      200
+    "textures": [
+      "raw_paper",
+      "cotton_weave",
+      "matte_wood",
+      "stone_grain"
     ],
-    "easing": "linear",
-    "bounce": false,
-    "shimmer": false,
-    "respect_reduced_motion": true
+    "no_gradients": true,
+    "no_decorative_kanji": true
   },
-  "uniform": {
-    "silhouette": [
-      "dense_cotton_karate-gi",
-      "matte_cotton_t-shirt"
+  "imagery": {
+    "style": "documentary_and_functional",
+    "preferred": "monochrome_or_low_saturation",
+    "shu_usage": "only_as_a_small_direction_or_focus_marker",
+    "do_not_copy_references": true
+  },
+  "curriculum": {
+    "modules": [
+      "KIHON",
+      "IDO",
+      "UCHI",
+      "KERI",
+      "UKE",
+      "KATA",
+      "KUMITE",
+      "SHIN-GI-TAI"
     ],
-    "logo_scale": "compact",
-    "mark_placement": [
-      "left_chest_compact",
-      "lapel_edge",
-      "sleeve"
+    "annual_cycles": [
+      "FOUNDATION",
+      "STRIKING EXPANSION",
+      "INTEGRATION",
+      "MASTERY"
     ],
-    "forbid_large_chest_or_back_print": true,
-    "patch_method": [
-      "embroidery",
-      "matte_silkscreen"
-    ]
+    "signature_accents": [
+      "low_adaptive_line",
+      "diagonal_mobility",
+      "side_drive",
+      "mae_geri",
+      "compact_sequences"
+    ],
+    "movement_quality_standard": "PLAGUE FLYTE / six quality vectors"
   },
-  "print": {
-    "paper": "Kinari_warm_neutral_uncoated_stock",
-    "cmyk_is_process_estimate": true,
-    "pantone_requires_proof": true,
-    "surface": "matte",
-    "shu_use": "spot_accent_only"
-  },
-  "accessibility": {
-    "wcag_small_text_minimum": "4.5:1",
-    "wcag_large_text_and_graphic_minimum": "3:1",
-    "measured_contrast": {
-      "Sumi_on_Kinari": 13.15,
-      "Shu_on_Kinari": 5.01,
-      "Ishi_on_Kinari": 4.67,
-      "Sumi_on_Shu": 2.92
-    },
-    "note": "Do not use Sumi on Shu for small text."
+  "rhythm": {
+    "reference": "Монументальная туша (Remastered)",
+    "bpm": 140,
+    "duration_seconds": 140.04,
+    "role": "shared training pulse; adaptable to exercise purpose, not a rigid timing mandate"
   }
 }
