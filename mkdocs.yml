@@ -144,6 +144,7 @@ nav:
   - Философия:
       - Mono no aware: philosophy/mono-no-aware.md
   - Практика:
+      - Учебный профиль и экипировка карате: design/karate-training-profile-and-equipment-v1.md
       - Дневник практики: practice/training-notes.md
       - Домашняя практика и безопасность: practice/home-practice.md
       - Практический комплекс: practice/practical-complex.md
@@ -178,8 +179,9 @@ nav:
       - Рамка правил — обоснование: sport/competition-rules-framework.md
       - Правовой обзор и резервный маршрут: sport/ukraine-recognition-roadmap.md
   - Справочник:
-      - Операционная модель документации: DOCUMENTATION_OPERATING_MODEL.md
-      - Исходный аудит репозитория: audit/repository-baseline-2026-12-13.md
+      - Стандарт предметной области KUNGEN: reference/project-scope-standard.md
+      - Практический стандарт KUNGEN: reference/practitioner-standard.md
+      - Карта репозитория: reference/repository-map.md
       - Стандарт авторской номенклатуры: reference/naming-standard.md
       - Стандарт анонимизации персонажей: reference/anonymization-standard.md
       - Глоссарий: reference/glossary.md

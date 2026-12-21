@@ -37,7 +37,7 @@ The handbook remains the source of truth. A future GUI or mobile client must con
 
 ## Method and safety architecture
 
-Shotokan kihon, kata and body mechanics remain the technical and educational base. Okinawan context is described carefully and does not imply an unverified lineage. Cross-training supports specifically defined learning areas without displacing the core curriculum. General Japanese terminology retains its accepted meaning; Kungen-authored names are marked as original school terminology.
+Shotokan kihon, kata and body mechanics remain the technical and educational base. Okinawan context is described carefully and does not imply an unverified lineage. Supplementary mechanics from other disciplines may appear only as clearly labelled comparative references or when adapted to a specific karate learning objective. They never create an independent non-karate curriculum or displace the Shotokan core. General Japanese terminology retains its accepted meaning; Kungen-authored names are marked as original school terminology.
 
 Every technique record includes purpose, prerequisites, movement phases, key mechanics, common errors, safety notes, partner intensity and assessment criteria. Partner practice progresses by consent, control and instructor supervision. Historical sources, accepted terminology and authored interpretations remain visibly distinct.
 

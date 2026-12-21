@@ -2,7 +2,11 @@
 
 **KUNGEN Okinawan New-School Shotokan** is an authored modern curriculum and digital handbook. It makes no claim of ancient lineage, official JKA/Goju-ryu affiliation or direct succession from a named Okinawan school. Shotokan is the technical and educational backbone; Okinawan context and carefully bounded cross-training are described without false attribution.
 
-## One curriculum graph
+**KUNGEN Okinawan New-School Shotokan** is an authored modern synthesis. It does not claim ancient lineage, official JKA or Goju-ryu affiliation, or direct succession from a named Okinawan school. Okinawan culture informs the school's ethos; Shotokan provides the technical and educational backbone. Material from other disciplines may appear only as comparative context or when adapted to a clear karate learning objective; it does not create an independent non-karate programme.
+
+The curriculum is organized around clear structure, economical effort, controlled distance, repeatable mechanics and responsible training.
+
+## One coherent curriculum
 
 ```text
 Kihon → Kata → Bunkai → Kumite → Review
@@ -27,7 +31,7 @@ Kihon → Kata → Bunkai → Kumite → Review
 
 Each technique is one structured record containing accepted term/plain name, purpose, prerequisites, context, movement phases, mechanics, common errors, safety, partner intensity, assessment criteria and provenance. General Japanese terminology keeps its accepted meaning; Kungen-authored terms are labelled as original. Renkei entries reference existing technique records rather than duplicating them.
 
-**Kungen Handbook** is the canonical publication and navigation surface, built from MkDocs content. The Technique Atlas, Kata/Bunkai Library, Renkei Catalogue, lesson sheets and optional practice tools are projections of the same curriculum data. A future desktop/mobile client must consume that data rather than create a second technique database. Practice logs do not alter official curriculum records; assessment sheets support but do not replace instructor judgment.
+Shotokan kihon, kata and body mechanics remain the base. The method preserves the established Kungen principles: low and stable movement where the exercise calls for it; economical amplitude; short diagonal steps for positional change; a clear side-line fist action; a direct lead-leg kick connected to controlled support-leg rotation; and combinations informed only by supplementary movement mechanics that have been adapted to a stated karate learning objective and reviewed within the KUNGEN curriculum.
 
 ## Presentation, safety and review
 
