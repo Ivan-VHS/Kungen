@@ -1,10 +1,10 @@
-# Kungen — Okinawan New-School Shotokan Architecture
+# Kungen — Karate-dō Method Architecture
 
 ## School identity
 
 **KUNGEN Okinawan New-School Shotokan** is an authored modern synthesis. It does not claim ancient lineage, official JKA or Goju-ryu affiliation, or direct succession from a named Okinawan school. Okinawan culture informs the school's ethos; Shotokan provides the technical and educational backbone; modern cross-training supports carefully defined areas without displacing that backbone.
 
-The curriculum is organized around clear structure, economical effort, controlled distance, repeatable mechanics and responsible training.
+The unifying method emphasizes economical movement, clear structure, efficient effort, controlled distance and repeatable technical standards.
 
 ## One coherent curriculum
 
@@ -65,7 +65,11 @@ Use the repository's `docs/uiux/` specification and the Ivan-VHS black / white /
 
 - No false lineage, affiliation or historical attribution.
 - Shotokan remains the technical and educational backbone.
-- Partner practice is governed by consent, control and progressive intensity.
-- General Japanese terminology is used accurately.
-- Kungen-authored terminology is identified as original.
-- Curriculum records have one canonical source and traceable revision history.
+- The Kungen method standards govern economy, control and clarity.
+- Safety, consent and progressive intensity govern partner work.
+- Original Kungen terminology is identified as original, not passed off as tradition.
+
+
+## Ivan-VHS portfolio architecture
+
+This repository follows the [Ivan-VHS System Architecture v1](https://github.com/Ivan-VHS/Reaper/blob/main/docs/IVAN_VHS_SYSTEM_ARCHITECTURE_V1.md). Its local layer and ownership map is recorded in [docs/IVAN_VHS_SYSTEM_ARCHITECTURE_V1.md](docs/IVAN_VHS_SYSTEM_ARCHITECTURE_V1.md), with the machine-readable profile at [.vhs/repository-architecture.v1.json](.vhs/repository-architecture.v1.json). These are architecture and path maps, not claims that every planned capability is already implemented.

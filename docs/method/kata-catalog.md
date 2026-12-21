@@ -4,7 +4,7 @@ title: "Каталог 26 ката KUNGEN"
 version: 1.0.0
 status: draft
 effective_date: null
-authority: "Авторская учебная архитектура KUNGEN; техническая линия исполнения требует утверждения"
+authority: "Рабочая авторская документация KUNGEN; техническая линия исполнения требует выбора и очной проверки"
 reviewed_on: 2026-12-14
 ---
 # Каталог 26 ката KUNGEN
@@ -49,6 +49,16 @@ reviewed_on: 2026-12-14
 ## 2. Атлас стоек и рисунки траекторий
 
 **Оригинальные схемы KUNGEN:** [Атлас стоек](../assets/kata/stance-atlas.svg) · [Координатная схема маршрута и переходов](../assets/kata/transition-notation.svg).
+
+**Фотографии реальных стоек и положений готовности**
+
+![Реальный пример Kokutsu-dachi](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Rafael_Serrano_-_KokutsuDachi.jpg/960px-Rafael_Serrano_-_KokutsuDachi.jpg)
+
+![Реальный пример Kumite-no-Kamae](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Karate%2C_pr%C3%A1ctica_de_Kumite-no-Kamae_%28guardia_de_combate%29.jpg/1280px-Karate%2C_pr%C3%A1ctica_de_Kumite-no-Kamae_%28guardia_de_combate%29.jpg)
+
+Фотографии показывают людей в реальных положениях тела; они не заменяют стойковую карту сверху и не устанавливают единый норматив для всех линий карате. Указанные авторами контексты — Kyokushinkai и Kyokushin-Kan. Авторство и лицензии см. в [реестре фотоисточников](../reference/karate-photo-credits.md).
+
+
 
 Каждая карточка содержит индивидуальную программу на 8 недель, критерии качества, специфические акценты и ссылки на пошаговый эталон. Там, где проверенный внешний источник публикует embusen, схема показана непосредственно на странице формы. Для остальных форм карта помечена как требующая собственного рисунка после выбора линии. Отсутствующие схемы не заменяются предположительными рисунками.
 
