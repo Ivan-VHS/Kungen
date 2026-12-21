@@ -90,55 +90,8 @@ KUNGEN — авторская работа в развитии. Здесь мо�
 
 Личная практика дома остаётся бесконтактной. Броски, падения, подсечки, удушающие действия, болевые воздействия и свободный спарринг не осваиваются по тексту в одиночку. Для партнёрской работы нужны согласие, подходящий зал, подготовка и квалифицированный надзор.
 
-## Принципы редакции
+Исходная лицензия текстов и кода — Apache License 2.0. Название KUNGEN и фирменная символика не становятся свободными для использования только в силу лицензии.
 
-1. Сначала объяснение и контекст, затем классификация, затем практика.
-2. Авторские положения отделяются от истории карате и общепринятой терминологии.
-3. Техника описывается с ясными границами применимости и рисками.
-4. Опасные бросковые и удушающие действия не превращаются в пошаговые домашние инструкции.
-5. Ни один текст не заменяет очную проверку преподавателем.
-6. Пояса, баллы и игровые механики не являются смысловым центром Kungen.
-7. Уважение, самоконтроль и безопасность партнёра важнее результата упражнения.
+## Ecosystem boundary
 
-## Статус
-
-**Foundation / Draft methodology.** Репозиторий содержит базовую редакцию концепции, методическую структуру, учебную карту и цифровой учебник. Это не заявление о признанной федерацией линии передачи и не сертифицированная программа аттестации.
-
-Исходная лицензия репозитория — Apache License 2.0. Название Kungen, эмблема и фирменная символика не становятся свободными для использования только в силу лицензии на тексты и код.
-
-
-## Управление документацией
-
-Операционная модель, карта канонических владельцев, реестры файлов и условия выпуска собраны в [модели управления документацией](docs/DOCUMENTATION_OPERATING_MODEL.md). Общий регламент репозитория — [REPOSITORY_ORDER.md](https://github.com/Ivan-VHS/Kungen/blob/main/REPOSITORY_ORDER.md). Снимок состава и состояния CI — в [отчёте исходного аудита](docs/audit/repository-baseline-2026-12-13.md).
-
-## Управление и спортивное развитие
-
-Текущий курс — развитие KUNGEN как авторской школы и методики внутри признанного вида спорта «карате». Пакет пилотных мероприятий имеет статус **draft** и ограничен бесконтактными форматами для взрослых 18+; он не устанавливает официальные правила соревнований, не создаёт государственные квалификации и не означает членство в федерации или признание KUNGEN как отдельного вида спорта.
-
-- [Карта соответствия и текущих доказательств](CONFORMANCE.md)
-- [Пилотный спортивный пакет KUNGEN — проект внутренних неофициальных форматов 18+](docs/sport/index.md)
-- [Дорожная карта спортивного признания](docs/recognition/recognition-roadmap.md)
-- [Матрица соответствия и доказательств](docs/recognition/conformance-matrix.md)
-- [Проект устава управления](docs/governance/governance-charter.md)
-- [Управление изменениями и ратификация](docs/governance/change-control.md)
-- [Каркас правил соревнований](docs/rules/competition-framework.md)
-- [Безопасность и safeguarding](docs/safety/safeguarding.md)
-- [Компетенции инструкторов и судей](docs/education/competency-framework.md)
-
-Машиночитаемый статус документов находится в `data/governance/readiness.json`; CI проверяет соответствие реестра YAML-frontmatter документов.
-
-## Дополнительные функциональные модули
-
-- [Пятиосие KUNGEN](docs/school/five-functional-pillars.md) — пять неперсонифицированных функциональных опор методики.
-- [«Кромка океана» и хвойная тропа](docs/method/shoreline-and-conifer.md) — пляжная практика и природоведческая линия.
-- [Kumite — ритм-контур и опорное давление](docs/method/kumite-pressure-rhythm.md) — два авторских формата партнёрской координации.
-- [Контур решимости](docs/method/resolve-control.md) — ясное намерение, короткая линия, собранная защита и торможение.
-
-## Getting started
-
-Build and validate the digital handbook with the [Getting started guide](GETTING_STARTED.md).
-
-
-## Repository engineering completeness
-
-The project-specific 0→100 acceptance map is maintained in [REPOSITORY_ENGINEERING_COMPLETENESS_V1.md](docs/REPOSITORY_ENGINEERING_COMPLETENESS_V1.md). Its machine-readable path and workflow contract is [repository-completeness.v1.json](repository-completeness.v1.json), checked by `python tools/verify_repository_completeness.py`.
+See [ECOSYSTEM_BOUNDARIES.md](ECOSYSTEM_BOUNDARIES.md) for this repository's domain ownership, permitted integrations, and cross-project change gates.
