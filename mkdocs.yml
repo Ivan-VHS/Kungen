@@ -71,9 +71,11 @@ nav:
       - Медиапроизводство: design/kungen-visual-os-inversion.md
       - Архивная система v1: design/brand-system-spec-v1.md
   - Метод:
-      - Полная методология: method/core-methodology.md
-      - Архитектура: method/architecture.md
-      - Одиночные техники: method/technique-library.md
+      - Полная методология Kungen: method/core-methodology.md
+      - Архитектура системы: method/architecture.md
+      - Каталог одиночных техник: method/technique-library.md
+      - Разбор эскиза — 148 элементов Kihon: method/level-transitions-photo-study.md
+      - Low Transition Renkei — 24 формы и 48 связок: method/low-transition-renkei-24-48.md
       - Ката и bunkai: method/kata-and-bunkai.md
       - Каталог комбинаций: method/combination-catalog.md
       - Адаптивное движение: method/adaptive-movement.md

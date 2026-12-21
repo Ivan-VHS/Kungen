@@ -36,8 +36,11 @@ on:
       - "data/repository-inventory.json"
       - "tools/validate_documentation.py"
       - "data/governance/**"
+      - "data/technique-catalog.json"
+      - "data/low-transition-renkei.json"
       - "data/schemas/**"
-      - "tools/contracts/validate_governance.py"
+      - "tools/validate_governance.py"
+      - "tools/validate_method_catalogs.py"
       - "mkdocs.yml"
       - "requirements.txt"
       - ".github/workflows/validate-docs.yml"
@@ -70,6 +73,9 @@ jobs:
 
       - name: Validate repository and documentation inventory
         run: python tools/validate_documentation.py
+
+      - name: Validate technique and Renkei catalogues
+        run: python tools/validate_method_catalogs.py
 
       - name: Build handbook with strict navigation checks
         run: mkdocs build --strict
