@@ -1,0 +1,20 @@
+# MkDocs output and local Python environments
+/site/
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+/htmlcov/
+
+# Local tooling and operating-system files
+.cache/
+.tox/
+.nox/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp

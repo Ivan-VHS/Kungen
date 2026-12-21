@@ -1,10 +1,5 @@
-/* KUNGEN PRISM FIELD — shared interaction and accessibility adapter.
-   Brand colors and the official KUNGEN visual system remain defined in kungen.css. */
-:root {
-  --kungen-motion-fast: 120ms;
-  --kungen-motion-panel: 220ms;
-  --kungen-focus-width: 2px;
-}
+/* KUNGEN v3.0 — interaction and accessibility rules. */
+:root { --kungen-motion-fast: 120ms; --kungen-motion-panel: 220ms; --kungen-focus-width: 2px; }
 html { scroll-padding-top: 5rem; }
 :where(a,button,input,select,textarea,summary,[tabindex]):focus-visible {
   outline: var(--kungen-focus-width) solid var(--kungen-prism-lilac);
