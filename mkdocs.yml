@@ -1,4 +1,5 @@
 site_name: Kungen — учебник школы
+favicon: assets/identity/kungen-mark-v2.svg
 site_description: Методика, философия и справочник авторской системы карате Kungen
 site_url: https://ivan-vhs.github.io/Kungen/
 repo_url: https://github.com/Ivan-VHS/Kungen
@@ -12,7 +13,7 @@ theme:
   name: material
   language: ru
   font: false
-  logo: assets/identity/kungen-mark.svg
+  logo: assets/identity/kungen-mark-v2.svg
   favicon: assets/identity/kungen-mark.svg
   features:
     - navigation.sections
@@ -24,8 +25,8 @@ theme:
   palette:
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: purple
-      accent: indigo
+      primary: black
+      accent: deep orange
     - media: "(prefers-color-scheme: light)"
       scheme: default
       primary: indigo
@@ -62,22 +63,24 @@ nav:
       - Преемственность и развитие KUNGEN: school/continuity-and-transmission.md
       - Додзё-кун: school/dojo-kun.md
       - Plague Flyte — единый стандарт качества KUNGEN: school/plague-flyte-standard.md
-      - "Архив: SHIN-GI-TAI": school/shin-gi-tai-standard.md
+      - "Архив — THE QUIET FORM": school/quiet-form-standard.md
+      - "Архив — SHIN-GI-TAI": school/shin-gi-tai-standard.md
       - Пятиосие KUNGEN: school/five-functional-pillars.md
       - Историческая основа: school/history.md
   - Айдентика:
       - Визуальная система: design/visual-identity.md
-      - System Specification v2.0: design/brand-system-spec-v2.md
-      - KUNGEN PRISM FIELD: design/kungen-prism-field.md
-      - Редакционная архитектура: design/editorial-and-graphic-applications.md
-      - Расширенный визуальный атлас: design/visual-atlas-expansion.md
-      - Готовый графический комплект KUNGEN: visual-atlas/index.md
+      - Полный брендбук v3.0: design/brand-system-spec-v3.md
+      - Визуальная система: design/visual-identity.md
+      - Архив — System Specification v2.0: design/brand-system-spec-v2.md
+      - Архив — PRISM FIELD v2.0: design/kungen-prism-field.md
+      - Редакционная архитектура v3.0: design/editorial-and-graphic-applications.md
       - Семиузор KUNGEN: design/kungen-semiuzor-editorial-system.md
       - Архив PRISM FIELD: design/kungen-prism-field-archive.md
       - Archive — System Specification v1.0: design/brand-system-spec-v1.md
   - UI/UX и цифровая система: UTKA_UNIFIED_UI_UX_2026.md
   - Метод:
       - Полная методология Kungen: method/core-methodology.md
+      - "Имплозивная собранность — методическая модель SHIN-GI-TAI": method/implosive-organization.md
       - Архитектура системы: method/architecture.md
       - Каталог одиночных техник: method/technique-library.md
       - Визуальный атлас техники и Renkei: method/visual-atlas.md
@@ -119,6 +122,7 @@ nav:
       - Selective Combat Synthesis: method/selective-combat-synthesis.md
       - Сравнительный анализ 150 боевых систем: research/comparative-martial-arts-150.md
       - Девять функциональных профилей KUNGEN: method/nine-functional-profiles.md
+      - Сравнительная аналитическая система: method/comparative-analysis-framework.md
       - KUNGEN-18 — принципы: method/kungen-18-principles.md
       - KUNGEN-18 — 36 учебных форм: method/kungen-18-forms.md
       - Пять предельных условий KUNGEN: method/five-boundary-conditions.md
@@ -126,6 +130,7 @@ nav:
       - Метод бамбука: method/bamboo-principle.md
       - Контур мягкой силы KUNGEN: method/soft-power-contour.md
       - Plague Flyte — средняя дистанция и комментарии: method/plague-flyte-midrange.md
+      - Архивный путь главы средней дистанции: method/plague-flyte-midrange-archive.md
       - Torikomu: method/torikomu.md
       - Motaseta: method/motaseta.md
       - Кумитэ: method/kumite.md
@@ -133,6 +138,8 @@ nav:
       - Главный ритм KUNGEN: method/master-rhythm.md
       - «Кромка океана» и хвойная тропа: method/shoreline-and-conifer.md
       - Контур решимости: method/resolve-control.md
+  - Исследования:
+      - Сравнительная методология и качественные срезы: research/comparative-analysis-framework.md
   - Философия:
       - Mono no aware: philosophy/mono-no-aware.md
   - Практика:
@@ -170,8 +177,8 @@ nav:
       - Рамка правил — обоснование: sport/competition-rules-framework.md
       - Правовой обзор и резервный маршрут: sport/ukraine-recognition-roadmap.md
   - Справочник:
-      - Практический стандарт KUNGEN: reference/practitioner-standard.md
-      - Карта репозитория: reference/repository-map.md
+      - Операционная модель документации: DOCUMENTATION_OPERATING_MODEL.md
+      - Исходный аудит репозитория: audit/repository-baseline-2026-12-13.md
       - Стандарт авторской номенклатуры: reference/naming-standard.md
       - Стандарт анонимизации персонажей: reference/anonymization-standard.md
       - Глоссарий: reference/glossary.md
@@ -179,5 +186,8 @@ nav:
       - Единый стандарт документации: UNIFIED_DOCUMENTATION_STANDARD.md
       - Контроль документации: DOCUMENTATION_CONTROL.md
       - Стандарт уплотнения документации: DOCUMENTATION_COMPRESSION_STANDARD.md
+      - Контролируемая методическая имплозия: CONTROLLED_IMPLOSION_V1.md
       - Источники: reference/sources.md
       - Интеграция материалов: reference/material-integration.md
+      - Инженерная полнота репозитория: REPOSITORY_ENGINEERING_COMPLETENESS_V1.md
+      - Карта знаний: KNOWLEDGE_MAP.md
