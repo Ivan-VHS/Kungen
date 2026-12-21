@@ -4,6 +4,24 @@ on:
   pull_request:
     branches:
       - main
+    paths:
+      - "docs/**"
+      - "README.md"
+      - "CHANGELOG.md"
+      - "CONFORMANCE.md"
+      - "REPOSITORY_ORDER.md"
+      - "templates/**"
+      - "data/document-register.json"
+      - "data/repository-inventory.json"
+      - "tools/validate_documentation.py"
+      - "data/governance/**"
+      - "data/schemas/**"
+      - "data/research/**"
+      - "tools/validate_governance.py"
+      - "tools/validate_research.py"
+      - "mkdocs.yml"
+      - "requirements.txt"
+      - ".github/workflows/validate-docs.yml"
   push:
     branches:
       - main
@@ -19,7 +37,9 @@ on:
       - "tools/validate_documentation.py"
       - "data/governance/**"
       - "data/schemas/**"
+      - "data/research/**"
       - "tools/validate_governance.py"
+      - "tools/validate_research.py"
       - "mkdocs.yml"
       - "requirements.txt"
       - ".github/workflows/validate-docs.yml"

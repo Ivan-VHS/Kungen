@@ -1,14 +1,12 @@
 {
   "brand": "KUNGEN",
-  "version": "2.0.0",
-  "direction": "Okinawan Neo-Modern / KUNGEN QUIET PRISM",
+  "version": "2.1.0",
+  "direction": "KUNGEN Quiet Prism",
   "identity": {
     "primary_name": "KUNGEN",
     "full_name": "KUNGEN KARATE-DŌ",
-    "method_standard": "KUNGEN SHIN-GI-TAI",
-    "editorial_series": "KUNGEN QUIET PRISM",
-    "method_standard_japanese": "心技体",
-    "method_standard_meaning": "mind-spirit, technique, body"
+    "method_standard": "THE QUIET FORM",
+    "editorial_series": "KUNGEN"
   },
   "palette": {
     "CLR-CORE-01": {
@@ -32,7 +30,7 @@
       "role": "mid_neutral_surface_and_graphic"
     },
     "CLR-CORE-03": {
-      "name": "Kungen White",
+      "name": "Porcelain White",
       "hex": "#F6F5F2",
       "rgb": [
         246,
@@ -171,7 +169,7 @@
   "marks": {
     "primary": "docs/assets/identity/kungen-mark.svg",
     "reverse": "docs/assets/identity/kungen-mark-reverse.svg",
-    "kungen_series": "docs/assets/identity/kungen-series-mark.svg",
+    "quiet_form": "docs/assets/identity/quiet-form.svg",
     "primary_geometry": {
       "view_box": [
         0,
@@ -188,9 +186,7 @@
     },
     "primary_single_color": true,
     "gradients_forbidden": true,
-    "textures_under_mark_forbidden": true,
-    "legacy_quiet_form": "docs/assets/identity/quiet-form.svg",
-    "shin_gi_tai": "docs/assets/identity/shin-gi-tai.svg"
+    "textures_under_mark_forbidden": true
   },
   "typography": {
     "primary": {
@@ -259,7 +255,7 @@
   },
   "uniform": {
     "base_options": [
-      "Kungen White karate-gi",
+      "Porcelain White karate-gi",
       "Raven Black karate-gi"
     ],
     "violet_use": "belt_patch_or_small_structural_detail",
