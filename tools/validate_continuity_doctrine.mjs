@@ -144,7 +144,7 @@ function selfTest() {
     partialClaim.controls[0].status = "partial";
     fs.writeFileSync(path.join(root, LEDGER), JSON.stringify(partialClaim));
     const partialResult = audit(root, "test/project");
-    if (!partialResult.errors.some(message => message.includes("partial status needs an assigned check"))) throw new Error("Unverified partial claim was not rejected");
+    if (!partialResult.errors.some(message => message.includes("partial without an assigned check"))) throw new Error("Unverified partial claim was not rejected");
 
     const malformedCommand = JSON.parse(JSON.stringify(baseline));
     malformedCommand.controls[0].status = "partial";
