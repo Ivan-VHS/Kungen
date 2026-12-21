@@ -1,6 +1,7 @@
 name: Repository completeness contract
 
 on:
+  workflow_call:
   push:
   pull_request:
   workflow_dispatch:
