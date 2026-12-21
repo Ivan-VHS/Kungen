@@ -1,10 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" role="img" aria-labelledby="title desc">
-<title id="title">KUNGEN gi patch v3.0</title><desc id="desc">Minimal rectangular Kinari cloth patch with Sumi sign and restrained Shu accent.</desc>
-<rect x="10" y="10" width="380" height="460" rx="3" fill="#F2EEE5" stroke="#686B65" stroke-width="3"/><rect x="24" y="24" width="352" height="432" fill="none" stroke="#D8D4CA" stroke-width="2"/>
-<g transform="translate(150 56)" fill="none" stroke="#252622" stroke-width="10" stroke-linecap="square"><path d="M20 12 V88"/><path d="M20 50 H56"/><path d="M45 68 L81 32"/></g>
-<path d="M95 210 H305" stroke="#AD432F" stroke-width="5"/>
-<text x="200" y="286" text-anchor="middle" fill="#252622" font-family="Inter Tight, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="3">KUNGEN</text>
-<text x="200" y="326" text-anchor="middle" fill="#686B65" font-family="Inter, Arial, sans-serif" font-size="17" letter-spacing="5">KARATE-DŌ</text>
-<text x="200" y="410" text-anchor="middle" fill="#686B65" font-family="JetBrains Mono, monospace" font-size="13" letter-spacing="2">DOJŌ / V3.0</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 400" role="img" aria-labelledby="title desc">
+  <title id="title">KUNGEN gi patch</title>
+  <desc id="desc">A restrained rectangular Porcelain White uniform patch with the official Violet mark and wordmark.</desc>
+  <rect x="8" y="8" width="304" height="384" rx="8" fill="#F6F5F2" stroke="#A6A5AE" stroke-width="2"/>
+  <rect x="20" y="20" width="280" height="360" rx="3" fill="none" stroke="#D8D7DE" stroke-width="1"/>
+  <g transform="translate(112 46) scale(1)" fill="none" stroke="#3A2454" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M14 16 H82 V176 H14" stroke-width="4"/>
+    <path d="M14 16 V176" stroke-width="12"/>
+    <path d="M66 57 A21 21 0 1 0 66 87" stroke-width="4"/>
+    <path d="M29 124 L66 87" stroke-width="4"/>
+  </g>
+  <text x="160" y="286" text-anchor="middle" fill="#111116" font-family="Inter Tight, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="2">KUNGEN</text>
+  <text x="160" y="316" text-anchor="middle" fill="#66656F" font-family="Inter, Arial, sans-serif" font-size="12" letter-spacing="3">KARATE-DŌ</text>
+  <path d="M82 342 H238" stroke="#A6A5AE" stroke-width="1"/>
 </svg>

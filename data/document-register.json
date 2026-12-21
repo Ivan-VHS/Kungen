@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-13",
-  "source_commit": "c8cb38e01f1ed106b9dca3c9251d90adcdc8735e02b4b570a3a945d93c7cc94b",
-  "description": "Every tracked Markdown document in KUNGEN. Active means the current repository source, not external or internal ratification.",
+  "source_commit": "f644aaadb92ba14748eb1a03253d1ddf35e2cbdb855b78f9877a2a0a6892eebf",
+  "description": "Every tracked Markdown document in KUNGEN. The class identifies the document role; status describes its lifecycle. Active does not mean externally recognized or internally ratified.",
   "status_semantics": {
     "active": "Current working source or reference in the repository; does not imply ratification.",
     "draft": "Proposal or normative project awaiting applicable review and approval.",
@@ -11,6 +11,13 @@
     "template": "Reusable document scaffold; not an active rule."
   },
   "documents": [
+    {
+      "path": "ARCHITECTURE.md",
+      "area": "architecture",
+      "classification": "draft",
+      "status": "draft",
+      "owner": "ARCHITECTURE.md"
+    },
     {
       "path": "CHANGELOG.md",
       "area": "project",
@@ -24,48 +31,6 @@
       "classification": "project-status",
       "status": "active",
       "owner": "CONFORMANCE.md"
-    },
-    {
-      "path": "README.md",
-      "area": "project",
-      "classification": "entrypoint",
-      "status": "active",
-      "owner": "README.md"
-    },
-    {
-      "path": "REPOSITORY_ORDER.md",
-      "area": "project",
-      "classification": "governance",
-      "status": "active",
-      "owner": "REPOSITORY_ORDER.md"
-    },
-    {
-      "path": "docs/DOCUMENTATION_COMPRESSION_STANDARD.md",
-      "area": "docs/root",
-      "classification": "governance",
-      "status": "active",
-      "owner": "docs/DOCUMENTATION_COMPRESSION_STANDARD.md"
-    },
-    {
-      "path": "docs/DOCUMENTATION_CONTROL.md",
-      "area": "docs/root",
-      "classification": "governance",
-      "status": "active",
-      "owner": "docs/DOCUMENTATION_CONTROL.md"
-    },
-    {
-      "path": "docs/DOCUMENTATION_OPERATING_MODEL.md",
-      "area": "docs/root",
-      "classification": "governance",
-      "status": "active",
-      "owner": "docs/DOCUMENTATION_OPERATING_MODEL.md"
-    },
-    {
-      "path": "docs/UNIFIED_DOCUMENTATION_STANDARD.md",
-      "area": "docs/root",
-      "classification": "governance",
-      "status": "active",
-      "owner": "docs/UNIFIED_DOCUMENTATION_STANDARD.md"
     },
     {
       "path": "docs/audit/repository-baseline-2026-12-13.md",
@@ -150,6 +115,27 @@
       "classification": "supporting",
       "status": "active",
       "owner": "docs/design/brand-system-spec-v2.md"
+    },
+    {
+      "path": "docs/DOCUMENTATION_COMPRESSION_STANDARD.md",
+      "area": "docs/root",
+      "classification": "governance",
+      "status": "active",
+      "owner": "docs/DOCUMENTATION_COMPRESSION_STANDARD.md"
+    },
+    {
+      "path": "docs/DOCUMENTATION_CONTROL.md",
+      "area": "docs/root",
+      "classification": "governance",
+      "status": "active",
+      "owner": "docs/DOCUMENTATION_CONTROL.md"
+    },
+    {
+      "path": "docs/DOCUMENTATION_OPERATING_MODEL.md",
+      "area": "docs/root",
+      "classification": "governance",
+      "status": "active",
+      "owner": "docs/DOCUMENTATION_OPERATING_MODEL.md"
     },
     {
       "path": "docs/education/competency-framework.md",
@@ -303,7 +289,7 @@
       "area": "docs/method",
       "classification": "supporting",
       "status": "active",
-      "owner": "docs/school/shin-gi-tai-standard.md"
+      "owner": "docs/school/quiet-form-standard.md"
     },
     {
       "path": "docs/method/resolve-control.md",
@@ -468,22 +454,22 @@
     },
     {
       "path": "docs/school/plague-flyte-standard.md",
-      "area": "docs/school",
-      "classification": "archive",
-      "status": "archive",
-      "owner": "docs/school/shin-gi-tai-standard.md"
+      "area": "school",
+      "classification": "canonical",
+      "status": "active",
+      "owner": "docs/school/plague-flyte-standard.md"
     },
     {
       "path": "docs/school/quiet-form-standard.md",
       "area": "docs/school",
-      "classification": "archive",
-      "status": "archive",
-      "owner": "docs/school/shin-gi-tai-standard.md"
+      "classification": "canonical",
+      "status": "active",
+      "owner": "docs/school/quiet-form-standard.md"
     },
     {
       "path": "docs/school/shin-gi-tai-standard.md",
-      "area": "docs/school",
-      "classification": "canonical",
+      "area": "school",
+      "classification": "draft",
       "status": "draft",
       "owner": "docs/school/shin-gi-tai-standard.md"
     },
@@ -591,6 +577,27 @@
       "classification": "draft",
       "status": "draft",
       "owner": "docs/sport/ukraine-recognition-roadmap.md"
+    },
+    {
+      "path": "docs/UNIFIED_DOCUMENTATION_STANDARD.md",
+      "area": "docs/root",
+      "classification": "governance",
+      "status": "active",
+      "owner": "docs/UNIFIED_DOCUMENTATION_STANDARD.md"
+    },
+    {
+      "path": "README.md",
+      "area": "project",
+      "classification": "entrypoint",
+      "status": "active",
+      "owner": "README.md"
+    },
+    {
+      "path": "REPOSITORY_ORDER.md",
+      "area": "project",
+      "classification": "governance",
+      "status": "active",
+      "owner": "REPOSITORY_ORDER.md"
     },
     {
       "path": "templates/canonical-document.md",

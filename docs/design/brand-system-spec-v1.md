@@ -1,4 +1,4 @@
-> **АРХИВ:** редакция v1.0 заменена нормативной системой [KUNGEN — SYSTEM SPECIFICATION v2.0](brand-system-spec-v2.md). Цветовая палитра Indigo / Limestone / Ochre больше не используется в новых макетах. Геометрия основного знака сохранена; новые цвета, графические режимы и носители описаны в v2.0.
+> **АРХИВ:** редакция v1.0 заменена нормативной системой [KUNGEN — SYSTEM SPECIFICATION v3.0](brand-system-spec-v3.md). Цветовая палитра Indigo / Limestone / Ochre больше не используется в новых макетах. Геометрия основного знака сохранена; новые цвета, графические режимы и носители описаны в v2.0.
 
 # KUNGEN — SYSTEM SPECIFICATION v1.0
 
@@ -6,7 +6,7 @@
 **Статус:** нормативная редакция v1.0  
 **Направление:** Okinawan Neo-Modern / Infernal Minimalism  
 **Применение:** digital, print, signage, dōgi, educational media  
-**Источник токенов:** [data/brand-tokens.json](../../data/archive/brand-tokens-v1.json)  
+**Источник токенов:** [data/brand-tokens.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/brand-tokens.json)  
 **Основной знак:** [kungen-mark.svg](../assets/identity/kungen-mark.svg)  
 **Обратная версия:** [kungen-mark-reverse.svg](../assets/identity/kungen-mark-reverse.svg)
 
@@ -44,7 +44,7 @@ Shu–Ha–Ri используется как **педагогическая м�
 3. функциональную роль каждого цвета;
 4. измеримое свободное пространство вокруг главного элемента;
 5. возможность прочитать содержание без декоративной графики;
-6. соответствие основному эталону **Kungen core method**: минимальная достаточная форма, экономия средств, точность и спокойное завершение.
+6. соответствие основному эталону **THE QUIET FORM**: минимальная достаточная форма, экономия средств, точность и спокойное завершение.
 
 ---
 
@@ -90,7 +90,7 @@ Ensō — мотив дзэнской живописи и каллиграфии
 
 - kungen-mark.svg — основная версия, Ryukyu Indigo.
 - kungen-mark-reverse.svg — обратная версия, Limestone Grey для тёмной базы.
-- quiet-form.svg — вторичный знак методического стандарта Kungen core method.
+- quiet-form.svg — вторичный знак методического стандарта THE QUIET FORM.
 - Прежняя круглая композиция из трёх перьев снята с роли главного знака. Она не должна подменять новый Logomark в новых макетах.
 
 ### 1.5. Clear space и минимальный размер

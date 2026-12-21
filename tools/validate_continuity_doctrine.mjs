@@ -74,7 +74,9 @@ export function audit(root, expectedRepository = "") {
     if (!Object.hasOwn(counts, item.status)) errors.push(`${id} has invalid status: ${String(item.status)}`);
     else counts[item.status] += 1;
     if (typeof item.next_step !== "string" || item.next_step.trim().length < 20) errors.push(`${id} needs a concrete next_step`);
-    if (typeof item.verification_command !== "string" || !item.verification_command.trim()) errors.push(`${id} needs a verification_command or UNASSIGNED marker`);
+    const hasVerificationCommand =
+      typeof item.verification_command === "string" && item.verification_command.trim().length > 0;
+    if (!hasVerificationCommand) errors.push(`${id} needs a verification_command or UNASSIGNED marker`);
     if (!Array.isArray(item.candidate_evidence)) errors.push(`${id} candidate_evidence must be an array`);
     else {
       const seen = new Set();
@@ -87,7 +89,7 @@ export function audit(root, expectedRepository = "") {
       }
     }
     if (item.status === "implemented") {
-      if (item.verification_command.startsWith(UNASSIGNED)) errors.push(`${id} implemented without an executable check`);
+      if (!hasVerificationCommand || item.verification_command.startsWith(UNASSIGNED)) errors.push(`${id} implemented without an executable check`);
       if (!item.candidate_evidence?.length) errors.push(`${id} implemented without evidence`);
       if (typeof item.verified_revision !== "string" || item.verified_revision.length < 7) errors.push(`${id} implemented without verified_revision`);
     }
