@@ -8,6 +8,7 @@ edit_uri: edit/main/docs/
 docs_dir: docs
 site_dir: site
 strict: true
+exclude_docs: README.md
 
 theme:
   name: material
@@ -189,5 +190,8 @@ nav:
       - Контролируемая методическая имплозия: CONTROLLED_IMPLOSION_V1.md
       - Источники: reference/sources.md
       - Интеграция материалов: reference/material-integration.md
-      - Инженерная полнота репозитория: REPOSITORY_ENGINEERING_COMPLETENESS_V1.md
-      - Карта знаний: KNOWLEDGE_MAP.md
+      - Архитектура репозитория — план реорганизации: REPOSITORY_REORGANIZATION_PLAN.md
+      - Профиль структуры репозитория: REPOSITORY_STRUCTURE_PROFILE.md
+      - Архив средней дистанции Plague Flyte: method/plague-flyte-midrange-archive.md
+      - Слои приложений: product/APPLICATION_LAYERS_2026.md
+      - Фотоисточники и атрибуция: reference/karate-photo-credits.md
