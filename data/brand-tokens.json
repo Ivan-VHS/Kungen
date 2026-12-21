@@ -1,4 +1,5 @@
 {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
   "brand": "KUNGEN",
   "version": "3.0.0",
   "direction": "Okinawan Neo-Modern / Axis-Angle Identity",
@@ -116,10 +117,15 @@
         "Inter"
       ],
       "fallback": [
+        "Inter",
         "Arial",
         "sans-serif"
       ],
-      "cyrillic_required": true
+      "headline_line_height": [
+        1.15,
+        1.25
+      ],
+      "tracking": "moderate"
     },
     "mono": {
       "preferred": [
