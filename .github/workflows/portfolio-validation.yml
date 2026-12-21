@@ -1,0 +1,18 @@
+name: Kungen portfolio validation entry
+
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  completeness:
+    name: Repository completeness
+    uses: ./.github/workflows/repository-completeness.yml
+  structure:
+    name: Repository structure
+    uses: ./.github/workflows/repository-structure.yml
+  handbook:
+    name: Documentation and handbook
+    uses: ./.github/workflows/validate-docs.yml
