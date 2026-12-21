@@ -6,7 +6,7 @@
 
 ## 1. Unified direction
 
-Use KUNGEN QUIET PRISM as the product identity: Kungen Violet, Haze Grey, Kungen White and Raven Black; Point Field, Quiet Horizon and limited Prism Facets. Share interaction and accessibility rules with UTKA, but do not recolor KUNGEN to UTKA yellow.
+Use KUNGEN PRISM FIELD as the product identity: Kungen Violet, Haze Grey, Kungen White and Raven Black; Point Field, HORIZON FIELD and limited Prism Facets. Share interaction and accessibility rules with UTKA, but do not recolor KUNGEN to UTKA yellow.
 
 All products share one interaction grammar: task-first hierarchy, visible state, predictable navigation, honest progress, progressive disclosure, reusable components, keyboard access, high-DPI behavior and restrained motion. The common language is modern technical editorial design: precise grids, quiet surfaces, sharp typographic hierarchy, fine borders, purposeful density and one focused accent rather than decorative noise.
 
@@ -87,7 +87,7 @@ This is the product-specific design backlog and acceptance map. Each item is a U
 
 16. **Bunkai study panel.** Connect kata segments to documented application hypotheses and limitations.
 17. **Kumite progression.** Separate solo prep, cooperative drills, constrained partner work and supervised sparring.
-18. **Feather sequence catalogue.** Display compact authored 4–7 action combinations as learning sequences.
+18. **Renkei sequence catalogue.** Display compact authored 4–7 action combinations as learning sequences.
 19. **Combination timeline.** Show each action with transition, target line and recovery marker.
 20. **Combination branching.** Compare approved variations without collapsing them into one ambiguous sequence.
 
@@ -127,7 +127,7 @@ This is the product-specific design backlog and acceptance map. Each item is a U
 
 41. **Point Field navigation.** Use the official point-grid grammar for progress/sequence only when it conveys structure.
 42. **Prism Facet illustration.** Limit facets to a few information planes and keep official mark unchanged.
-43. **Quiet Horizon layout.** Use deliberate negative space around technique illustrations and safety notes.
+43. **HORIZON FIELD layout.** Use deliberate negative space around technique illustrations and safety notes.
 44. **Reading mode.** Offer distraction-reduced textbook reading with stable line length and contrast.
 45. **Search and filters.** Search techniques, kata, sequences, body area and level with clear scope.
 
