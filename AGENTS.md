@@ -1,20 +1,27 @@
-# Repository Agent Rules
+# Kungen repository engineering agreement
 
-Read [README.md](README.md), [ARCHITECTURE.md](ARCHITECTURE.md), [PRODUCT_SYSTEM.md](PRODUCT_SYSTEM.md), [CONTROL_CENTER.md](CONTROL_CENTER.md) and the relevant source, safety and media-licensing records before making changes.
+Kungen is a martial-arts handbook and authored curriculum. It is not a Reaper application, language runtime or backend service.
+
+## Content ownership and evidence
+
+- Preserve the distinction between sourced history, accepted technical vocabulary, personal observation and Kungen-authored concepts.
+- Do not claim effectiveness, safety, historical authenticity, lineage or formal status without appropriately described evidence.
+- Preserve training-safety rules, consent, instructor-supervision boundaries and the local practitioner/editorial standards.
+- Do not rewrite handbook curriculum or research material as Reaper code.
+
+## Technical assets
+
+Apply the shared portfolio code standard only to software, scripts, documentation tooling, MkDocs configuration, build/validation workflows and technical assets. Keep strict documentation checks and the existing content structure.
+
+## Cross-repository code standard
 
 
+## Repository subject boundary — mandatory
 
-## Continuity Doctrine — mandatory
-
-Before changing code, data, documentation, automation, CI or release behavior, read [Continuity Doctrine v1](docs/CONTINUITY_DOCTRINE_V1.md).
-
-- Treat its ten laws and all 100 controls (C001–C100) as normative repository rules.
-- Each control must have a stack-native executable tool, validator, test, CI gate, runtime guard or equivalent verifiable mechanism, with owner and evidence. No empty controls, waivers or inapplicable status.
-- Preserve existing repository-specific architecture, ownership, security, product and AutoForge rules. The doctrine supplements them; it does not authorize cross-repository ownership changes or generic rewrites.
-- Do not use names, characters, factions, places, slogans, symbols, distinctive iconography or copied text from another fictional setting. Keep all terminology original and neutral.
-- Do not claim implementation or production readiness from a policy, roadmap, mock, manifest, catalog or unrun check. Report exact evidence and remaining gaps.
-- For every change, preserve contracts, use bounded resources, test failure paths, keep rollback possible and update the evidence ledger.
-
+- This repository is exclusively about karate or material that directly supports karate.
+- Apply [KUNGEN Repository Scope Standard](docs/reference/project-scope-standard.md) before adding or changing any feature, document, data set, design, product concept, application or automation.
+- Do not add unrelated fashion, generic sportswear, unrelated combat-sport product lines, general shopping features or external brand collaborations.
+- Karate-related CI, site tooling, design systems and repository administration are allowed only as supporting infrastructure.
 
 ## Kungen-specific safeguards
 

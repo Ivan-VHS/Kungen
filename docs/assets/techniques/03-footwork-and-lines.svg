@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" role="img" aria-labelledby="t d">
+<title id="t">KUNGEN — Torikomu: короткие шаги и изменение линии</title>
+<desc id="d">Четыре вида сверху показывают исходную позицию, прямой микрошаг, диагональный выход и боковой уход.</desc>
+<defs>
+ <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#8D74B8"/></marker>
+ <style>.bg{fill:#F6F5F2}.p{fill:#fff;stroke:#D8D7DE;stroke-width:2}.title{font:700 43px Arial,sans-serif;fill:#111116}.sub{font:18px Arial,sans-serif;fill:#66656F}.h{font:700 24px Arial,sans-serif;fill:#3A2454}.txt{font:18px Arial,sans-serif;fill:#111116}.small{font:15px Arial,sans-serif;fill:#66656F}.grid{stroke:#D8D7DE;stroke-width:2;stroke-dasharray:8 9}.path{stroke:#8D74B8;stroke-width:8;fill:none;marker-end:url(#a);stroke-linecap:round}.old{fill:#A6A5AE;opacity:.35;stroke:#66656F;stroke-width:2;stroke-dasharray:5 5}.foot{fill:#3A2454;stroke:#111116;stroke-width:2}.toe{fill:#F6F5F2}.center{stroke:#6C8DB7;stroke-width:3;stroke-dasharray:9 8}</style>
+</defs>
+<rect class="bg" width="1500" height="1000"/>
+<text x="70" y="80" class="title">KUNGEN / TORIKOMU — ЛИНИЯ И ОПОРА</text>
+<text x="72" y="118" class="sub">Вид сверху · короткая смена положения · ясное направление · без вращения на зафиксированной стопе</text>
+<g transform="translate(70 160)">
+ <rect class="p" width="650" height="350" rx="18"/><text x="28" y="48" class="h">01 / ПОДГОТОВКА</text>
+ <line class="grid" x1="325" y1="82" x2="325" y2="300"/><line class="center" x1="325" y1="85" x2="325" y2="290"/>
+ <g transform="translate(325 180)"><ellipse class="foot" cx="-44" cy="5" rx="22" ry="52" transform="rotate(-12 -44 5)"/><ellipse class="foot" cx="42" cy="-25" rx="22" ry="52" transform="rotate(12 42 -25)"/><circle class="toe" cx="-45" cy="-38" r="5"/><circle class="toe" cx="42" cy="-68" r="5"/></g>
+ <text x="28" y="320" class="small">Определи удобную базу и свободную линию.</text>
+</g>
+<g transform="translate(780 160)">
+ <rect class="p" width="650" height="350" rx="18"/><text x="28" y="48" class="h">02 / КОРОТКИЙ ПРЯМОЙ ШАГ</text>
+ <line class="grid" x1="325" y1="82" x2="325" y2="300"/>
+ <g transform="translate(325 180)"><ellipse class="old" cx="-44" cy="35" rx="22" ry="52" transform="rotate(-12 -44 35)"/><ellipse class="old" cx="42" cy="5" rx="22" ry="52" transform="rotate(12 42 5)"/><ellipse class="foot" cx="-44" cy="-14" rx="22" ry="52" transform="rotate(-12 -44 -14)"/><ellipse class="foot" cx="42" cy="-44" rx="22" ry="52" transform="rotate(12 42 -44)"/></g>
+ <path class="path" d="M325 286 Q325 255 325 218"/>
+ <text x="28" y="320" class="small">Перемещай стопу на достаточную, а не максимальную длину.</text>
+</g>
+<g transform="translate(70 550)">
+ <rect class="p" width="650" height="350" rx="18"/><text x="28" y="48" class="h">03 / КОРОТКАЯ ДИАГОНАЛЬ</text>
+ <line class="grid" x1="325" y1="82" x2="325" y2="300"/>
+ <g transform="translate(325 180)"><ellipse class="old" cx="-44" cy="35" rx="22" ry="52" transform="rotate(-12 -44 35)"/><ellipse class="old" cx="42" cy="5" rx="22" ry="52" transform="rotate(12 42 5)"/><ellipse class="foot" cx="-16" cy="-13" rx="22" ry="52" transform="rotate(-12 -16 -13)"/><ellipse class="foot" cx="70" cy="-43" rx="22" ry="52" transform="rotate(12 70 -43)"/></g>
+ <path class="path" d="M325 286 Q350 252 378 215"/>
+ <text x="28" y="320" class="small">Сначала перемести стопу, затем проверь корпус и баланс.</text>
+</g>
+<g transform="translate(780 550)">
+ <rect class="p" width="650" height="350" rx="18"/><text x="28" y="48" class="h">04 / БОКОВОЙ ВЫХОД</text>
+ <line class="grid" x1="325" y1="82" x2="325" y2="300"/>
+ <g transform="translate(325 180)"><ellipse class="old" cx="-44" cy="35" rx="22" ry="52" transform="rotate(-12 -44 35)"/><ellipse class="old" cx="42" cy="5" rx="22" ry="52" transform="rotate(12 42 5)"/><ellipse class="foot" cx="-98" cy="8" rx="22" ry="52" transform="rotate(-12 -98 8)"/><ellipse class="foot" cx="-12" cy="-22" rx="22" ry="52" transform="rotate(12 -12 -22)"/></g>
+ <path class="path" d="M325 286 Q280 250 235 230"/>
+ <text x="28" y="320" class="small">Выход на свободное место; обзор остаётся направленным вперёд.</text>
+</g>
+<text x="75" y="955" class="small">Условные отпечатки стоп. Реальные ширина, длина шага и глубина стойки подбираются по телу ученика и проверяются преподавателем.</text>
+</svg>
