@@ -72,7 +72,7 @@ KUNGEN описывается в репозитории как **авторск�
 ## Связанные базовые материалы
 
 - [Доктрина ядра KUNGEN](../method/okinawan-new-school-shotokan.md)
-- [THE QUIET FORM — стандарт качества движения](../school/quiet-form-standard.md)
+- [Plague Flyte — стандарт качества движения](../school/plague-flyte-standard.md)
 - [Каталог одиночных техник](../method/technique-library.md)
 - [Каталог ката и bunkai](../method/kata-and-bunkai.md)
 - [Кумитэ](../method/kumite.md)
