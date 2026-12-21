@@ -43,7 +43,7 @@ jobs:
       - name: Run portable launch checks
         env:
           IVHS_LAUNCHCHECK_COMMANDS: |
-          []
+            []
           IVHS_ALLOW_EMPTY: "1"
         run: python scripts/ivhs_platform_launchcheck.py
 
