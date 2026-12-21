@@ -90,7 +90,7 @@
 - В Kihon оси помогают проверять опору, форму и торможение.
 - В Kata и bunkai они помогают наблюдать порядок, баланс и качество переходов, не меняя каноническую форму.
 - В Kumite они ограничивают интенсивность, сохраняют дистанцию и делают сигнал остановки обязательным.
-- В «Перьях», Kuse, Torikomu и Motaseta оси помогают преподавателю проверять последовательность и допуск.
+- В Renkei, Kuse, Torikomu и Motaseta оси помогают преподавателю проверять последовательность и допуск.
 - В KUNGEN-18 они задают критерии координационных и рефлексивных этюдов.
 
 ## 5. Ограничения
@@ -101,5 +101,5 @@
 
 - [KUNGEN-18 — восемнадцать принципов](kungen-18-principles.md)
 - [Пятиосие KUNGEN](../school/five-functional-pillars.md)
-- [THE QUIET FORM](../school/quiet-form-standard.md)
+- [Plague Flyte](../school/plague-flyte-standard.md)
 - [Единый стандарт Okinawan New-School Shotokan Kungen](okinawan-new-school-shotokan.md)
