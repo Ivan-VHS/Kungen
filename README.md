@@ -102,7 +102,7 @@ python tools/build_offline.py
 
 ## Управление документацией
 
-Операционная модель консолидации, канонические владельцы материалов и порядок release gate собраны в [операционной модели документации](docs/DOCUMENTATION_OPERATING_MODEL.md). Исходное состояние зафиксировано в [отчёте аудита](docs/audit/repository-baseline-2026-12-13.md). Машиночитаемые данные находятся в [реестре Markdown](data/document-register.json) и [инвентаризации файлов](data/repository-inventory.json); их полноту и локальные ссылки проверяет [валидатор документации](tools/validate_documentation.py).
+Операционная модель консолидации, канонические владельцы материалов и порядок release gate описаны в [операционной модели документации](docs/DOCUMENTATION_OPERATING_MODEL.md). Исходная структура зафиксирована в [отчёте аудита](docs/audit/repository-baseline-2026-12-13.md). Полнота контролируется через [реестр Markdown-документов](data/document-register.json), [инвентаризацию файлов](data/repository-inventory.json) и [валидатор документации](tools/validate_documentation.py).
 
 ## Управление и спортивное развитие
 

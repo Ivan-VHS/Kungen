@@ -1,32 +1,28 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-13",
-  "source_commit": "a998f77122d4039b8ec8b1f8326143524cc36135df17282b64eec55fb3f5fc2e",
-  "description": "Tracked-file inventory for the KUNGEN repository, rebased to the current main snapshot before adding the documentation operating model and its validators. Every subsequent file addition, removal or move updates this manifest in the same pull request.",
+  "source_commit": "4b5c308e06fe6a7214df633d8cfe95067f6aac57ce014ebf2750db1bbc9fd561",
+  "description": "Current Git-tracked file inventory for KUNGEN. Update in the same pull request whenever any file is added, removed, renamed or moved.",
   "baseline_summary": {
-    "git_tree_entries_before": 147,
-    "files_before_change": 119,
+    "git_tree_entries_before": 149,
+    "files_before_change": 121,
     "directories_before_change": 28,
-    "markdown_before_change": 82,
-    "files_after_change": 125,
-    "markdown_after_change": 85
+    "markdown_before_change": 84,
+    "files_after_change": 127,
+    "markdown_after_change": 87
   },
   "categories": {
     ".github": 2,
+    "architecture": 1,
     "project": 4,
     "LICENSE": 1,
     "data": 7,
-    "DOCUMENTATION_COMPRESSION_STANDARD.md": 1,
-    "DOCUMENTATION_CONTROL.md": 1,
-    "DOCUMENTATION_OPERATING_MODEL.md": 1,
-    "UNIFIED_DOCUMENTATION_STANDARD.md": 1,
+    "governance": 7,
     "assets": 25,
     "audit": 1,
     "curriculum": 4,
     "design": 7,
     "education": 1,
-    "governance": 2,
-    "index.md": 1,
     "method": 24,
     "philosophy": 1,
     "practice": 2,
@@ -34,7 +30,7 @@
     "reference": 5,
     "rules": 1,
     "safety": 1,
-    "school": 6,
+    "school": 7,
     "sport": 15,
     "mkdocs.yml": 1,
     "requirements.txt": 1,
@@ -43,7 +39,7 @@
   },
   "kinds": {
     "yml": 3,
-    "md": 85,
+    "md": 87,
     "extensionless": 1,
     "json": 7,
     "css": 1,
@@ -61,6 +57,11 @@
       "path": ".github/workflows/validate-docs.yml",
       "area": ".github",
       "kind": "yml"
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "area": "architecture",
+      "kind": "md"
     },
     {
       "path": "CHANGELOG.md",
@@ -124,22 +125,22 @@
     },
     {
       "path": "docs/DOCUMENTATION_COMPRESSION_STANDARD.md",
-      "area": "DOCUMENTATION_COMPRESSION_STANDARD.md",
+      "area": "governance",
       "kind": "md"
     },
     {
       "path": "docs/DOCUMENTATION_CONTROL.md",
-      "area": "DOCUMENTATION_CONTROL.md",
+      "area": "governance",
       "kind": "md"
     },
     {
       "path": "docs/DOCUMENTATION_OPERATING_MODEL.md",
-      "area": "DOCUMENTATION_OPERATING_MODEL.md",
+      "area": "governance",
       "kind": "md"
     },
     {
       "path": "docs/UNIFIED_DOCUMENTATION_STANDARD.md",
-      "area": "UNIFIED_DOCUMENTATION_STANDARD.md",
+      "area": "governance",
       "kind": "md"
     },
     {
@@ -243,12 +244,12 @@
       "kind": "svg"
     },
     {
-      "path": "docs/assets/identity/plague-flyte.svg",
+      "path": "docs/assets/identity/quiet-form.svg",
       "area": "assets",
       "kind": "svg"
     },
     {
-      "path": "docs/assets/identity/quiet-form.svg",
+      "path": "docs/assets/identity/shin-gi-tai.svg",
       "area": "assets",
       "kind": "svg"
     },
@@ -344,7 +345,7 @@
     },
     {
       "path": "docs/index.md",
-      "area": "index.md",
+      "area": "governance",
       "kind": "md"
     },
     {
@@ -559,6 +560,11 @@
     },
     {
       "path": "docs/school/quiet-form-standard.md",
+      "area": "school",
+      "kind": "md"
+    },
+    {
+      "path": "docs/school/shin-gi-tai-standard.md",
       "area": "school",
       "kind": "md"
     },

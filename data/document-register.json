@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-13",
-  "source_commit": "a998f77122d4039b8ec8b1f8326143524cc36135df17282b64eec55fb3f5fc2e",
-  "description": "Every tracked Markdown document in KUNGEN. Active means current repository source, not external or internal ratification.",
+  "source_commit": "4b5c308e06fe6a7214df633d8cfe95067f6aac57ce014ebf2750db1bbc9fd561",
+  "description": "Every tracked Markdown document in KUNGEN. The class identifies the document role; status describes its lifecycle. Active does not mean externally recognized or internally ratified.",
   "status_semantics": {
     "active": "Current working source or reference in the repository; does not imply ratification.",
     "draft": "Proposal or normative project awaiting applicable review and approval.",
@@ -11,6 +11,13 @@
     "template": "Reusable document scaffold; not an active rule."
   },
   "documents": [
+    {
+      "path": "ARCHITECTURE.md",
+      "area": "architecture",
+      "classification": "draft",
+      "status": "draft",
+      "owner": "ARCHITECTURE.md"
+    },
     {
       "path": "CHANGELOG.md",
       "area": "project",
@@ -458,6 +465,13 @@
       "classification": "canonical",
       "status": "active",
       "owner": "docs/school/quiet-form-standard.md"
+    },
+    {
+      "path": "docs/school/shin-gi-tai-standard.md",
+      "area": "school",
+      "classification": "draft",
+      "status": "draft",
+      "owner": "docs/school/shin-gi-tai-standard.md"
     },
     {
       "path": "docs/sport/coach-and-judge-accreditation.md",
