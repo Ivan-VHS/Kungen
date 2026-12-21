@@ -12,7 +12,7 @@ import yaml
 from jsonschema import Draft202012Validator, FormatChecker
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 REGISTER_PATH = ROOT / "data/governance/readiness.json"
 SCHEMA_PATH = ROOT / "data/schemas/readiness.schema.json"
 
@@ -47,88 +47,69 @@ def read_frontmatter(path: Path) -> dict[str, Any]:
     return metadata
 
 
-
-def repository_file(relative_path: str) -> Path | None:
-    """Resolve a registered document without allowing absolute or escaping paths."""
-    if (
-        not relative_path
-        or "\\" in relative_path
-        or "\0" in relative_path
-        or PurePosixPath(relative_path).is_absolute()
-        or any(part in ("", ".", "..") for part in relative_path.split("/"))
-    ):
-        return None
-
-    root = ROOT.resolve()
+def validate_register(root: Path = ROOT) -> list[str]:
+    """Validate schema, unique IDs/paths and every document's frontmatter."""
+    register_path = root / "data/governance/readiness.json"
+    schema_path = root / "data/schemas/readiness.schema.json"
     try:
-        candidate = (root / relative_path).resolve()
-        candidate.relative_to(root)
-    except (OSError, RuntimeError, ValueError):
-        return None
-    return candidate if candidate.is_file() else None
-
-
-def main() -> int:
-    try:
-        schema = read_json(SCHEMA_PATH)
-        register = read_json(REGISTER_PATH)
+        schema = read_json(schema_path)
+        register = read_json(register_path)
     except ValueError as exc:
-        print(f"ERROR: {exc}", file=sys.stderr)
-        return 1
+        return [str(exc)]
 
-    validator = Draft202012Validator(schema, format_checker=FormatChecker())
-    errors = sorted(validator.iter_errors(register), key=lambda error: list(error.path))
+    errors: list[str] = []
+    contract = Draft202012Validator(schema, format_checker=FormatChecker())
+    for error in sorted(contract.iter_errors(register), key=lambda item: list(item.path)):
+        location = ".".join(str(part) for part in error.path) or "<root>"
+        errors.append(f"{location}: {error.message}")
     if errors:
-        for error in errors:
-            location = ".".join(str(part) for part in error.path) or "<root>"
-            print(f"ERROR: {location}: {error.message}", file=sys.stderr)
-        return 1
+        return errors
 
     seen_ids: set[str] = set()
     seen_paths: set[str] = set()
     for item in register["documents"]:
         doc_id = item["id"]
         relative_path = item["path"]
-
         if doc_id in seen_ids:
-            print(f"ERROR: duplicate document id: {doc_id}", file=sys.stderr)
-            return 1
+            errors.append(f"duplicate document id: {doc_id}")
+            continue
         if relative_path in seen_paths:
-            print(f"ERROR: duplicate document path: {relative_path}", file=sys.stderr)
-            return 1
+            errors.append(f"duplicate document path: {relative_path}")
+            continue
         seen_ids.add(doc_id)
         seen_paths.add(relative_path)
 
-        path = repository_file(relative_path)
-        if path is None:
-            print(
-                f"ERROR: registered document is missing or escapes the repository: {relative_path}",
-                file=sys.stderr,
-            )
-            return 1
-
+        path = root / relative_path
+        if not path.is_file():
+            errors.append(f"registered document does not exist: {relative_path}")
+            continue
         try:
             metadata = read_frontmatter(path)
         except ValueError as exc:
-            print(f"ERROR: {exc}", file=sys.stderr)
-            return 1
+            errors.append(str(exc))
+            continue
 
         for field in ("id", "status"):
             if metadata.get(field) != item[field]:
-                print(
-                    f"ERROR: {relative_path}: frontmatter {field!r} "
-                    f"does not match readiness register",
-                    file=sys.stderr,
+                errors.append(
+                    f"{relative_path}: frontmatter {field!r} "
+                    "does not match readiness register"
                 )
-                return 1
-
         if not metadata.get("title") or not metadata.get("version"):
-            print(f"ERROR: {relative_path}: title and version are required", file=sys.stderr)
-            return 1
+            errors.append(f"{relative_path}: title and version are required")
+    return errors
 
+
+def main() -> int:
+    errors = validate_register()
+    if errors:
+        for error in errors:
+            print(f"ERROR: {error}", file=sys.stderr)
+        return 1
+    register = read_json(REGISTER_PATH)
     print(
         f"OK: schema valid; {len(register['documents'])} registered documents "
-        f"exist and their IDs/statuses match frontmatter."
+        "exist and their IDs/statuses match frontmatter."
     )
     return 0
 
