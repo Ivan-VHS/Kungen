@@ -1,34 +1,20 @@
-# Local environment and secrets
-.env
-.env.*
-!.env.example
-!.env.*.example
-*.pem
-*.p12
-*.pfx
-
-# Python and documentation build caches
-.venv/
-venv/
+# MkDocs output and local Python environments
+/site/
+/.venv/
+/venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+.coverage
+/htmlcov/
+
+# Local tooling and operating-system files
 .cache/
-site/
-_build/
-dist/
-
-# Temporary and generated files
-*.log
-*.tmp
-*.bak
-*.swp
-*.swo
-
-# IDE and operating-system files
-.idea/
-.vscode/
+.tox/
+.nox/
 .DS_Store
 Thumbs.db
+*.log
+*.tmp
