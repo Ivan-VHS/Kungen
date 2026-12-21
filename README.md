@@ -1,14 +1,16 @@
-# KUNGEN — моя рабочая тетрадь по карате
+\n## KUNGEN Brandbook v3.0\n\nThe current visual identity, brand tokens, logo geometry, typography, application templates and accessibility rules are defined in [docs/design/brand-system-spec-v3.md](docs/design/brand-system-spec-v3.md). The canonical token source is [data/brand-tokens.json](data/brand-tokens.json).\n\n# Kungen — школа, методика и цифровой учебник
+
+> **Portfolio naming:** [Ivan-VHS Product Naming Standard](https://github.com/Ivan-VHS/Reaper/blob/main/docs/PRODUCT_NAMING_STANDARD.md)
 
 ![KUNGEN](docs/visual-atlas/assets/kungen-hero.svg)
 
-[Открыть новый крупноформатный визуальный атлас](docs/visual-atlas/index.md) · [Фотоатлас реальной техники](docs/method/visual-atlas.md) · [Источники фотографий и лицензии](docs/reference/karate-photo-credits.md) · [Существующая система визуального стиля](docs/design/visual-atlas-expansion.md) · [Competitive readiness](COMPETITIVE_READINESS.md)
+Kungen не заявляет древнюю генеалогию или официальную преемственность конкретной окинавской линии. Исторические факты, традиционная терминология и авторские разработки школы в учебнике разделены. В нормативной методике нет персонажных ролей, психотипов или фантазийных боевых сил: их полезные функции выражены через PLAGUE FLYTE, Пятиосие, Девять функциональных профилей, Десять осей качества и KUNGEN-18. Полная карта преобразования закреплена в [реестре интеграции и функциональной реконструкции](docs/reference/material-integration.md).
 
 Я веду этот репозиторий как личную рабочую систему: собираю здесь основу карате, свои методические идеи, тренировочные заметки, справочные материалы и то, что ещё предстоит проверить. Это не федерация, не заявление о древней линии передачи и не готовая официальная программа аттестации.
 
-**Главное здесь — практика.** Текст должен помогать понять движение, заметить ошибку и безопасно продолжить обучение. Красивое название или большой каталог сами по себе ничего не доказывают.
+![Kungen — Ivan-VHS portfolio hero](docs/uiux/hero.svg)
 
-## С чего начать
+**IVAN-VHS / IMPERIAL NOIR & GLASS.** KUNGEN остаётся самостоятельным подбрендом со своей палитрой, геометрией и методическим голосом; общими остаются контраст, типографическая дисциплина и доказательная подача. [Стандарт портфельного бренда](https://github.com/Ivan-VHS/Reaper/blob/main/docs/IVAN_VHS_PORTFOLIO_BRAND_STANDARD_V1.md).
 
 1. [Домашняя практика и безопасность](docs/practice/home-practice.md) — что можно делать самостоятельно, а что требует зала и инструктора.
 2. [Ядро KUNGEN](docs/method/okinawan-new-school-shotokan.md) — основа: kihon, kata, bunkai, kumite и этика додзё.
@@ -38,7 +40,7 @@
 
 Каталоги и программы — рабочие подборки, а не обязательный объём для каждого ученика. Количество ката или связок не является мерой мастерства. Часть страниц описывает идеи и требует практической либо инструкторской проверки. Наличие текста или схемы не подтверждает эффективность техники.
 
-[Практический стандарт репозитория](docs/reference/practitioner-standard.md) объясняет, как здесь писать, проверять и обновлять материалы. [Дневник практики](docs/practice/training-notes.md) помогает вести собственные записи. [Карта репозитория](docs/reference/repository-map.md) показывает, где учебник, практика, исследования, дизайн и техническая инфраструктура. [Визуальный атлас KUNGEN](docs/design/visual-atlas-expansion.md) — крупноформатные схемы методики, практики и цифровой архитектуры.
+[Стандарт предметной области KUNGEN](docs/reference/project-scope-standard.md) определяет, что каждый материал здесь должен относиться к карате или непосредственно его поддерживать. [Практический стандарт репозитория](docs/reference/practitioner-standard.md) объясняет, как здесь писать, проверять и обновлять материалы. [Дневник практики](docs/practice/training-notes.md) помогает вести собственные записи. [Карта репозитория](docs/reference/repository-map.md) показывает, где учебник, практика, исследования, дизайн и техническая инфраструктура. [Визуальный атлас KUNGEN](docs/design/visual-atlas-expansion.md) — крупноформатные схемы методики, практики и цифровой архитектуры.
 
 ## Справочные и технические разделы
 
@@ -69,3 +71,7 @@ KUNGEN — авторская работа в развитии. Здесь мо�
 Личная практика дома остаётся бесконтактной. Броски, падения, подсечки, удушающие действия, болевые воздействия и свободный спарринг не осваиваются по тексту в одиночку. Для партнёрской работы нужны согласие, подходящий зал, подготовка и квалифицированный надзор.
 
 Исходная лицензия текстов и кода — Apache License 2.0. Название KUNGEN и фирменная символика не становятся свободными для использования только в силу лицензии.
+
+## Commercial 66 visual system
+
+The digital presentation layer uses the shared [COMMERCIAL 66 palette](design-system/COMMERCIAL_66_COLOR_SYSTEM_V1.md) and [machine-readable tokens](design-system/commercial-66.json). Visual balance target: **60% neutral surfaces / 25% structural contrast / 10% primary accent / 5% supporting and status accents**. KUNGEN identity accent: **Orchid** (`#8E73C4`). The palette applies to navigation, documentation chrome and identity artwork; instructional diagrams, technique distinctions, photographic evidence and safety annotations retain their original pedagogical semantics.

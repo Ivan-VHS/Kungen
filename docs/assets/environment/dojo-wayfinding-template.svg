@@ -1,14 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
-  <title id="title">KUNGEN dojo wayfinding template</title>
-  <desc id="desc">A horizontal high-contrast dojo sign with a clear direction arrow and editable zone label.</desc>
-  <rect width="1200" height="480" fill="#111116"/>
-  <rect x="24" y="24" width="1152" height="432" fill="none" stroke="#66656F" stroke-width="2"/>
-  <rect x="24" y="24" width="18" height="432" fill="#3A2454"/>
-  <text x="96" y="105" fill="#A6A5AE" font-family="IBM Plex Mono, Consolas, monospace" font-size="20" letter-spacing="3">KUNGEN / DOJO WAYFINDING</text>
-  <text x="96" y="270" fill="#F6F5F2" font-family="Inter Tight, Arial, sans-serif" font-size="90" font-weight="800">НАЗВАНИЕ ЗОНЫ</text>
-  <text x="100" y="342" fill="#D8D7DE" font-family="Inter, Arial, sans-serif" font-size="24">Короткое уточнение или правило доступа</text>
-  <path d="M980 150 V330 M900 250 H1060 M1012 200 L1062 250 L1012 300" fill="none" stroke="#F6F5F2" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter"/>
-  <g fill="#A6A5AE"><circle cx="880" cy="100" r="3"/><circle cx="910" cy="100" r="3"/><circle cx="940" cy="100" r="3"/><circle cx="880" cy="130" r="3"/><circle cx="910" cy="130" r="3"/></g>
-  <text x="1100" y="410" text-anchor="end" fill="#A6A5AE" font-family="IBM Plex Mono, Consolas, monospace" font-size="16">V2.1 / SIGNAGE</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc"><title id="title">KUNGEN dojo wayfinding v3.0</title><desc id="desc">High-contrast signage with one clear direction marker.</desc>
+<rect width="1200" height="480" fill="#252622"/><rect x="24" y="24" width="1152" height="432" fill="none" stroke="#686B65" stroke-width="2"/><rect x="24" y="24" width="12" height="432" fill="#AD432F"/>
+<text x="96" y="105" fill="#D8D4CA" font-family="JetBrains Mono,monospace" font-size="20" letter-spacing="3">KUNGEN / DOJO WAYFINDING</text><text x="96" y="270" fill="#F2EEE5" font-family="Inter Tight,Arial,sans-serif" font-size="88" font-weight="800">НАЗВАНИЕ ЗОНЫ</text>
+<text x="100" y="342" fill="#D8D4CA" font-family="Inter,Arial,sans-serif" font-size="24">Короткое уточнение или правило доступа</text><path d="M980 150 V330 M900 250 H1060 M1012 200 L1062 250 L1012 300" fill="none" stroke="#F2EEE5" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter"/></svg>
