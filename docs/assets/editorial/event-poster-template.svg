@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" role="img" aria-labelledby="title desc">
+  <title id="title">KUNGEN event poster template</title>
+  <desc id="desc">A vertical event poster with a single headline, a restrained prismatic motif and clear event metadata.</desc>
+  <rect width="1080" height="1350" fill="#3A2454"/>
+  <path d="M0 0 H1080 V270 C820 315 590 280 0 340 Z" fill="#281A3C"/>
+  <g fill="#F6F5F2">
+    <circle cx="770" cy="140" r="3"/><circle cx="800" cy="140" r="3"/><circle cx="830" cy="140" r="3"/><circle cx="860" cy="140" r="3"/>
+    <circle cx="770" cy="170" r="3"/><circle cx="800" cy="170" r="3"/><circle cx="830" cy="170" r="3"/>
+  </g>
+  <text x="72" y="92" fill="#D8D7DE" font-family="IBM Plex Mono, Consolas, monospace" font-size="20" letter-spacing="4">KUNGEN / OPEN EVENT</text>
+  <text x="72" y="260" fill="#F6F5F2" font-family="Inter Tight, Arial, sans-serif" font-size="82" font-weight="800">НАЗВАНИЕ</text>
+  <text x="72" y="352" fill="#F6F5F2" font-family="Inter Tight, Arial, sans-serif" font-size="82" font-weight="800">СОБЫТИЯ</text>
+  <path d="M72 402 H1008" stroke="#A6A5AE" stroke-width="2"/>
+  <text x="72" y="470" fill="#D8D7DE" font-family="Inter, Arial, sans-serif" font-size="26">Одна строка: тема и назначение встречи.</text>
+  <path d="M590 730 L760 540 L870 730 Z" fill="#8D74B8"/>
+  <path d="M760 540 L920 590 L870 730 Z" fill="#6C8DB7"/>
+  <path d="M920 590 L1008 700 L870 730 Z" fill="#79AEB2"/>
+  <rect x="72" y="820" width="936" height="390" fill="#F6F5F2"/>
+  <text x="112" y="890" fill="#3A2454" font-family="IBM Plex Mono, Consolas, monospace" font-size="20">DATE / ДАТА</text>
+  <text x="112" y="946" fill="#111116" font-family="Inter Tight, Arial, sans-serif" font-size="38" font-weight="700">ДД.ММ.ГГГГ</text>
+  <text x="560" y="890" fill="#3A2454" font-family="IBM Plex Mono, Consolas, monospace" font-size="20">PLACE / МЕСТО</text>
+  <text x="560" y="946" fill="#111116" font-family="Inter Tight, Arial, sans-serif" font-size="38" font-weight="700">НАЗВАНИЕ ЗАЛА</text>
+  <path d="M112 992 H968" stroke="#D8D7DE" stroke-width="2"/>
+  <text x="112" y="1050" fill="#66656F" font-family="IBM Plex Mono, Consolas, monospace" font-size="18">ACCESS / ДОПУСК</text>
+  <text x="112" y="1100" fill="#111116" font-family="Inter, Arial, sans-serif" font-size="24">Условия участия, уровень подготовки и запись.</text>
+  <text x="112" y="1160" fill="#66656F" font-family="Inter, Arial, sans-serif" font-size="18">Контакт / ссылка / регистрация</text>
+  <text x="1008" y="1290" text-anchor="end" fill="#F6F5F2" font-family="IBM Plex Mono, Consolas, monospace" font-size="18">KUNGEN CORE METHOD / V2.1</text>
+</svg>

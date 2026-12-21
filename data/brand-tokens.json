@@ -68,13 +68,13 @@
       ],
       "role": "supporting_slate_and_grid"
     },
-    "CLR-SYS-ERR": {
-      "name": "Fault Red",
-      "hex": "#D93025",
+    "CLR-NEUTRAL-01": {
+      "name": "Graphite",
+      "hex": "#66656F",
       "rgb": [
-        217,
-        48,
-        37
+        102,
+        101,
+        111
       ],
       "role": "error_stop_only"
     }
@@ -199,6 +199,12 @@
       ],
       "usage": "kana_and_kanji_when_required"
     },
+    "editorial": {
+      "preferred": [
+        "Noto Serif"
+      ],
+      "use": "short_literary_fragments_only"
+    },
     "mono": {
       "preferred": [
         "JetBrains Mono",
@@ -239,6 +245,7 @@
     ],
     "easing": "linear",
     "bounce": false,
+    "shimmer": false,
     "respect_reduced_motion": true
   },
   "uniform": {

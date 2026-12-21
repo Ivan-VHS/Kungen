@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 192" role="img" aria-labelledby="title desc">
-  <title id="title">KUNGEN primary mark</title>
-  <desc id="desc">A vertical fortress-like frame with a heavy central vertical, a 45-degree diagonal and an open circular negative-space contour.</desc>
-  <g fill="none" stroke="#1B263B" stroke-linecap="square" stroke-linejoin="miter">
+  <title id="title">KUNGEN primary mark v2</title>
+  <desc id="desc">The original Kungen vertical geometric mark in Kungen Violet. Its 1:2 geometry is unchanged.</desc>
+  <g fill="none" stroke="#3A2454" stroke-linecap="square" stroke-linejoin="miter">
     <path d="M14 16 H82 V176 H14" stroke-width="4"/>
     <path d="M14 16 V176" stroke-width="12"/>
     <path d="M66 57 A21 21 0 1 0 66 87" stroke-width="4"/>

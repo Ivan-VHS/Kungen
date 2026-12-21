@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">KUNGEN schedule board template</title>
+  <desc id="desc">A wide high-contrast dojo timetable with clear group, time, class focus and location columns.</desc>
+  <rect width="1600" height="900" fill="#F6F5F2"/>
+  <rect x="0" y="0" width="1600" height="192" fill="#3A2454"/>
+  <text x="72" y="72" fill="#D8D7DE" font-family="IBM Plex Mono, Consolas, monospace" font-size="18" letter-spacing="3">KUNGEN / DOJO INFORMATION</text>
+  <text x="72" y="148" fill="#F6F5F2" font-family="Inter Tight, Arial, sans-serif" font-size="58" font-weight="800">РАСПИСАНИЕ</text>
+  <text x="1520" y="88" text-anchor="end" fill="#D8D7DE" font-family="IBM Plex Mono, Consolas, monospace" font-size="18">АКТУАЛЬНО С: ДД.ММ.ГГГГ</text>
+  <text x="1520" y="138" text-anchor="end" fill="#D8D7DE" font-family="Inter, Arial, sans-serif" font-size="20">ДОДЗЁ / ЗАЛ</text>
+  <g font-family="IBM Plex Mono, Consolas, monospace" font-size="18" fill="#66656F">
+    <text x="82" y="252">ГРУППА</text><text x="360" y="252">ВРЕМЯ</text><text x="650" y="252">ФОКУС ЗАНЯТИЯ</text><text x="1320" y="252">МЕСТО</text>
+  </g>
+  <g stroke="#D8D7DE" stroke-width="2">
+    <path d="M72 276 H1528"/><path d="M72 408 H1528"/><path d="M72 540 H1528"/><path d="M72 672 H1528"/><path d="M72 804 H1528"/>
+  </g>
+  <g fill="#3A2454" font-family="Inter Tight, Arial, sans-serif" font-size="34" font-weight="700">
+    <text x="82" y="350">ГРУППА A</text><text x="82" y="482">ГРУППА B</text><text x="82" y="614">ГРУППА C</text><text x="82" y="746">ГРУППА D</text>
+  </g>
+  <g fill="#111116" font-family="IBM Plex Mono, Consolas, monospace" font-size="30">
+    <text x="360" y="350">00:00</text><text x="360" y="482">00:00</text><text x="360" y="614">00:00</text><text x="360" y="746">00:00</text>
+  </g>
+  <g fill="#66656F" font-family="Inter, Arial, sans-serif" font-size="24">
+    <text x="650" y="350">КИХОН / КАТА / КУМИТЭ</text><text x="650" y="482">ТЕМА / ПРОГРАММА</text><text x="650" y="614">ТЕМА / ПРОГРАММА</text><text x="650" y="746">ТЕМА / ПРОГРАММА</text>
+    <text x="1320" y="350">ЗАЛ 01</text><text x="1320" y="482">ЗАЛ 01</text><text x="1320" y="614">ЗАЛ 02</text><text x="1320" y="746">ЗАЛ 02</text>
+  </g>
+  <g fill="#3A2454"><circle cx="1520" cy="338" r="5"/><circle cx="1520" cy="470" r="5"/><circle cx="1520" cy="602" r="5"/><circle cx="1520" cy="734" r="5"/></g>
+  <text x="72" y="858" fill="#66656F" font-family="Inter, Arial, sans-serif" font-size="18">Макет: замените плейсхолдеры проверенными данными. Изменения и отмены обозначайте текстом.</text>
+</svg>
