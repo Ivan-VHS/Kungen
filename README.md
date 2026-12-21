@@ -1,5 +1,7 @@
 \n## KUNGEN Brandbook v3.0\n\nThe current visual identity, brand tokens, logo geometry, typography, application templates and accessibility rules are defined in [docs/design/brand-system-spec-v3.md](docs/design/brand-system-spec-v3.md). The canonical token source is [data/brand-tokens.json](data/brand-tokens.json).\n\n# Kungen — школа, методика и цифровой учебник
 
+> **Portfolio naming:** [Ivan-VHS Product Naming Standard](https://github.com/Ivan-VHS/Reaper/blob/main/docs/PRODUCT_NAMING_STANDARD.md)
+
 ![KUNGEN](docs/visual-atlas/assets/kungen-hero.svg)
 
 Kungen не заявляет древнюю генеалогию или официальную преемственность конкретной окинавской линии. Исторические факты, традиционная терминология и авторские разработки школы в учебнике разделены. В нормативной методике нет персонажных ролей, психотипов или фантазийных боевых сил: их полезные функции выражены через PLAGUE FLYTE, Пятиосие, Девять функциональных профилей, Десять осей качества и KUNGEN-18. Полная карта преобразования закреплена в [реестре интеграции и функциональной реконструкции](docs/reference/material-integration.md).
