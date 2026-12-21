@@ -1,0 +1,68 @@
+name: Validate Kungen documentation
+
+on:
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "docs/**"
+      - "research/**"
+      - "tests/**"
+      - "data/governance/**"
+      - "data/schemas/**"
+      - "data/research/**"
+      - "tools/validate_governance.py"
+      - "tools/validate_research.py"
+      - "mkdocs.yml"
+      - "requirements.txt"
+      - ".github/workflows/validate-docs.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - "docs/**"
+      - "research/**"
+      - "tests/**"
+      - "data/governance/**"
+      - "data/schemas/**"
+      - "data/research/**"
+      - "tools/validate_governance.py"
+      - "tools/validate_research.py"
+      - "mkdocs.yml"
+      - "requirements.txt"
+      - ".github/workflows/validate-docs.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install documentation and validation tools
+        run: pip install -r requirements.txt
+
+      - name: Validate governance metadata
+        run: python tools/validate_governance.py
+
+      - name: Validate research slices and invariant evidence
+        run: python tools/validate_research.py
+
+      - name: Run repository unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Build handbook with strict navigation checks
+        run: mkdocs build --strict
+
+      - name: Build offline handbook
+        run: python tools/build_offline.py
