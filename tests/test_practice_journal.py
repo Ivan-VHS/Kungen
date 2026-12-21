@@ -5,7 +5,7 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from tools.practice_journal import append_session, load_sessions, summarize_sessions
+from tools.practice_journal import MAX_STORE_BYTES, append_session, load_sessions, summarize_sessions
 
 
 class PracticeJournalTests(unittest.TestCase):
@@ -60,6 +60,28 @@ class PracticeJournalTests(unittest.TestCase):
             self.skipTest("symlinks are unavailable on this platform")
         with self.assertRaisesRegex(ValueError, "symbolic link"):
             append_session(link, duration_minutes=10, focus="kata")
+
+    def test_symlink_store_is_rejected_for_reads(self):
+        target = Path(self.temp.name) / "real-read.jsonl"
+        target.write_text("", encoding="utf-8")
+        link = Path(self.temp.name) / "read-link.jsonl"
+        try:
+            link.symlink_to(target)
+        except (OSError, NotImplementedError):
+            self.skipTest("symlinks are unavailable on this platform")
+        with self.assertRaisesRegex(ValueError, "symbolic link"):
+            load_sessions(link)
+
+    def test_oversized_store_is_rejected_before_json_parsing(self):
+        with self.store.open("wb") as stream:
+            stream.truncate(MAX_STORE_BYTES + 1)
+        with self.assertRaisesRegex(ValueError, "16 MiB"):
+            load_sessions(self.store)
+
+    def test_invalid_utf8_is_reported_as_a_store_error(self):
+        self.store.write_bytes(b"\\xff\\xfe\\xfa")
+        with self.assertRaisesRegex(ValueError, "valid UTF-8"):
+            load_sessions(self.store)
 
     def test_corrupt_history_fails_closed(self):
         self.store.write_text('{"broken":\n', encoding="utf-8")
