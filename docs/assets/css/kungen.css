@@ -1,52 +1,43 @@
 :root {
-  --kungen-violet: #3A2454;
-  --kungen-haze-grey: #A6A5AE;
-  --kungen-horai-white: #F6F5F2;
-  --kungen-raven-black: #111116;
-  --kungen-graphite: #66656F;
-  --kungen-mist: #D8D7DE;
-  --kungen-deep-violet: #281A3C;
-
-  --kungen-prism-lilac: #8D74B8;
-  --kungen-prism-blue: #6C8DB7;
-  --kungen-prism-sea-glass: #79AEB2;
-  --kungen-prism-dusk-rose: #BA83A2;
+  --kungen-sumi: #252622;
+  --kungen-kinari: #F2EEE5;
+  --kungen-shu: #AD432F;
+  --kungen-ishi: #686B65;
+  --kungen-fault-red: #D93025;
 
   --kungen-grid-unit: 8px;
   --kungen-divider: 1px;
   --kungen-motion: 180ms;
-  --kungen-font-ui: "Inter Tight", "Neue Haas Grotesk", Arial, sans-serif;
-  --kungen-font-display: "Inter Tight ExtraBold", "Monument Extended", "Arial Black", sans-serif;
-  --kungen-font-editorial: "Noto Serif", Georgia, serif;
+  --kungen-font-ui: "Lato", "Inter", Arial, sans-serif;
+  --kungen-font-display: "Lato", "Inter", Arial, sans-serif;
   --kungen-font-mono: "JetBrains Mono", "IBM Plex Mono", ui-monospace, Consolas, monospace;
 
-  --md-default-bg-color: var(--kungen-horai-white);
-  --md-default-fg-color: var(--kungen-raven-black);
-  --md-default-fg-color--light: var(--kungen-graphite);
-  --md-primary-fg-color: var(--kungen-violet);
-  --md-primary-fg-color--dark: var(--kungen-deep-violet);
-  --md-accent-fg-color: var(--kungen-prism-lilac);
-  --md-typeset-a-color: var(--kungen-violet);
+  --md-default-bg-color: var(--kungen-kinari);
+  --md-default-fg-color: var(--kungen-sumi);
+  --md-primary-fg-color: var(--kungen-sumi);
+  --md-primary-fg-color--dark: var(--kungen-sumi);
+  --md-accent-fg-color: var(--kungen-shu);
+  --md-typeset-a-color: var(--kungen-sumi);
 }
 
 [data-md-color-scheme="slate"] {
-  --md-default-bg-color: var(--kungen-raven-black);
-  --md-default-fg-color: var(--kungen-horai-white);
-  --md-default-fg-color--light: var(--kungen-haze-grey);
-  --md-primary-fg-color: var(--kungen-deep-violet);
-  --md-primary-fg-color--dark: var(--kungen-raven-black);
-  --md-accent-fg-color: var(--kungen-haze-grey);
-  --md-typeset-a-color: var(--kungen-horai-white);
+  --md-default-bg-color: var(--kungen-sumi);
+  --md-default-fg-color: var(--kungen-kinari);
+  --md-default-fg-color--light: #D8D5CE;
+  --md-primary-fg-color: var(--kungen-sumi);
+  --md-primary-fg-color--dark: #121B2D;
+  --md-accent-fg-color: var(--kungen-shu);
+  --md-typeset-a-color: var(--kungen-kinari);
 }
 
 [data-md-color-scheme="default"] {
-  --md-default-bg-color: var(--kungen-horai-white);
-  --md-default-fg-color: var(--kungen-raven-black);
-  --md-default-fg-color--light: var(--kungen-graphite);
-  --md-primary-fg-color: var(--kungen-violet);
-  --md-primary-fg-color--dark: var(--kungen-deep-violet);
-  --md-accent-fg-color: var(--kungen-prism-lilac);
-  --md-typeset-a-color: var(--kungen-violet);
+  --md-default-bg-color: var(--kungen-kinari);
+  --md-default-fg-color: var(--kungen-sumi);
+  --md-default-fg-color--light: #686B65;
+  --md-primary-fg-color: var(--kungen-sumi);
+  --md-primary-fg-color--dark: #121B2D;
+  --md-accent-fg-color: var(--kungen-shu);
+  --md-typeset-a-color: var(--kungen-sumi);
 }
 
 html {
@@ -57,23 +48,17 @@ html {
 .md-header,
 .md-tabs,
 .md-footer {
-  background: var(--kungen-violet);
-  color: var(--kungen-horai-white);
-}
-
-[data-md-color-scheme="slate"] .md-header,
-[data-md-color-scheme="slate"] .md-tabs,
-[data-md-color-scheme="slate"] .md-footer {
-  background: var(--kungen-deep-violet);
+  background: var(--kungen-sumi);
+  color: var(--kungen-kinari);
 }
 
 .md-header,
 .md-tabs {
-  border-bottom: var(--kungen-divider) solid var(--kungen-haze-grey);
+  border-bottom: var(--kungen-divider) solid var(--kungen-shu);
 }
 
 .md-footer {
-  border-top: var(--kungen-divider) solid var(--kungen-haze-grey);
+  border-top: var(--kungen-divider) solid var(--kungen-shu);
 }
 
 .md-content__inner {
@@ -86,9 +71,10 @@ html {
 .md-typeset h3 {
   font-family: var(--kungen-font-display);
   font-style: normal;
-  font-weight: 800;
-  letter-spacing: 0.015em;
-  line-height: 1.02;
+  font-weight: 750;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  line-height: 1.18;
   overflow-wrap: normal;
   hyphens: none;
 }
@@ -113,8 +99,8 @@ html {
   font-family: var(--kungen-font-display);
   font-style: normal;
   font-weight: 800;
-  letter-spacing: 0.015em;
-  line-height: 0.92;
+  letter-spacing: 0.02em;
+  line-height: 1.0;
   text-transform: uppercase;
   white-space: nowrap;
 }
@@ -166,15 +152,15 @@ html {
 }
 
 .md-typeset a:hover {
-  color: var(--kungen-raven-black);
-  background: var(--kungen-mist);
+  color: var(--kungen-sumi);
+  background: var(--kungen-shu);
   text-decoration: none;
 }
 
 .md-typeset a:focus-visible,
 .md-nav__link:focus-visible,
 .md-header__button:focus-visible {
-  outline: 2px solid var(--kungen-violet);
+  outline: 2px solid var(--kungen-shu);
   outline-offset: 3px;
 }
 
@@ -185,46 +171,37 @@ html {
 }
 
 .md-typeset blockquote {
-  border-left-color: var(--kungen-haze-grey);
+  border-left-color: var(--kungen-shu);
 }
 
 .md-typeset table:not([class]) th {
-  background: var(--kungen-violet);
-  color: var(--kungen-horai-white);
+  background: var(--kungen-sumi);
+  color: var(--kungen-kinari);
 }
 
 .md-typeset table:not([class]) td {
-  border-color: var(--kungen-mist);
-}
-
-[data-md-color-scheme="slate"] .md-typeset table:not([class]) th {
-  background: var(--kungen-deep-violet);
-  color: var(--kungen-horai-white);
-}
-
-[data-md-color-scheme="slate"] .md-typeset table:not([class]) td {
-  border-color: var(--kungen-graphite);
+  border-color: var(--kungen-sumi);
 }
 
 .md-typeset .admonition,
 .md-typeset details {
   border-radius: 0;
-  border-left-color: var(--kungen-haze-grey);
+  border-left-color: var(--kungen-shu);
 }
 
 .md-button,
 .md-typeset .md-button {
-  border-color: var(--kungen-violet);
-  color: var(--kungen-violet);
+  border-color: var(--kungen-sumi);
+  color: var(--kungen-sumi);
   border-radius: 0;
   transition: color var(--kungen-motion) linear, background-color var(--kungen-motion) linear, border-color var(--kungen-motion) linear;
 }
 
 .md-button:hover,
 .md-typeset .md-button:hover {
-  background: var(--kungen-violet);
-  border-color: var(--kungen-violet);
-  color: var(--kungen-horai-white);
+  background: var(--kungen-shu);
+  border-color: var(--kungen-shu);
+  color: var(--kungen-sumi);
 }
 
 .kungen-point-field img,
@@ -264,9 +241,9 @@ html {
   .md-header,
   .md-tabs,
   .md-footer {
-    background: var(--kungen-horai-white) !important;
-    color: var(--kungen-violet) !important;
-    border-color: var(--kungen-violet) !important;
+    background: var(--kungen-kinari) !important;
+    color: var(--kungen-sumi) !important;
+    border-color: var(--kungen-sumi) !important;
   }
 
   .md-content__inner {
@@ -279,4 +256,16 @@ html {
   .kungen-horai-field {
     background-image: none !important;
   }
+}
+
+
+/* UHD 4K reading profile: wider editorial measure and larger interface rhythm. */
+@media screen and (min-width: 2560px) and (min-height: 1440px) and (min-aspect-ratio: 16/9) {
+  html { font-size: 18px; }
+  .md-grid { max-width: min(3200px, calc(100vw - 160px)); }
+  .md-content__inner { max-width: 2200px; margin-inline: auto; padding-inline: clamp(2rem, 3vw, 5rem); }
+  .md-typeset { font-size: 1rem; line-height: 1.72; }
+  .md-typeset h1 { font-size: clamp(3rem, 4vw, 5.4rem); }
+  .md-typeset h2 { font-size: clamp(2rem, 2.5vw, 3.2rem); }
+  .kungen-grid { gap: calc(var(--kungen-grid-unit) * 2); }
 }
