@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-13",
-  "source_commit": "4b5c308e06fe6a7214df633d8cfe95067f6aac57ce014ebf2750db1bbc9fd561",
-  "description": "Current Git-tracked file inventory for KUNGEN. Update in the same pull request whenever any file is added, removed, renamed or moved.",
+  "source_commit": "f644aaadb92ba14748eb1a03253d1ddf35e2cbdb855b78f9877a2a0a6892eebf",
+  "description": "Current Git-tracked file inventory for KUNGEN. Update it in the same pull request whenever a file is added, removed, renamed or moved.",
   "baseline_summary": {
-    "git_tree_entries_before": 149,
-    "files_before_change": 121,
+    "git_tree_entries_before": 153,
+    "files_before_change": 125,
     "directories_before_change": 28,
     "markdown_before_change": 84,
-    "files_after_change": 127,
+    "files_after_change": 131,
     "markdown_after_change": 87
   },
   "categories": {
-    ".github": 2,
+    ".github": 6,
     "architecture": 1,
     "project": 4,
     "LICENSE": 1,
@@ -38,10 +38,11 @@
     "tools": 3
   },
   "kinds": {
-    "yml": 3,
+    "json": 8,
+    "sh": 1,
+    "yml": 5,
     "md": 87,
     "extensionless": 1,
-    "json": 7,
     "css": 1,
     "svg": 24,
     "txt": 1,
@@ -49,7 +50,27 @@
   },
   "files": [
     {
+      "path": ".github/auto-merge-omega-policy.v1.json",
+      "area": ".github",
+      "kind": "json"
+    },
+    {
+      "path": ".github/auto-merge-omega.sh",
+      "area": ".github",
+      "kind": "sh"
+    },
+    {
+      "path": ".github/workflows/merge-conveyor.yml",
+      "area": ".github",
+      "kind": "yml"
+    },
+    {
       "path": ".github/workflows/publish-handbook.yml",
+      "area": ".github",
+      "kind": "yml"
+    },
+    {
+      "path": ".github/workflows/update-behind-pr-branches.yml",
       "area": ".github",
       "kind": "yml"
     },
