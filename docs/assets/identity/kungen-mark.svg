@@ -1,11 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 192" role="img" aria-labelledby="title desc">
-  <title id="title">KUNGEN primary mark v2</title>
-  <desc id="desc">The original Kungen vertical geometric mark in Kungen Violet. Its 1:2 geometry is unchanged.</desc>
-  <g fill="none" stroke="#3A2454" stroke-linecap="square" stroke-linejoin="miter">
-    <path d="M14 16 H82 V176 H14" stroke-width="4"/>
-    <path d="M14 16 V176" stroke-width="12"/>
-    <path d="M66 57 A21 21 0 1 0 66 87" stroke-width="4"/>
-    <path d="M29 124 L66 87" stroke-width="4"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title desc">
+<title id="title">KUNGEN primary geometric mark v3.0</title>
+<desc id="desc">Three-stroke geometric sign: vertical axis, short joining bar and one 45-degree vector.</desc>
+<g fill="none" stroke="#252622" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter"><path d="M20 12 V88"/><path d="M20 50 H56"/><path d="M45 68 L81 32"/></g>
 </svg>
