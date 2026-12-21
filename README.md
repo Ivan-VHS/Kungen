@@ -39,6 +39,7 @@
 - [KATA thumbnail](docs/assets/editorial/kungen-thumbnail-kata.svg) · [BUNKAI thumbnail](docs/assets/editorial/kungen-thumbnail-bunkai.svg) · [MOKUSO thumbnail](docs/assets/editorial/kungen-thumbnail-mokuso.svg) · [Video lower third](docs/assets/editorial/kungen-video-lower-third.svg) — специализированные медиамастера.
 - [KUNGEN Quiet Cover Template](docs/assets/editorial/kungen-quiet-cover-template.svg) — образец редакционной обложки серии.
 - [Полная методология Kungen — Пустота и Бамбук](docs/method/core-methodology.md)
+- [KUNGEN Comparative Analysis Framework](docs/research/comparative-analysis-framework.md) — семь точек функционального сравнения, протокол срезов и проверка исследовательских инвариантов.
 - [Архитектура метода](docs/method/architecture.md)
 - [Каталог одиночных техник](docs/method/technique-library.md)
 - [Ката и bunkai](docs/method/kata-and-bunkai.md)

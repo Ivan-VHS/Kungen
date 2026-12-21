@@ -6,14 +6,13 @@ on:
       - main
     paths:
       - "docs/**"
-      - "slices/**"
-      - "data/comparative/**"
-      - "templates/slice-*"
-      - "templates/invariant-record.yml"
-      - "tools/validate_comparative_analysis.py"
+      - "research/**"
+      - "tests/**"
       - "data/governance/**"
       - "data/schemas/**"
+      - "data/research/**"
       - "tools/validate_governance.py"
+      - "tools/validate_research.py"
       - "mkdocs.yml"
       - "requirements.txt"
       - ".github/workflows/validate-docs.yml"
@@ -22,14 +21,13 @@ on:
       - main
     paths:
       - "docs/**"
-      - "slices/**"
-      - "data/comparative/**"
-      - "templates/slice-*"
-      - "templates/invariant-record.yml"
-      - "tools/validate_comparative_analysis.py"
+      - "research/**"
+      - "tests/**"
       - "data/governance/**"
       - "data/schemas/**"
+      - "data/research/**"
       - "tools/validate_governance.py"
+      - "tools/validate_research.py"
       - "mkdocs.yml"
       - "requirements.txt"
       - ".github/workflows/validate-docs.yml"
@@ -57,8 +55,11 @@ jobs:
       - name: Validate governance metadata
         run: python tools/validate_governance.py
 
-      - name: Validate comparative analysis register
-        run: python tools/validate_comparative_analysis.py
+      - name: Validate research slices and invariant evidence
+        run: python tools/validate_research.py
+
+      - name: Run repository unit tests
+        run: python -m unittest discover -s tests -v
 
       - name: Build handbook with strict navigation checks
         run: mkdocs build --strict
