@@ -1,4 +1,4 @@
-# Kungen — Complete Learning and Practice System
+# Product System
 
 ## Product boundary
 
