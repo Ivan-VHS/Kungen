@@ -1,12 +1,16 @@
 # KUNGEN — SYSTEM SPECIFICATION v2.0
 
-**Тип:** нормативная спецификация визуальной айдентики  
-**Статус:** текущая редакция v2.0  
-**Направление:** Okinawan Neo-Modern Shotokan  
-**Область:** знак, логотипы, палитра, типографика, форма, додзё, документы и digital  
-**Источник токенов:** [data/brand-tokens.json](../../data/brand-tokens.json)  
-**Основной знак:** [kungen-mark-v2.svg](../assets/identity/kungen-mark-v2.svg)  
-**Обратный знак:** [kungen-mark-v2-reverse.svg](../assets/identity/kungen-mark-v2-reverse.svg)
+**Тип:** нормативная техническая спецификация айдентики, брендбука и изобразительной системы  
+**Статус:** v2.0 — новая действующая редакция  
+**Направление:** Okinawan Neo-Modern / KUNGEN PRISM FIELD  
+**Методический эталон:** Plague Flyte  
+**Авторская визуальная система:** KUNGEN PRISM FIELD  
+**Токены:** [brand-tokens.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/brand-tokens.json)  
+**Векторный обзор:** [KUNGEN Visual Board v2.0](../assets/editorial/kungen-brandboard-v2.svg)  
+**Шаблон обложки:** [KUNGEN PRISM FIELD Cover](../assets/editorial/kungen-editorial-cover-template.svg)  
+**Основной знак:** [KUNGEN Mark](../assets/identity/kungen-mark.svg)
+**Основная палитра:** фиолетовый, серый, белый, вороновый чёрный  
+**Графические режимы:** точечный / spot, призматический / prismatic
 
 > v2.0 вводит новую геометрию и новую цветовую систему по утверждённому ТЗ. Редакция v1.0 сохранена отдельно как историческая спецификация и не смешивается с активными v2-токенами.
 
