@@ -1,4 +1,5 @@
 site_name: Kungen — учебник школы
+favicon: assets/identity/kungen-mark-v2.svg
 site_description: Методика, философия и справочник авторской системы карате Kungen
 site_url: https://ivan-vhs.github.io/Kungen/
 repo_url: https://github.com/Ivan-VHS/Kungen
@@ -12,7 +13,7 @@ theme:
   name: material
   language: ru
   font: false
-  logo: assets/identity/kungen-mark.svg
+  logo: assets/identity/kungen-mark-v2.svg
   favicon: assets/identity/kungen-mark.svg
   features:
     - navigation.sections
@@ -24,8 +25,8 @@ theme:
   palette:
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: purple
-      accent: indigo
+      primary: black
+      accent: deep orange
     - media: "(prefers-color-scheme: light)"
       scheme: default
       primary: indigo
@@ -50,6 +51,7 @@ markdown_extensions:
 
 extra_css:
   - assets/css/kungen.css
+  - assets/css/uiux-v2.css
 extra:
   generator: false
 
@@ -58,29 +60,58 @@ nav:
   - Школа:
       - Ядро — нео-модерн окинавский Shotokan: method/okinawan-new-school-shotokan.md
       - Идентичность Kungen: school/identity.md
+      - Преемственность и развитие KUNGEN: school/continuity-and-transmission.md
       - Додзё-кун: school/dojo-kun.md
-      - PLAGUE FLYTE — единый стиль KUNGEN: school/plague-flyte-standard.md
-      - Архив: THE QUIET FORM: school/quiet-form-standard.md
+      - Plague Flyte — единый стандарт качества KUNGEN: school/plague-flyte-standard.md
+      - "Архив: SHIN-GI-TAI": school/shin-gi-tai-standard.md
       - Пятиосие KUNGEN: school/five-functional-pillars.md
       - Историческая основа: school/history.md
   - Айдентика:
       - Визуальная система: design/visual-identity.md
       - System Specification v2.0: design/brand-system-spec-v2.md
-      - KUNGEN QUIET PRISM: design/kungen-quiet-prism.md
-      - Редакционная архитектура: design/editorial-and-graphic-applications.md
-      - Семиузор KUNGEN: design/kungen-semiuzor-editorial-system.md
-      - Архив QUIET PRISM: design/kungen-quiet-prism-archive.md
-      - Archive — System Specification v1.0: design/brand-system-spec-v1.md
+      - Архив: System Specification v1.0: design/brand-system-spec-v1.md
   - Метод:
       - Полная методология Kungen: method/core-methodology.md
       - Архитектура системы: method/architecture.md
       - Каталог одиночных техник: method/technique-library.md
+      - Визуальный атлас техники и Renkei: method/visual-atlas.md
       - Ката и bunkai: method/kata-and-bunkai.md
-      - «Перья»: method/feathers.md
+      - Каталог 26 ката KUNGEN: method/kata-catalog.md
+      - Стандарт точной записи переходов ката: method/kata-transition-standard.md
+      - Индивидуальные программы ката:
+          - Heian Shodan: method/kata/heian-shodan.md
+          - Heian Nidan: method/kata/heian-nidan.md
+          - Heian Sandan: method/kata/heian-sandan.md
+          - Heian Yondan: method/kata/heian-yondan.md
+          - Heian Godan: method/kata/heian-godan.md
+          - Tekki Shodan: method/kata/tekki-shodan.md
+          - Tekki Nidan: method/kata/tekki-nidan.md
+          - Tekki Sandan: method/kata/tekki-sandan.md
+          - Bassai Dai: method/kata/bassai-dai.md
+          - Bassai Sho: method/kata/bassai-sho.md
+          - Kanku Dai: method/kata/kanku-dai.md
+          - Kanku Sho: method/kata/kanku-sho.md
+          - Jion: method/kata/jion.md
+          - Jiin: method/kata/jiin.md
+          - Jitte: method/kata/jitte.md
+          - Empi: method/kata/empi.md
+          - Hangetsu: method/kata/hangetsu.md
+          - Gankaku: method/kata/gankaku.md
+          - Sochin: method/kata/sochin.md
+          - Nijushiho: method/kata/nijushiho.md
+          - Chinte: method/kata/chinte.md
+          - Unsu: method/kata/unsu.md
+          - Meikyo: method/kata/meikyo.md
+          - Wankan: method/kata/wankan.md
+          - Gojushiho Dai: method/kata/gojushiho-dai.md
+          - Gojushiho Sho: method/kata/gojushiho-sho.md
+      - Renkei: method/renkei.md
       - Каталог 100 учебных связок: method/combination-catalog.md
       - Kuse: method/kuse.md
       - Maai, taisabaki и инициатива: method/maai-and-initiative.md
       - Адаптивное тайдзюцу: method/adaptive-taijutsu.md
+      - Selective Combat Synthesis: method/selective-combat-synthesis.md
+      - Сравнительный анализ 150 боевых систем: research/comparative-martial-arts-150.md
       - Девять функциональных профилей KUNGEN: method/nine-functional-profiles.md
       - Сравнительная аналитическая система: method/comparative-analysis-framework.md
       - KUNGEN-18 — принципы: method/kungen-18-principles.md
@@ -89,16 +120,18 @@ nav:
       - Десять осей качества: method/ten-quality-axes.md
       - Метод бамбука: method/bamboo-principle.md
       - Контур мягкой силы KUNGEN: method/soft-power-contour.md
-      - PLAGUE FLYTE — средняя дистанция и комментарии: method/quiet-form-midrange.md
+      - Plague Flyte — средняя дистанция и комментарии: method/plague-flyte-midrange.md
       - Torikomu: method/torikomu.md
       - Motaseta: method/motaseta.md
       - Кумитэ: method/kumite.md
       - Kumite — ритм-контур и опорное давление: method/kumite-pressure-rhythm.md
+      - Главный ритм KUNGEN: method/master-rhythm.md
       - «Кромка океана» и хвойная тропа: method/shoreline-and-conifer.md
       - Контур решимости: method/resolve-control.md
   - Философия:
       - Mono no aware: philosophy/mono-no-aware.md
   - Практика:
+      - Дневник практики: practice/training-notes.md
       - Домашняя практика и безопасность: practice/home-practice.md
       - Практический комплекс: practice/practical-complex.md
   - Учебная карта:
@@ -132,11 +165,15 @@ nav:
       - Рамка правил — обоснование: sport/competition-rules-framework.md
       - Правовой обзор и резервный маршрут: sport/ukraine-recognition-roadmap.md
   - Справочник:
+      - Операционная модель документации: DOCUMENTATION_OPERATING_MODEL.md
+      - Исходный аудит репозитория: audit/repository-baseline-2026-12-13.md
       - Стандарт авторской номенклатуры: reference/naming-standard.md
+      - Стандарт анонимизации персонажей: reference/anonymization-standard.md
       - Глоссарий: reference/glossary.md
       - Стандарт редакции: reference/editorial-standard.md
       - Единый стандарт документации: UNIFIED_DOCUMENTATION_STANDARD.md
       - Контроль документации: DOCUMENTATION_CONTROL.md
       - Стандарт уплотнения документации: DOCUMENTATION_COMPRESSION_STANDARD.md
+      - Контролируемая методическая имплозия: CONTROLLED_IMPLOSION_V1.md
       - Источники: reference/sources.md
       - Интеграция материалов: reference/material-integration.md
