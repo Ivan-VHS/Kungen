@@ -23,34 +23,54 @@
 
 В основе — обычный учебный круг карате: **кихон → ката и bunkai → кумитэ**, поддержанный уважением, самоконтролем и ответственностью за партнёра.
 
-В KUNGEN также есть авторские рабочие разделы:
-
-- **Renkei** — короткие учебные связки.
-- **Kuse** — работа с вращением и сменой направления.
-- **Torikomu** — шаг, постановка стоп и перенос веса.
-- **Motaseta** — отдельная партнёрская область, требующая очного обучения.
-- **Бамбук и минимальная амплитуда** — способы внимательнее работать с опорой и убирать лишнее движение.
-- **Главный ритм** — музыкально-двигательный ориентир, а не обязательный метроном.
-
-Авторские идеи прямо обозначаются как авторские. Исторические сведения, традиционная терминология и личные выводы не смешиваются.
-
-## Как понимать материалы
-
-Каталоги и программы — рабочие подборки, а не обязательный объём для каждого ученика. Количество ката или связок не является мерой мастерства. Часть страниц описывает идеи и требует практической либо инструкторской проверки. Наличие текста или схемы не подтверждает эффективность техники.
-
-[Практический стандарт репозитория](docs/reference/practitioner-standard.md) объясняет, как здесь писать, проверять и обновлять материалы. [Дневник практики](docs/practice/training-notes.md) помогает вести собственные записи. [Карта репозитория](docs/reference/repository-map.md) показывает, где учебник, практика, исследования, дизайн и техническая инфраструктура. [Визуальный атлас KUNGEN](docs/design/visual-atlas-expansion.md) — крупноформатные схемы методики, практики и цифровой архитектуры.
-
-## Справочные и технические разделы
-
-- [История карате и Shotokan](docs/school/history.md) — исторический контекст с источниками и оговорками.
-- [Глоссарий](docs/reference/glossary.md) — термины и их рабочие значения.
-- [Стандарт анонимизации](docs/reference/anonymization-standard.md) — нейтральные роли и подписи без именованных персонажей.
-- [Источники](docs/reference/sources.md) — литература и внешние материалы.
-- [Сравнительное исследование](docs/research/comparative-martial-arts-150.md) — справочная подборка, а не доказательство превосходства KUNGEN.
-- [Безопасность и safeguarding](docs/safety/safeguarding.md) — принципы защиты участников.
-- [Спортивный контур](docs/sport/index.md) и [дорожная карта признания](docs/recognition/recognition-roadmap.md) — отдельные проекты; их черновой статус не означает официального признания.
-
-Дизайн, цифровой Control Center, CI и инструменты публикации — вспомогательная часть репозитория. Они должны служить учебнику, а не заслонять его.
+- [Идентичность и основание школы](docs/school/identity.md)
+- [Додзё-кун Kungen](docs/school/dojo-kun.md)
+- [KUNGEN SHIN-GI-TAI — единый методический стандарт](docs/school/shin-gi-tai-standard.md) — авторское применение традиционного принципа 心技体 — единства сознания, техники и тела — в методике KUNGEN.
+- [Историческая основа Окинавы и Shotokan](docs/school/history.md)
+- [Визуальная система и эмблема](docs/design/visual-identity.md)
+- [KUNGEN — SYSTEM SPECIFICATION v2.0](docs/design/brand-system-spec-v2.md) — действующий брендбук: Violet / Grey / White / Raven Black, Point Field и Prism Facets.
+- [KUNGEN QUIET PRISM — авторский графический язык](docs/design/kungen-quiet-prism.md) — оригинальная геометрическая система, иллюстрационные стили и графические компоненты.
+- [Редакционная архитектура и полный прикладной графический пакет v2.1](docs/design/editorial-and-graphic-applications.md) — единые шаблоны видео, учебных карточек, расписания, афиш, сертификатов, навигации додзё и формы.
+- [KUNGEN Visual OS — Structural Inversion v1.0](docs/design/kungen-semiuzor-editorial-system.md) — медиаязык YouTube, шаблоны KATA/BUNKAI/MOKUSO, монтаж, звук, редакционный голос и контроль выпуска.
+- [KUNGEN horizontal wordmark](docs/assets/identity/kungen-wordmark-horizontal.svg) · [Avatar](docs/assets/identity/kungen-avatar.svg) · [Gi patch](docs/assets/identity/kungen-gi-patch.svg)
+- [Video cover](docs/assets/editorial/kungen-video-cover-template.svg) · [Lesson card](docs/assets/editorial/lesson-card-template.svg) · [Schedule board](docs/assets/editorial/schedule-board-template.svg) · [Event poster](docs/assets/editorial/event-poster-template.svg) · [Certificate](docs/assets/editorial/certificate-template.svg) · [Dojo wayfinding](docs/assets/environment/dojo-wayfinding-template.svg)
+- [KUNGEN channel banner master](docs/assets/editorial/kungen-channel-banner.svg) — широкая обложка канала в действующей палитре.
+- [KUNGEN Visual Board v2.0](docs/assets/editorial/kungen-brandboard-v2.svg) — векторный обзор палитры, основного знака, точечной и призматической систем.
+- [KATA thumbnail](docs/assets/editorial/kungen-thumbnail-kata.svg) · [BUNKAI thumbnail](docs/assets/editorial/kungen-thumbnail-bunkai.svg) · [MOKUSO thumbnail](docs/assets/editorial/kungen-thumbnail-mokuso.svg) · [Video lower third](docs/assets/editorial/kungen-video-lower-third.svg) — специализированные медиамастера.
+- [KUNGEN Quiet Cover Template](docs/assets/editorial/kungen-quiet-cover-template.svg) — образец редакционной обложки серии.
+- [Полная методология Kungen — Пустота и Бамбук](docs/method/core-methodology.md)
+- [Архитектура метода](docs/method/architecture.md)
+- [Каталог одиночных техник](docs/method/technique-library.md)
+- [Ката и bunkai](docs/method/kata-and-bunkai.md)
+- [«Перья»](docs/method/feathers.md)
+- [Каталог 100 учебных связок](docs/method/combination-catalog.md) — 50 линейных «Перьев» и 50 расширенных учебных форм.
+- [Адаптивное тайдзюцу](docs/method/adaptive-taijutsu.md) — чтение движения, экономия усилия, maai и методика расширенных форм.
+- [Пять предельных условий KUNGEN](docs/method/five-boundary-conditions.md) — пять авторских бесконтактных этюдов: граница, проверка сигнала, обзор, автономия и ресурс.
+- [KUNGEN-18 — учебные формы](docs/method/kungen-18-forms.md) — 18 авторских принципов, 36 учебных форм и 18 координационных этюдов.
+- [Метод бамбука](docs/method/bamboo-principle.md) — тихая стойка, минимальная амплитуда, короткий шаг, бамбуковая ось и игольчатое внимание.
+- [Контур мягкой силы KUNGEN](docs/method/soft-power-contour.md) — авторская ветвь мягкого перехода, краткой технической собранности и дыхания.
+- [SHIN-GI-TAI: средняя дистанция и 50 расширенных форм](docs/method/quiet-form-midrange.md) — комментарии к X-01—X-50 и сравнительная методика средней дистанции.
+- [Kuse](docs/method/kuse.md)
+- [Maai, taisabaki и инициатива](docs/method/maai-and-initiative.md)
+- [Torikomu](docs/method/torikomu.md)
+- [Motaseta и борьба](docs/method/motaseta.md)
+- [Кумитэ и ведение поединка](docs/method/kumite.md)
+- [Mono no aware](docs/philosophy/mono-no-aware.md)
+- [Практический комплекс упражнений](docs/practice/practical-complex.md) — пять блоков: тихая стойка, Бамбук и Игла, минимальная амплитуда, короткое перемещение и восстановление.
+- [Домашняя практика](docs/practice/home-practice.md)
+- [Учебная карта](docs/curriculum/learning-map.md)
+- [Годовая программа Kungen на 52 недели](docs/curriculum/annual-program.md) — сжатый учебный маршрут, возрастные траектории, недельный ритм и контроль компетенций.
+- [12-недельный вводный цикл](docs/curriculum/12-week-plan.md)
+- [Глоссарий](docs/reference/glossary.md)
+- [Источники и редакционные примечания](docs/reference/sources.md)
+- [KUNGEN-18 — принципы](docs/method/kungen-18-principles.md) — восемнадцать авторских принципов, встроенных в этику и методику школы.
+- [Десять осей качества KUNGEN](docs/method/ten-quality-axes.md) — десять неперсонифицированных критериев наблюдения и коррекции.
+- [Учебный цикл KUNGEN-18 на 18 недель](docs/curriculum/kungen-18-week-cycle.md) — дополнительная программа с адаптациями для детей, подростков и взрослых.
+- [Визуальная система KUNGEN QUIET PRISM](docs/design/kungen-quiet-prism.md) — атлас мотивов и графическая система, согласованная с палитрой v2.0.
+- [Реестр интеграции материалов](docs/reference/material-integration.md)
+- [Единый стандарт документации](docs/UNIFIED_DOCUMENTATION_STANDARD.md)
+- [Контроль документации](docs/DOCUMENTATION_CONTROL.md)
+- [Стандарт уплотнения документации](docs/DOCUMENTATION_COMPRESSION_STANDARD.md)
 
 ## Онлайн- и офлайн-учебник
 
@@ -68,4 +88,46 @@ KUNGEN — авторская работа в развитии. Здесь мо�
 
 Личная практика дома остаётся бесконтактной. Броски, падения, подсечки, удушающие действия, болевые воздействия и свободный спарринг не осваиваются по тексту в одиночку. Для партнёрской работы нужны согласие, подходящий зал, подготовка и квалифицированный надзор.
 
-Исходная лицензия текстов и кода — Apache License 2.0. Название KUNGEN и фирменная символика не становятся свободными для использования только в силу лицензии.
+## Принципы редакции
+
+1. Сначала объяснение и контекст, затем классификация, затем практика.
+2. Авторские положения отделяются от истории карате и общепринятой терминологии.
+3. Техника описывается с ясными границами применимости и рисками.
+4. Опасные бросковые и удушающие действия не превращаются в пошаговые домашние инструкции.
+5. Ни один текст не заменяет очную проверку преподавателем.
+6. Пояса, баллы и игровые механики не являются смысловым центром Kungen.
+7. Уважение, самоконтроль и безопасность партнёра важнее результата упражнения.
+
+## Статус
+
+**Foundation / Draft methodology.** Репозиторий содержит базовую редакцию концепции, методическую структуру, учебную карту и цифровой учебник. Это не заявление о признанной федерацией линии передачи и не сертифицированная программа аттестации.
+
+Исходная лицензия репозитория — Apache License 2.0. Название Kungen, эмблема и фирменная символика не становятся свободными для использования только в силу лицензии на тексты и код.
+
+
+## Управление документацией
+
+Операционная модель, карта канонических владельцев, реестры файлов и условия выпуска собраны в [модели управления документацией](docs/DOCUMENTATION_OPERATING_MODEL.md). Общий регламент репозитория — [REPOSITORY_ORDER.md](https://github.com/Ivan-VHS/Kungen/blob/main/REPOSITORY_ORDER.md). Снимок состава и состояния CI — в [отчёте исходного аудита](docs/audit/repository-baseline-2026-12-13.md).
+
+## Управление и спортивное развитие
+
+Текущий курс — развитие KUNGEN как авторской школы и методики внутри признанного вида спорта «карате». Пакет пилотных мероприятий имеет статус **draft** и ограничен бесконтактными форматами для взрослых 18+; он не устанавливает официальные правила соревнований, не создаёт государственные квалификации и не означает членство в федерации или признание KUNGEN как отдельного вида спорта.
+
+- [Карта соответствия и текущих доказательств](CONFORMANCE.md)
+- [Пилотный спортивный пакет KUNGEN — проект внутренних неофициальных форматов 18+](docs/sport/index.md)
+- [Дорожная карта спортивного признания](docs/recognition/recognition-roadmap.md)
+- [Матрица соответствия и доказательств](docs/recognition/conformance-matrix.md)
+- [Проект устава управления](docs/governance/governance-charter.md)
+- [Управление изменениями и ратификация](docs/governance/change-control.md)
+- [Каркас правил соревнований](docs/rules/competition-framework.md)
+- [Безопасность и safeguarding](docs/safety/safeguarding.md)
+- [Компетенции инструкторов и судей](docs/education/competency-framework.md)
+
+Машиночитаемый статус документов находится в `data/governance/readiness.json`; CI проверяет соответствие реестра YAML-frontmatter документов.
+
+## Дополнительные функциональные модули
+
+- [Пятиосие KUNGEN](docs/school/five-functional-pillars.md) — пять неперсонифицированных функциональных опор методики.
+- [«Кромка океана» и хвойная тропа](docs/method/shoreline-and-conifer.md) — пляжная практика и природоведческая линия.
+- [Kumite — ритм-контур и опорное давление](docs/method/kumite-pressure-rhythm.md) — два авторских формата партнёрской координации.
+- [Контур решимости](docs/method/resolve-control.md) — ясное намерение, короткая линия, собранная защита и торможение.

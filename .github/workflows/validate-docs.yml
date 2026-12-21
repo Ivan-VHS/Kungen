@@ -4,11 +4,35 @@ on:
   pull_request:
     branches:
       - main
+    paths:
+      - "docs/**"
+      - "README.md"
+      - "CHANGELOG.md"
+      - "CONFORMANCE.md"
+      - "REPOSITORY_ORDER.md"
+      - "templates/**"
+      - "data/document-register.json"
+      - "data/repository-inventory.json"
+      - "tools/validate_documentation.py"
+      - "data/governance/**"
+      - "data/schemas/**"
+      - "tools/validate_governance.py"
+      - "mkdocs.yml"
+      - "requirements.txt"
+      - ".github/workflows/validate-docs.yml"
   push:
     branches:
       - main
     paths:
       - "docs/**"
+      - "README.md"
+      - "CHANGELOG.md"
+      - "CONFORMANCE.md"
+      - "REPOSITORY_ORDER.md"
+      - "templates/**"
+      - "data/document-register.json"
+      - "data/repository-inventory.json"
+      - "tools/validate_documentation.py"
       - "data/governance/**"
       - "data/schemas/**"
       - "tools/validate_governance.py"
@@ -38,6 +62,9 @@ jobs:
 
       - name: Validate governance metadata
         run: python tools/validate_governance.py
+
+      - name: Validate repository and documentation inventory
+        run: python tools/validate_documentation.py
 
       - name: Build handbook with strict navigation checks
         run: mkdocs build --strict

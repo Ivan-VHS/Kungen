@@ -164,8 +164,8 @@ nav:
       - Рамка правил — обоснование: sport/competition-rules-framework.md
       - Правовой обзор и резервный маршрут: sport/ukraine-recognition-roadmap.md
   - Справочник:
-      - Практический стандарт KUNGEN: reference/practitioner-standard.md
-      - Карта репозитория: reference/repository-map.md
+      - Операционная модель документации: DOCUMENTATION_OPERATING_MODEL.md
+      - Исходный аудит репозитория: audit/repository-baseline-2026-12-13.md
       - Стандарт авторской номенклатуры: reference/naming-standard.md
       - Стандарт анонимизации персонажей: reference/anonymization-standard.md
       - Глоссарий: reference/glossary.md
