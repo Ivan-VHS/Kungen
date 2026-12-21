@@ -59,7 +59,9 @@ nav:
       - Единая доктрина: method/okinawan-new-school-shotokan.md
       - Идентичность: school/identity.md
       - Додзё-кун: school/dojo-kun.md
-      - THE QUIET FORM: school/quiet-form-standard.md
+      - PLAGUE FLYTE — единый стиль KUNGEN: school/plague-flyte-standard.md
+      - "Архив: THE QUIET FORM": school/quiet-form-standard.md
+      - Пятиосие KUNGEN: school/five-functional-pillars.md
       - Историческая основа: school/history.md
   - Айдентика:
       - Визуальная система: design/visual-identity.md
@@ -94,6 +96,9 @@ nav:
       - 12-недельный цикл: curriculum/12-week-plan.md
       - 18-недельный цикл: curriculum/18-week-foundation.md
   - Справочник:
+      - Операционная модель документации: DOCUMENTATION_OPERATING_MODEL.md
+      - Исходный аудит репозитория: audit/repository-baseline-2026-12-13.md
+      - Стандарт авторской номенклатуры: reference/naming-standard.md
       - Глоссарий: reference/glossary.md
       - Стандарт редакции: reference/editorial-standard.md
       - Стандарт самостоятельности и прав: governance/originality-standard.md
