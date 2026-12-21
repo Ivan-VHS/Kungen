@@ -34,6 +34,9 @@ jobs:
       - name: Validate governance metadata
         run: python tools/validate_governance.py
 
+      - name: Validate technique and Renkei catalogues
+        run: python tools/validate_technique_catalogues.py
+
       - name: Build handbook with strict navigation checks
         run: mkdocs build --strict
 
