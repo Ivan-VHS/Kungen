@@ -1,23 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1920" height="640" viewBox="0 0 1920 640" role="img" aria-labelledby="t d">
-<title id="t">KUNGEN — Karate-dō visual identity</title><desc id="d">Original black, ivory and yellow identity artwork with an abstract dojo gate, mountain, sun and bamboo lines.</desc>
-<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".05"/></pattern><linearGradient id="sun" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#FFE58A"/><stop offset="1" stop-color="#DDA000"/></linearGradient></defs>
-<rect width="1920" height="640" fill="#0B0D0C"/><rect width="1920" height="640" fill="url(#g)"/>
-<circle cx="1490" cy="270" r="220" fill="url(#sun)" opacity=".95"/>
-<path d="M1170 490L1390 300L1510 390L1655 250L1920 500V640H1090Z" fill="#151918" stroke="#F0EEE7" stroke-opacity=".55" stroke-width="3"/>
-<path d="M1120 520L1400 350L1550 450L1735 325L1920 510" fill="none" stroke="#F4B900" stroke-width="5"/>
-<path d="M1220 468L1275 350H1725L1790 468Z" fill="#0B0D0C" stroke="#F4B900" stroke-width="8"/>
-<path d="M1190 350H1810L1745 312H1255Z" fill="#F4B900"/><path d="M1270 312H1730L1688 285H1312Z" fill="#E4E0D6"/>
-<path d="M1288 468V350M1722 468V350" stroke="#E4E0D6" stroke-width="15"/>
-<path d="M1300 640Q1330 500 1395 420M1350 640Q1375 500 1415 445M1800 640Q1750 500 1690 420M1860 640Q1800 510 1745 455" fill="none" stroke="#B88200" stroke-width="9" stroke-linecap="round"/>
-<path d="M1395 420l-75 -45m75 45l60 -75m-60 75l-65 32M1690 420l85 -40m-85 40l-25 -80m25 80l80 45" fill="none" stroke="#B88200" stroke-width="7" stroke-linecap="round"/>
-<g fill="#F8F7F2" font-family="Inter,Arial,sans-serif">
-<text x="100" y="210" font-size="34" font-weight="800" letter-spacing="12" fill="#F4B900">OKINAWAN NEW-SCHOOL SHOTOKAN</text>
-<text x="88" y="365" font-size="170" font-weight="900" letter-spacing="-9">KUNGEN</text>
-<path d="M100 408H1050" stroke="#F4B900" stroke-width="7"/>
-<text x="104" y="470" font-size="33" font-weight="700">КАРАТЭ · ПРАКТИКА · МЕТОД · ИССЛЕДОВАНИЕ</text>
-<text x="104" y="526" font-size="24" fill="#B8B2A5">Авторская учебная система. Практика важнее оформления.</text>
-<text x="104" y="586" font-size="17" letter-spacing="4" fill="#8F897E">KIHON / KATA / BUNKAI / KUMITE</text>
+<title id="t">KUNGEN — PRISM FIELD</title><desc id="d">A quiet editorial karate identity built from a dot field, open horizon, broken axis and restrained geometric facets. Practice remains central.</desc>
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#F4F1E8" opacity=".22"/></pattern></defs>
+<rect width="1920" height="640" fill="#090909"/><rect width="1920" height="640" fill="url(#dots)"/>
+<path d="M0 0H1920V12H0Z" fill="#F1C400"/>
+<path d="M1010 0H1920V640H1010Z" fill="#090909" opacity=".35"/>
+<path d="M1190 110L1500 20L1720 210L1485 412Z" fill="#F1C400" opacity=".12"/>
+<path d="M1500 20L1810 70L1720 210Z" fill="#F4F1E8" opacity=".13"/>
+<path d="M1485 412L1720 210L1885 430L1630 570Z" fill="#F1C400" opacity=".1"/>
+<path d="M1180 500L1485 412L1630 570L1330 640Z" fill="#F4F1E8" opacity=".09"/>
+<path d="M1040 320H1880" stroke="#F1C400" stroke-width="2" opacity=".8"/>
+<path d="M1455 268V378M1438 323H1472" stroke="#F4F1E8" stroke-width="2"/>
+<g fill="#F4F1E8" font-family="Inter Tight,Inter,Arial,sans-serif">
+<text x="110" y="136" font-size="26" font-weight="800" letter-spacing="9" fill="#F1C400">OKINAWAN NEW-SCHOOL SHOTOKAN</text>
+<text x="100" y="315" font-size="174" font-weight="900" letter-spacing="-9">KUNGEN</text>
+<path d="M108 356H860" stroke="#F1C400" stroke-width="6"/>
+<text x="112" y="430" font-size="31" font-weight="700">КАРАТЭ · ПРАКТИКА · МЕТОД · ИССЛЕДОВАНИЕ</text>
+<text x="112" y="490" font-size="23" fill="#BFBAB0">Авторская учебная система. Практика важнее оформления.</text>
+<text x="112" y="560" font-family="JetBrains Mono,IBM Plex Mono,monospace" font-size="18" letter-spacing="5" fill="#BFBAB0">KIHON / KATA / BUNKAI / KUMITE</text>
 </g>
-<path d="M65 65V575M65 65H88M65 575H88" stroke="#F4B900" stroke-width="8"/>
+<path d="M72 68V574M72 68H98M72 574H98" stroke="#F1C400" stroke-width="6"/>
+<path d="M110 596H840" stroke="#F4F1E8" stroke-opacity=".35"/>
 </svg>
