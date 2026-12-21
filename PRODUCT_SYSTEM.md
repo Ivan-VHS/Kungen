@@ -1,4 +1,4 @@
-# Kungen — Complete Learning and Practice System
+# Product System
 
 ## Product boundary
 
@@ -37,7 +37,7 @@ The handbook remains the source of truth. A future GUI or mobile client must con
 
 ## Method and safety architecture
 
-Shotokan kihon, kata and body mechanics remain the technical and educational base. Okinawan context is described carefully and does not imply an unverified lineage. Cross-training supports specifically defined learning areas without displacing the core curriculum. General Japanese terminology retains its accepted meaning; Kungen-authored names are marked as original school terminology.
+Shotokan kihon, kata and body mechanics remain the technical and educational base. Okinawan context is described carefully and does not imply an unverified lineage. Supplementary mechanics from other disciplines may appear only as clearly labelled comparative references or when adapted to a specific karate learning objective. They never create an independent non-karate curriculum or displace the Shotokan core. General Japanese terminology retains its accepted meaning; Kungen-authored names are marked as original school terminology.
 
 Every technique record includes purpose, prerequisites, movement phases, key mechanics, common errors, safety notes, partner intensity and assessment criteria. Partner practice progresses by consent, control and instructor supervision. Historical sources, accepted terminology and authored interpretations remain visibly distinct.
 
@@ -48,3 +48,9 @@ Use the existing `docs/uiux/` design specification and the Ivan-VHS black / whit
 ## Frameworks and completion gates
 
 The curriculum framework owns progression and prerequisites. The technique catalogue owns canonical technique records. The publication framework builds the handbook from reviewed source pages. Practice tools may record training but cannot change official curriculum content. Every new item requires terminology review, safety review, source/provenance notes and conformance with the curriculum. The digital product reaches release-ready status only when links, search, navigation, diagrams, accessibility, print output and MkDocs builds pass.
+
+## Application access and writable learning state
+
+Kungen's digital learning product is not globally read-only. The handbook remains the canonical reference, while its user-facing experience and companion practice tools MUST allow users to save bookmarks, private annotations, learning progress, practice plans, session logs, timer presets and assessment preparation notes. User-owned learning state must be kept separate from the approved canonical curriculum and instructor-controlled assessment records. A reference page can be immutable while the application around it remains writable.
+
+Normative access rule: [Universal Application Access Policy v1](https://github.com/Ivan-VHS/DAK/blob/main/docs/APPLICATION_ACCESS_POLICY_V1.md) applies to this product and every application across the Ivan-VHS ecosystem. Every application must have meaningful writable application-owned state; `read-only` is operation-level only.
