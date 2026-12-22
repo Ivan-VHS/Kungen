@@ -105,6 +105,12 @@ nav:
   - Практика:
       - Домашняя практика и безопасность: practice/home-practice.md
       - Практический комплекс: practice/practical-complex.md
+  - Операционная практика:
+      - Обзор: operations/index.md
+      - Проектирование занятия: operations/lesson-design.md
+      - Библиотека учебных форматов: operations/lesson-pattern-library.md
+      - Оценка и качество обучения: operations/assessment-and-quality.md
+      - Редакционный конвейер: operations/editorial-release-workflow.md
   - Учебная карта:
       - Порядок освоения: curriculum/learning-map.md
       - Годовая программа на 52 недели: curriculum/annual-program.md
