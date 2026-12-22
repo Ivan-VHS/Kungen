@@ -59,7 +59,7 @@ class PracticeJournalTests(unittest.TestCase):
         records[0]["date"] = ""
         records[1]["recorded_at"] = "2026-12-20T10:30:00"
         for record in records:
-            self.store.write_text(json.dumps(record) + "\\n", encoding="utf-8")
+            self.store.write_text(json.dumps(record) + "\n", encoding="utf-8")
             with self.assertRaises(ValueError):
                 load_sessions(self.store)
 
@@ -67,7 +67,7 @@ class PracticeJournalTests(unittest.TestCase):
         valid = append_session(self.store, duration_minutes=15, focus="kata")
         duplicate = [valid, valid.copy()]
         self.store.write_text(
-            "\\n".join(json.dumps(item) for item in duplicate) + "\\n",
+            "\n".join(json.dumps(item) for item in duplicate) + "\n",
             encoding="utf-8",
         )
         with self.assertRaisesRegex(ValueError, "duplicate record id"):
@@ -75,7 +75,7 @@ class PracticeJournalTests(unittest.TestCase):
 
         extra_field = valid.copy()
         extra_field["rating"] = 10
-        self.store.write_text(json.dumps(extra_field) + "\\n", encoding="utf-8")
+        self.store.write_text(json.dumps(extra_field) + "\n", encoding="utf-8")
         with self.assertRaisesRegex(ValueError, "fields do not match"):
             load_sessions(self.store)
 
