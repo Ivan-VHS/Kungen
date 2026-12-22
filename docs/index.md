@@ -3,8 +3,8 @@
   <h1>Читать. Понимать. Практиковать.</h1>
   <p>KUNGEN — современная авторская школа карате. Учебник отделяет историческую техническую основу, общие спортивные знания и собственные методические решения, а практику строит вокруг безопасности, ясности движения и контролируемого результата.</p>
   <div class="kungen-hero__actions">
-    <a class="md-button md-button--primary" href="method/okinawan-new-school-shotokan.md">Начать с доктрины</a>
-    <a class="md-button" href="curriculum/learning-map.md">Открыть учебную карту</a>
+    <a class="md-button md-button--primary" href="method/okinawan-new-school-shotokan/">Начать с доктрины</a>
+    <a class="md-button" href="curriculum/learning-map/">Открыть учебную карту</a>
   </div>
   <div class="kungen-hero__foot">
     <span>ТЕХНИКА И МЕТОД</span><span>БЕЗОПАСНАЯ ПРАКТИКА</span><span>ПРОВЕРЯЕМАЯ ДОКУМЕНТАЦИЯ</span>
