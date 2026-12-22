@@ -1,4 +1,4 @@
-import "../portfolio/home_safety/37_supervised_session_admission.rpr" as safety
+import "37_supervised_session_admission.rpr" as safety
 
 make supervised_partner_work := [true, true, true, "controlled", false]
 make unsupervised_partner_work := [true, false, true, "controlled", false]
