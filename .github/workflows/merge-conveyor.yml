@@ -10,6 +10,11 @@ on:
     workflows:
       - "Validate Kungen documentation"
       - "Orchestration Contract"
+      - "CodeQL Security Analysis"
+      - "Secret history scan"
+      - "Workflow Static Analysis"
+      - "Fast Feedback Quality Gate"
+      - "Repository completeness contract"
     types: [completed]
   push:
     branches-ignore: [main]
