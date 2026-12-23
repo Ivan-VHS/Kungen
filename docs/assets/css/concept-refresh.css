@@ -1,0 +1,44 @@
+/* Kungen documentation — Quiet Prism / monochrome concept refresh */
+:root {
+  color-scheme: dark;
+  --md-primary-fg-color: #ffe45c;
+  --md-primary-fg-color--light: #fff1a8;
+  --md-primary-fg-color--dark: #d9b72e;
+  --md-accent-fg-color: #ffe45c;
+  --md-default-bg-color: #08090a;
+  --md-default-bg-color--light: #111416;
+  --md-default-bg-color--lighter: #181c1f;
+  --md-default-bg-color--lightest: #22282b;
+  --md-default-fg-color: #f5f6f3;
+  --md-default-fg-color--light: #c4c9c7;
+  --md-default-fg-color--lighter: #a8afb2;
+  --md-code-bg-color: #111416;
+  --md-code-fg-color: #fff1a8;
+}
+[data-md-color-scheme="slate"] {
+  --md-hue: 45;
+  --md-typeset-a-color: #ffe45c;
+  --md-accent-fg-color: #ffe45c;
+}
+.md-header, .md-tabs {
+  background: rgba(8,10,11,.92);
+  border-bottom: 1px solid rgba(255,255,255,.12);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+}
+.md-sidebar, .md-nav, .md-search__form { background: #0c0f10; }
+.md-nav__link--active, .md-nav__link:focus, .md-nav__link:hover,
+.md-typeset a { color: #ffe45c; }
+.md-typeset h1, .md-typeset h2, .md-typeset h3 { color: #f5f6f3; letter-spacing: -.035em; }
+.md-typeset h1 { font-weight: 850; }
+.md-typeset table:not([class]) { border: 1px solid rgba(255,255,255,.13); border-radius: 12px; overflow: hidden; }
+.md-typeset table:not([class]) th { background: #191e20; color: #fff1a8; }
+.md-typeset table:not([class]) td, .md-typeset table:not([class]) th { border-color: rgba(255,255,255,.1); }
+.md-typeset pre, .md-typeset code { border: 1px solid rgba(255,255,255,.1); border-radius: 10px; }
+.md-typeset .admonition, .md-typeset details { border-color: rgba(255,228,92,.35); border-radius: 12px; }
+.md-button, .md-typeset .md-button { border-radius: 10px; }
+.md-search__input { background: #171c1e; }
+.md-footer { background: #070809; border-top: 1px solid rgba(255,255,255,.1); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
