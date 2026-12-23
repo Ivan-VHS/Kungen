@@ -1,0 +1,118 @@
+{
+  "schema": "ivhs.module-boundaries.v1",
+  "version": 1,
+  "repository": "Ivan-VHS/Kungen",
+  "status": "domain-source-mapped; cross-surface-and-content-reference-audit-required",
+  "architecture_style": "modular-monolith",
+  "composition_root": "Kungen learning/workbench composition projects one canonical curriculum and technique record set into print, web and control-center surfaces.",
+  "modules": [
+    {
+      "id": "technique-atlas",
+      "paths": [
+        "data/technique-catalog.json",
+        "data/technique-taxonomy.json",
+        "docs/method/technique-library.md"
+      ],
+      "role": "Canonical technique records, terminology, purpose, prerequisites, mechanics, common errors and provenance.",
+      "depends_on": []
+    },
+    {
+      "id": "kata-library",
+      "paths": [
+        "data/kata-catalog.json",
+        "docs/method/"
+      ],
+      "role": "Kata catalogue, progression notes and source-attributed learning references.",
+      "depends_on": [
+        "technique-atlas"
+      ]
+    },
+    {
+      "id": "bunkai-study",
+      "paths": [
+        "docs/method/kata-and-bunkai.md",
+        "docs/safety/"
+      ],
+      "role": "Contextual movement analysis with alternative interpretations, uncertainty and supervised practice boundaries.",
+      "depends_on": [
+        "kata-library",
+        "technique-atlas"
+      ]
+    },
+    {
+      "id": "renkei-grammar",
+      "paths": [
+        "data/renkei.json",
+        "data/renkei-index.json",
+        "data/low-transition-renkei.json"
+      ],
+      "role": "Kungen-authored combinations that reference canonical technique IDs rather than copying technique definitions.",
+      "depends_on": [
+        "technique-atlas"
+      ]
+    },
+    {
+      "id": "practice-progression-and-safety",
+      "paths": [
+        "docs/practice/",
+        "docs/safety/",
+        "training/"
+      ],
+      "role": "Practice guidance, instructor review, progression criteria and partner-safety constraints.",
+      "depends_on": [
+        "technique-atlas",
+        "kata-library",
+        "bunkai-study",
+        "renkei-grammar"
+      ]
+    },
+    {
+      "id": "curriculum-governance",
+      "paths": [
+        "data/governance/readiness.json",
+        "tools/validate_governance.py",
+        "data/schemas/"
+      ],
+      "role": "Schema validation, editorial/provenance governance and readiness evidence for canonical learning records.",
+      "depends_on": [
+        "technique-atlas",
+        "kata-library",
+        "bunkai-study",
+        "renkei-grammar",
+        "practice-progression-and-safety"
+      ]
+    },
+    {
+      "id": "presentation-and-publication-adapters",
+      "paths": [
+        "control-center/",
+        "design-system/",
+        "mini-apps/",
+        "docs/assets/"
+      ],
+      "role": "Web, print and editorial presentation over canonical curriculum records; must not own duplicate technique or progression data.",
+      "depends_on": [
+        "technique-atlas",
+        "kata-library",
+        "bunkai-study",
+        "renkei-grammar",
+        "practice-progression-and-safety",
+        "curriculum-governance"
+      ]
+    }
+  ],
+  "dependency_rules": [
+    "Technique definitions have one canonical record; combinations and kata references use stable IDs.",
+    "Presentation, templates and publication surfaces derive from canonical content records.",
+    "Historical attribution, original Kungen terminology and cross-discipline context remain explicitly distinguished.",
+    "Partner practice and higher-risk material retain consent, supervision and progressive-intensity boundaries.",
+    "The content and curriculum dependency graph must be acyclic."
+  ],
+  "migration_gates": [
+    "verify all declared paths and schema references against the baseline tree",
+    "find duplicate technique, kata and renkei records across documents and presentation surfaces",
+    "choose one canonical record and preserve compatibility references",
+    "validate IDs, references, schemas and acyclic content dependencies",
+    "run governance, content, accessibility and publication checks before retiring duplicates"
+  ]
+}
