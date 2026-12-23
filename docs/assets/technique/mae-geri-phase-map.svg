@@ -39,16 +39,16 @@
     <rect class="card" width="470" height="500" rx="18"/>
     <text class="num" x="28" y="44">01 / PREPARE</text>
     <text class="phase" x="28" y="80">Подготовленное положение</text>
-    <path class="guide" d="M30 365H440"/>
-    <path class="outline" d="M224 174L224 300L188 365L188 410"/>
-    <path class="limb" d="M224 174L224 300L188 365L188 410"/>
-    <path class="outline" d="M224 300L270 352L270 410"/>
-    <path class="limb" d="M224 300L270 352L270 410"/>
-    <path class="outline" d="M224 208L168 253L145 294"/>
-    <path class="limb" d="M224 208L168 253L145 294"/>
-    <path class="outline" d="M224 208L278 253L302 290"/>
-    <path class="limb" d="M224 208L278 253L302 290"/>
-    <circle cx="224" cy="130" r="34" fill="#F6F5F2" stroke="#111116" stroke-width="6"/>
+    <path class="guide" d="M30 365H440"/><svg x="122" y="103" width="224" height="311" viewBox="0 0 360 500" preserveAspectRatio="xMidYMid meet"><image href="../illustrations/karate-athlete-atlas.svg" x="0" y="0" width="1080" height="1000"/></svg>
+    
+    
+    
+    
+    
+    
+    
+    
+    
     <text class="note" x="28" y="455">Вес собран, опора проверена,</text>
     <text class="note" x="28" y="480">взгляд и корпус контролируются.</text>
   </g>
@@ -58,19 +58,19 @@
     <rect class="card" width="470" height="500" rx="18"/>
     <text class="num" x="28" y="44">02 / CHAMBER</text>
     <text class="phase" x="28" y="80">Подъём колена</text>
-    <path class="guide" d="M30 365H440"/>
-    <path class="outline" d="M224 174L224 300L188 365L188 410"/>
-    <path class="limb" d="M224 174L224 300L188 365L188 410"/>
-    <path class="outline" d="M224 300L286 326L338 302"/>
-    <path class="limb" d="M224 300L286 326L338 302"/>
-    <path class="outline" d="M338 302L338 345"/>
-    <path class="limb" d="M338 302L338 345"/>
-    <path class="outline" d="M224 208L168 253L145 294"/>
-    <path class="limb" d="M224 208L168 253L145 294"/>
-    <path class="outline" d="M224 208L278 253L302 290"/>
-    <path class="limb" d="M224 208L278 253L302 290"/>
-    <circle cx="224" cy="130" r="34" fill="#F6F5F2" stroke="#111116" stroke-width="6"/>
-    <circle class="joint" cx="338" cy="302" r="10"/>
+    <path class="guide" d="M30 365H440"/><svg x="122" y="103" width="224" height="311" viewBox="0 0 360 500" preserveAspectRatio="xMidYMid meet"><image href="../illustrations/karate-athlete-atlas.svg" x="-360" y="-500" width="1080" height="1000"/></svg>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     <path class="arrow" d="M345 390Q390 330 350 278"/>
     <text class="note" x="28" y="455">Колено поднимается до уровня,</text>
     <text class="note" x="28" y="480">который сохраняет равновесие.</text>
@@ -81,17 +81,17 @@
     <rect class="card" width="470" height="500" rx="18"/>
     <text class="num" x="28" y="44">03 / EXTEND + RETURN</text>
     <text class="phase" x="28" y="80">Разгибание и возврат</text>
-    <path class="guide" d="M30 365H440"/>
-    <path class="outline" d="M224 174L224 300L188 365L188 410"/>
-    <path class="limb" d="M224 174L224 300L188 365L188 410"/>
-    <path class="outline" d="M224 300L296 312L385 312"/>
-    <path class="limb" d="M224 300L296 312L385 312"/>
-    <path class="outline" d="M224 208L168 253L145 294"/>
-    <path class="limb" d="M224 208L168 253L145 294"/>
-    <path class="outline" d="M224 208L278 253L302 290"/>
-    <path class="limb" d="M224 208L278 253L302 290"/>
-    <circle cx="224" cy="130" r="34" fill="#F6F5F2" stroke="#111116" stroke-width="6"/>
-    <circle class="joint" cx="296" cy="312" r="10"/>
+    <path class="guide" d="M30 365H440"/><svg x="122" y="103" width="224" height="311" viewBox="0 0 360 500" preserveAspectRatio="xMidYMid meet"><image href="../illustrations/karate-athlete-atlas.svg" x="-720" y="-500" width="1080" height="1000"/></svg>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     <path class="arrow" d="M395 270Q425 220 375 205"/>
     <path class="guide" d="M385 312Q418 385 340 405"/>
     <text class="note" x="28" y="455">После разгибания — chamber,</text>
