@@ -1,103 +1,162 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
-  <title id="title">KUNGEN — Mae-geri phase map</title>
-  <desc id="desc">Original schematic showing the prepared position, knee chamber, controlled extension and return path of Mae-geri. It is a non-normative educational diagram.</desc>
-  <defs>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#D8D7DE" stroke-width="1" opacity=".55"/>
-    </pattern>
-    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto">
-      <path d="M0 0L7 3L0 6" fill="none" stroke="#3A2454" stroke-width="1.5"/>
-    </marker>
-    <style>
-      .h{font:800 38px Arial,sans-serif;fill:#111116}
-      .sub{font:18px Arial,sans-serif;fill:#66656F}
-      .phase{font:700 20px Arial,sans-serif;fill:#111116}
-      .note{font:15px Arial,sans-serif;fill:#66656F}
-      .num{font:700 16px monospace;fill:#8D74B8}
-      .card{fill:#FFFFFF;stroke:#D8D7DE;stroke-width:2}
-      .body{stroke:#111116;stroke-width:15;stroke-linecap:round;fill:none}
-      .limb{stroke:#F6F5F2;stroke-width:24;stroke-linecap:round;fill:none}
-      .outline{stroke:#111116;stroke-width:31;stroke-linecap:round;fill:none}
-      .joint{fill:#3A2454;stroke:#F6F5F2;stroke-width:3}
-      .support{stroke:#8D74B8;stroke-width:4;stroke-linecap:round;fill:none}
-      .kick{stroke:#3A2454;stroke-width:7;stroke-linecap:round;fill:none}
-      .guide{stroke:#A6A5AE;stroke-width:2;stroke-dasharray:8 8;fill:none}
-      .arrow{stroke:#3A2454;stroke-width:3;fill:none;marker-end:url(#arrow)}
-    </style>
-  </defs>
-  <rect width="1600" height="900" fill="#F6F5F2"/>
-  <rect width="1600" height="900" fill="url(#grid)"/>
-  <rect width="1600" height="112" fill="#111116"/>
-  <rect y="108" width="1600" height="6" fill="#3A2454"/>
-  <text x="64" y="51" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="4" fill="#8D74B8">KUNGEN / METHOD ATLAS</text>
-  <text x="64" y="88" font-family="Arial,sans-serif" font-size="28" font-weight="800" fill="#F6F5F2">MAE-GERI · PHASE MAP</text>
-  <text class="h" x="64" y="178">Три условные фазы и контролируемый возврат</text>
-  <text class="sub" x="66" y="212">Схема последовательности, а не норматив пропорций, высоты или силы.</text>
-
-  <g transform="translate(48 250)">
-    <rect class="card" width="470" height="500" rx="18"/>
-    <text class="num" x="28" y="44">01 / PREPARE</text>
-    <text class="phase" x="28" y="80">Подготовленное положение</text>
-    <path class="guide" d="M30 365H440"/>
-    <path class="outline" d="M224 174L224 300L188 365L188 410"/>
-    <path class="limb" d="M224 174L224 300L188 365L188 410"/>
-    <path class="outline" d="M224 300L270 352L270 410"/>
-    <path class="limb" d="M224 300L270 352L270 410"/>
-    <path class="outline" d="M224 208L168 253L145 294"/>
-    <path class="limb" d="M224 208L168 253L145 294"/>
-    <path class="outline" d="M224 208L278 253L302 290"/>
-    <path class="limb" d="M224 208L278 253L302 290"/>
-    <circle cx="224" cy="130" r="34" fill="#F6F5F2" stroke="#111116" stroke-width="6"/>
-    <text class="note" x="28" y="455">Вес собран, опора проверена,</text>
-    <text class="note" x="28" y="480">взгляд и корпус контролируются.</text>
-  </g>
-
-  <path class="arrow" d="M530 500H560"/>
-  <g transform="translate(565 250)">
-    <rect class="card" width="470" height="500" rx="18"/>
-    <text class="num" x="28" y="44">02 / CHAMBER</text>
-    <text class="phase" x="28" y="80">Подъём колена</text>
-    <path class="guide" d="M30 365H440"/>
-    <path class="outline" d="M224 174L224 300L188 365L188 410"/>
-    <path class="limb" d="M224 174L224 300L188 365L188 410"/>
-    <path class="outline" d="M224 300L286 326L338 302"/>
-    <path class="limb" d="M224 300L286 326L338 302"/>
-    <path class="outline" d="M338 302L338 345"/>
-    <path class="limb" d="M338 302L338 345"/>
-    <path class="outline" d="M224 208L168 253L145 294"/>
-    <path class="limb" d="M224 208L168 253L145 294"/>
-    <path class="outline" d="M224 208L278 253L302 290"/>
-    <path class="limb" d="M224 208L278 253L302 290"/>
-    <circle cx="224" cy="130" r="34" fill="#F6F5F2" stroke="#111116" stroke-width="6"/>
-    <circle class="joint" cx="338" cy="302" r="10"/>
-    <path class="arrow" d="M345 390Q390 330 350 278"/>
-    <text class="note" x="28" y="455">Колено поднимается до уровня,</text>
-    <text class="note" x="28" y="480">который сохраняет равновесие.</text>
-  </g>
-
-  <path class="arrow" d="M1047 500H1077"/>
-  <g transform="translate(1082 250)">
-    <rect class="card" width="470" height="500" rx="18"/>
-    <text class="num" x="28" y="44">03 / EXTEND + RETURN</text>
-    <text class="phase" x="28" y="80">Разгибание и возврат</text>
-    <path class="guide" d="M30 365H440"/>
-    <path class="outline" d="M224 174L224 300L188 365L188 410"/>
-    <path class="limb" d="M224 174L224 300L188 365L188 410"/>
-    <path class="outline" d="M224 300L296 312L385 312"/>
-    <path class="limb" d="M224 300L296 312L385 312"/>
-    <path class="outline" d="M224 208L168 253L145 294"/>
-    <path class="limb" d="M224 208L168 253L145 294"/>
-    <path class="outline" d="M224 208L278 253L302 290"/>
-    <path class="limb" d="M224 208L278 253L302 290"/>
-    <circle cx="224" cy="130" r="34" fill="#F6F5F2" stroke="#111116" stroke-width="6"/>
-    <circle class="joint" cx="296" cy="312" r="10"/>
-    <path class="arrow" d="M395 270Q425 220 375 205"/>
-    <path class="guide" d="M385 312Q418 385 340 405"/>
-    <text class="note" x="28" y="455">После разгибания — chamber,</text>
-    <text class="note" x="28" y="480">затем контролируемая постановка.</text>
-  </g>
-
-  <text class="sub" x="64" y="810">Опорная стопа и колено движутся согласованно. Поворот не выполняется силовым скручиванием колена на фиксированной стопе.</text>
-  <text class="sub" x="64" y="844">Наглядная схема для обсуждения с инструктором; не заменяет очное обучение.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="t d">
+<title id="t">KUNGEN — Mae-geri phase map</title>
+<desc id="d">Три анатомически читаемые полнофигурные фазы: подготовленное положение, подъём колена и контролируемое разгибание с обязательным возвратом.</desc>
+<defs>
+  <linearGradient id="giTone" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".58" stop-color="#f0eff0"/><stop offset="1" stop-color="#d9d7de"/></linearGradient>
+  <linearGradient id="skinTone" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0c5a5"/><stop offset="1" stop-color="#bd8061"/></linearGradient>
+  <linearGradient id="beltTone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#39343f"/><stop offset="1" stop-color="#15131a"/></linearGradient>
+  <marker id="motionArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8D74B8"/></marker>
+  <style>
+    .paper{fill:#F6F5F2}.panel{fill:#fff;stroke:#D8D7DE;stroke-width:2}
+    .title{font:800 42px Arial,sans-serif;fill:#111116;letter-spacing:.4px}
+    .subtitle{font:18px Arial,sans-serif;fill:#66656F}
+    .phase{font:800 20px Arial,sans-serif;fill:#3A2454;letter-spacing:.4px}
+    .bodycopy{font:17px Arial,sans-serif;fill:#24212a}
+    .small{font:14px Arial,sans-serif;fill:#66656F}
+    .number{font:800 19px Arial,sans-serif;fill:#fff}
+    .brand{font:700 13px Arial,sans-serif;fill:#8D74B8;letter-spacing:2.4px}
+    .gi{fill:url(#giTone);stroke:#29262e;stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round}
+    .skin{fill:url(#skinTone);stroke:#29262e;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+    .hair{fill:#29252e;stroke:#17151b;stroke-width:3;stroke-linejoin:round}
+    .belt{fill:url(#beltTone);stroke:#15131a;stroke-width:2}
+    .seam{fill:none;stroke:#aaa7b2;stroke-width:2.4;stroke-linecap:round;opacity:.95}
+    .detail{fill:none;stroke:#29262e;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .motion{fill:none;stroke:#8D74B8;stroke-width:5;stroke-linecap:round;marker-end:url(#motionArrow)}
+    .support{fill:none;stroke:#6C8DB7;stroke-width:4;stroke-linecap:round;stroke-dasharray:7 8}
+    .floor{fill:#6C8DB7;opacity:.14}
+  </style>
+</defs>
+<rect class="paper" width="1600" height="900"/>
+<rect width="1600" height="112" fill="#111116"/><rect y="108" width="1600" height="6" fill="#3A2454"/>
+<text x="64" y="48" font-family="Arial" font-size="14" font-weight="700" letter-spacing="4" fill="#8D74B8">KUNGEN / METHOD ATLAS</text>
+<text x="64" y="84" font-family="Arial" font-size="27" font-weight="800" fill="#F6F5F2">MAE-GERI · PHASE MAP</text>
+<text class="title" x="64" y="176">Три фазы, опора и управляемый возврат</text>
+<text class="subtitle" x="66" y="210">Полнофигурные иллюстрации вместо схематичных палочных силуэтов.</text>
+<g transform="translate(48 250)"><rect class="panel" width="470" height="500" rx="18"/><circle cx="38" cy="42" r="22" fill="#3A2454"/><text class="number" x="32" y="49">1</text><text class="phase" x="78" y="49">PREPARE</text><g transform="translate(235 275) scale(0.6)">
+  <ellipse class="floor" cx="25" cy="222" rx="116" ry="12"/>
+  <g>
+  <path class="gi" d="M-38 36Q-49 57 -56 88L-77 158Q-83 181 -65 193L-42 196Q-28 187 -25 165L-7 111L-2 47Z"/>
+  <path class="gi" d="M4 47L8 111L27 165Q32 190 52 196L72 188Q78 178 68 153L50 88Q44 58 37 36Z"/>
+  <path class="seam" d="M-50 62L-55 109L-67 159M20 60L37 108L54 163"/>
+  <path class="skin" d="M-66 185Q-75 197 -95 202Q-108 208 -97 216L-59 216Q-43 214 -37 198L-42 190Z"/>
+  <path class="skin" d="M49 189Q58 201 78 202Q95 205 92 213Q89 219 60 216L41 211Q31 207 31 196Z"/>
+  <path class="detail" d="M-96 209L-76 207M-82 214L-67 212M79 209L89 208"/>
+ </g>
+  <g>
+  <path class="gi" d="M-43 -101Q-64 -95 -68 -65L-58 27Q-36 49 0 51Q36 49 58 27L68 -65Q64 -95 43 -101L18 -112Q0 -101 -18 -112Z"/>
+  <path d="M-24 -105L0 -72L22 -111L11 -118L0 -103L-11 -118Z" fill="#dedce2" stroke="#29262e" stroke-width="3" stroke-linejoin="round"/>
+  <path class="gi" d="M-22 -105L-1 -70L-13 -42L-35 -88Z"/>
+  <path class="gi" d="M22 -105L1 -70L13 -42L36 -88Z"/>
+  <path class="seam" d="M-1 -70L-1 -24M-43 -89L-27 -44M43 -89L27 -44M-37 -9Q-23 3 -13 7M37 -9Q23 3 13 7"/>
+  <path class="seam" d="M-47 -62L-56 -35M47 -62L56 -35M-28 24L-19 32M28 24L19 32"/>
+  <path class="belt" d="M-49 15Q0 23 49 15L49 31Q0 39 -49 31Z"/>
+  <path class="belt" d="M-7 27L-22 72L-7 77L8 32Z"/>
+  <path class="belt" d="M8 28L27 67L40 61L18 24Z"/>
+  <path class="seam" d="M-53 32Q-25 44 0 42Q25 44 53 32" stroke="#77727f"/>
+</g>
+  <g>
+  <path class="gi" d="M-44 -91Q-66 -96 -81 -77L-91 -54Q-94 -41 -80 -32L-61 -42L-50 -63Z"/>
+  <path class="skin" d="M-83 -35Q-73 -31 -62 -24L-43 -35L-48 -50L-66 -55L-82 -49Z"/>
+  <path class="detail" d="M-75 -34L-68 -27M-65 -32L-60 -25"/>
+  <path class="gi" d="M43 -91Q68 -95 82 -73L89 -51Q86 -38 70 -32L54 -47L43 -64Z"/>
+  <path class="skin" d="M73 -36Q84 -30 91 -18L84 -5Q73 -1 66 -12L58 -25Z"/>
+  <path class="detail" d="M77 -22L85 -15M70 -17L77 -9"/>
+ </g>
+  <g>
+  <path class="skin" d="M-25 -166Q-32 -147 -25 -128Q-17 -107 2 -108Q21 -109 29 -128L35 -148Q30 -169 12 -178Q-9 -185 -23 -171Z"/>
+  <path class="hair" d="M-32 -158Q-39 -183 -13 -193Q15 -201 33 -180Q40 -166 31 -150L24 -157Q14 -153 5 -160Q-8 -149 -23 -151L-27 -138Q-34 -145 -32 -158Z"/>
+  <path class="hair" d="M-29 -163Q-18 -179 -3 -179Q7 -178 16 -187Q18 -174 7 -169Q-7 -162 -21 -166Z" stroke="none"/>
+  <path class="skin" d="M20 -145Q31 -149 35 -141L29 -133L22 -136Z" stroke-width="2"/>
+  <path class="detail" d="M6 -148Q15 -152 22 -147M8 -138Q15 -139 20 -136M12 -125Q19 -122 25 -126"/>
+  <path d="M-2 -145Q7 -148 12 -145" fill="none" stroke="#29262e" stroke-width="3" stroke-linecap="round"/>
+  <path class="skin" d="M-28 -144Q-35 -146 -34 -136Q-31 -126 -23 -128" stroke-width="2.5"/>
+  <path class="gi" d="M-13 -116L-13 -94L14 -94L13 -117Q0 -108 -13 -116Z"/>
+</g>
+ </g><text class="bodycopy" x="26" y="438">Вес собран; опора проверена.</text></g>
+<g transform="translate(565 250)"><rect class="panel" width="470" height="500" rx="18"/><circle cx="38" cy="42" r="22" fill="#3A2454"/><text class="number" x="32" y="49">2</text><text class="phase" x="78" y="49">CHAMBER</text><g transform="translate(235 275) scale(0.6)">
+  <ellipse class="floor" cx="25" cy="222" rx="116" ry="12"/>
+  <g>
+  <path class="gi" d="M-38 36Q-50 61 -56 91L-76 158Q-82 180 -65 193L-42 196Q-28 187 -25 165L-7 111L-2 47Z"/>
+  <path class="gi" d="M5 46Q31 55 53 76L78 90Q89 100 79 115L64 124Q51 126 41 113L11 91L-7 65Z"/>
+  <path class="gi" d="M75 107Q91 124 82 150L69 166Q58 170 48 160L52 140L60 113Z"/>
+  <path class="seam" d="M-50 64L-58 113L-67 158M31 70L58 94L72 111"/>
+  <path class="skin" d="M-66 185Q-75 197 -95 202Q-108 208 -97 216L-59 216Q-43 214 -37 198L-42 190Z"/>
+  <path class="skin" d="M47 157Q35 164 28 178Q22 187 37 190L58 183L69 169Z"/>
+  <path class="detail" d="M31 181L43 177M-96 209L-76 207"/>
+ </g>
+  <g>
+  <path class="gi" d="M-43 -101Q-64 -95 -68 -65L-58 27Q-36 49 0 51Q36 49 58 27L68 -65Q64 -95 43 -101L18 -112Q0 -101 -18 -112Z"/>
+  <path d="M-24 -105L0 -72L22 -111L11 -118L0 -103L-11 -118Z" fill="#dedce2" stroke="#29262e" stroke-width="3" stroke-linejoin="round"/>
+  <path class="gi" d="M-22 -105L-1 -70L-13 -42L-35 -88Z"/>
+  <path class="gi" d="M22 -105L1 -70L13 -42L36 -88Z"/>
+  <path class="seam" d="M-1 -70L-1 -24M-43 -89L-27 -44M43 -89L27 -44M-37 -9Q-23 3 -13 7M37 -9Q23 3 13 7"/>
+  <path class="seam" d="M-47 -62L-56 -35M47 -62L56 -35M-28 24L-19 32M28 24L19 32"/>
+  <path class="belt" d="M-49 15Q0 23 49 15L49 31Q0 39 -49 31Z"/>
+  <path class="belt" d="M-7 27L-22 72L-7 77L8 32Z"/>
+  <path class="belt" d="M8 28L27 67L40 61L18 24Z"/>
+  <path class="seam" d="M-53 32Q-25 44 0 42Q25 44 53 32" stroke="#77727f"/>
+</g>
+  <g>
+  <path class="gi" d="M-44 -91Q-66 -96 -81 -77L-91 -54Q-94 -41 -80 -32L-61 -42L-50 -63Z"/>
+  <path class="skin" d="M-83 -35Q-73 -31 -62 -24L-43 -35L-48 -50L-66 -55L-82 -49Z"/>
+  <path class="detail" d="M-75 -34L-68 -27M-65 -32L-60 -25"/>
+  <path class="gi" d="M43 -91Q68 -95 82 -73L89 -51Q86 -38 70 -32L54 -47L43 -64Z"/>
+  <path class="skin" d="M73 -36Q84 -30 91 -18L84 -5Q73 -1 66 -12L58 -25Z"/>
+  <path class="detail" d="M77 -22L85 -15M70 -17L77 -9"/>
+ </g>
+  <g>
+  <path class="skin" d="M-25 -166Q-32 -147 -25 -128Q-17 -107 2 -108Q21 -109 29 -128L35 -148Q30 -169 12 -178Q-9 -185 -23 -171Z"/>
+  <path class="hair" d="M-32 -158Q-39 -183 -13 -193Q15 -201 33 -180Q40 -166 31 -150L24 -157Q14 -153 5 -160Q-8 -149 -23 -151L-27 -138Q-34 -145 -32 -158Z"/>
+  <path class="hair" d="M-29 -163Q-18 -179 -3 -179Q7 -178 16 -187Q18 -174 7 -169Q-7 -162 -21 -166Z" stroke="none"/>
+  <path class="skin" d="M20 -145Q31 -149 35 -141L29 -133L22 -136Z" stroke-width="2"/>
+  <path class="detail" d="M6 -148Q15 -152 22 -147M8 -138Q15 -139 20 -136M12 -125Q19 -122 25 -126"/>
+  <path d="M-2 -145Q7 -148 12 -145" fill="none" stroke="#29262e" stroke-width="3" stroke-linecap="round"/>
+  <path class="skin" d="M-28 -144Q-35 -146 -34 -136Q-31 -126 -23 -128" stroke-width="2.5"/>
+  <path class="gi" d="M-13 -116L-13 -94L14 -94L13 -117Q0 -108 -13 -116Z"/>
+</g>
+ </g><text class="bodycopy" x="26" y="438">Колено поднимается без потери баланса.</text></g>
+<g transform="translate(1082 250)"><rect class="panel" width="470" height="500" rx="18"/><circle cx="38" cy="42" r="22" fill="#3A2454"/><text class="number" x="32" y="49">3</text><text class="phase" x="78" y="49">EXTEND + RETURN</text><g transform="translate(235 275) scale(0.6)">
+  <ellipse class="floor" cx="25" cy="222" rx="116" ry="12"/>
+  <g>
+  <path class="gi" d="M-38 36Q-50 61 -56 91L-76 158Q-82 180 -65 193L-42 196Q-28 187 -25 165L-7 111L-2 47Z"/>
+  <path class="gi" d="M5 46Q33 49 55 62L86 70Q102 72 116 70L149 65Q161 65 162 79L151 91L111 95L75 94L47 88L9 72Z"/>
+  <path class="gi" d="M146 67Q155 58 169 60L190 69Q198 74 190 84L170 91L152 88Z"/>
+  <path class="seam" d="M-50 64L-58 113L-67 158M42 65L79 82L112 83"/>
+  <path class="skin" d="M-66 185Q-75 197 -95 202Q-108 208 -97 216L-59 216Q-43 214 -37 198L-42 190Z"/>
+  <path class="skin" d="M188 68Q204 61 216 69Q226 76 214 84L194 91L188 84Z"/>
+  <path class="detail" d="M198 75L214 76M-96 209L-76 207"/>
+ </g>
+  <g>
+  <path class="gi" d="M-43 -101Q-64 -95 -68 -65L-58 27Q-36 49 0 51Q36 49 58 27L68 -65Q64 -95 43 -101L18 -112Q0 -101 -18 -112Z"/>
+  <path d="M-24 -105L0 -72L22 -111L11 -118L0 -103L-11 -118Z" fill="#dedce2" stroke="#29262e" stroke-width="3" stroke-linejoin="round"/>
+  <path class="gi" d="M-22 -105L-1 -70L-13 -42L-35 -88Z"/>
+  <path class="gi" d="M22 -105L1 -70L13 -42L36 -88Z"/>
+  <path class="seam" d="M-1 -70L-1 -24M-43 -89L-27 -44M43 -89L27 -44M-37 -9Q-23 3 -13 7M37 -9Q23 3 13 7"/>
+  <path class="seam" d="M-47 -62L-56 -35M47 -62L56 -35M-28 24L-19 32M28 24L19 32"/>
+  <path class="belt" d="M-49 15Q0 23 49 15L49 31Q0 39 -49 31Z"/>
+  <path class="belt" d="M-7 27L-22 72L-7 77L8 32Z"/>
+  <path class="belt" d="M8 28L27 67L40 61L18 24Z"/>
+  <path class="seam" d="M-53 32Q-25 44 0 42Q25 44 53 32" stroke="#77727f"/>
+</g>
+  <g>
+  <path class="gi" d="M-44 -91Q-66 -96 -81 -77L-91 -54Q-94 -41 -80 -32L-61 -42L-50 -63Z"/>
+  <path class="skin" d="M-83 -35Q-73 -31 -62 -24L-43 -35L-48 -50L-66 -55L-82 -49Z"/>
+  <path class="detail" d="M-75 -34L-68 -27M-65 -32L-60 -25"/>
+  <path class="gi" d="M43 -91Q68 -95 82 -73L89 -51Q86 -38 70 -32L54 -47L43 -64Z"/>
+  <path class="skin" d="M73 -36Q84 -30 91 -18L84 -5Q73 -1 66 -12L58 -25Z"/>
+  <path class="detail" d="M77 -22L85 -15M70 -17L77 -9"/>
+ </g>
+  <g>
+  <path class="skin" d="M-25 -166Q-32 -147 -25 -128Q-17 -107 2 -108Q21 -109 29 -128L35 -148Q30 -169 12 -178Q-9 -185 -23 -171Z"/>
+  <path class="hair" d="M-32 -158Q-39 -183 -13 -193Q15 -201 33 -180Q40 -166 31 -150L24 -157Q14 -153 5 -160Q-8 -149 -23 -151L-27 -138Q-34 -145 -32 -158Z"/>
+  <path class="hair" d="M-29 -163Q-18 -179 -3 -179Q7 -178 16 -187Q18 -174 7 -169Q-7 -162 -21 -166Z" stroke="none"/>
+  <path class="skin" d="M20 -145Q31 -149 35 -141L29 -133L22 -136Z" stroke-width="2"/>
+  <path class="detail" d="M6 -148Q15 -152 22 -147M8 -138Q15 -139 20 -136M12 -125Q19 -122 25 -126"/>
+  <path d="M-2 -145Q7 -148 12 -145" fill="none" stroke="#29262e" stroke-width="3" stroke-linecap="round"/>
+  <path class="skin" d="M-28 -144Q-35 -146 -34 -136Q-31 -126 -23 -128" stroke-width="2.5"/>
+  <path class="gi" d="M-13 -116L-13 -94L14 -94L13 -117Q0 -108 -13 -116Z"/>
+</g>
+ </g><text class="bodycopy" x="26" y="438">Контролируемое разгибание и возврат через chamber.</text></g>
+<text class="subtitle" x="64" y="805">Опорная стопа и колено движутся согласованно. Высота и амплитуда выбираются индивидуально.</text>
+<text class="small" x="64" y="844">Учебная иллюстрация для обсуждения с инструктором; не заменяет очное обучение.</text>
 </svg>
