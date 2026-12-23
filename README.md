@@ -1,6 +1,7 @@
 # Kungen — школа, методика и цифровой учебник
 
 > Карта проектов: [единый каталог проектов Ivan-VHS](https://github.com/Ivan-VHS/Reaper/blob/main/docs/IVAN_VHS_PORTFOLIO_INDEX.md).
+> **Unified experience:** [IVHS Unified Experience 2027](https://github.com/Ivan-VHS/Reaper/blob/main/docs/IVHS_UNIFIED_EXPERIENCE_2027.md)
 
 ![KUNGEN karate concept art](docs/assets/illustrations/kungen-karate-dojo-concept.webp)
 
