@@ -521,3 +521,33 @@ html{scroll-behavior:smooth;scroll-padding-top:5rem}
   html{scroll-behavior:auto}
   *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
 }
+
+/* Mora noir editorial chrome. Karate imagery, historical figures and instructional diagrams remain unchanged. */
+:root {
+  --kungen-violet:#080808; --kungen-deep-violet:#050505; --kungen-prism-lilac:#FFD700;
+  --kungen-prism-blue:#A6A6A6; --kungen-prism-sea-glass:#D4D4D4; --kungen-prism-dusk-rose:#B8B8B8;
+  --md-primary-fg-color:#080808; --md-primary-fg-color--dark:#050505; --md-accent-fg-color:#FFD700; --md-typeset-a-color:#171717;
+}
+[data-md-color-scheme="slate"] {
+  --md-default-bg-color:#080808; --md-default-fg-color:#FFFFFF; --md-default-fg-color--light:#B8B8B8;
+  --md-primary-fg-color:#050505; --md-primary-fg-color--dark:#000000; --md-accent-fg-color:#FFD700; --md-typeset-a-color:#FFD700;
+}
+[data-md-color-scheme="default"] {
+  --md-default-bg-color:#FFFFFF; --md-default-fg-color:#080808; --md-default-fg-color--light:#5F5F5F;
+  --md-primary-fg-color:#080808; --md-primary-fg-color--dark:#050505; --md-accent-fg-color:#B18F00; --md-typeset-a-color:#171717;
+}
+.md-header,.md-tabs,.md-footer { background:#080808; color:#FFFFFF; border-color:#3A3A3A; }
+.md-header__button:hover,.md-tabs__link:hover,.md-tabs__link--active { color:#FFD700; }
+.md-nav__link--active { color:var(--md-default-fg-color)!important; font-weight:800; border-left:3px solid #FFD700; background:rgba(255,215,0,.10); }
+.md-nav__link:hover { color:var(--md-default-fg-color); background:rgba(255,215,0,.08); }
+.md-typeset a { text-decoration-thickness:.08em; text-underline-offset:.18em; }
+.md-typeset a:hover { color:#9A7A00; }
+[data-md-color-scheme="slate"] .md-typeset a:hover { color:#FFE45C; }
+.md-typeset .md-button,.md-button { color:#080808; background:#FFD700; border-color:#FFD700; border-radius:9px; font-weight:800; }
+.md-typeset .md-button:hover,.md-button:hover { color:#080808; background:#FFE45C; border-color:#FFE45C; }
+:where(button,a,input,select,textarea,summary,[tabindex]):focus-visible { outline:2px solid #FFD700; outline-offset:3px; }
+.md-typeset .admonition,.md-typeset details { border-color:rgba(128,128,128,.28); }
+.md-typeset table:not([class]) { border-radius:11px; overflow:hidden; }
+.md-typeset table:not([class]) th { background:#171717; color:#FFFFFF; }
+[data-md-color-scheme="slate"] .md-typeset table:not([class]) th { background:#202020; color:#FFFFFF; }
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { transition-duration:.01ms!important; animation-duration:.01ms!important; } }
