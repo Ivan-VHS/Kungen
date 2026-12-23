@@ -1,6 +1,7 @@
 # Kungen — школа, методика и цифровой учебник
 
 > Карта проектов: [единый каталог проектов Ivan-VHS](https://github.com/Ivan-VHS/Reaper/blob/main/docs/IVAN_VHS_PORTFOLIO_INDEX.md).
+> **Portfolio design standard:** [Ivan-VHS Portfolio Brand Standard](https://github.com/Ivan-VHS/Reaper/blob/main/docs/IVAN_VHS_PORTFOLIO_BRAND_STANDARD_V1.md) — shared presentation, typography, accessible interaction and product-specific palette ownership.
 
 ![Kungen unified UI/UX hero](docs/uiux/hero.svg)
 
