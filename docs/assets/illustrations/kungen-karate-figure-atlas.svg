@@ -30,7 +30,7 @@
   <path d="M232 112 L265 111 L270 151 L229 151 Z" fill="url(#skin)" stroke="#9D705F" stroke-width="2"/>
   <path d="M208 136 C188 141 168 151 155 173 L168 225 C180 211 193 202 208 199 L211 305 C233 323 270 324 293 305 L296 199 C312 204 325 215 336 227 L350 175 C335 152 311 140 286 135 C275 150 261 158 247 158 C231 156 218 148 208 136Z" fill="url(#gi)" stroke="#BFC0C9" stroke-width="3" stroke-linejoin="round"/>
   <path d="M209 140 C223 151 236 160 247 177 L232 288 L212 295 L207 197 C191 204 181 215 170 228 L160 178 C175 157 190 146 209 140Z" fill="#F7F7F8" opacity=".78"/>
-  <path d="M286 139 C272 153 259 161 247 177 L266 291 L291 302 L296 198 C311 202 324 214 335 227 L346 178 C332 158 312 145 286 139Z" fill="#DCDD E3".replace(" ","") opacity=".35"/>
+  <path d="M286 139 C272 153 259 161 247 177 L266 291 L291 302 L296 198 C311 202 324 214 335 227 L346 178 C332 158 312 145 286 139Z" fill="#DCDDE3" opacity=".35"/>
   <path d="M207 143 L246 176 L282 143" fill="none" stroke="#9B9CA8" stroke-width="3" stroke-linecap="round"/>
   <path d="M246 177 L263 286 L244 290 L221 177" fill="#FFFFFF" stroke="#C8C8D0" stroke-width="2.2"/>
   <path d="M210 154 L239 182 L227 217" fill="none" stroke="#B9BAC5" stroke-width="2.2" stroke-linecap="round"/>
