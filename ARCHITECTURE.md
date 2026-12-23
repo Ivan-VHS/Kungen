@@ -44,3 +44,16 @@ Use clear diagrams that identify stance, direction, support leg, movement phase 
 - Accepted Japanese terminology and original Kungen terms remain distinct.
 - Every authored technique has one canonical, revision-traceable record.
 - Progression is based on controlled, repeatable skill—not catalogue size.
+
+
+## Unified handbook-monolith realization contract
+
+Kungen is one canonical karate handbook and curriculum with one coherent editorial and publication pipeline. The monolith is the authoritative curriculum/content graph—kihon, kata, bunkai, kumite and shinsa—not an application-runtime mandate.
+
+- Keep each curriculum concept, technique record, source attribution, safety note and progression requirement in one canonical content home. Site pages, handbook exports, indexes and learning views are projections, not competing curricula.
+- Preserve the repository's karate-only scope and distinguish sourced material, authored concepts, personal observations and instructor-dependent material.
+- Keep editorial review, provenance and training-safety checks in the publication path. Do not infer lineage, certification, medical benefit or universal suitability from a content transformation.
+- Keep technical tooling, MkDocs configuration, validators and release automation as support infrastructure around the handbook; do not split the curriculum into independent product silos or move it into unrelated app repositories.
+- Consolidate duplicate content only after link, source, translation, image-license, curriculum progression and safety checks demonstrate that no unique information or attribution is lost.
+
+A unification change is complete only when every published format derives from the same reviewed curriculum source and retains its provenance, safety guidance and editorial state.
