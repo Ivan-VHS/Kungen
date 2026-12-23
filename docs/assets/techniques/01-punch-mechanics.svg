@@ -2,6 +2,12 @@
 <title id="t">KUNGEN — механика прямых и боковой линии кулака</title>
 <desc id="d">Пять условных фаз: готовность, передняя рука, обратная рука, возврат и отдельная боковая линия кулака.</desc>
 <defs>
+ <linearGradient id="pGi" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#ECEBE7"/><stop offset="1" stop-color="#C6C5C1"/></linearGradient>
+ <linearGradient id="pSkin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E8C5A7"/><stop offset=".55" stop-color="#C99773"/><stop offset="1" stop-color="#94634C"/></linearGradient>
+ <linearGradient id="pHair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#39363D"/><stop offset="1" stop-color="#111116"/></linearGradient>
+ <linearGradient id="pBelt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A383D"/><stop offset="1" stop-color="#09090C"/></linearGradient>
+ <radialGradient id="pShadow"><stop offset="0" stop-color="#34313B" stop-opacity=".24"/><stop offset="1" stop-color="#34313B" stop-opacity="0"/></radialGradient>
+
   <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#8D74B8"/></marker>
   <marker id="arrg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#6C8DB7"/></marker>
   <style>
@@ -28,13 +34,32 @@
   <rect class="panel" width="310" height="680" rx="18"/>
   <circle class="dot" cx="38" cy="42" r="22"/><text class="num" x="31" y="50">0</text>
   <text class="head" x="76" y="51">KAMAE</text>
-  <g transform="translate(152 285)">
-    <circle class="ink" cx="0" cy="-116" r="34"/>
-    <path class="ink" d="M0 -80 L0 28 M-42 -58 L42 -58 M-27 18 L-48 145 M27 18 L49 145"/>
-    <path class="ink" d="M-38 -56 L-73 -10 L-93 -17 M38 -56 L76 -18 L90 -26"/>
-    <path class="muted" d="M-48 145 L-73 158 M49 145 L78 158"/>
-    <path class="muted" d="M-90 -17 l-6 -13 m6 13 l15 3 M90 -26 l-5 -13 m5 13 l14 3"/>
-  </g>
+  <g transform="translate(152 285)" class="concept-athlete">
+  <ellipse cx="0" cy="172" rx="104" ry="15" fill="url(#pShadow)"/>
+  <!-- tailored trousers and stable stance -->
+  <path d="M-13 28 Q-29 70 -43 111 L-50 157 M13 28 Q32 70 45 111 L53 157" fill="none" stroke="#211F25" stroke-width="47" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-13 28 Q-29 70 -43 111 L-50 157 M13 28 Q32 70 45 111 L53 157" fill="none" stroke="url(#pGi)" stroke-width="39" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-37 92 Q-42 116 -47 138 M39 92 Q45 117 49 139" fill="none" stroke="#AAA8A4" stroke-width="2.5"/>
+  <path d="M-50 154 Q-70 161 -84 164 Q-90 169 -80 174 L-43 174 Q-31 171 -31 164 M53 154 Q70 160 86 163 Q93 168 83 174 L47 174 Q37 171 37 164" fill="url(#pSkin)" stroke="#211F25" stroke-width="3"/>
+  <!-- torso, lapels and obi -->
+  <path d="M-35 -78 Q-22 -91 -3 -90 L17 -88 Q35 -84 40 -68 L43 -23 Q35 4 21 34 Q0 43 -20 34 Q-39 5 -43 -25 Z" fill="url(#pGi)" stroke="#211F25" stroke-width="4"/>
+  <path d="M-28 -72 Q-18 -52 -16 -31 L-10 -8 M29 -72 Q20 -52 18 -29 L12 -8" fill="none" stroke="#AAA8A4" stroke-width="2.5"/>
+  <path d="M-20 -78 L-5 -43 L-15 -25 L-4 -13 L7 -29 L18 -44 L30 -73" fill="none" stroke="#8F8D8B" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M-4 -43 L7 -28 L-3 -12" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+  <path d="M-32 13 Q0 22 33 13 L35 28 Q0 39 -35 28 Z" fill="url(#pBelt)" stroke="#111116" stroke-width="2"/>
+  <path d="M-5 24 L4 39 L14 25" fill="none" stroke="#08080B" stroke-width="6" stroke-linecap="round"/>
+  <path d="M14 24 L22 47 Q23 54 16 55 L8 32" fill="url(#pBelt)" stroke="#111116" stroke-width="2"/>
+  <!-- head, profile and short hair -->
+  <path d="M-10 -105 L-10 -82 Q0 -72 11 -82 L12 -106" fill="url(#pSkin)" stroke="#211F25" stroke-width="2.5"/>
+  <path d="M-31 -121 Q-31 -151 -5 -157 Q23 -158 31 -132 Q35 -107 17 -86 Q0 -73 -20 -91 Q-34 -105 -31 -121 Z" fill="url(#pSkin)" stroke="#211F25" stroke-width="3"/>
+  <path d="M-32 -120 Q-37 -148 -15 -159 Q10 -170 29 -149 Q36 -137 31 -117 Q19 -130 8 -131 Q-9 -134 -20 -122 Z" fill="url(#pHair)" stroke="#111116" stroke-width="3"/>
+  <path d="M-23 -142 Q-3 -158 19 -145" fill="none" stroke="#716C73" stroke-width="2" opacity=".55"/>
+  <path d="M-29 -106 Q-37 -109 -35 -100 Q-32 -92 -26 -93" fill="url(#pSkin)" stroke="#211F25" stroke-width="2"/>
+  <path d="M20 -111 Q26 -114 29 -110 M21 -98 Q27 -96 30 -99" fill="none" stroke="#513B33" stroke-width="2" stroke-linecap="round"/>
+  <path d="M-31 -68 Q-55 -61 -56 -39 Q-57 -26 -38 -20 L-9 -31" fill="none" stroke="#211F25" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/><path d="M-31 -68 Q-55 -61 -56 -39 Q-57 -26 -38 -20 L-9 -31" fill="none" stroke="url(#pGi)" stroke-width="31" stroke-linecap="round" stroke-linejoin="round"/><path d="M-9 -31 Q-1 -39 8 -31 L12 -23 Q7 -14 -4 -16 L-12 -22 Z" fill="url(#pSkin)" stroke="#211F25" stroke-width="2.5"/><path d="M31 -68 Q55 -61 57 -42 Q59 -28 41 -20 L19 -28" fill="none" stroke="#211F25" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/><path d="M31 -68 Q55 -61 57 -42 Q59 -28 41 -20 L19 -28" fill="none" stroke="url(#pGi)" stroke-width="31" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 -28 Q28 -36 38 -29 L43 -19 Q39 -10 28 -12 L18 -17 Z" fill="url(#pSkin)" stroke="#211F25" stroke-width="2.5"/>
+  <path d="M-29 -49 Q-16 -42 -13 -33 M29 -48 Q17 -42 13 -33 M-23 -1 Q-15 5 -9 9 M22 -1 Q15 5 10 9" fill="none" stroke="#AAA8A4" stroke-width="2.2"/>
+  
+ </g>
   <text class="body" x="24" y="520">Обе руки готовы.</text>
   <text class="small" x="24" y="554">Плечи свободны;</text>
   <text class="small" x="24" y="578">вес распределён устойчиво.</text>
@@ -44,15 +69,32 @@
   <rect class="panel" width="310" height="680" rx="18"/>
   <circle class="dot" cx="38" cy="42" r="22"/><text class="num" x="31" y="50">1</text>
   <text class="head" x="76" y="51">KIZAMI-ZUKI</text>
-  <g transform="translate(152 285)">
-    <circle class="ink" cx="0" cy="-116" r="34"/>
-    <path class="ink" d="M0 -80 L0 28 M-42 -58 L42 -58 M-27 18 L-48 145 M27 18 L49 145"/>
-    <path class="active" d="M-38 -56 L-72 -43 L-118 -43"/>
-    <path class="active" d="M-118 -43 l-12 -6 m12 6 l-12 7"/>
-    <path class="ink" d="M38 -56 L66 -18 L74 -28"/>
-    <path class="muted" d="M-48 145 L-73 158 M49 145 L78 158"/>
-    <path class="arrow" d="M-76 -100 L-132 -100"/>
-  </g>
+  <g transform="translate(152 285)" class="concept-athlete">
+  <ellipse cx="0" cy="172" rx="104" ry="15" fill="url(#pShadow)"/>
+  <!-- tailored trousers and stable stance -->
+  <path d="M-13 28 Q-29 70 -43 111 L-50 157 M13 28 Q32 70 45 111 L53 157" fill="none" stroke="#211F25" stroke-width="47" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-13 28 Q-29 70 -43 111 L-50 157 M13 28 Q32 70 45 111 L53 157" fill="none" stroke="url(#pGi)" stroke-width="39" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-37 92 Q-42 116 -47 138 M39 92 Q45 117 49 139" fill="none" stroke="#AAA8A4" stroke-width="2.5"/>
+  <path d="M-50 154 Q-70 161 -84 164 Q-90 169 -80 174 L-43 174 Q-31 171 -31 164 M53 154 Q70 160 86 163 Q93 168 83 174 L47 174 Q37 171 37 164" fill="url(#pSkin)" stroke="#211F25" stroke-width="3"/>
+  <!-- torso, lapels and obi -->
+  <path d="M-35 -78 Q-22 -91 -3 -90 L17 -88 Q35 -84 40 -68 L43 -23 Q35 4 21 34 Q0 43 -20 34 Q-39 5 -43 -25 Z" fill="url(#pGi)" stroke="#211F25" stroke-width="4"/>
+  <path d="M-28 -72 Q-18 -52 -16 -31 L-10 -8 M29 -72 Q20 -52 18 -29 L12 -8" fill="none" stroke="#AAA8A4" stroke-width="2.5"/>
+  <path d="M-20 -78 L-5 -43 L-15 -25 L-4 -13 L7 -29 L18 -44 L30 -73" fill="none" stroke="#8F8D8B" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M-4 -43 L7 -28 L-3 -12" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+  <path d="M-32 13 Q0 22 33 13 L35 28 Q0 39 -35 28 Z" fill="url(#pBelt)" stroke="#111116" stroke-width="2"/>
+  <path d="M-5 24 L4 39 L14 25" fill="none" stroke="#08080B" stroke-width="6" stroke-linecap="round"/>
+  <path d="M14 24 L22 47 Q23 54 16 55 L8 32" fill="url(#pBelt)" stroke="#111116" stroke-width="2"/>
+  <!-- head, profile and short hair -->
+  <path d="M-10 -105 L-10 -82 Q0 -72 11 -82 L12 -106" fill="url(#pSkin)" stroke="#211F25" stroke-width="2.5"/>
+  <path d="M-31 -121 Q-31 -151 -5 -157 Q23 -158 31 -132 Q35 -107 17 -86 Q0 -73 -20 -91 Q-34 -105 -31 -121 Z" fill="url(#pSkin)" stroke="#211F25" stroke-width="3"/>
+  <path d="M-32 -120 Q-37 -148 -15 -159 Q10 -170 29 -149 Q36 -137 31 -117 Q19 -130 8 -131 Q-9 -134 -20 -122 Z" fill="url(#pHair)" stroke="#111116" stroke-width="3"/>
+  <path d="M-23 -142 Q-3 -158 19 -145" fill="none" stroke="#716C73" stroke-width="2" opacity=".55"/>
+  <path d="M-29 -106 Q-37 -109 -35 -100 Q-32 -92 -26 -93" fill="url(#pSkin)" stroke="#211F25" stroke-width="2"/>
+  <path d="M20 -111 Q26 -114 29 -110 M21 -98 Q27 -96 30 -99" fill="none" stroke="#513B33" stroke-width="2" stroke-linecap="round"/>
+  <path d="M-31 -68 Q-52 -66 -64 -56 L-103 -52 L-130 -52" fill="none" stroke="#211F25" stroke-width="39" stroke-linecap="round" stroke-linejoin="round"/><path d="M-31 -68 Q-52 -66 -64 -56 L-103 -52 L-130 -52" fill="none" stroke="url(#pGi)" stroke-width="31" stroke-linecap="round" stroke-linejoin="round"/><path d="M-104 -62 L-98 -42" stroke="#9B9996" stroke-width="2.5"/><path d="M-132 -62 Q-145 -62 -151 -54 L-149 -43 Q-140 -35 -127 -42 L-119 -50 Z" fill="url(#pSkin)" stroke="#211F25" stroke-width="3"/><path d="M31 -68 Q55 -61 57 -42 Q59 -28 41 -20 L19 -28" fill="none" stroke="#211F25" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/><path d="M31 -68 Q55 -61 57 -42 Q59 -28 41 -20 L19 -28" fill="none" stroke="url(#pGi)" stroke-width="31" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 -28 Q28 -36 38 -29 L43 -19 Q39 -10 28 -12 L18 -17 Z" fill="url(#pSkin)" stroke="#211F25" stroke-width="2.5"/>
+  <path d="M-29 -49 Q-16 -42 -13 -33 M29 -48 Q17 -42 13 -33 M-23 -1 Q-15 5 -9 9 M22 -1 Q15 5 10 9" fill="none" stroke="#AAA8A4" stroke-width="2.2"/>
+  <path class="arrow" d="M-76 -100 L-132 -100"/>
+ </g>
   <text class="body" x="24" y="520">Передняя рука.</text>
   <text class="small" x="24" y="554">Кисть продолжает линию</text>
   <text class="small" x="24" y="578">предплечья; другая рука</text>
@@ -62,16 +104,32 @@
   <rect class="panel" width="310" height="680" rx="18"/>
   <circle class="dot" cx="38" cy="42" r="22"/><text class="num" x="31" y="50">2</text>
   <text class="head" x="76" y="51">GYAKU-ZUKI</text>
-  <g transform="translate(152 285)">
-    <circle class="ink" cx="0" cy="-116" r="34"/>
-    <path class="ink" d="M0 -80 L0 28 M-42 -58 L42 -58 M-27 18 L-48 145 M27 18 L49 145"/>
-    <path class="ink" d="M-38 -56 L-73 -10 L-88 -20"/>
-    <path class="active" d="M38 -56 L73 -43 L119 -43"/>
-    <path class="active" d="M119 -43 l12 -6 m-12 6 l12 7"/>
-    <path class="muted" d="M-48 145 L-73 158 M49 145 L78 158"/>
-    <path class="arrow" d="M74 -100 L132 -100"/>
-    <path class="support" d="M46 165 Q72 178 92 160"/>
-  </g>
+  <g transform="translate(152 285)" class="concept-athlete">
+  <ellipse cx="0" cy="172" rx="104" ry="15" fill="url(#pShadow)"/>
+  <!-- tailored trousers and stable stance -->
+  <path d="M-13 28 Q-29 70 -43 111 L-50 157 M13 28 Q32 70 45 111 L53 157" fill="none" stroke="#211F25" stroke-width="47" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-13 28 Q-29 70 -43 111 L-50 157 M13 28 Q32 70 45 111 L53 157" fill="none" stroke="url(#pGi)" stroke-width="39" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-37 92 Q-42 116 -47 138 M39 92 Q45 117 49 139" fill="none" stroke="#AAA8A4" stroke-width="2.5"/>
+  <path d="M-50 154 Q-70 161 -84 164 Q-90 169 -80 174 L-43 174 Q-31 171 -31 164 M53 154 Q70 160 86 163 Q93 168 83 174 L47 174 Q37 171 37 164" fill="url(#pSkin)" stroke="#211F25" stroke-width="3"/>
+  <!-- torso, lapels and obi -->
+  <path d="M-35 -78 Q-22 -91 -3 -90 L17 -88 Q35 -84 40 -68 L43 -23 Q35 4 21 34 Q0 43 -20 34 Q-39 5 -43 -25 Z" fill="url(#pGi)" stroke="#211F25" stroke-width="4"/>
+  <path d="M-28 -72 Q-18 -52 -16 -31 L-10 -8 M29 -72 Q20 -52 18 -29 L12 -8" fill="none" stroke="#AAA8A4" stroke-width="2.5"/>
+  <path d="M-20 -78 L-5 -43 L-15 -25 L-4 -13 L7 -29 L18 -44 L30 -73" fill="none" stroke="#8F8D8B" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M-4 -43 L7 -28 L-3 -12" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+  <path d="M-32 13 Q0 22 33 13 L35 28 Q0 39 -35 28 Z" fill="url(#pBelt)" stroke="#111116" stroke-width="2"/>
+  <path d="M-5 24 L4 39 L14 25" fill="none" stroke="#08080B" stroke-width="6" stroke-linecap="round"/>
+  <path d="M14 24 L22 47 Q23 54 16 55 L8 32" fill="url(#pBelt)" stroke="#111116" stroke-width="2"/>
+  <!-- head, profile and short hair -->
+  <path d="M-10 -105 L-10 -82 Q0 -72 11 -82 L12 -106" fill="url(#pSkin)" stroke="#211F25" stroke-width="2.5"/>
+  <path d="M-31 -121 Q-31 -151 -5 -157 Q23 -158 31 -132 Q35 -107 17 -86 Q0 -73 -20 -91 Q-34 -105 -31 -121 Z" fill="url(#pSkin)" stroke="#211F25" stroke-width="3"/>
+  <path d="M-32 -120 Q-37 -148 -15 -159 Q10 -170 29 -149 Q36 -137 31 -117 Q19 -130 8 -131 Q-9 -134 -20 -122 Z" fill="url(#pHair)" stroke="#111116" stroke-width="3"/>
+  <path d="M-23 -142 Q-3 -158 19 -145" fill="none" stroke="#716C73" stroke-width="2" opacity=".55"/>
+  <path d="M-29 -106 Q-37 -109 -35 -100 Q-32 -92 -26 -93" fill="url(#pSkin)" stroke="#211F25" stroke-width="2"/>
+  <path d="M20 -111 Q26 -114 29 -110 M21 -98 Q27 -96 30 -99" fill="none" stroke="#513B33" stroke-width="2" stroke-linecap="round"/>
+  <path d="M-31 -68 Q-55 -61 -56 -39 Q-57 -26 -38 -20 L-9 -31" fill="none" stroke="#211F25" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/><path d="M-31 -68 Q-55 -61 -56 -39 Q-57 -26 -38 -20 L-9 -31" fill="none" stroke="url(#pGi)" stroke-width="31" stroke-linecap="round" stroke-linejoin="round"/><path d="M-9 -31 Q-1 -39 8 -31 L12 -23 Q7 -14 -4 -16 L-12 -22 Z" fill="url(#pSkin)" stroke="#211F25" stroke-width="2.5"/><path d="M31 -68 Q53 -66 65 -56 L104 -52 L130 -52" fill="none" stroke="#211F25" stroke-width="39" stroke-linecap="round" stroke-linejoin="round"/><path d="M31 -68 Q53 -66 65 -56 L104 -52 L130 -52" fill="none" stroke="url(#pGi)" stroke-width="31" stroke-linecap="round" stroke-linejoin="round"/><path d="M104 -62 L98 -42" stroke="#9B9996" stroke-width="2.5"/><path d="M132 -62 Q145 -62 151 -54 L149 -43 Q140 -35 127 -42 L119 -50 Z" fill="url(#pSkin)" stroke="#211F25" stroke-width="3"/>
+  <path d="M-29 -49 Q-16 -42 -13 -33 M29 -48 Q17 -42 13 -33 M-23 -1 Q-15 5 -9 9 M22 -1 Q15 5 10 9" fill="none" stroke="#AAA8A4" stroke-width="2.2"/>
+  <path class="arrow" d="M74 -100 L132 -100"/><path class="support" d="M46 165 Q72 178 92 160"/>
+ </g>
   <text class="body" x="24" y="520">Обратная рука.</text>
   <text class="small" x="24" y="554">Корпус и опора</text>
   <text class="small" x="24" y="578">согласуются без рывка.</text>
@@ -81,13 +139,32 @@
   <rect class="panel" width="310" height="680" rx="18"/>
   <circle class="dot" cx="38" cy="42" r="22"/><text class="num" x="31" y="50">3</text>
   <text class="head" x="76" y="51">RETURN</text>
-  <g transform="translate(152 285)">
-    <circle class="ink" cx="0" cy="-116" r="34"/>
-    <path class="ink" d="M0 -80 L0 28 M-42 -58 L42 -58 M-27 18 L-48 145 M27 18 L49 145"/>
-    <path class="ink" d="M-38 -56 L-73 -10 L-93 -17 M38 -56 L76 -18 L90 -26"/>
-    <path class="muted" d="M-48 145 L-73 158 M49 145 L78 158"/>
-    <path class="arrow" d="M122 -44 Q150 -2 92 16"/>
-  </g>
+  <g transform="translate(152 285)" class="concept-athlete">
+  <ellipse cx="0" cy="172" rx="104" ry="15" fill="url(#pShadow)"/>
+  <!-- tailored trousers and stable stance -->
+  <path d="M-13 28 Q-29 70 -43 111 L-50 157 M13 28 Q32 70 45 111 L53 157" fill="none" stroke="#211F25" stroke-width="47" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-13 28 Q-29 70 -43 111 L-50 157 M13 28 Q32 70 45 111 L53 157" fill="none" stroke="url(#pGi)" stroke-width="39" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-37 92 Q-42 116 -47 138 M39 92 Q45 117 49 139" fill="none" stroke="#AAA8A4" stroke-width="2.5"/>
+  <path d="M-50 154 Q-70 161 -84 164 Q-90 169 -80 174 L-43 174 Q-31 171 -31 164 M53 154 Q70 160 86 163 Q93 168 83 174 L47 174 Q37 171 37 164" fill="url(#pSkin)" stroke="#211F25" stroke-width="3"/>
+  <!-- torso, lapels and obi -->
+  <path d="M-35 -78 Q-22 -91 -3 -90 L17 -88 Q35 -84 40 -68 L43 -23 Q35 4 21 34 Q0 43 -20 34 Q-39 5 -43 -25 Z" fill="url(#pGi)" stroke="#211F25" stroke-width="4"/>
+  <path d="M-28 -72 Q-18 -52 -16 -31 L-10 -8 M29 -72 Q20 -52 18 -29 L12 -8" fill="none" stroke="#AAA8A4" stroke-width="2.5"/>
+  <path d="M-20 -78 L-5 -43 L-15 -25 L-4 -13 L7 -29 L18 -44 L30 -73" fill="none" stroke="#8F8D8B" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M-4 -43 L7 -28 L-3 -12" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+  <path d="M-32 13 Q0 22 33 13 L35 28 Q0 39 -35 28 Z" fill="url(#pBelt)" stroke="#111116" stroke-width="2"/>
+  <path d="M-5 24 L4 39 L14 25" fill="none" stroke="#08080B" stroke-width="6" stroke-linecap="round"/>
+  <path d="M14 24 L22 47 Q23 54 16 55 L8 32" fill="url(#pBelt)" stroke="#111116" stroke-width="2"/>
+  <!-- head, profile and short hair -->
+  <path d="M-10 -105 L-10 -82 Q0 -72 11 -82 L12 -106" fill="url(#pSkin)" stroke="#211F25" stroke-width="2.5"/>
+  <path d="M-31 -121 Q-31 -151 -5 -157 Q23 -158 31 -132 Q35 -107 17 -86 Q0 -73 -20 -91 Q-34 -105 -31 -121 Z" fill="url(#pSkin)" stroke="#211F25" stroke-width="3"/>
+  <path d="M-32 -120 Q-37 -148 -15 -159 Q10 -170 29 -149 Q36 -137 31 -117 Q19 -130 8 -131 Q-9 -134 -20 -122 Z" fill="url(#pHair)" stroke="#111116" stroke-width="3"/>
+  <path d="M-23 -142 Q-3 -158 19 -145" fill="none" stroke="#716C73" stroke-width="2" opacity=".55"/>
+  <path d="M-29 -106 Q-37 -109 -35 -100 Q-32 -92 -26 -93" fill="url(#pSkin)" stroke="#211F25" stroke-width="2"/>
+  <path d="M20 -111 Q26 -114 29 -110 M21 -98 Q27 -96 30 -99" fill="none" stroke="#513B33" stroke-width="2" stroke-linecap="round"/>
+  <path d="M-31 -68 Q-55 -61 -56 -39 Q-57 -26 -38 -20 L-9 -31" fill="none" stroke="#211F25" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/><path d="M-31 -68 Q-55 -61 -56 -39 Q-57 -26 -38 -20 L-9 -31" fill="none" stroke="url(#pGi)" stroke-width="31" stroke-linecap="round" stroke-linejoin="round"/><path d="M-9 -31 Q-1 -39 8 -31 L12 -23 Q7 -14 -4 -16 L-12 -22 Z" fill="url(#pSkin)" stroke="#211F25" stroke-width="2.5"/><path d="M31 -68 Q55 -61 57 -42 Q59 -28 41 -20 L19 -28" fill="none" stroke="#211F25" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/><path d="M31 -68 Q55 -61 57 -42 Q59 -28 41 -20 L19 -28" fill="none" stroke="url(#pGi)" stroke-width="31" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 -28 Q28 -36 38 -29 L43 -19 Q39 -10 28 -12 L18 -17 Z" fill="url(#pSkin)" stroke="#211F25" stroke-width="2.5"/>
+  <path d="M-29 -49 Q-16 -42 -13 -33 M29 -48 Q17 -42 13 -33 M-23 -1 Q-15 5 -9 9 M22 -1 Q15 5 10 9" fill="none" stroke="#AAA8A4" stroke-width="2.2"/>
+  <path class="arrow" d="M122 -44 Q150 -2 92 16"/>
+ </g>
   <text class="body" x="24" y="520">Возврат в kamae.</text>
   <text class="small" x="24" y="554">Не бросай руку назад.</text>
   <text class="small" x="24" y="578">Останови инерцию</text>
@@ -97,15 +174,32 @@
   <rect class="panel" width="272" height="680" rx="18"/>
   <circle class="dot" cx="38" cy="42" r="22"/><text class="num" x="31" y="50">4</text>
   <text class="head" x="76" y="51">SIDE LINE</text>
-  <g transform="translate(136 285)">
-    <circle class="ink" cx="0" cy="-116" r="34"/>
-    <path class="ink" d="M0 -80 L0 28 M-42 -58 L42 -58 M-27 18 L-48 145 M27 18 L49 145"/>
-    <path class="muted" d="M-38 -56 L-73 -10 L-88 -20"/>
-    <path class="active" d="M38 -56 L60 -64 L106 -88"/>
-    <path class="active" d="M106 -88 l-15 0 m15 0 l-7 12"/>
-    <path class="muted" d="M-48 145 L-73 158 M49 145 L78 158"/>
-    <path class="arrow" d="M80 -124 L138 -153"/>
-  </g>
+  <g transform="translate(152 285)" class="concept-athlete">
+  <ellipse cx="0" cy="172" rx="104" ry="15" fill="url(#pShadow)"/>
+  <!-- tailored trousers and stable stance -->
+  <path d="M-13 28 Q-29 70 -43 111 L-50 157 M13 28 Q32 70 45 111 L53 157" fill="none" stroke="#211F25" stroke-width="47" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-13 28 Q-29 70 -43 111 L-50 157 M13 28 Q32 70 45 111 L53 157" fill="none" stroke="url(#pGi)" stroke-width="39" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-37 92 Q-42 116 -47 138 M39 92 Q45 117 49 139" fill="none" stroke="#AAA8A4" stroke-width="2.5"/>
+  <path d="M-50 154 Q-70 161 -84 164 Q-90 169 -80 174 L-43 174 Q-31 171 -31 164 M53 154 Q70 160 86 163 Q93 168 83 174 L47 174 Q37 171 37 164" fill="url(#pSkin)" stroke="#211F25" stroke-width="3"/>
+  <!-- torso, lapels and obi -->
+  <path d="M-35 -78 Q-22 -91 -3 -90 L17 -88 Q35 -84 40 -68 L43 -23 Q35 4 21 34 Q0 43 -20 34 Q-39 5 -43 -25 Z" fill="url(#pGi)" stroke="#211F25" stroke-width="4"/>
+  <path d="M-28 -72 Q-18 -52 -16 -31 L-10 -8 M29 -72 Q20 -52 18 -29 L12 -8" fill="none" stroke="#AAA8A4" stroke-width="2.5"/>
+  <path d="M-20 -78 L-5 -43 L-15 -25 L-4 -13 L7 -29 L18 -44 L30 -73" fill="none" stroke="#8F8D8B" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M-4 -43 L7 -28 L-3 -12" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+  <path d="M-32 13 Q0 22 33 13 L35 28 Q0 39 -35 28 Z" fill="url(#pBelt)" stroke="#111116" stroke-width="2"/>
+  <path d="M-5 24 L4 39 L14 25" fill="none" stroke="#08080B" stroke-width="6" stroke-linecap="round"/>
+  <path d="M14 24 L22 47 Q23 54 16 55 L8 32" fill="url(#pBelt)" stroke="#111116" stroke-width="2"/>
+  <!-- head, profile and short hair -->
+  <path d="M-10 -105 L-10 -82 Q0 -72 11 -82 L12 -106" fill="url(#pSkin)" stroke="#211F25" stroke-width="2.5"/>
+  <path d="M-31 -121 Q-31 -151 -5 -157 Q23 -158 31 -132 Q35 -107 17 -86 Q0 -73 -20 -91 Q-34 -105 -31 -121 Z" fill="url(#pSkin)" stroke="#211F25" stroke-width="3"/>
+  <path d="M-32 -120 Q-37 -148 -15 -159 Q10 -170 29 -149 Q36 -137 31 -117 Q19 -130 8 -131 Q-9 -134 -20 -122 Z" fill="url(#pHair)" stroke="#111116" stroke-width="3"/>
+  <path d="M-23 -142 Q-3 -158 19 -145" fill="none" stroke="#716C73" stroke-width="2" opacity=".55"/>
+  <path d="M-29 -106 Q-37 -109 -35 -100 Q-32 -92 -26 -93" fill="url(#pSkin)" stroke="#211F25" stroke-width="2"/>
+  <path d="M20 -111 Q26 -114 29 -110 M21 -98 Q27 -96 30 -99" fill="none" stroke="#513B33" stroke-width="2" stroke-linecap="round"/>
+  <path d="M-31 -68 Q-55 -61 -56 -39 Q-57 -26 -38 -20 L-9 -31" fill="none" stroke="#211F25" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/><path d="M-31 -68 Q-55 -61 -56 -39 Q-57 -26 -38 -20 L-9 -31" fill="none" stroke="url(#pGi)" stroke-width="31" stroke-linecap="round" stroke-linejoin="round"/><path d="M-9 -31 Q-1 -39 8 -31 L12 -23 Q7 -14 -4 -16 L-12 -22 Z" fill="url(#pSkin)" stroke="#211F25" stroke-width="2.5"/><path d="M31 -68 Q54 -64 62 -80 L93 -100 L111 -112" fill="none" stroke="#211F25" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/><path d="M31 -68 Q54 -64 62 -80 L93 -100 L111 -112" fill="none" stroke="url(#pGi)" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/><path d="M108 -124 Q121 -126 128 -116 L122 -105 Q110 -101 101 -110 Z" fill="url(#pSkin)" stroke="#211F25" stroke-width="2.5"/>
+  <path d="M-29 -49 Q-16 -42 -13 -33 M29 -48 Q17 -42 13 -33 M-23 -1 Q-15 5 -9 9 M22 -1 Q15 5 10 9" fill="none" stroke="#AAA8A4" stroke-width="2.2"/>
+  <path class="arrow" d="M80 -124 L138 -153"/>
+ </g>
   <text class="body" x="20" y="520">Боковая линия</text>
   <text class="small" x="20" y="554">Авторский кандидат KUNGEN.</text>
   <text class="small" x="20" y="578">Плоскость, кулак</text>

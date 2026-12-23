@@ -1,18 +1,36 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-<title id="title">KUNGEN — Okinawan New-School Shotokan</title>
-<desc id="desc">Minimal axis-and-angle brand lockup for the KUNGEN learning system.</desc>
-<rect width="1200" height="320" fill="#252622"/>
-<path d="M0 0 H1200 V8 H0Z" fill="#AD432F"/><path d="M0 312 H1200 V320 H0Z" fill="#AD432F"/>
-<path d="M0 0 L180 0 L0 180Z" fill="#686B65" opacity=".12"/>
-<rect x="42" y="40" width="7" height="240" fill="#AD432F"/>
-<text x="78" y="68" fill="#D8D4CA" font-family="JetBrains Mono,Consolas,monospace" font-size="17" letter-spacing="3">KUNGEN / BRAND SYSTEM V3.0</text>
-<g transform="translate(78 95) scale(.55)" fill="none" stroke="#F2EEE5" stroke-width="10" stroke-linecap="square"><path d="M20 12 V88"/><path d="M20 50 H56"/><path d="M45 68 L81 32"/></g>
-<text x="150" y="174" fill="#F2EEE5" font-family="Inter Tight,Arial,sans-serif" font-size="82" font-weight="800" letter-spacing="-1">KUNGEN</text>
-<text x="154" y="220" fill="#D8D4CA" font-family="Inter,Arial,sans-serif" font-size="21" letter-spacing="3">KARATE-DŌ / OKINAWAN NEW-SCHOOL SHOTOKAN</text>
-<text x="154" y="264" fill="#F2EEE5" font-family="Inter,Arial,sans-serif" font-size="17">СТРУКТУРА · ВРЕМЯ · УГОЛ · ЭКОНОМИЯ</text>
-<path d="M920 40 V280 M950 40 V280 M980 40 V280" stroke="#686B65" stroke-opacity=".45" stroke-width="1"/>
-<path d="M920 230 L1060 90" stroke="#AD432F" stroke-width="8"/>
-<circle cx="920" cy="230" r="8" fill="#AD432F"/><circle cx="1060" cy="90" r="5" fill="#F2EEE5"/>
-<text x="1144" y="292" text-anchor="end" fill="#D8D4CA" font-family="JetBrains Mono,Consolas,monospace" font-size="11">AXIS / ANGLE / DISTANCE</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+<title id="t">KUNGEN — Okinawan New-School Shotokan</title><desc id="d">A precise martial-arts practice concept with a fully formed karate practitioner silhouette and measured movement geometry.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#17191A"/><stop offset=".6" stop-color="#30312D"/><stop offset="1" stop-color="#44463F"/></linearGradient>
+ <linearGradient id="gi" x2="1" y2="1"><stop stop-color="#FFFFFF"/><stop offset=".65" stop-color="#D8D7CE"/><stop offset="1" stop-color="#AAA99F"/></linearGradient>
+ <linearGradient id="violet" x2="0" y2="1"><stop stop-color="#A89ACB"/><stop offset="1" stop-color="#55426D"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="7"/></filter>
+ <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#D8D4CA" opacity=".28"/></pattern>
+</defs>
+<rect width="1200" height="320" fill="url(#bg)"/><rect width="1200" height="320" fill="url(#dots)"/>
+<path d="M0 0H1200V6H0Z M0 314H1200V320H0Z" fill="#AD432F"/>
+<path d="M40 40V280" stroke="#AD432F" stroke-width="6"/>
+<text x="80" y="62" fill="#D8D4CA" font-family="monospace" font-size="13" letter-spacing="3">KUNGEN / THE QUIET FORM</text>
+<text x="76" y="150" fill="#F2EEE5" font-family="Arial,sans-serif" font-size="82" font-weight="800" letter-spacing="-1">KUNGEN</text>
+<text x="82" y="195" fill="#D8D4CA" font-family="Arial,sans-serif" font-size="19" letter-spacing="2">KARATE-DŌ / OKINAWAN NEW-SCHOOL SHOTOKAN</text>
+<text x="82" y="238" fill="#F2EEE5" font-family="Arial,sans-serif" font-size="16">Структура · время · угол · экономия</text>
+<path d="M82 264H700" stroke="#686B65" stroke-width="2"/><path d="M82 264H340" stroke="#AD432F" stroke-width="4"/>
+<g transform="translate(830 20)">
+ <ellipse cx="145" cy="270" rx="126" ry="18" fill="#08090A" opacity=".7" filter="url(#shadow)"/>
+ <path d="M130 65L148 77L164 136L143 178L108 170L92 130L108 79Z" fill="url(#gi)" stroke="#17191A" stroke-width="3"/>
+ <path d="M109 78L92 96L64 141L76 152L111 117L120 145L138 154L155 142L158 112L185 144L199 138L171 88L154 70Z" fill="url(#gi)" stroke="#17191A" stroke-width="3"/>
+ <path d="M102 80L124 105L146 79L161 92L143 133L124 134Z" fill="#F6F4EC" stroke="#8B8B82" stroke-width="2"/>
+ <path d="M125 102L138 122L147 102" fill="none" stroke="#AD432F" stroke-width="2"/>
+ <path d="M109 166L95 184L87 233L106 244L124 200L142 244L161 235L153 183L143 170Z" fill="#242426" stroke="#111214" stroke-width="3"/>
+ <path d="M95 184L58 207L34 224L44 237L92 221L111 194M153 183L192 205L214 221L204 234L159 220L143 194" fill="none" stroke="#D8D7CE" stroke-width="18" stroke-linecap="round"/>
+ <path d="M34 224L22 218L15 228L28 241L44 237M214 221L228 214L236 225L222 238L204 234" fill="url(#gi)" stroke="#17191A" stroke-width="2"/>
+ <path d="M85 243L72 270L104 273L122 248L142 248L160 274L194 271L160 242Z" fill="#111214" stroke="#08090A" stroke-width="2"/>
+ <path d="M108 166L142 168L151 179L131 190L105 179Z" fill="url(#violet)" stroke="#302537" stroke-width="2"/>
+ <path d="M117 175L137 178" stroke="#E8E1F0" stroke-width="2"/>
+ <circle cx="133" cy="50" r="29" fill="#B98E72" stroke="#17191A" stroke-width="3"/>
+ <path d="M104 47Q105 15 136 18Q163 21 161 48L151 38L116 38L104 47Z" fill="#202022"/>
+ <path d="M130 52h9" stroke="#48352E" stroke-width="2"/>
+ <path d="M18 280H250" stroke="#AD432F" stroke-width="2" stroke-dasharray="5 8"/>
+ <path d="M25 255L65 255L88 230M213 258L180 258L160 231" fill="none" stroke="#AD432F" stroke-width="2"/>
+ <text x="15" y="302" fill="#D8D4CA" font-family="monospace" font-size="9" letter-spacing="2">AXIS / ANGLE / DISTANCE</text>
+</g></svg>
