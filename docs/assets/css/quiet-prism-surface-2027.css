@@ -1,0 +1,132 @@
+/* KUNGEN QUIET PRISM · surface finish 2027.
+   Keep the approved Violet / Haze Grey / Porcelain / Raven identity. */
+:root {
+  --kungen-surface-shadow:0 10px 28px rgba(17,17,22,.06);
+  --kungen-surface-radius:3px;
+  --kungen-surface-border:rgba(58,36,84,.16);
+}
+.md-header,.md-tabs,.md-footer {
+  box-shadow:none;
+  border-color:var(--kungen-haze-grey);
+}
+.md-header__button,.md-tabs__link,.md-nav__link,.md-search__icon,.md-content__button {
+  transition:background-color 140ms ease,color 140ms ease,border-color 140ms ease;
+}
+.md-header__button:hover,.md-tabs__link:hover {
+  background:rgba(246,245,242,.12);
+}
+.md-nav__link {
+  border-left:2px solid transparent;
+  padding-top:.38rem;
+  padding-bottom:.38rem;
+  transition:background-color 140ms ease,color 140ms ease,border-color 140ms ease;
+}
+.md-nav__link--active {
+  border-left-color:var(--kungen-prism-lilac);
+  background:rgba(141,116,184,.08);
+}
+.md-content__inner {
+  max-width:980px;
+  padding-top:1.6rem;
+  padding-bottom:3rem;
+}
+.md-typeset {
+  font-size:.78rem;
+  line-height:1.72;
+}
+.md-typeset h1,.md-typeset h2,.md-typeset h3,.md-typeset h4 {
+  scroll-margin-top:5rem;
+  text-wrap:balance;
+}
+.md-typeset h1 {
+  padding-bottom:.55rem;
+  border-bottom:1px solid var(--kungen-haze-grey);
+}
+.md-typeset h2 {
+  margin-top:2.1rem;
+  padding-bottom:.35rem;
+  border-bottom:1px solid var(--kungen-mist);
+}
+.md-typeset h3 { margin-top:1.5rem; }
+.md-typeset .admonition,.md-typeset details {
+  border:1px solid var(--kungen-surface-border);
+  border-left:3px solid var(--kungen-prism-lilac);
+  border-radius:var(--kungen-surface-radius);
+  box-shadow:var(--kungen-surface-shadow);
+  overflow:hidden;
+}
+.md-typeset .admonition-title,.md-typeset summary {
+  background:rgba(141,116,184,.08);
+  font-weight:750;
+}
+.md-typeset table:not([class]) {
+  border:1px solid var(--kungen-surface-border);
+  box-shadow:var(--kungen-surface-shadow);
+  border-radius:2px;
+  overflow:hidden;
+}
+.md-typeset table:not([class]) th {
+  background:rgba(58,36,84,.06);
+  color:var(--md-default-fg-color);
+  font-size:.68rem;
+  letter-spacing:.045em;
+}
+[data-md-color-scheme="slate"] .md-typeset table:not([class]) th {
+  background:rgba(141,116,184,.12);
+}
+.md-typeset table:not([class]) tr:hover {
+  background:rgba(141,116,184,.075);
+}
+.md-typeset code {
+  border:1px solid var(--kungen-surface-border);
+  border-radius:2px;
+  padding:.08rem .28rem;
+}
+.md-typeset pre>code {
+  border:0;
+  border-radius:0;
+  padding:0;
+}
+.md-search__form {
+  border:1px solid var(--kungen-surface-border);
+  border-radius:2px;
+  box-shadow:none;
+}
+.md-search__input:focus {
+  outline:2px solid var(--kungen-prism-lilac);
+  outline-offset:2px;
+}
+.md-typeset .md-button {
+  border:1px solid var(--kungen-violet);
+  border-radius:2px;
+  font-weight:700;
+  letter-spacing:.025em;
+}
+.md-typeset .md-button--primary {
+  background:var(--kungen-violet);
+  border-color:var(--kungen-violet);
+  color:var(--kungen-porcelain-white);
+}
+.md-typeset .md-button:hover {
+  border-color:var(--kungen-prism-lilac);
+}
+.md-sidebar__scrollwrap { scrollbar-width:thin; }
+@media(max-width:760px) {
+  .md-content__inner { padding-top:1rem; padding-bottom:2rem; }
+  .md-typeset { font-size:.76rem; }
+}
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    scroll-behavior:auto!important;
+    animation-duration:.01ms!important;
+    transition-duration:.01ms!important;
+  }
+}
+@media(forced-colors:active) {
+  .md-nav__link--active,.md-typeset .admonition,.md-typeset details {
+    border-color:CanvasText;
+  }
+  :where(a,button,input,select,textarea,summary):focus-visible {
+    outline:2px solid Highlight;
+  }
+}
