@@ -1,0 +1,13 @@
+/* UTKA Noir / Signal Yellow — Kungen documentation theme tokens. */
+:root {
+  --utka-canvas: #08090B;
+  --utka-surface: #111318;
+  --utka-raised: #191D24;
+  --utka-ink: #F4F4F0;
+  --utka-muted: #A7ABB3;
+  --utka-yellow: #FFD600;
+  --utka-yellow-soft: #FFF1A3;
+  --utka-line: rgba(244,244,240,.12);
+  --utka-radius: 18px;
+  color-scheme: dark;
+}
