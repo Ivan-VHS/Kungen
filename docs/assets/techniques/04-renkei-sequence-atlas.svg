@@ -90,7 +90,7 @@
  <text x="34" y="132" class="body">kamae → mae-geri → возврат стопы</text><text x="34" y="160" class="body">→ gyaku-zuki → выход</text>
  <path class="route" d="M42 219H110L178 168L246 219L315 219"/><g><circle class="node" cx="42" cy="219" r="12"/><circle class="node" cx="110" cy="219" r="12"/><circle class="node" cx="178" cy="168" r="12"/><circle class="node" cx="246" cy="219" r="12"/><circle class="node" cx="315" cy="219" r="12"/></g>
  <text x="34" y="270" class="small">Нога полностью возвращается под контроль</text><text x="34" y="300" class="small">до следующего ручного действия.</text>
- <g transform="translate(565 485) scale(.74)"><use href="#personCore"/><use href="#guardArms"/><use href="#kickLeg"/></g>
+ <g transform="translate(565 485) scale(.74)"><use href="#personCore"/><use href="#guardArms"/></g>
  <text x="34" y="461" class="kicker">КОНТРОЛЬ</text><text x="34" y="490" class="body">Равновесие · мягкая амплитуда</text><text x="34" y="518" class="body">· возврат до смены фазы</text>
 </g>
 <g transform="translate(930 720)">
