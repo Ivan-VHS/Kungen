@@ -1,7 +1,7 @@
 # KUNGEN — IVHS Experience Profile
 
 **Product role:** Okinawan New-School Shotokan school, curriculum, method and digital handbook.  
-**Shared authority:** [IVHS Design System 2027](https://github.com/Ivan-VHS/Reaper/blob/main/docs/IVHS_DESIGN_SYSTEM_2027.md).  
+**Shared authority:** [IVHS Design System 2027](https://github.com/Ivan-VHS/Reaper/blob/chore/ivhs-experience-system-2026-12/docs/IVHS_DESIGN_SYSTEM_2027.md).  
 **Local brand authority:** [KUNGEN System Specification v2.0](design/brand-system-spec-v2.md).
 
 ## Experience direction
