@@ -8,13 +8,22 @@
 
 ## Фотографии реальных исполнителей
 
+
+## Авторские иллюстрации учебной техники
+
+Схематичные человечки в учебных листах заменены оригинальными иллюстрациями практикующего в кимоно: защитная стойка, удары руками и три фазы Mae-geri. Стрелки, подписи и порядок фаз сохранены. Иллюстрации помогают читать последовательность, но не заменяют постановку техники инструктором.
+
+![Авторский атлас поз KUNGEN](../assets/illustrations/karateka-poses.svg)
+
+
+
 ![Реальная практика Kihon и Tsuki](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Karate%2C_entrenamiento_de_Kihon_%28t%C3%A9cnicas_b%C3%A1sicas%29_y_Tsuki_%28golpes%29_en_Musha_Dojo.jpg/1280px-Karate%2C_entrenamiento_de_Kihon_%28t%C3%A9cnicas_b%C3%A1sicas%29_y_Tsuki_%28golpes%29_en_Musha_Dojo.jpg)
 
 ![Контролируемый Mae-geri](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Horst_Espeloer_2014-01-17_Mae-geri.jpg/1280px-Horst_Espeloer_2014-01-17_Mae-geri.jpg)
 
 ![Парная практика Kumite](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Karate%2C_entrenamiento_de_combate_en_Musha_Dojo.jpg/1280px-Karate%2C_entrenamiento_de_combate_en_Musha_Dojo.jpg)
 
-Фотографии заменяют схематические изображения тел в учебных листах Kihon, TSUKI/UKE, Mae-geri, стойках и парной практике. Фотографии взяты из открытых источников, относятся к разным школам карате и не объявляются нормативным эталоном KUNGEN. Полные подписи, авторы и лицензии собраны в [реестре фотоисточников](../reference/karate-photo-credits.md). Подробные учебные подписи — в [визуальном атласе техники](../method/visual-atlas.md).
+Фотографии остаются дополнительными референсами; в ключевых учебных SVG используются авторские иллюстрации практикующего в кимоно. Фотографии взяты из открытых источников, относятся к разным школам карате и не объявляются нормативным эталоном KUNGEN. Полные подписи, авторы и лицензии собраны в [реестре фотоисточников](../reference/karate-photo-credits.md). Подробные учебные подписи — в [визуальном атласе техники](../method/visual-atlas.md).
 
 ## Обложки
 
