@@ -1,5 +1,7 @@
 # Kungen — школа, методика и цифровой учебник
 
+> **Product experience:** [IVHS Modern Product System 2027](docs/IVHS_MODERN_PRODUCT_SYSTEM_2027.md)
+
 > Карта проектов: [единый каталог проектов Ivan-VHS](https://github.com/Ivan-VHS/Reaper/blob/main/docs/IVAN_VHS_PORTFOLIO_INDEX.md).
 
 ![KUNGEN karate concept art](docs/assets/illustrations/kungen-karate-dojo-concept.webp)
