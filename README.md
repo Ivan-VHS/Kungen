@@ -3,7 +3,7 @@
 > Карта проектов: [единый каталог проектов Ivan-VHS](https://github.com/Ivan-VHS/Reaper/blob/main/docs/IVAN_VHS_PORTFOLIO_INDEX.md).
 > **Unified experience:** [IVHS Unified Experience 2027](https://github.com/Ivan-VHS/Reaper/blob/main/docs/IVHS_UNIFIED_EXPERIENCE_2027.md)
 
-![Kungen unified UI/UX hero](docs/uiux/hero.svg)
+![KUNGEN karate concept art](docs/assets/illustrations/kungen-karate-dojo-concept.webp)
 
 **Unified UI/UX 2026:** shared components, accessibility and motion contract; [50-pattern product UX specification](docs/UTKA_UNIFIED_UI_UX_2026.md) (design inventory, not an implementation-status claim).
 
@@ -52,7 +52,9 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [Архитектура метода](docs/method/architecture.md)
 - [Каталог одиночных техник](docs/method/technique-library.md)
 - [Единый стандарт Kihon / Renkei / Kata / Bunkai / Kumite](docs/method/technique-system.md)
-- [Визуальный атлас техники и связок](docs/method/visual-technique-atlas.md)
+- [Визуальный атлас техники и связок](docs/method/visual-technique-atlas.md) — полнофигурные анатомические иллюстрации; палочные силуэты запрещены.
+- [Стандарт полнофигурной иллюстрации человека](docs/design/HUMAN_ILLUSTRATION_STANDARD_V1.md) — требования к анатомии, рисунку и проверке технических поз.
+- [Лист полнофигурных персонажей KUNGEN](docs/assets/techniques/kungen-character-concept-sheet.svg) — шесть согласованных поз для учебных материалов.
 - [Ката и bunkai](docs/method/kata-and-bunkai.md)
 - [Архив: прежнее название Renkei](docs/method/feathers.md)
 - [Каталог 100 связок Renkei](docs/method/combination-catalog.md) — 50 коротких линейных и 50 расширенных форм; [машинный индекс](data/renkei-index.json).

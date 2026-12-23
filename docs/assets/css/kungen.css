@@ -483,3 +483,53 @@ html {
 @media (prefers-reduced-motion: reduce) {
   .md-nav__link, .md-button, .md-typeset .md-button { transition: none; }
 }
+
+
+/* Kungen Concept Polish 2027 — editorial rhythm, quiet depth and readable surfaces. */
+:root {
+  --kungen-surface: color-mix(in srgb, var(--md-default-bg-color) 94%, var(--md-default-fg-color));
+  --kungen-line: color-mix(in srgb, var(--md-default-fg-color) 16%, transparent);
+  --kungen-shadow: 0 18px 46px rgba(17,17,22,.10), 0 2px 8px rgba(17,17,22,.045);
+}
+html { scroll-behavior:smooth; scroll-padding-top:5.5rem; text-rendering:optimizeLegibility; }
+body { -webkit-font-smoothing:antialiased; }
+.md-header {
+  position:sticky; top:0; z-index:30;
+  box-shadow:0 8px 30px rgba(0,0,0,.10);
+  -webkit-backdrop-filter:blur(18px) saturate(140%);
+  backdrop-filter:blur(18px) saturate(140%);
+}
+.md-tabs { border-bottom:1px solid var(--kungen-line); }
+.md-main__inner { gap:clamp(1.25rem,2.2vw,2.2rem); }
+.md-content { min-width:0; }
+.md-content__inner { max-width:980px; margin-inline:auto; }
+.md-typeset { font-size: .82rem; line-height:1.78; }
+.md-typeset h1 { font-size:clamp(2rem,4.4vw,3.35rem); line-height:.98; letter-spacing:-.045em; }
+.md-typeset h2 { margin-top:2.6rem; padding-bottom:.55rem; border-bottom:1px solid var(--kungen-line); font-size:clamp(1.45rem,2.6vw,2rem); letter-spacing:-.025em; }
+.md-typeset h3 { margin-top:1.8rem; font-size:1.22rem; letter-spacing:-.015em; }
+.md-typeset a { text-underline-offset:.2em; text-decoration-thickness:1px; }
+.md-typeset .admonition, .md-typeset details {
+  border:1px solid var(--kungen-line); border-radius:14px; box-shadow:var(--kungen-shadow); overflow:hidden;
+}
+.md-typeset table:not([class]) { display:table; width:100%; border:1px solid var(--kungen-line); border-radius:12px; overflow:hidden; }
+.md-typeset table:not([class]) th { background:color-mix(in srgb,var(--md-primary-fg-color) 9%,var(--md-default-bg-color)); }
+.md-typeset table:not([class]) td, .md-typeset table:not([class]) th { border-color:var(--kungen-line); }
+.md-typeset pre { border:1px solid var(--kungen-line); border-radius:14px; box-shadow:var(--kungen-shadow); }
+.md-typeset code { border-radius:5px; }
+.md-search__form { border:1px solid var(--kungen-line); border-radius:12px; }
+.md-nav__link, .md-button, .md-typeset .md-button {
+  transition:color 160ms cubic-bezier(.2,.72,.2,1),background 160ms cubic-bezier(.2,.72,.2,1),transform 160ms cubic-bezier(.2,.72,.2,1);
+}
+.md-button:hover, .md-typeset .md-button:hover { transform:translateY(-1px); }
+.md-typeset img { border-radius:12px; }
+.md-footer { border-top:1px solid var(--kungen-line); }
+@media(max-width:768px) {
+  .md-content__inner { padding-inline:.8rem; }
+  .md-typeset table:not([class]) { display:block; overflow-x:auto; }
+  .md-typeset h1 { font-size:clamp(1.8rem,8vw,2.7rem); }
+}
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto; }
+  *,*::before,*::after { transition-duration:.01ms!important; animation-duration:.01ms!important; }
+}
+
