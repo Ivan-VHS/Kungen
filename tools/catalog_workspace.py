@@ -66,7 +66,16 @@ def _require_unique_ids(values: list[dict[str, Any]], label: str) -> None:
 
 def build_catalog_workspace(root: Path) -> dict[str, Any]:
     """Build a deterministic link/index report over the canonical source files."""
-    source = load_catalog_inputs(root)
+    return build_catalog_workspace_from_inputs(load_catalog_inputs(root))
+
+
+def build_catalog_workspace_from_inputs(
+    source: dict[str, dict[str, Any]],
+) -> dict[str, Any]:
+    """Validate in-memory catalogue inputs and build the same read-only projection."""
+    missing = set(_DATASETS) - set(source)
+    if missing:
+        raise CatalogWorkspaceError(f"missing catalogue inputs: {', '.join(sorted(missing))}")
 
     techniques_doc = source["techniques"]
     taxonomy_doc = source["taxonomy"]
@@ -202,4 +211,5 @@ __all__ = [
     "CatalogWorkspaceError",
     "load_catalog_inputs",
     "build_catalog_workspace",
+    "build_catalog_workspace_from_inputs",
 ]
