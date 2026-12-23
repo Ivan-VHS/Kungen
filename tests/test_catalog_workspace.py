@@ -7,6 +7,7 @@ from pathlib import Path
 from tools.catalog_workspace import (
     CatalogWorkspaceError,
     build_catalog_workspace,
+    build_catalog_workspace_from_inputs,
     load_catalog_inputs,
 )
 
@@ -37,19 +38,14 @@ class CatalogWorkspaceTests(unittest.TestCase):
         source = load_catalog_inputs(PROJECT_ROOT)
         source = copy.deepcopy(source)
         source["techniques"]["items"].append(dict(source["techniques"]["items"][0]))
-        # Keep the public file loader separate from the structural validation path.
-        from tools.catalog_workspace import _require_unique_ids
-
         with self.assertRaisesRegex(CatalogWorkspaceError, "duplicate IDs"):
-            _require_unique_ids(source["techniques"]["items"], "techniques")
+            build_catalog_workspace_from_inputs(source)
 
     def test_renkei_index_cannot_become_a_second_sequence_source(self):
         source = load_catalog_inputs(PROJECT_ROOT)
         source["renkei_index"]["generated_from"] = "data/renkei-index.json"
-        self.assertNotEqual(
-            source["renkei_index"]["generated_from"],
-            "docs/method/combination-catalog.md",
-        )
+        with self.assertRaisesRegex(CatalogWorkspaceError, "canonical Markdown"):
+            build_catalog_workspace_from_inputs(source)
 
     def test_candidate_movement_records_keep_their_review_boundary(self):
         source = load_catalog_inputs(PROJECT_ROOT)
