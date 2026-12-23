@@ -4,7 +4,7 @@
 
 ![Kungen unified UI/UX hero](docs/uiux/hero.svg)
 
-**Unified UI/UX 2026:** shared components, accessibility and motion contract; [50-pattern product UX specification](docs/UTKA_UNIFIED_UI_UX_2026.md) (design inventory, not an implementation-status claim).
+**Unified UI/UX 2026:** shared components, accessibility and motion contract; [50-pattern product UX specification](docs/UTKA_UNIFIED_UI_UX_2026.md) (design inventory, not an implementation-status claim). The generated handbook now loads a shared 2027 visual adapter for navigation, search, reading surfaces, catalogues, tables, callouts and controls; see [Handbook Visual System 2027](docs/design/IVHS_HANDBOOK_VISUAL_SYSTEM_2027.md).
 
 
 **KUNGEN Karate-dō** — авторская школа **нео-модерн окинавского Shotokan** (*Kungen Okinawan New-School Shotokan*). Окинавское наследие — историко-культурный корень; Shotokan — обязательное техническое и учебное ядро; Neo-modern — метод современного развития. Goju-принципы, бокс/муай-тай и модули KUNGEN расширяют отдельные области, но не заменяют ядро. Это не заявление о древней генеалогии, официальной принадлежности к JKA/Goju-ryu или прямой линии передачи. Полная иерархия закреплена в [доктрине ядра](docs/method/okinawan-new-school-shotokan.md) и [методологии KUNGEN](docs/method/core-methodology.md).
