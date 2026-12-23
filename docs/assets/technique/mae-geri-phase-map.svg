@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
   <title id="title">KUNGEN — Mae-geri phase map</title>
-  <desc id="desc">Original schematic showing the prepared position, knee chamber, controlled extension and return path of Mae-geri. It is a non-normative educational diagram.</desc>
+  <desc id="desc">Illustrated educational map showing the prepared position, knee chamber, controlled extension and return path of Mae-geri. It is a non-normative educational diagram.</desc>
   <defs>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M40 0H0V40" fill="none" stroke="#D8D7DE" stroke-width="1" opacity=".55"/>
@@ -25,8 +25,7 @@
       .guide{stroke:#A6A5AE;stroke-width:2;stroke-dasharray:8 8;fill:none}
       .arrow{stroke:#3A2454;stroke-width:3;fill:none;marker-end:url(#arrow)}
     </style>
-  
-<g id="k-head" stroke="#17151B" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+  <g id="k-head" stroke="#17151B" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
   <path d="M-12 -178 Q-13 -196 -14 -207 L17 -209 Q18 -190 27 -177 L17 -158 L-12 -157Z" fill="#C98D6C"/>
   <path d="M-30 -222 Q-33 -247 -11 -257 Q15 -266 34 -246 Q45 -228 35 -205 Q30 -187 13 -180 Q-8 -177 -23 -194 Q-32 -205 -30 -222Z" fill="#D6A080"/>
   <path d="M-33 -225 Q-45 -249 -20 -264 Q6 -280 32 -260 Q50 -246 39 -226 L32 -217 Q19 -233 4 -231 Q-14 -225 -31 -210Z" fill="#22202A"/>
@@ -139,7 +138,8 @@
   <use href="#k-torso"/><use href="#k-head"/>
 </symbol>
 
-</defs>
+
+  </defs>
   <rect width="1600" height="900" fill="#F6F5F2"/>
   <rect width="1600" height="900" fill="url(#grid)"/>
   <rect width="1600" height="112" fill="#111116"/>
@@ -151,35 +151,38 @@
 
   <g transform="translate(48 250)">
 <rect class="card" width="470" height="500" rx="18"/>
-<use href="#pose-guard" x="88" y="86" width="294" height="364"/>
+<text class="num" x="28" y="44">01 / PREPARE</text>
+<text class="phase" x="28" y="80">Подготовленное положение</text>
 <path class="guide" d="M30 365H440"/>
+<use href="#pose-guard" x="88" y="86" width="294" height="364"/>
 
 <text class="note" x="28" y="455">Вес собран, опора проверена,</text>
-    <text class="note" x="28" y="480">взгляд и корпус контролируются.</text>
-  
+<text class="note" x="28" y="480">взгляд и корпус контролируются.</text>
 </g>
 
   <path class="arrow" d="M530 500H560"/>
   <g transform="translate(565 250)">
 <rect class="card" width="470" height="500" rx="18"/>
-<use href="#pose-kick-chamber" x="88" y="86" width="294" height="364"/>
+<text class="num" x="28" y="44">02 / CHAMBER</text>
+<text class="phase" x="28" y="80">Подъём колена</text>
 <path class="guide" d="M30 365H440"/>
+<use href="#pose-kick-chamber" x="88" y="86" width="294" height="364"/>
 <path class="arrow" d="M345 390Q390 330 350 278"/>
 <text class="note" x="28" y="455">Колено поднимается до уровня,</text>
-    <text class="note" x="28" y="480">который сохраняет равновесие.</text>
-  
+<text class="note" x="28" y="480">который сохраняет равновесие.</text>
 </g>
 
   <path class="arrow" d="M1047 500H1077"/>
   <g transform="translate(1082 250)">
 <rect class="card" width="470" height="500" rx="18"/>
-<use href="#pose-kick-extended" x="58" y="98" width="250" height="309"/><use href="#pose-kick-return" x="239" y="166" width="185" height="229" opacity=".38"/>
+<text class="num" x="28" y="44">03 / EXTEND + RETURN</text>
+<text class="phase" x="28" y="80">Разгибание и возврат</text>
 <path class="guide" d="M30 365H440"/>
 <path class="guide" d="M385 312Q418 385 340 405"/>
+<use href="#pose-kick-extended" x="58" y="98" width="250" height="309"/><use href="#pose-kick-return" x="239" y="166" width="185" height="229" opacity=".38"/>
 <path class="arrow" d="M395 270Q425 220 375 205"/>
 <text class="note" x="28" y="455">После разгибания — chamber,</text>
-    <text class="note" x="28" y="480">затем контролируемая постановка.</text>
-  
+<text class="note" x="28" y="480">затем контролируемая постановка.</text>
 </g>
 
   <text class="sub" x="64" y="810">Опорная стопа и колено движутся согласованно. Поворот не выполняется силовым скручиванием колена на фиксированной стопе.</text>
