@@ -50,6 +50,8 @@ markdown_extensions:
 
 extra_css:
   - assets/css/kungen.css
+  - assets/css/uiux-v2.css
+  - assets/css/quiet-prism-surface-2027.css
 extra:
   generator: false
 
