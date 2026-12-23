@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
   <title id="title">KUNGEN — Mae-geri phase map</title>
-  <desc id="desc">Professional vector illustrations of one consistent karate practitioner showing the prepared position, knee chamber, controlled Mae-geri extension and return path. The illustrations are non-normative educational references.</desc>
+  <desc id="desc">Detailed original concept illustrations show the prepared position, knee chamber and controlled extension of Mae-geri; this remains a non-normative educational diagram.</desc>
   <defs>
 <linearGradient id="conceptGi" x1="0" y1="0" x2="1" y2="1">
   <stop offset="0" stop-color="#FFFFFF"/><stop offset=".46" stop-color="#ECEBE7"/><stop offset="1" stop-color="#C9C8C4"/>
@@ -19,6 +19,7 @@
   <stop offset="0" stop-color="#38363B"/><stop offset=".5" stop-color="#17161B"/><stop offset="1" stop-color="#08080B"/>
  </linearGradient>
 <radialGradient id="conceptShadow"><stop offset="0" stop-color="#34313B" stop-opacity=".25"/><stop offset="1" stop-color="#34313B" stop-opacity="0"/></radialGradient>
+
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M40 0H0V40" fill="none" stroke="#D8D7DE" stroke-width="1" opacity=".55"/>
     </pattern>
@@ -55,9 +56,13 @@
     <rect class="card" width="470" height="500" rx="18"/>
     <text class="num" x="28" y="44">01 / PREPARE</text>
     <text class="phase" x="28" y="80">Подготовленное положение</text>
-    <path class="guide" d="M30 440H440"/>
-    <g transform="translate(224 280) scale(.9)" class="concept-athlete" aria-label="prepared karate stance">
-
+    <path class="guide" d="M30 365H440"/>
+    
+    
+    
+    
+    
+    <g transform="translate(224 250)" class="concept-athlete">
   <ellipse cx="-4" cy="177" rx="116" ry="19" fill="url(#conceptShadow)"/>
   <!-- far leg and supporting foot -->
   <path d="M-12 31 Q-28 68 -42 106 Q-48 137 -50 163" fill="none" stroke="#211F25" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
@@ -102,17 +107,7 @@
   <!-- tailored gi folds -->
   <path d="M-30 -50 Q-18 -44 -14 -35 M28 -50 Q18 -42 15 -34 M-29 2 Q-18 8 -12 10 M25 2 Q17 9 13 12" fill="none" stroke="#A6A4A1" stroke-width="2" opacity=".78"/>
   <path d="M-18 -5 Q-14 0 -10 4 M18 -6 Q13 0 10 4" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity=".9"/>
- 
-    </g><svg x="122" y="103" width="224" height="311" viewBox="0 0 360 500" preserveAspectRatio="xMidYMid meet"><image href="../illustrations/karate-athlete-atlas.svg" x="0" y="0" width="1080" height="1000"/></svg>
-    
-    
-    
-    
-    
-    
-    
-    
-    
+ </g>
     <text class="note" x="28" y="455">Вес собран, опора проверена,</text>
     <text class="note" x="28" y="480">взгляд и корпус контролируются.</text>
   </g>
@@ -122,9 +117,16 @@
     <rect class="card" width="470" height="500" rx="18"/>
     <text class="num" x="28" y="44">02 / CHAMBER</text>
     <text class="phase" x="28" y="80">Подъём колена</text>
-    <path class="guide" d="M30 440H440"/>
-    <g transform="translate(224 280) scale(.9)" class="concept-athlete" aria-label="knee chamber">
-
+    <path class="guide" d="M30 365H440"/>
+    
+    
+    
+    
+    
+    
+    
+    <path class="arrow" d="M345 390Q390 330 350 278"/>
+    <g transform="translate(224 250)" class="concept-athlete">
   <ellipse cx="-4" cy="177" rx="116" ry="19" fill="url(#conceptShadow)"/>
   <!-- far leg and supporting foot -->
   <path d="M-12 31 Q-28 68 -42 106 Q-48 137 -50 163" fill="none" stroke="#211F25" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
@@ -169,21 +171,7 @@
   <!-- tailored gi folds -->
   <path d="M-30 -50 Q-18 -44 -14 -35 M28 -50 Q18 -42 15 -34 M-29 2 Q-18 8 -12 10 M25 2 Q17 9 13 12" fill="none" stroke="#A6A4A1" stroke-width="2" opacity=".78"/>
   <path d="M-18 -5 Q-14 0 -10 4 M18 -6 Q13 0 10 4" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity=".9"/>
- 
-    </g><svg x="122" y="103" width="224" height="311" viewBox="0 0 360 500" preserveAspectRatio="xMidYMid meet"><image href="../illustrations/karate-athlete-atlas.svg" x="-360" y="-500" width="1080" height="1000"/></svg>
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    <path class="arrow" d="M345 390Q390 330 350 278"/>
+ </g>
     <text class="note" x="28" y="455">Колено поднимается до уровня,</text>
     <text class="note" x="28" y="480">который сохраняет равновесие.</text>
   </g>
@@ -193,9 +181,16 @@
     <rect class="card" width="470" height="500" rx="18"/>
     <text class="num" x="28" y="44">03 / EXTEND + RETURN</text>
     <text class="phase" x="28" y="80">Разгибание и возврат</text>
-    <path class="guide" d="M30 440H440"/>
-    <g transform="translate(224 280) scale(.9)" class="concept-athlete" aria-label="controlled front kick">
-
+    <path class="guide" d="M30 365H440"/>
+    
+    
+    
+    
+    
+    
+    <path class="arrow" d="M395 270Q425 220 375 205"/>
+    <path class="guide" d="M385 312Q418 385 340 405"/>
+    <g transform="translate(224 250)" class="concept-athlete">
   <ellipse cx="-4" cy="177" rx="116" ry="19" fill="url(#conceptShadow)"/>
   <!-- far leg and supporting foot -->
   <path d="M-12 31 Q-28 68 -42 106 Q-48 137 -50 163" fill="none" stroke="#211F25" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
@@ -240,20 +235,7 @@
   <!-- tailored gi folds -->
   <path d="M-30 -50 Q-18 -44 -14 -35 M28 -50 Q18 -42 15 -34 M-29 2 Q-18 8 -12 10 M25 2 Q17 9 13 12" fill="none" stroke="#A6A4A1" stroke-width="2" opacity=".78"/>
   <path d="M-18 -5 Q-14 0 -10 4 M18 -6 Q13 0 10 4" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity=".9"/>
- 
-    </g><svg x="122" y="103" width="224" height="311" viewBox="0 0 360 500" preserveAspectRatio="xMidYMid meet"><image href="../illustrations/karate-athlete-atlas.svg" x="-720" y="-500" width="1080" height="1000"/></svg>
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    <path class="arrow" d="M395 270Q425 220 375 205"/>
-    <path class="guide" d="M385 312Q418 385 340 405"/>
+ </g>
     <text class="note" x="28" y="455">После разгибания — chamber,</text>
     <text class="note" x="28" y="480">затем контролируемая постановка.</text>
   </g>
