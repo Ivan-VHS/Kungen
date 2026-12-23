@@ -21,8 +21,7 @@
   <text class="small" x="-12" y="48">kamae</text><text class="small" x="125" y="48">KZ</text><text class="small" x="262" y="48">GZ</text><text class="small" x="390" y="48">выход</text><text class="small" x="538" y="48">Z</text>
  </g>
  <g transform="translate(80 265)">
-  <path class="arm" d="M0 0 L80 0"/><path class="arm" d="M0 24 L-28 24"/>
-  <path class="leg" d="M0 48 L-18 95 M0 48 L26 95"/>
+  <svg x="-15" y="-61" width="110" height="153" viewBox="0 0 360 500" preserveAspectRatio="xMidYMid meet"><image href="../illustrations/karate-athlete-atlas.svg" x="0" y="0" width="1080" height="1000"/></svg>
   <text class="txt" x="125" y="10">Передняя рука — первая фаза.</text><text class="txt" x="125" y="44">Задняя рука — вторая фаза.</text>
   <text class="small" x="125" y="82">Не сливать в один рывок; между ними сохраняется управляемый возврат.</text>
  </g>
