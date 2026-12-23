@@ -138,7 +138,7 @@
 <!-- tailored gi folds -->
   <path d="M-30 -50 Q-18 -44 -14 -35 M28 -50 Q18 -42 15 -34 M-29 2 Q-18 8 -12 10 M25 2 Q17 9 13 12" fill="none" stroke="#A6A4A1" stroke-width="2" opacity=".78"/>
   <path d="M-18 -5 Q-14 0 -10 4 M18 -6 Q13 0 10 4" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity=".9"/>
- </g><path class="arrow" d="M-94 -106 L-154 -106"/>
+ <path class="arrow" d="M-94 -106 L-154 -106"/></g>
   <text class="body" x="24" y="520">Передняя рука.</text>
   <text class="small" x="24" y="554">Кисть продолжает линию</text><text class="small" x="24" y="578">предплечья; другая рука</text><text class="small" x="24" y="602">остаётся в защите.</text>
 </g>
@@ -193,7 +193,7 @@
 <!-- tailored gi folds -->
   <path d="M-30 -50 Q-18 -44 -14 -35 M28 -50 Q18 -42 15 -34 M-29 2 Q-18 8 -12 10 M25 2 Q17 9 13 12" fill="none" stroke="#A6A4A1" stroke-width="2" opacity=".78"/>
   <path d="M-18 -5 Q-14 0 -10 4 M18 -6 Q13 0 10 4" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity=".9"/>
- </g><path class="arrow" d="M84 -106 L154 -106"/>
+ <path class="arrow" d="M84 -106 L154 -106"/></g>
   <text class="body" x="24" y="520">Обратная рука.</text>
   <text class="small" x="24" y="554">Корпус и опора</text><text class="small" x="24" y="578">согласуются без рывка.</text><text class="small" x="24" y="602">Не запирай локоть.</text>
 </g>
@@ -248,7 +248,7 @@
 <!-- tailored gi folds -->
   <path d="M-30 -50 Q-18 -44 -14 -35 M28 -50 Q18 -42 15 -34 M-29 2 Q-18 8 -12 10 M25 2 Q17 9 13 12" fill="none" stroke="#A6A4A1" stroke-width="2" opacity=".78"/>
   <path d="M-18 -5 Q-14 0 -10 4 M18 -6 Q13 0 10 4" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity=".9"/>
- </g><path class="arrow" d="M128 -48 Q159 -7 96 18"/>
+ <path class="arrow" d="M128 -48 Q159 -7 96 18"/></g>
   <text class="body" x="24" y="520">Возврат в kamae.</text>
   <text class="small" x="24" y="554">Не бросай руку назад.</text><text class="small" x="24" y="578">Останови инерцию</text><text class="small" x="24" y="602">и восстанови обзор.</text>
 </g>
@@ -303,7 +303,7 @@
 <!-- tailored gi folds -->
   <path d="M-30 -50 Q-18 -44 -14 -35 M28 -50 Q18 -42 15 -34 M-29 2 Q-18 8 -12 10 M25 2 Q17 9 13 12" fill="none" stroke="#A6A4A1" stroke-width="2" opacity=".78"/>
   <path d="M-18 -5 Q-14 0 -10 4 M18 -6 Q13 0 10 4" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity=".9"/>
- </g><path class="arrow" d="M84 -124 L148 -157"/>
+ <path class="arrow" d="M84 -124 L148 -157"/></g>
   <text class="body" x="20" y="520">Боковая линия</text>
   <text class="small" x="20" y="554">Авторский кандидат KUNGEN.</text><text class="small" x="20" y="578">Плоскость, кулак</text><text class="small" x="20" y="602">и опора — очная проверка.</text>
 </g>
