@@ -1,0 +1,139 @@
+{
+  "$schema": "ivhs.module-boundaries.v1",
+  "version": 1,
+  "repository": "Ivan-VHS/Kungen",
+  "architecture_style": "modular-monolith",
+  "status": "source-inventory-contract; implementation-evidence-required",
+  "composition_root": "Kungen learning and publication flow over one canonical school doctrine, technique catalogue and curriculum model.",
+  "canonical_authority": "Kungen owns its doctrine, curriculum, technique taxonomy, authored learning material and practice-safety rules.",
+  "modules": [
+    {
+      "id": "school-doctrine",
+      "category": "domain",
+      "paths": [
+        "docs/APP_CONSOLIDATION_V1.md",
+        "docs/REPOSITORY_BOUNDARIES_ADP_V1.md",
+        "docs/governance/"
+      ],
+      "authority": "canonical",
+      "responsibility": "School identity, doctrine, terminology, historical-source boundaries, authorship and governance.",
+      "depends_on": []
+    },
+    {
+      "id": "technique-catalogue",
+      "category": "domain",
+      "paths": [
+        "data/technique-catalog.json",
+        "data/technique-taxonomy.json",
+        "data/kata-catalog.json",
+        "data/renkei.json",
+        "data/renkei-index.json",
+        "data/low-transition-renkei.json",
+        "data/karate/"
+      ],
+      "authority": "canonical",
+      "responsibility": "Stable technique, kata and authored combination records, taxonomy, prerequisites and source status.",
+      "depends_on": [
+        "school-doctrine"
+      ]
+    },
+    {
+      "id": "curriculum-progression",
+      "category": "application",
+      "paths": [
+        "docs/curriculum/",
+        "docs/education/",
+        "data/kcs-preparation.json",
+        "data/profiles/"
+      ],
+      "authority": "canonical",
+      "responsibility": "Learner stages, curriculum sequencing, competency progression and lesson-level teaching guidance.",
+      "depends_on": [
+        "school-doctrine",
+        "technique-catalogue"
+      ]
+    },
+    {
+      "id": "practice-safety-and-assessment",
+      "category": "domain",
+      "paths": [
+        "data/governance/",
+        "docs/governance/"
+      ],
+      "authority": "canonical",
+      "responsibility": "Practice boundaries, readiness, instructor supervision, review criteria and controlled partner-work guidance.",
+      "depends_on": [
+        "school-doctrine",
+        "curriculum-progression"
+      ]
+    },
+    {
+      "id": "publication-and-assets",
+      "category": "publication",
+      "paths": [
+        "mkdocs.yml",
+        "templates/",
+        "docs/assets/",
+        "tools/"
+      ],
+      "authority": "projection",
+      "responsibility": "Site navigation, lesson templates, diagrams and publishing tools generated or reviewed from canonical doctrine and structured records.",
+      "depends_on": [
+        "school-doctrine",
+        "technique-catalogue",
+        "curriculum-progression",
+        "practice-safety-and-assessment"
+      ]
+    },
+    {
+      "id": "verification",
+      "category": "verification",
+      "paths": [
+        "tests/",
+        "scripts/"
+      ],
+      "authority": "verification",
+      "responsibility": "Validate stable IDs, taxonomy, prerequisites, Japanese terminology provenance, curriculum order, source attribution and safety completeness.",
+      "depends_on": [
+        "technique-catalogue",
+        "curriculum-progression",
+        "practice-safety-and-assessment",
+        "publication-and-assets"
+      ]
+    }
+  ],
+  "dependency_rules": [
+    "The module graph is acyclic; domain doctrine and canonical catalogs do not depend on publishing templates or site output.",
+    "Structured technique records have one canonical owner; diagrams, cards and pages are projections.",
+    "Historical source, general terminology and Kungen-authored material remain explicitly distinguished.",
+    "Learner progress, if introduced, remains separate from and cannot rewrite the method corpus.",
+    "Kungen stays an independent domain; no peer repository source imports are pre-approved."
+  ],
+  "forbidden_edges": [
+    [
+      "school-doctrine",
+      "publication-and-assets"
+    ],
+    [
+      "technique-catalogue",
+      "publication-and-assets"
+    ],
+    [
+      "publication-and-assets",
+      "school-doctrine"
+    ],
+    [
+      "curriculum-progression",
+      "external-runtime-state"
+    ]
+  ],
+  "migration_gates": [
+    "inventory-canonical-records-and-generated-projections",
+    "assign-one-owner-per-doctrine-and-technique-record",
+    "validate-prerequisite-and-curriculum-dependency-graphs",
+    "preserve-historical-authorship-and-source-provenance",
+    "run-catalogue-and-publication-validation",
+    "review-partner-practice-safety-and-instructor-supervision",
+    "retire-copy-pasted-publication-data-only-after-reference-migration"
+  ]
+}
