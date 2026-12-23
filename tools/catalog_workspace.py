@@ -166,6 +166,23 @@ def build_catalog_workspace(root: Path) -> dict[str, Any]:
             "taxonomy_is_classification": True,
             "kata_and_learning_material_are_linked_not_copied": True,
         },
+        "learning_progression": {
+            "ordered_curriculum_layers": [
+                item["id"] for item in taxonomy_doc.get("curriculum_layers", [])
+                if isinstance(item, dict) and isinstance(item.get("id"), str)
+            ],
+            "technique_ids": [item["id"] for item in techniques],
+            "kata_form_ids": [item["id"] for item in kata_forms],
+            "renkei_linear_ids": [
+                item["id"] for item in renkei_entries if item.get("family") == "renkei_linear"
+            ],
+            "renkei_extended_ids": [
+                item["id"] for item in renkei_entries if item.get("family") == "renkei_extended"
+            ],
+            "preparation_drill_ids": [item["id"] for item in preparation_items],
+            "low_transition_composition_ids": [item["id"] for item in low_items],
+            "low_transition_link_ids": [item["id"] for item in low_links],
+        },
         "editorial_review": {
             "unmapped_technique_code_prefixes": unmapped_code_prefixes,
             "kata_stance_terms_not_in_technique_catalogue": unresolved_stance_terms,
