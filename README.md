@@ -51,7 +51,7 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [Архитектура метода](docs/method/architecture.md)
 - [Каталог одиночных техник](docs/method/technique-library.md)
 - [Единый стандарт Kihon / Renkei / Kata / Bunkai / Kumite](docs/method/technique-system.md)
-- [Визуальный атлас техники и связок](docs/method/visual-technique-atlas.md)
+- [Визуальный атлас техники и связок](docs/method/visual-technique-atlas.md) — полнофигурные анатомические иллюстрации; палочные силуэты запрещены.
 - [Ката и bunkai](docs/method/kata-and-bunkai.md)
 - [Архив: прежнее название Renkei](docs/method/feathers.md)
 - [Каталог 100 связок Renkei](docs/method/combination-catalog.md) — 50 коротких линейных и 50 расширенных форм; [машинный индекс](data/renkei-index.json).
