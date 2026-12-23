@@ -2,6 +2,23 @@
 <title id="t">KUNGEN — прямой удар передней ногой</title>
 <desc id="d">Четыре фазы: сбор, прямое движение, возврат и постановка стопы, с отдельным обозначением устойчивой опоры.</desc>
 <defs>
+ <linearGradient id="conceptGi" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#FFFFFF"/><stop offset=".46" stop-color="#ECEBE7"/><stop offset="1" stop-color="#C9C8C4"/>
+ </linearGradient>
+ <linearGradient id="conceptGiLight" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D8D7D2"/>
+ </linearGradient>
+ <linearGradient id="conceptSkin" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#E6C3A5"/><stop offset=".55" stop-color="#C99470"/><stop offset="1" stop-color="#93644F"/>
+ </linearGradient>
+ <linearGradient id="conceptHair" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#343238"/><stop offset="1" stop-color="#111116"/>
+ </linearGradient>
+ <linearGradient id="conceptBelt" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#38363B"/><stop offset=".5" stop-color="#17161B"/><stop offset="1" stop-color="#08080B"/>
+ </linearGradient>
+ <radialGradient id="conceptShadow"><stop offset="0" stop-color="#34313B" stop-opacity=".25"/><stop offset="1" stop-color="#34313B" stop-opacity="0"/></radialGradient>
+
  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#8D74B8"/></marker>
  <style>
  .bg{fill:#F6F5F2}.panel{fill:#fff;stroke:#D8D7DE;stroke-width:2}.ink{stroke:#111116;fill:none;stroke-width:10;stroke-linecap:round;stroke-linejoin:round}.muted{stroke:#A6A5AE;fill:none;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}.active{stroke:#3A2454;fill:none;stroke-width:13;stroke-linecap:round;stroke-linejoin:round}.arrow{stroke:#8D74B8;stroke-width:7;fill:none;marker-end:url(#a);stroke-linecap:round}.foot{fill:#D8D7DE;stroke:#111116;stroke-width:2}.head{font:700 24px Arial,sans-serif;fill:#3A2454}.title{font:700 44px Arial,sans-serif;fill:#111116}.sub{font:19px Arial,sans-serif;fill:#66656F}.txt{font:18px Arial,sans-serif;fill:#111116}.small{font:15px Arial,sans-serif;fill:#66656F}.num{font:700 20px Arial,sans-serif;fill:#fff}
@@ -12,48 +29,204 @@
 <text x="72" y="120" class="sub">Передняя нога · сбор → прямое движение → возврат → устойчивая постановка</text>
 <g transform="translate(70 160)">
  <rect class="panel" width="350" height="650" rx="18"/><circle cx="40" cy="42" r="22" fill="#3A2454"/><text x="33" y="49" class="num">1</text><text x="80" y="51" class="head">СБОР</text>
- <g transform="translate(170 270)">
-  <circle class="ink" cx="0" cy="-100" r="32"/><path class="ink" d="M0 -67 L0 45 M-38 -48 L38 -48 M-38 -48 L-65 -15 M38 -48 L65 -15 M0 45 L-45 165"/>
-  <path class="muted" d="M0 45 L42 105 L25 125"/>
-  <path class="active" d="M0 45 L38 85 L62 54"/>
-  <path class="active" d="M62 54 l-10 -8 m10 8 l-12 4"/>
-  <path class="arrow" d="M88 120 Q112 80 88 42"/>
-  <ellipse cx="-45" cy="168" rx="31" ry="10" fill="#6C8DB7" opacity=".3"/>
+ <g transform="translate(170 270)" class="concept-athlete">
+  <ellipse cx="-4" cy="177" rx="116" ry="19" fill="url(#conceptShadow)"/>
+  <!-- far leg and supporting foot -->
+  <path d="M-12 31 Q-28 68 -42 106 Q-48 137 -50 163" fill="none" stroke="#211F25" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-12 31 Q-28 68 -42 106 Q-48 137 -50 163" fill="none" stroke="url(#conceptGi)" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-25 74 Q-34 88 -39 105" fill="none" stroke="#B8B6B3" stroke-width="2.5" opacity=".9"/>
+  <path d="M-50 162 Q-65 167 -80 169 Q-86 171 -79 176 L-43 178 Q-31 177 -29 171" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="3"/>
+  <path d="M-67 170 Q-54 167 -40 169" fill="none" stroke="#8D604D" stroke-width="2" opacity=".65"/>
+  <!-- working leg: pose-specific chamber / extension / return / plant -->
+  <path d="M 12 34 Q 23 57 42 82 Q 55 90 63 54" fill="none" stroke="#211F25" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 12 34 Q 23 57 42 82 Q 55 90 63 54" fill="none" stroke="url(#conceptGi)" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 36 71 Q 49 78 56 65" fill="none" stroke="#B9B7B3" stroke-width="2.5" opacity=".9"/>
+  <path d="M 63 54 Q 76 48 83 56 Q 86 61 76 65 L 62 66 Z" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="3"/>
+  <path d="M 69 57 l8 1" fill="none" stroke="#8D604D" stroke-width="2" stroke-linecap="round"/>
+  <!-- torso and gi jacket -->
+  <path d="M-34 -77 Q-24 -89 -6 -89 L17 -89 Q35 -84 40 -69 L43 -24 Q37 2 20 35 Q0 43 -19 34 Q-39 5 -43 -27 Z" fill="url(#conceptGiLight)" stroke="#211F25" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M-31 -68 Q-22 -54 -17 -36 Q-10 -15 -11 7" fill="none" stroke="#C5C3BF" stroke-width="2.5"/>
+  <path d="M31 -68 Q22 -46 22 -26 Q21 -7 15 11" fill="none" stroke="#C5C3BF" stroke-width="2.5"/>
+  <path d="M-20 -78 L-4 -42 L-14 -25 L-4 -14 L5 -29 L16 -43 L29 -75" fill="none" stroke="#9B9996" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-4 -42 L6 -26 L-4 -9" fill="none" stroke="#FDFCF9" stroke-width="7" stroke-linecap="round"/>
+  <!-- belt -->
+  <path d="M-31 14 Q0 22 32 12 L35 28 Q2 39 -34 29 Z" fill="url(#conceptBelt)" stroke="#111116" stroke-width="2"/>
+  <path d="M-5 23 L4 37 L14 24" fill="none" stroke="#08080B" stroke-width="6" stroke-linecap="round"/>
+  <path d="M15 25 L22 49 Q23 55 17 55 L9 32" fill="url(#conceptBelt)" stroke="#111116" stroke-width="2"/>
+  <path d="M-22 20 Q-8 25 0 24" fill="none" stroke="#6B6870" stroke-width="1.8"/>
+  <!-- neck, head, hair and facial profile -->
+  <path d="M-11 -102 L-10 -82 Q0 -73 11 -82 L12 -104" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="2.5"/>
+  <path d="M-31 -121 Q-29 -151 1 -153 Q31 -150 31 -119 Q30 -91 11 -79 Q-7 -72 -23 -91 Q-34 -104 -31 -121 Z" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="3"/>
+  <path d="M-32 -120 Q-37 -149 -14 -158 Q11 -169 29 -148 Q36 -137 31 -118 Q21 -127 11 -130 Q-2 -132 -15 -121 Q-25 -115 -32 -120 Z" fill="url(#conceptHair)" stroke="#111116" stroke-width="3"/>
+  <path d="M-25 -142 Q-6 -158 18 -145" fill="none" stroke="#6E6970" stroke-width="2" opacity=".55"/>
+  <path d="M-28 -106 Q-37 -110 -35 -101 Q-33 -94 -26 -94" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="2"/>
+  <path d="M19 -111 Q25 -113 29 -109" fill="none" stroke="#4A3430" stroke-width="2" stroke-linecap="round"/>
+  <path d="M20 -98 Q26 -96 29 -99" fill="none" stroke="#4A3430" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- guard arms with layered sleeve volume -->
+  <path d="M-31 -68 Q-55 -60 -58 -37 Q-57 -23 -39 -18 L-9 -30" fill="none" stroke="#211F25" stroke-width="37" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-31 -68 Q-55 -60 -58 -37 Q-57 -23 -39 -18 L-9 -30" fill="none" stroke="url(#conceptGi)" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M31 -68 Q54 -63 57 -44 Q59 -31 42 -20 L20 -25" fill="none" stroke="#211F25" stroke-width="37" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M31 -68 Q54 -63 57 -44 Q59 -31 42 -20 L20 -25" fill="none" stroke="url(#conceptGi)" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-17 -28 L-7 -34 M16 -22 L25 -30" fill="none" stroke="#A6A4A1" stroke-width="2.2"/>
+  <path d="M-9 -30 Q-1 -38 8 -31 L12 -23 Q7 -14 -4 -16 L-12 -22 Z" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="2.5"/>
+  <path d="M20 -25 Q29 -35 38 -28 L43 -19 Q39 -10 28 -12 L18 -17 Z" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="2.5"/>
+  <path d="M-3 -26 l7 4 M31 -22 l6 3" stroke="#8D604D" stroke-width="1.7" fill="none" stroke-linecap="round"/>
+  <!-- tailored gi folds -->
+  <path d="M-30 -50 Q-18 -44 -14 -35 M28 -50 Q18 -42 15 -34 M-29 2 Q-18 8 -12 10 M25 2 Q17 9 13 12" fill="none" stroke="#A6A4A1" stroke-width="2" opacity=".78"/>
+  <path d="M-18 -5 Q-14 0 -10 4 M18 -6 Q13 0 10 4" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity=".9"/>
  </g>
  <text x="24" y="500" class="txt">Колено собирается</text><text x="24" y="528" class="txt">в комфортную высоту.</text>
  <text x="24" y="580" class="small">Корпус не отклоняется</text><text x="24" y="604" class="small">ради высоты.</text>
 </g>
 <g transform="translate(450 160)">
  <rect class="panel" width="350" height="650" rx="18"/><circle cx="40" cy="42" r="22" fill="#3A2454"/><text x="33" y="49" class="num">2</text><text x="80" y="51" class="head">ПРЯМОЕ ДВИЖЕНИЕ</text>
- <g transform="translate(170 270)">
-  <circle class="ink" cx="0" cy="-100" r="32"/><path class="ink" d="M0 -67 L0 45 M-38 -48 L38 -48 M-38 -48 L-65 -15 M38 -48 L65 -15 M0 45 L-45 165"/>
-  <path class="muted" d="M0 45 L38 88 L62 112"/>
-  <path class="active" d="M0 45 L38 88 L112 88"/>
-  <path class="active" d="M112 88 l-12 -8 m12 8 l-12 8"/>
-  <path class="arrow" d="M52 54 L145 54"/>
-  <ellipse cx="-45" cy="168" rx="31" ry="10" fill="#6C8DB7" opacity=".3"/>
+ <g transform="translate(170 270)" class="concept-athlete">
+  <ellipse cx="-4" cy="177" rx="116" ry="19" fill="url(#conceptShadow)"/>
+  <!-- far leg and supporting foot -->
+  <path d="M-12 31 Q-28 68 -42 106 Q-48 137 -50 163" fill="none" stroke="#211F25" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-12 31 Q-28 68 -42 106 Q-48 137 -50 163" fill="none" stroke="url(#conceptGi)" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-25 74 Q-34 88 -39 105" fill="none" stroke="#B8B6B3" stroke-width="2.5" opacity=".9"/>
+  <path d="M-50 162 Q-65 167 -80 169 Q-86 171 -79 176 L-43 178 Q-31 177 -29 171" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="3"/>
+  <path d="M-67 170 Q-54 167 -40 169" fill="none" stroke="#8D604D" stroke-width="2" opacity=".65"/>
+  <!-- working leg: pose-specific chamber / extension / return / plant -->
+  <path d="M 12 34 Q 24 56 43 79 Q 76 87 119 86" fill="none" stroke="#211F25" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 12 34 Q 24 56 43 79 Q 76 87 119 86" fill="none" stroke="url(#conceptGi)" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 46 80 Q 72 81 97 82" fill="none" stroke="#B9B7B3" stroke-width="2.5" opacity=".9"/>
+  <path d="M 118 77 Q 137 72 148 80 Q 153 85 141 91 L 118 94 Z" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="3"/>
+  <path d="M 125 85 l11 0" fill="none" stroke="#8D604D" stroke-width="2" stroke-linecap="round"/>
+  <!-- torso and gi jacket -->
+  <path d="M-34 -77 Q-24 -89 -6 -89 L17 -89 Q35 -84 40 -69 L43 -24 Q37 2 20 35 Q0 43 -19 34 Q-39 5 -43 -27 Z" fill="url(#conceptGiLight)" stroke="#211F25" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M-31 -68 Q-22 -54 -17 -36 Q-10 -15 -11 7" fill="none" stroke="#C5C3BF" stroke-width="2.5"/>
+  <path d="M31 -68 Q22 -46 22 -26 Q21 -7 15 11" fill="none" stroke="#C5C3BF" stroke-width="2.5"/>
+  <path d="M-20 -78 L-4 -42 L-14 -25 L-4 -14 L5 -29 L16 -43 L29 -75" fill="none" stroke="#9B9996" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-4 -42 L6 -26 L-4 -9" fill="none" stroke="#FDFCF9" stroke-width="7" stroke-linecap="round"/>
+  <!-- belt -->
+  <path d="M-31 14 Q0 22 32 12 L35 28 Q2 39 -34 29 Z" fill="url(#conceptBelt)" stroke="#111116" stroke-width="2"/>
+  <path d="M-5 23 L4 37 L14 24" fill="none" stroke="#08080B" stroke-width="6" stroke-linecap="round"/>
+  <path d="M15 25 L22 49 Q23 55 17 55 L9 32" fill="url(#conceptBelt)" stroke="#111116" stroke-width="2"/>
+  <path d="M-22 20 Q-8 25 0 24" fill="none" stroke="#6B6870" stroke-width="1.8"/>
+  <!-- neck, head, hair and facial profile -->
+  <path d="M-11 -102 L-10 -82 Q0 -73 11 -82 L12 -104" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="2.5"/>
+  <path d="M-31 -121 Q-29 -151 1 -153 Q31 -150 31 -119 Q30 -91 11 -79 Q-7 -72 -23 -91 Q-34 -104 -31 -121 Z" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="3"/>
+  <path d="M-32 -120 Q-37 -149 -14 -158 Q11 -169 29 -148 Q36 -137 31 -118 Q21 -127 11 -130 Q-2 -132 -15 -121 Q-25 -115 -32 -120 Z" fill="url(#conceptHair)" stroke="#111116" stroke-width="3"/>
+  <path d="M-25 -142 Q-6 -158 18 -145" fill="none" stroke="#6E6970" stroke-width="2" opacity=".55"/>
+  <path d="M-28 -106 Q-37 -110 -35 -101 Q-33 -94 -26 -94" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="2"/>
+  <path d="M19 -111 Q25 -113 29 -109" fill="none" stroke="#4A3430" stroke-width="2" stroke-linecap="round"/>
+  <path d="M20 -98 Q26 -96 29 -99" fill="none" stroke="#4A3430" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- guard arms with layered sleeve volume -->
+  <path d="M-31 -68 Q-55 -60 -58 -37 Q-57 -23 -39 -18 L-9 -30" fill="none" stroke="#211F25" stroke-width="37" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-31 -68 Q-55 -60 -58 -37 Q-57 -23 -39 -18 L-9 -30" fill="none" stroke="url(#conceptGi)" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M31 -68 Q54 -63 57 -44 Q59 -31 42 -20 L20 -25" fill="none" stroke="#211F25" stroke-width="37" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M31 -68 Q54 -63 57 -44 Q59 -31 42 -20 L20 -25" fill="none" stroke="url(#conceptGi)" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-17 -28 L-7 -34 M16 -22 L25 -30" fill="none" stroke="#A6A4A1" stroke-width="2.2"/>
+  <path d="M-9 -30 Q-1 -38 8 -31 L12 -23 Q7 -14 -4 -16 L-12 -22 Z" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="2.5"/>
+  <path d="M20 -25 Q29 -35 38 -28 L43 -19 Q39 -10 28 -12 L18 -17 Z" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="2.5"/>
+  <path d="M-3 -26 l7 4 M31 -22 l6 3" stroke="#8D604D" stroke-width="1.7" fill="none" stroke-linecap="round"/>
+  <!-- tailored gi folds -->
+  <path d="M-30 -50 Q-18 -44 -14 -35 M28 -50 Q18 -42 15 -34 M-29 2 Q-18 8 -12 10 M25 2 Q17 9 13 12" fill="none" stroke="#A6A4A1" stroke-width="2" opacity=".78"/>
+  <path d="M-18 -5 Q-14 0 -10 4 M18 -6 Q13 0 10 4" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity=".9"/>
  </g>
  <text x="24" y="500" class="txt">Движение по прямой</text><text x="24" y="528" class="txt">в заданном диапазоне.</text>
  <text x="24" y="580" class="small">Колено не запирается;</text><text x="24" y="604" class="small">усилие не максимальное.</text>
 </g>
 <g transform="translate(830 160)">
  <rect class="panel" width="350" height="650" rx="18"/><circle cx="40" cy="42" r="22" fill="#3A2454"/><text x="33" y="49" class="num">3</text><text x="80" y="51" class="head">ВОЗВРАТ</text>
- <g transform="translate(170 270)">
-  <circle class="ink" cx="0" cy="-100" r="32"/><path class="ink" d="M0 -67 L0 45 M-38 -48 L38 -48 M-38 -48 L-65 -15 M38 -48 L65 -15 M0 45 L-45 165"/>
-  <path class="muted" d="M0 45 L38 88 L112 88" opacity=".4"/>
-  <path class="active" d="M0 45 L38 85 L62 54"/>
-  <path class="arrow" d="M137 85 Q160 35 90 20"/>
-  <ellipse cx="-45" cy="168" rx="31" ry="10" fill="#6C8DB7" opacity=".3"/>
+ <g transform="translate(170 270)" class="concept-athlete">
+  <ellipse cx="-4" cy="177" rx="116" ry="19" fill="url(#conceptShadow)"/>
+  <!-- far leg and supporting foot -->
+  <path d="M-12 31 Q-28 68 -42 106 Q-48 137 -50 163" fill="none" stroke="#211F25" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-12 31 Q-28 68 -42 106 Q-48 137 -50 163" fill="none" stroke="url(#conceptGi)" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-25 74 Q-34 88 -39 105" fill="none" stroke="#B8B6B3" stroke-width="2.5" opacity=".9"/>
+  <path d="M-50 162 Q-65 167 -80 169 Q-86 171 -79 176 L-43 178 Q-31 177 -29 171" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="3"/>
+  <path d="M-67 170 Q-54 167 -40 169" fill="none" stroke="#8D604D" stroke-width="2" opacity=".65"/>
+  <!-- working leg: pose-specific chamber / extension / return / plant -->
+  <path d="M 12 34 Q 24 57 42 82 Q 55 90 63 54" fill="none" stroke="#211F25" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 12 34 Q 24 57 42 82 Q 55 90 63 54" fill="none" stroke="url(#conceptGi)" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 36 71 Q 49 78 56 65" fill="none" stroke="#B9B7B3" stroke-width="2.5" opacity=".9"/>
+  <path d="M 63 54 Q 76 48 83 56 Q 86 61 76 65 L 62 66 Z" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="3"/>
+  <path d="M 69 57 l8 1" fill="none" stroke="#8D604D" stroke-width="2" stroke-linecap="round"/>
+  <!-- torso and gi jacket -->
+  <path d="M-34 -77 Q-24 -89 -6 -89 L17 -89 Q35 -84 40 -69 L43 -24 Q37 2 20 35 Q0 43 -19 34 Q-39 5 -43 -27 Z" fill="url(#conceptGiLight)" stroke="#211F25" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M-31 -68 Q-22 -54 -17 -36 Q-10 -15 -11 7" fill="none" stroke="#C5C3BF" stroke-width="2.5"/>
+  <path d="M31 -68 Q22 -46 22 -26 Q21 -7 15 11" fill="none" stroke="#C5C3BF" stroke-width="2.5"/>
+  <path d="M-20 -78 L-4 -42 L-14 -25 L-4 -14 L5 -29 L16 -43 L29 -75" fill="none" stroke="#9B9996" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-4 -42 L6 -26 L-4 -9" fill="none" stroke="#FDFCF9" stroke-width="7" stroke-linecap="round"/>
+  <!-- belt -->
+  <path d="M-31 14 Q0 22 32 12 L35 28 Q2 39 -34 29 Z" fill="url(#conceptBelt)" stroke="#111116" stroke-width="2"/>
+  <path d="M-5 23 L4 37 L14 24" fill="none" stroke="#08080B" stroke-width="6" stroke-linecap="round"/>
+  <path d="M15 25 L22 49 Q23 55 17 55 L9 32" fill="url(#conceptBelt)" stroke="#111116" stroke-width="2"/>
+  <path d="M-22 20 Q-8 25 0 24" fill="none" stroke="#6B6870" stroke-width="1.8"/>
+  <!-- neck, head, hair and facial profile -->
+  <path d="M-11 -102 L-10 -82 Q0 -73 11 -82 L12 -104" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="2.5"/>
+  <path d="M-31 -121 Q-29 -151 1 -153 Q31 -150 31 -119 Q30 -91 11 -79 Q-7 -72 -23 -91 Q-34 -104 -31 -121 Z" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="3"/>
+  <path d="M-32 -120 Q-37 -149 -14 -158 Q11 -169 29 -148 Q36 -137 31 -118 Q21 -127 11 -130 Q-2 -132 -15 -121 Q-25 -115 -32 -120 Z" fill="url(#conceptHair)" stroke="#111116" stroke-width="3"/>
+  <path d="M-25 -142 Q-6 -158 18 -145" fill="none" stroke="#6E6970" stroke-width="2" opacity=".55"/>
+  <path d="M-28 -106 Q-37 -110 -35 -101 Q-33 -94 -26 -94" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="2"/>
+  <path d="M19 -111 Q25 -113 29 -109" fill="none" stroke="#4A3430" stroke-width="2" stroke-linecap="round"/>
+  <path d="M20 -98 Q26 -96 29 -99" fill="none" stroke="#4A3430" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- guard arms with layered sleeve volume -->
+  <path d="M-31 -68 Q-55 -60 -58 -37 Q-57 -23 -39 -18 L-9 -30" fill="none" stroke="#211F25" stroke-width="37" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-31 -68 Q-55 -60 -58 -37 Q-57 -23 -39 -18 L-9 -30" fill="none" stroke="url(#conceptGi)" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M31 -68 Q54 -63 57 -44 Q59 -31 42 -20 L20 -25" fill="none" stroke="#211F25" stroke-width="37" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M31 -68 Q54 -63 57 -44 Q59 -31 42 -20 L20 -25" fill="none" stroke="url(#conceptGi)" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-17 -28 L-7 -34 M16 -22 L25 -30" fill="none" stroke="#A6A4A1" stroke-width="2.2"/>
+  <path d="M-9 -30 Q-1 -38 8 -31 L12 -23 Q7 -14 -4 -16 L-12 -22 Z" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="2.5"/>
+  <path d="M20 -25 Q29 -35 38 -28 L43 -19 Q39 -10 28 -12 L18 -17 Z" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="2.5"/>
+  <path d="M-3 -26 l7 4 M31 -22 l6 3" stroke="#8D604D" stroke-width="1.7" fill="none" stroke-linecap="round"/>
+  <!-- tailored gi folds -->
+  <path d="M-30 -50 Q-18 -44 -14 -35 M28 -50 Q18 -42 15 -34 M-29 2 Q-18 8 -12 10 M25 2 Q17 9 13 12" fill="none" stroke="#A6A4A1" stroke-width="2" opacity=".78"/>
+  <path d="M-18 -5 Q-14 0 -10 4 M18 -6 Q13 0 10 4" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity=".9"/>
  </g>
  <text x="24" y="500" class="txt">Сначала вернуть ногу.</text><text x="24" y="528" class="txt">Не бросать её вниз.</text>
  <text x="24" y="580" class="small">Сохранять равновесие</text><text x="24" y="604" class="small">до следующей фазы.</text>
 </g>
 <g transform="translate(1210 160)">
  <rect class="panel" width="320" height="650" rx="18"/><circle cx="40" cy="42" r="22" fill="#3A2454"/><text x="33" y="49" class="num">4</text><text x="80" y="51" class="head">ПОСТАНОВКА</text>
- <g transform="translate(160 270)">
-  <circle class="ink" cx="0" cy="-100" r="32"/><path class="ink" d="M0 -67 L0 45 M-38 -48 L38 -48 M-38 -48 L-65 -15 M38 -48 L65 -15 M0 45 L-45 165 M0 45 L45 165"/>
-  <path class="muted" d="M-45 165 L-70 178 M45 165 L70 178"/>
-  <ellipse cx="-45" cy="168" rx="31" ry="10" fill="#6C8DB7" opacity=".3"/>
+ <g transform="translate(170 270)" class="concept-athlete">
+  <ellipse cx="-4" cy="177" rx="116" ry="19" fill="url(#conceptShadow)"/>
+  <!-- far leg and supporting foot -->
+  <path d="M-12 31 Q-28 68 -42 106 Q-48 137 -50 163" fill="none" stroke="#211F25" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-12 31 Q-28 68 -42 106 Q-48 137 -50 163" fill="none" stroke="url(#conceptGi)" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-25 74 Q-34 88 -39 105" fill="none" stroke="#B8B6B3" stroke-width="2.5" opacity=".9"/>
+  <path d="M-50 162 Q-65 167 -80 169 Q-86 171 -79 176 L-43 178 Q-31 177 -29 171" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="3"/>
+  <path d="M-67 170 Q-54 167 -40 169" fill="none" stroke="#8D604D" stroke-width="2" opacity=".65"/>
+  <!-- working leg: pose-specific chamber / extension / return / plant -->
+  <path d="M 12 34 Q 25 67 35 105 Q 42 137 50 164" fill="none" stroke="#211F25" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 12 34 Q 25 67 35 105 Q 42 137 50 164" fill="none" stroke="url(#conceptGi)" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 35 111 Q 42 133 48 153" fill="none" stroke="#B9B7B3" stroke-width="2.5" opacity=".9"/>
+  <path d="M 48 158 Q 68 156 78 164 Q 84 169 72 174 L 48 175 Z" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="3"/>
+  <path d="M 62 164 l8 1" fill="none" stroke="#8D604D" stroke-width="2" stroke-linecap="round"/>
+  <!-- torso and gi jacket -->
+  <path d="M-34 -77 Q-24 -89 -6 -89 L17 -89 Q35 -84 40 -69 L43 -24 Q37 2 20 35 Q0 43 -19 34 Q-39 5 -43 -27 Z" fill="url(#conceptGiLight)" stroke="#211F25" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M-31 -68 Q-22 -54 -17 -36 Q-10 -15 -11 7" fill="none" stroke="#C5C3BF" stroke-width="2.5"/>
+  <path d="M31 -68 Q22 -46 22 -26 Q21 -7 15 11" fill="none" stroke="#C5C3BF" stroke-width="2.5"/>
+  <path d="M-20 -78 L-4 -42 L-14 -25 L-4 -14 L5 -29 L16 -43 L29 -75" fill="none" stroke="#9B9996" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-4 -42 L6 -26 L-4 -9" fill="none" stroke="#FDFCF9" stroke-width="7" stroke-linecap="round"/>
+  <!-- belt -->
+  <path d="M-31 14 Q0 22 32 12 L35 28 Q2 39 -34 29 Z" fill="url(#conceptBelt)" stroke="#111116" stroke-width="2"/>
+  <path d="M-5 23 L4 37 L14 24" fill="none" stroke="#08080B" stroke-width="6" stroke-linecap="round"/>
+  <path d="M15 25 L22 49 Q23 55 17 55 L9 32" fill="url(#conceptBelt)" stroke="#111116" stroke-width="2"/>
+  <path d="M-22 20 Q-8 25 0 24" fill="none" stroke="#6B6870" stroke-width="1.8"/>
+  <!-- neck, head, hair and facial profile -->
+  <path d="M-11 -102 L-10 -82 Q0 -73 11 -82 L12 -104" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="2.5"/>
+  <path d="M-31 -121 Q-29 -151 1 -153 Q31 -150 31 -119 Q30 -91 11 -79 Q-7 -72 -23 -91 Q-34 -104 -31 -121 Z" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="3"/>
+  <path d="M-32 -120 Q-37 -149 -14 -158 Q11 -169 29 -148 Q36 -137 31 -118 Q21 -127 11 -130 Q-2 -132 -15 -121 Q-25 -115 -32 -120 Z" fill="url(#conceptHair)" stroke="#111116" stroke-width="3"/>
+  <path d="M-25 -142 Q-6 -158 18 -145" fill="none" stroke="#6E6970" stroke-width="2" opacity=".55"/>
+  <path d="M-28 -106 Q-37 -110 -35 -101 Q-33 -94 -26 -94" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="2"/>
+  <path d="M19 -111 Q25 -113 29 -109" fill="none" stroke="#4A3430" stroke-width="2" stroke-linecap="round"/>
+  <path d="M20 -98 Q26 -96 29 -99" fill="none" stroke="#4A3430" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- guard arms with layered sleeve volume -->
+  <path d="M-31 -68 Q-55 -60 -58 -37 Q-57 -23 -39 -18 L-9 -30" fill="none" stroke="#211F25" stroke-width="37" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-31 -68 Q-55 -60 -58 -37 Q-57 -23 -39 -18 L-9 -30" fill="none" stroke="url(#conceptGi)" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M31 -68 Q54 -63 57 -44 Q59 -31 42 -20 L20 -25" fill="none" stroke="#211F25" stroke-width="37" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M31 -68 Q54 -63 57 -44 Q59 -31 42 -20 L20 -25" fill="none" stroke="url(#conceptGi)" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-17 -28 L-7 -34 M16 -22 L25 -30" fill="none" stroke="#A6A4A1" stroke-width="2.2"/>
+  <path d="M-9 -30 Q-1 -38 8 -31 L12 -23 Q7 -14 -4 -16 L-12 -22 Z" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="2.5"/>
+  <path d="M20 -25 Q29 -35 38 -28 L43 -19 Q39 -10 28 -12 L18 -17 Z" fill="url(#conceptSkin)" stroke="#211F25" stroke-width="2.5"/>
+  <path d="M-3 -26 l7 4 M31 -22 l6 3" stroke="#8D604D" stroke-width="1.7" fill="none" stroke-linecap="round"/>
+  <!-- tailored gi folds -->
+  <path d="M-30 -50 Q-18 -44 -14 -35 M28 -50 Q18 -42 15 -34 M-29 2 Q-18 8 -12 10 M25 2 Q17 9 13 12" fill="none" stroke="#A6A4A1" stroke-width="2" opacity=".78"/>
+  <path d="M-18 -5 Q-14 0 -10 4 M18 -6 Q13 0 10 4" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity=".9"/>
  </g>
  <text x="22" y="500" class="txt">Стопа возвращается</text><text x="22" y="528" class="txt">под контроль.</text>
  <text x="22" y="580" class="small">Восстановить kamae</text><text x="22" y="604" class="small">и только затем продолжать.</text>
