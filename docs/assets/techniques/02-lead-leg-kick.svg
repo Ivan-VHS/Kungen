@@ -72,8 +72,8 @@
   <path d="M220 127Q241 126 259 145L278 170Q283 180 272 190L249 205Q238 208 230 193L204 163Z"/>
  </g>
  <g fill="url(#atlasSkin)" class="atlas-edge"><path d="M111 185Q120 179 129 185L151 161Q160 156 167 164Q171 173 162 181L143 205Q130 216 117 207Z"/><path d="M249 185Q240 179 231 185L209 161Q200 156 193 164Q189 173 198 181L217 205Q230 216 243 207Z"/></g>
- <use href"#torso" x="0" y="105" width="360" height="205"/>
- <use href"#head" x="0" y="0" width="360" height="125"/>
+ <use href="#torso" x="0" y="105" width="360" height="205"/>
+ <use href="#head" x="0" y="0" width="360" height="125"/>
  <path class="atlas-fold" d="M133 310L121 355L105 425M218 310L240 358L253 426M160 300L150 337M195 301L207 337"/>
 </symbol>
 <symbol id="atlas-pose-1" viewBox="0 0 360 500">
@@ -91,8 +91,8 @@
   <path d="M78 146Q66 136 55 140L35 143Q25 148 31 159L51 171L75 169Q85 165 78 146Z"/>
   <path d="M249 185Q240 179 231 185L209 161Q200 156 193 164Q189 173 198 181L217 205Q230 216 243 207Z"/>
  </g>
- <use href"#torso" x="0" y="105" width="360" height="205"/>
- <use href"#head" x="0" y="0" width="360" height="125"/>
+ <use href="#torso" x="0" y="105" width="360" height="205"/>
+ <use href="#head" x="0" y="0" width="360" height="125"/>
  <path class="atlas-fold" d="M132 310L113 368L88 409M220 310L244 358L260 416"/>
 </symbol>
 <symbol id="atlas-pose-2" viewBox="0 0 360 500">
@@ -110,8 +110,8 @@
   <path d="M111 185Q120 179 129 185L151 161Q160 156 167 164Q171 173 162 181L143 205Q130 216 117 207Z"/>
   <path d="M282 149Q298 137 310 143L331 150Q341 156 333 166L312 176L286 170Q277 164 282 149Z"/>
  </g>
- <use href"#torso" x="0" y="105" width="360" height="205"/>
- <use href"#head" x="0" y="0" width="360" height="125"/>
+ <use href="#torso" x="0" y="105" width="360" height="205"/>
+ <use href="#head" x="0" y="0" width="360" height="125"/>
  <path class="atlas-fold" d="M132 310L100 373L91 414M220 310L250 360L276 407"/>
 </symbol>
 <symbol id="atlas-pose-3" viewBox="0 0 360 500">
@@ -126,8 +126,8 @@
   <path d="M220 127Q241 126 259 145L279 170Q284 180 273 190L250 205Q238 208 230 193L204 163Z"/>
  </g>
  <g fill="url(#atlasSkin)" class="atlas-edge"><path d="M111 185Q120 179 129 185L151 161Q160 156 167 164Q171 173 162 181L143 205Q130 216 117 207Z"/><path d="M249 185Q240 179 231 185L209 161Q200 156 193 164Q189 173 198 181L217 205Q230 216 243 207Z"/></g>
- <use href"#torso" x="0" y="105" width="360" height="205"/>
- <use href"#head" x="0" y="0" width="360" height="125"/>
+ <use href="#torso" x="0" y="105" width="360" height="205"/>
+ <use href="#head" x="0" y="0" width="360" height="125"/>
  <path class="atlas-fold" d="M118 303L87 365L73 387M224 307L270 365L286 386"/>
 </symbol>
 <symbol id="atlas-pose-4" viewBox="0 0 360 500">
@@ -140,8 +140,8 @@
  <g fill="url(#atlasSkin)" class="atlas-edge"><path d="M132 441Q113 440 106 452Q102 463 118 468L154 466L169 455L160 444Z"/><path d="M290 396Q305 393 317 400Q327 407 319 418L293 426L272 413Z"/></g>
  <g fill="url(#atlasShade)" class="atlas-edge"><path d="M139 127Q119 126 101 145L82 170Q77 180 88 190L111 205Q122 208 130 193L156 163Z"/><path d="M220 127Q241 126 259 145L278 170Q283 180 272 190L249 205Q238 208 230 193L204 163Z"/></g>
  <g fill="url(#atlasSkin)" class="atlas-edge"><path d="M111 185Q120 179 129 185L151 161Q160 156 167 164Q171 173 162 181L143 205Q130 216 117 207Z"/><path d="M249 185Q240 179 231 185L209 161Q200 156 193 164Q189 173 198 181L217 205Q230 216 243 207Z"/></g>
- <use href"#torso" x="0" y="105" width="360" height="205"/>
- <use href"#head" x="0" y="0" width="360" height="125"/>
+ <use href="#torso" x="0" y="105" width="360" height="205"/>
+ <use href="#head" x="0" y="0" width="360" height="125"/>
  <path class="atlas-fold" d="M141 310L136 370L132 427M222 310L254 334L282 333M278 355L267 385"/>
 </symbol>
 <symbol id="atlas-pose-5" viewBox="0 0 360 500">
@@ -153,8 +153,8 @@
  <g fill="url(#atlasSkin)" class="atlas-edge"><path d="M132 441Q113 440 106 452Q102 463 118 468L154 466L169 455L160 444Z"/><path d="M294 320Q310 314 325 321Q337 328 329 340L308 351L292 343Z"/></g>
  <g fill="url(#atlasShade)" class="atlas-edge"><path d="M139 127Q119 126 101 145L82 170Q77 180 88 190L111 205Q122 208 130 193L156 163Z"/><path d="M220 127Q241 126 259 145L278 170Q283 180 272 190L249 205Q238 208 230 193L204 163Z"/></g>
  <g fill="url(#atlasSkin)" class="atlas-edge"><path d="M111 185Q120 179 129 185L151 161Q160 156 167 164Q171 173 162 181L143 205Q130 216 117 207Z"/><path d="M249 185Q240 179 231 185L209 161Q200 156 193 164Q189 173 198 181L217 205Q230 216 243 207Z"/></g>
- <use href"#torso" x="0" y="105" width="360" height="205"/>
- <use href"#head" x="0" y="0" width="360" height="125"/>
+ <use href="#torso" x="0" y="105" width="360" height="205"/>
+ <use href="#head" x="0" y="0" width="360" height="125"/>
  <path class="atlas-fold" d="M141 310L136 370L132 427M222 310L251 331L295 332"/>
 </symbol>
 </defs>
