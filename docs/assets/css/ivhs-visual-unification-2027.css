@@ -76,6 +76,14 @@
 .md-typeset h2 { border-bottom: 1px solid var(--ivhs-line); padding-bottom: .35em; }
 .md-typeset a { text-underline-offset: .18em; text-decoration-thickness: .08em; }
 .md-typeset a:hover { color: var(--ivhs-yellow) !important; }
+[data-md-color-scheme="slate"] .md-typeset a:hover {
+  color: var(--ivhs-yellow) !important;
+  background: #181818 !important;
+}
+[data-md-color-scheme="default"] .md-typeset a:hover {
+  color: #050505 !important;
+  background: var(--ivhs-yellow-soft) !important;
+}
 [data-md-color-scheme="slate"] .md-typeset a { color: var(--ivhs-yellow); }
 .md-typeset table:not([class]) th {
   color: var(--ivhs-white);
