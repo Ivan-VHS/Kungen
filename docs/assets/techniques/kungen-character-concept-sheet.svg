@@ -43,6 +43,11 @@
   <path d="M-99 -204Q-124 -192 -114 -172L-93 -152Q-78 -145 -68 -160L-60 -177L-79 -194Z" fill="url(#gi)" stroke="#24232A" stroke-width="3"/>
   <path d="M-93 -154Q-85 -139 -66 -143L-52 -154L-64 -172L-81 -170Z" fill="url(#skin)" stroke="#24232A" stroke-width="3"/>
  </g>
+ <g id="supportLeg">
+  <path d="M-31 -147Q-48 -123 -58 -85L-83 -28Q-88 -12 -70 -5L-24 0Q-8 -6 -3 -23L18 -92Q17 -128 17 -147Z" fill="url(#pants)" stroke="#24232A" stroke-width="3"/>
+  <path d="M-70 -7Q-98 -3 -111 9Q-118 17 -101 22L-28 20Q-11 16 -16 5L-24 -3Z" fill="#25242A" stroke="#24232A" stroke-width="3"/>
+  <path d="M-48 -122L-62 -77L-48 -40" fill="none" stroke="#8E8B91" stroke-width="2"/>
+ </g>
  <g id="kickChamber">
   <path d="M22 -148Q49 -132 55 -107L66 -69L29 -48Q4 -58 -5 -79L-15 -119Q-9 -141 22 -148Z" fill="url(#pants)" stroke="#24232A" stroke-width="3"/>
   <path d="M55 -68Q75 -62 87 -45L101 -20L81 -5L54 -28L27 -49Z" fill="url(#pants)" stroke="#24232A" stroke-width="3"/>
@@ -58,7 +63,7 @@
 <g transform="translate(300 510) scale(.88)"><use href="#stanceLegs"/><use href="#torso"/><use href="#head"/><use href="#guard"/></g>
 <g transform="translate(900 510) scale(.88)"><use href="#stanceLegs"/><use href="#torso"/><use href="#head"/><use href="#punch"/></g>
 <g transform="translate(1500 510) scale(.88)"><use href="#stanceLegs"/><use href="#torso"/><use href="#head"/><g transform="scale(-1 1)"><use href="#punch"/></g></g>
-<g transform="translate(300 1080) scale(.88)"><use href="#stanceLegs"/><use href="#torso"/><use href="#head"/><use href="#guard"/><use href="#kickChamber"/></g>
-<g transform="translate(900 1080) scale(.88)"><use href="#stanceLegs"/><use href="#torso"/><use href="#head"/><use href="#guard"/><use href="#kickExtend"/></g>
+<g transform="translate(300 1080) scale(.88)"><use href="#supportLeg"/><use href="#torso"/><use href="#head"/><use href="#guard"/><use href="#kickChamber"/></g>
+<g transform="translate(900 1080) scale(.88)"><use href="#supportLeg"/><use href="#torso"/><use href="#head"/><use href="#guard"/><use href="#kickExtend"/></g>
 <g transform="translate(1500 1080) rotate(-8) scale(.88)"><use href="#stanceLegs"/><use href="#torso"/><use href="#head"/><use href="#guard"/></g>
 </svg>
