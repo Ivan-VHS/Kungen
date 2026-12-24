@@ -2,27 +2,14 @@
 
 ## Repository map
 
-> One-screen navigation by functional area. Paths are unchanged; this map groups the existing tree.
+Compact navigation by function; all source paths remain unchanged.
 
-- **Method and training data:** [training/](training/) · [slices/](slices/) · [data/](data/) · [research/](research/)
-- **Curriculum and visual content:** [docs/](docs/) · [assets/](assets/) · [templates/](templates/)
-- **Digital surfaces:** [control-center/](control-center/) · [site/](site/) · [mini-apps/](mini-apps/) · [design-system/](design-system/)
+- **Method + training:** [training/](training/) · [slices/](slices/) · [data/](data/) · [research/](research/)
+- **Publication + assets:** [docs/](docs/) · [assets/](assets/) · [templates/](templates/) · [design-system/](design-system/)
+- **Digital surfaces:** [control-center/](control-center/) · [mini-apps/](mini-apps/)
 - **Verification:** [tests/](tests/)
-- **Tooling and CI:** [.github/](.github/) · [scripts/](scripts/) · [tools/](tools/)
-- **Integrations and release:** [integrations/](integrations/) · [distribution/](distribution/) · [audit/](audit/)
-- **Governance:** [.architecture/](.architecture/) · [.ecosystem/](.ecosystem/) · [.vhs/](.vhs/)
-- **Root:** [mkdocs.yml](mkdocs.yml) · [requirements.txt](requirements.txt) · [README.md](README.md) · [LICENSE](LICENSE)
-> Карта проектов: [единый каталог проектов Ivan-VHS](https://github.com/Ivan-VHS/Reaper/blob/main/docs/IVAN_VHS_PORTFOLIO_INDEX.md).
-
-![KUNGEN karate concept art](docs/assets/illustrations/kungen-karate-dojo-concept.webp)
-
-**Unified UI/UX 2026:** shared components, accessibility and motion contract; [50-pattern product UX specification](docs/UTKA_UNIFIED_UI_UX_2026.md) (design inventory, not an implementation-status claim).
-
-
-**KUNGEN Karate-dō** — авторская школа **нео-модерн окинавского Shotokan** (*Kungen Okinawan New-School Shotokan*). Окинавское наследие — историко-культурный корень; Shotokan — обязательное техническое и учебное ядро; Neo-modern — метод современного развития. Goju-принципы, бокс/муай-тай и модули KUNGEN расширяют отдельные области, но не заменяют ядро. Это не заявление о древней генеалогии, официальной принадлежности к JKA/Goju-ryu или прямой линии передачи. Полная иерархия закреплена в [доктрине ядра](docs/method/okinawan-new-school-shotokan.md) и [методологии KUNGEN](docs/method/core-methodology.md).
-
-Kungen не заявляет древнюю генеалогию или официальную преемственность конкретной окинавской линии. Исторические факты, традиционная терминология и авторские разработки школы в учебнике разделены.
-
+- **Tooling:** [.github/](.github/) · [scripts/](scripts/) · [tools/](tools/)
+- **Release + governance:** [integrations/](integrations/) · [distribution/](distribution/) · [audit/](audit/) · [.architecture/](.architecture/) · [.ecosystem/](.ecosystem/) · [.vhs/](.vhs/)
 ## Устройство школы
 
 - **Кихон (基本)** — отдельная техника и основа движения.
