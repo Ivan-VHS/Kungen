@@ -26,12 +26,12 @@ theme:
   palette:
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: purple
-      accent: indigo
+      primary: black
+      accent: yellow
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: indigo
-      accent: deep orange
+      primary: black
+      accent: yellow
 
 plugins:
   - search:
@@ -53,6 +53,7 @@ markdown_extensions:
 extra_css:
   - assets/css/kungen.css
   - assets/css/kungen-editorial-polish.css
+  - assets/css/portfolio-polish-2027.css
 extra:
   generator: false
 
