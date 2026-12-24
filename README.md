@@ -1,15 +1,29 @@
 # Kungen — школа, методика и цифровой учебник
 
-> Карта проектов: [единый каталог проектов Ivan-VHS](https://github.com/Ivan-VHS/Reaper/blob/main/docs/IVAN_VHS_PORTFOLIO_INDEX.md).
+## Repository map
 
-![KUNGEN karate concept art](docs/assets/illustrations/kungen-karate-dojo-concept.webp)
+Compact navigation by function; all source paths remain unchanged.
 
-**Unified UI/UX 2026:** shared components, accessibility and motion contract; [50-pattern product UX specification](docs/UTKA_UNIFIED_UI_UX_2026.md) (design inventory, not an implementation-status claim).
+- **Method + training:** [training/](training/) · [slices/](slices/) · [data/](data/) · [research/](research/)
+- **Publication + assets:** [docs/](docs/) · [assets/](assets/) · [templates/](templates/) · [design-system/](design-system/)
+- **Digital surfaces:** [control-center/](control-center/) · [mini-apps/](mini-apps/)
+- **Verification:** [tests/](tests/)
+- **Tooling:** [.github/](.github/) · [scripts/](scripts/) · [tools/](tools/)
+- **Release + governance:** [integrations/](integrations/) · [distribution/](distribution/) · [audit/](audit/) · [.architecture/](.architecture/) · [.ecosystem/](.ecosystem/) · [.vhs/](.vhs/)
+## Локальная установка материалов
 
+Для локальной копии цифрового учебника и отдельных материалов используй пакетный установщик из корня репозитория:
 
-**KUNGEN Karate-dō** — авторская школа **нео-модерн окинавского Shotokan** (*Kungen Okinawan New-School Shotokan*). Окинавское наследие — историко-культурный корень; Shotokan — обязательное техническое и учебное ядро; Neo-modern — метод современного развития. Goju-принципы, бокс/муай-тай и модули KUNGEN расширяют отдельные области, но не заменяют ядро. Это не заявление о древней генеалогии, официальной принадлежности к JKA/Goju-ryu или прямой линии передачи. Полная иерархия закреплена в [доктрине ядра](docs/method/okinawan-new-school-shotokan.md) и [методологии KUNGEN](docs/method/core-methodology.md).
+```sh
+python .ivhs-package-manager/installer.py
+python .ivhs-package-manager/installer.py list
+python .ivhs-package-manager/installer.py install kungen-handbook --target ~/Applications/Kungen
+python .ivhs-package-manager/installer.py verify --target ~/Applications/Kungen
+```
 
-Kungen не заявляет древнюю генеалогию или официальную преемственность конкретной окинавской линии. Исторические факты, традиционная терминология и авторские разработки школы в учебнике разделены.
+Путь пользовательской установки: `~/Applications/Kungen/kungen-handbook`. Установщик переносит выбранные материалы в пользовательский каталог и не запускает программы автоматически. Дополнительные ID смотри в [каталоге пакетов](.ivhs-package-manager/catalog.json); полная процедура — в [руководстве установщика](.ivhs-package-manager/README.md).
+
+[GitHub Releases](https://github.com/Ivan-VHS/Kungen/releases) — опубликованные установочные архивы появятся только после отдельной публикации совместимого пакета.
 
 ## Устройство школы
 
