@@ -10,6 +10,21 @@ Compact navigation by function; all source paths remain unchanged.
 - **Verification:** [tests/](tests/)
 - **Tooling:** [.github/](.github/) · [scripts/](scripts/) · [tools/](tools/)
 - **Release + governance:** [integrations/](integrations/) · [distribution/](distribution/) · [audit/](audit/) · [.architecture/](.architecture/) · [.ecosystem/](.ecosystem/) · [.vhs/](.vhs/)
+## Локальная установка материалов
+
+Для локальной копии цифрового учебника и отдельных материалов используй пакетный установщик из корня репозитория:
+
+```sh
+python .ivhs-package-manager/installer.py
+python .ivhs-package-manager/installer.py list
+python .ivhs-package-manager/installer.py install kungen-handbook --target ~/Applications/Kungen
+python .ivhs-package-manager/installer.py verify --target ~/Applications/Kungen
+```
+
+Путь пользовательской установки: `~/Applications/Kungen/kungen-handbook`. Установщик переносит выбранные материалы в пользовательский каталог и не запускает программы автоматически. Дополнительные ID смотри в [каталоге пакетов](.ivhs-package-manager/catalog.json); полная процедура — в [руководстве установщика](.ivhs-package-manager/README.md).
+
+[GitHub Releases](https://github.com/Ivan-VHS/Kungen/releases) — опубликованные установочные архивы появятся только после отдельной публикации совместимого пакета.
+
 ## Устройство школы
 
 - **Кихон (基本)** — отдельная техника и основа движения.
