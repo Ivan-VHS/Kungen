@@ -1,0 +1,59 @@
+name: Kungen Reaper instructional storyboard
+
+on:
+  push:
+    branches: [main, "feat/**"]
+    paths:
+      - "reaper/video/**"
+      - "tests/reaper_instructional_storyboard.rpr"
+      - ".github/workflows/instructional-storyboard.yml"
+  pull_request:
+    paths:
+      - "reaper/video/**"
+      - "tests/reaper_instructional_storyboard.rpr"
+      - ".github/workflows/instructional-storyboard.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: kungen-storyboard-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  reaper-storyboard:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Checkout Kungen source
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Checkout Reaper language runtime
+        uses: actions/checkout@v7
+        with:
+          repository: Ivan-VHS/Reaper
+          ref: fcded898d8d3e1c0111ad870d5e1a4451ee9ec77
+          path: _deps/Reaper
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Check and execute storyboard contracts in tree-walk runtime
+        env:
+          PYTHONPATH: ${{ github.workspace }}/_deps/Reaper
+        run: |
+          set -euo pipefail
+          python -m reaper --check reaper/video/storyboard.rpr
+          python -m reaper --check tests/reaper_instructional_storyboard.rpr
+          python -m reaper tests/reaper_instructional_storyboard.rpr | tee storyboard-treewalk.txt
+          grep -qx "KUNGEN_INSTRUCTIONAL_STORYBOARD_V1:PASS" storyboard-treewalk.txt
+      - name: Execute the same contracts in bytecode VM
+        env:
+          PYTHONPATH: ${{ github.workspace }}/_deps/Reaper
+        run: |
+          set -euo pipefail
+          python -m reaper --engine vm tests/reaper_instructional_storyboard.rpr | tee storyboard-vm.txt
+          grep -qx "KUNGEN_INSTRUCTIONAL_STORYBOARD_V1:PASS" storyboard-vm.txt
