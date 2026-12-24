@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-22",
   "source_commit": "f644aaadb92ba14748eb1a03253d1ddf35e2cbdb855b78f9877a2a0a6892eebf",
   "description": "Every tracked Markdown document in KUNGEN. The class identifies the document role; status describes its lifecycle. Active does not mean externally recognized or internally ratified.",
   "status_semantics": {
@@ -332,6 +332,41 @@
       "classification": "canonical",
       "status": "active",
       "owner": "docs/method/torikomu.md"
+    },
+    {
+      "path": "docs/operations/assessment-and-quality.md",
+      "area": "docs/operations",
+      "classification": "draft",
+      "status": "draft",
+      "owner": "docs/operations/assessment-and-quality.md"
+    },
+    {
+      "path": "docs/operations/editorial-release-workflow.md",
+      "area": "docs/operations",
+      "classification": "supporting",
+      "status": "draft",
+      "owner": "docs/DOCUMENTATION_OPERATING_MODEL.md"
+    },
+    {
+      "path": "docs/operations/index.md",
+      "area": "docs/operations",
+      "classification": "entrypoint",
+      "status": "active",
+      "owner": "docs/operations/index.md"
+    },
+    {
+      "path": "docs/operations/lesson-design.md",
+      "area": "docs/operations",
+      "classification": "canonical",
+      "status": "draft",
+      "owner": "docs/operations/lesson-design.md"
+    },
+    {
+      "path": "docs/operations/lesson-pattern-library.md",
+      "area": "docs/operations",
+      "classification": "supporting",
+      "status": "draft",
+      "owner": "docs/operations/lesson-design.md"
     },
     {
       "path": "docs/philosophy/mono-no-aware.md",

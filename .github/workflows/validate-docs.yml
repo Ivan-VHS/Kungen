@@ -1,6 +1,7 @@
 name: Validate Kungen documentation
 
 on:
+  workflow_call:
   pull_request:
     branches:
       - main
@@ -36,6 +37,9 @@ jobs:
 
       - name: Validate technique and Renkei catalogues
         run: python tools/validate_technique_catalogues.py
+
+      - name: Test unified technique and curriculum catalog workspace
+        run: python -m unittest tests.test_catalog_workspace -v
 
       - name: Build handbook with strict navigation checks
         run: mkdocs build --strict

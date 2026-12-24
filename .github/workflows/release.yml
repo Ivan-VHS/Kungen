@@ -164,7 +164,7 @@ jobs:
       contents: write
     steps:
       - name: Download verified handbook package
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: kungen-offline-handbook
           path: release-assets

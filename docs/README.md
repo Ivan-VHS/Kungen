@@ -16,6 +16,10 @@
 - [Safety](safety/) — safeguarding and practice boundaries.
 - [Visual atlas](visual-atlas/) — diagrams and editorial presentation.
 
+## Operations
+
+- [Operations](operations/) — lesson planning, reusable lesson patterns, learning assessment and handbook publishing.
+
 ## Tooling and publication
 
 - [Control Center](../control-center/) — host navigation surface.
