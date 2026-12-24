@@ -1,13 +1,29 @@
 # Kungen — школа, методика и цифровой учебник
 
-![Kungen unified UI/UX hero](docs/uiux/hero.svg)
+## Repository map
 
-**Unified UI/UX 2026:** shared components, accessibility and motion contract; [50-pattern product UX specification](docs/UTKA_UNIFIED_UI_UX_2026.md) (design inventory, not an implementation-status claim).
+Compact navigation by function; all source paths remain unchanged.
 
+- **Method + training:** [training/](training/) · [slices/](slices/) · [data/](data/) · [research/](research/)
+- **Publication + assets:** [docs/](docs/) · [assets/](assets/) · [templates/](templates/) · [design-system/](design-system/)
+- **Digital surfaces:** [control-center/](control-center/) · [mini-apps/](mini-apps/)
+- **Verification:** [tests/](tests/)
+- **Tooling:** [.github/](.github/) · [scripts/](scripts/) · [tools/](tools/)
+- **Release + governance:** [integrations/](integrations/) · [distribution/](distribution/) · [audit/](audit/) · [.architecture/](.architecture/) · [.ecosystem/](.ecosystem/) · [.vhs/](.vhs/)
+## Локальная установка материалов
 
-**KUNGEN Karate-dō** — авторская школа **нео-модерн окинавского Shotokan** (*Kungen Okinawan New-School Shotokan*). Окинавское наследие — историко-культурный корень; Shotokan — обязательное техническое и учебное ядро; Neo-modern — метод современного развития. Goju-принципы, бокс/муай-тай и модули KUNGEN расширяют отдельные области, но не заменяют ядро. Это не заявление о древней генеалогии, официальной принадлежности к JKA/Goju-ryu или прямой линии передачи. Полная иерархия закреплена в [доктрине ядра](docs/method/okinawan-new-school-shotokan.md) и [методологии KUNGEN](docs/method/core-methodology.md).
+Для локальной копии цифрового учебника и отдельных материалов используй пакетный установщик из корня репозитория:
 
-Kungen не заявляет древнюю генеалогию или официальную преемственность конкретной окинавской линии. Исторические факты, традиционная терминология и авторские разработки школы в учебнике разделены.
+```sh
+python .ivhs-package-manager/installer.py
+python .ivhs-package-manager/installer.py list
+python .ivhs-package-manager/installer.py install kungen-handbook --target ~/Applications/Kungen
+python .ivhs-package-manager/installer.py verify --target ~/Applications/Kungen
+```
+
+Путь пользовательской установки: `~/Applications/Kungen/kungen-handbook`. Установщик переносит выбранные материалы в пользовательский каталог и не запускает программы автоматически. Дополнительные ID смотри в [каталоге пакетов](.ivhs-package-manager/catalog.json); полная процедура — в [руководстве установщика](.ivhs-package-manager/README.md).
+
+[GitHub Releases](https://github.com/Ivan-VHS/Kungen/releases) — опубликованные установочные архивы появятся только после отдельной публикации совместимого пакета.
 
 ## Устройство школы
 
@@ -49,7 +65,9 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [Архитектура метода](docs/method/architecture.md)
 - [Каталог одиночных техник](docs/method/technique-library.md)
 - [Единый стандарт Kihon / Renkei / Kata / Bunkai / Kumite](docs/method/technique-system.md)
-- [Визуальный атлас техники и связок](docs/method/visual-technique-atlas.md)
+- [Визуальный атлас техники и связок](docs/method/visual-technique-atlas.md) — полнофигурные анатомические иллюстрации; палочные силуэты запрещены.
+- [Стандарт полнофигурной иллюстрации человека](docs/design/HUMAN_ILLUSTRATION_STANDARD_V1.md) — требования к анатомии, рисунку и проверке технических поз.
+- [Лист полнофигурных персонажей KUNGEN](docs/assets/techniques/kungen-character-concept-sheet.svg) — шесть согласованных поз для учебных материалов.
 - [Ката и bunkai](docs/method/kata-and-bunkai.md)
 - [Архив: прежнее название Renkei](docs/method/feathers.md)
 - [Каталог 100 связок Renkei](docs/method/combination-catalog.md) — 50 коротких линейных и 50 расширенных форм; [машинный индекс](data/renkei-index.json).
@@ -138,3 +156,8 @@ python tools/build_offline.py
 - [«Кромка океана» и хвойная тропа](docs/method/shoreline-and-conifer.md) — пляжная практика и природоведческая линия.
 - [Kumite — ритм-контур и опорное давление](docs/method/kumite-pressure-rhythm.md) — два авторских формата партнёрской координации.
 - [Контур решимости](docs/method/resolve-control.md) — ясное намерение, короткая линия, собранная защита и торможение.
+
+
+## Product core audit
+
+The selected main-application modules, observed implementation status, source paths and productization gates are recorded in [PRODUCT_CORE_AUDIT_V1.json](product-core/PRODUCT_CORE_AUDIT_V1.json). The manifest is an audited selection and integration contract; its status labels do not claim runtime or release verification.

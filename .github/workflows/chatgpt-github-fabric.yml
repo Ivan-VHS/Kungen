@@ -8,8 +8,13 @@ on:
     types: [created]
   workflow_run:
     workflows:
-      - "Validate Kungen documentation"
-      - "Orchestration Contract"
+      - "Fast Feedback Quality Gate"
+      - "Agent harness and language coverage"
+      - "Workflow Static Analysis"
+      - "Repository completeness contract"
+      - "Repository structure"
+      - "CodeQL Security Analysis"
+      - "Kungen practice journal"
     types: [completed]
   workflow_dispatch:
   schedule:
