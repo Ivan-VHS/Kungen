@@ -533,3 +533,78 @@ body { -webkit-font-smoothing:antialiased; }
   *,*::before,*::after { transition-duration:.01ms!important; animation-duration:.01ms!important; }
 }
 
+
+
+/* IVHS Concept Surface v2 — KUNGEN editorial adaptation. */
+:root {
+  --kungen-surface-radius: 14px;
+  --kungen-surface-shadow: 0 14px 34px rgba(17,17,22,.10), inset 0 1px rgba(255,255,255,.6);
+  --kungen-focus-ring: color-mix(in srgb, var(--kungen-prism-lilac) 72%, white);
+}
+.md-header,.md-tabs,.md-footer {
+  box-shadow: 0 8px 24px rgba(17,17,22,.12);
+  backdrop-filter: blur(16px) saturate(1.12);
+  -webkit-backdrop-filter: blur(16px) saturate(1.12);
+}
+.md-nav__link,.md-header__button,.md-tabs__link {
+  border-radius: 8px;
+  transition: color 160ms ease, background-color 160ms ease, opacity 160ms ease;
+}
+.md-nav__link:hover,.md-header__button:hover,.md-tabs__link:hover {
+  background: color-mix(in srgb, var(--kungen-prism-lilac) 12%, transparent);
+}
+.md-content__inner { padding-top: clamp(1rem, 2vw, 2rem); }
+.md-typeset .admonition,.md-typeset details {
+  overflow: hidden;
+  border-radius: var(--kungen-surface-radius);
+  box-shadow: var(--kungen-surface-shadow);
+}
+.md-typeset .admonition-title,.md-typeset summary { font-weight: 750; }
+.md-typeset table:not([class]) {
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+  border: 1px solid var(--kungen-mist);
+  border-radius: var(--kungen-surface-radius);
+  box-shadow: 0 10px 26px rgba(17,17,22,.07);
+}
+.md-typeset table:not([class]) th,.md-typeset table:not([class]) td { padding: .72rem .9rem; }
+.md-button,.md-typeset .md-button {
+  min-height: 40px;
+  padding: .55rem 1rem;
+  border-radius: 10px;
+  font-weight: 700;
+  letter-spacing: .01em;
+  transition: transform 160ms ease, color 160ms ease, background-color 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+.md-button:hover,.md-typeset .md-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px color-mix(in srgb, var(--kungen-violet) 18%, transparent);
+}
+.md-typeset code:not(pre code) {
+  padding: .12em .38em;
+  border: 1px solid color-mix(in srgb, var(--kungen-haze-grey) 48%, transparent);
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--kungen-mist) 44%, transparent);
+}
+.md-typeset pre {
+  overflow: auto;
+  border: 1px solid color-mix(in srgb, var(--kungen-haze-grey) 52%, transparent);
+  border-radius: var(--kungen-surface-radius);
+  box-shadow: var(--kungen-surface-shadow);
+}
+.md-typeset blockquote {
+  padding: .8rem 1rem;
+  border-radius: 0 12px 12px 0;
+  background: color-mix(in srgb, var(--kungen-mist) 30%, transparent);
+}
+.md-search__form,.md-search__input,.md-search__output { border-radius: 12px; }
+.md-typeset img { border-radius: 10px; }
+.md-typeset a:focus-visible,.md-nav__link:focus-visible,.md-header__button:focus-visible {
+  outline: 2px solid var(--kungen-focus-ring);
+  outline-offset: 3px;
+}
+@media(max-width:768px) {
+  .md-content__inner { padding-top: 1rem; }
+  .md-typeset table:not([class]) { display: block; max-width: 100%; overflow-x: auto; }
+}
