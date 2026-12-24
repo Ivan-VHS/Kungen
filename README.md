@@ -1,5 +1,17 @@
 # Kungen — школа, методика и цифровой учебник
 
+## Repository map
+
+> One-screen navigation by functional area. Paths are unchanged; this map groups the existing tree.
+
+- **Method and training data:** [training/](training/) · [slices/](slices/) · [data/](data/) · [research/](research/)
+- **Curriculum and visual content:** [docs/](docs/) · [assets/](assets/) · [templates/](templates/)
+- **Digital surfaces:** [control-center/](control-center/) · [site/](site/) · [mini-apps/](mini-apps/) · [design-system/](design-system/)
+- **Verification:** [tests/](tests/)
+- **Tooling and CI:** [.github/](.github/) · [scripts/](scripts/) · [tools/](tools/)
+- **Integrations and release:** [integrations/](integrations/) · [distribution/](distribution/) · [audit/](audit/)
+- **Governance:** [.architecture/](.architecture/) · [.ecosystem/](.ecosystem/) · [.vhs/](.vhs/)
+- **Root:** [mkdocs.yml](mkdocs.yml) · [requirements.txt](requirements.txt) · [README.md](README.md) · [LICENSE](LICENSE)
 > Карта проектов: [единый каталог проектов Ivan-VHS](https://github.com/Ivan-VHS/Reaper/blob/main/docs/IVAN_VHS_PORTFOLIO_INDEX.md).
 
 ![KUNGEN karate concept art](docs/assets/illustrations/kungen-karate-dojo-concept.webp)
