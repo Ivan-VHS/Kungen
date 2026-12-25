@@ -1,25 +1,9 @@
 name: ChatGPT x GitHub Fabric - KUNGEN
 on:
-  pull_request:
-    types: [opened, synchronize, reopened, ready_for_review]
-  issues:
-    types: [opened, edited, reopened]
   issue_comment:
     types: [created]
-  workflow_run:
-    branches-ignore: [main]
-    workflows:
-      - "Fast Feedback Quality Gate"
-      - "Agent harness and language coverage"
-      - "Workflow Static Analysis"
-      - "Repository completeness contract"
-      - "Repository structure"
-      - "CodeQL Security Analysis"
-      - "Kungen practice journal"
-    types: [completed]
   workflow_dispatch:
-  schedule:
-    - cron: "17 */6 * * *"
+
 permissions:
   contents: read
   issues: write
