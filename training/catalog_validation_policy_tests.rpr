@@ -81,7 +81,10 @@ assert(not policy["kungen_validate_renkei_catalogue"]({
     "links": broken_links
 })[0], "missing Renkei link is rejected")
 
-make wrong_first := [merge(renkei_items[0], {"id": "RK-02"})] ++ rest(renkei_items)
+vary wrong_first := [merge(renkei_items[0], {"id": "RK-02"})]
+each item in rest(renkei_items) {
+    change wrong_first := push(wrong_first, item)
+}
 assert(not policy["kungen_validate_renkei_catalogue"]({
     "items": wrong_first,
     "links": renkei_links
