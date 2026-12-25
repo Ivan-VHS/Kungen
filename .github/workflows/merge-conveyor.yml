@@ -8,7 +8,6 @@ on:
     types: [submitted, edited, dismissed]
   workflow_run:
     branches-ignore: [main]
-    branches-ignore: [main]
     workflows:
       - "Validate Kungen documentation"
       - "Orchestration Contract"
