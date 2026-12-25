@@ -22,7 +22,7 @@ concurrency:
 jobs:
   update:
     name: Update eligible same-repository PR branches
-    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    if: github.event_name != 'pull_request_target' || github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -108,7 +108,7 @@ jobs:
             fi
           }
 
-          if [[ "$EVENT_NAME" == "pull_request" ]]; then
+          if [[ "$EVENT_NAME" == "pull_request_target" || "$EVENT_NAME" == "pull_request" ]]; then
             update_pr "$PR_NUMBER" "$PR_HEAD_SHA" "$PR_HEAD_REF" "$PR_HEAD_REPO" "$PR_BASE_REF" "$PR_DRAFT"
             exit 0
           fi
