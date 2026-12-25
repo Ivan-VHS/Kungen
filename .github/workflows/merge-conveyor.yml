@@ -3,13 +3,12 @@ name: Merge Conveyor
 on:
   pull_request_target:
     branches: [main]
-    types: [opened, reopened, synchronize, ready_for_review, converted_to_draft]
+    types: [opened, reopened, synchronize, ready_for_review]
   pull_request_review:
     types: [submitted, edited, dismissed]
   workflow_run:
     branches-ignore: [main]
     workflows:
-      - "Validate Kungen documentation"
       - "Orchestration Contract"
     types: [completed]
   push:
