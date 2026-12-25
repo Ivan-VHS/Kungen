@@ -1,0 +1,15 @@
+{
+  "schema": "ivhs.free-sdk-adoption.v1",
+  "repository": "Ivan-VHS/Kungen",
+  "project_role": "Martial-arts education, methodology, textbook and learning content",
+  "canonical_policy": "https://github.com/Ivan-VHS/Reaper/blob/main/applications/toolforge/free_sdk_registry.rpr",
+  "adoption_status": "no_new_sdk_required",
+  "selected_dependencies": [],
+  "candidates": [],
+  "constraints": [
+    "Prefer content portability and existing publishing/build tools over a new native SDK stack.",
+    "Fonts, illustrations, video and other assets require their own file-level license and attribution checks.",
+    "Do not add GUI/audio libraries without a concrete product requirement.",
+    "Reassess typography SDK candidates only when the application has a native text-rendering requirement."
+  ]
+}
