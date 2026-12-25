@@ -1,5 +1,5 @@
 import "product-site-index.rpr" as product
 assert(product["validate"](), "KUNGEN product-site scene validates")
-assert(product["component_count"]() == 28, "handbook, method, library and download nodes are retained")
+assert(product["component_count"]() == 29, "handbook, method, library and download nodes are retained")
 assert(product["action_count"]() == 9, "navigation and package actions are mapped")
 emit "KUNGEN_REAPER_WEB_SURFACES:PASS"
