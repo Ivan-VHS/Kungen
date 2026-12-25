@@ -102,6 +102,37 @@ def main() -> int:
             print(f"ERROR: {relative_path}: title and version are required", file=sys.stderr)
             return 1
 
+    try:
+        component_schema = read_json(ROOT / ".ecosystem/component.schema.json")
+        component = read_json(ROOT / ".ecosystem/component.json")
+        adapter = read_json(ROOT / ".ecosystem/adapter.json")
+    except ValueError as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
+        return 1
+
+    component_validator = Draft202012Validator(
+        component_schema, format_checker=FormatChecker()
+    )
+    component_errors = sorted(
+        component_validator.iter_errors(component),
+        key=lambda error: list(error.path),
+    )
+    if component_errors:
+        for error in component_errors:
+            location = ".".join(str(part) for part in error.path) or "<root>"
+            print(f"ERROR: component passport {location}: {error.message}", file=sys.stderr)
+        return 1
+
+    if adapter.get("repository") != component.get("repository"):
+        print("ERROR: component passport repository does not match adapter metadata", file=sys.stderr)
+        return 1
+    if adapter.get("runtimeStatus") != "shared-contract-consumer-pending":
+        print("ERROR: documentation-only Kungen passport must not imply an installed runtime adapter", file=sys.stderr)
+        return 1
+    if component.get("requires") != [] or component.get("runtime", {}).get("mode") != "documentation_only":
+        print("ERROR: Kungen must remain independent from Reaper runtime dependencies", file=sys.stderr)
+        return 1
+
     print(
         f"OK: schema valid; {len(register['documents'])} registered documents "
         f"exist and their IDs/statuses match frontmatter."
