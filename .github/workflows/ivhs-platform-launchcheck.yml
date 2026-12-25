@@ -30,8 +30,11 @@ jobs:
           - os: macos-latest
             label: macOS
     steps:
-      - name: Check out repository
+      - name: Check out PR source by branch ref
         uses: actions/checkout@v4
+        with:
+          repository: ${{ github.event.pull_request.head.repo.full_name || github.repository }}
+          ref: ${{ github.event.pull_request.head.ref || github.ref_name }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
