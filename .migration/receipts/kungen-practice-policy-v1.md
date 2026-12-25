@@ -17,6 +17,7 @@ The Python journal still owns current-date selection, UUID generation, timestamp
 ## Known parity / verification gaps
 
 - Python `date.fromisoformat` accepts additional ISO date forms; this Reaper policy deliberately requires canonical `YYYY-MM-DD`.
+- The current Reaper runtime reports integers and floating-point values under the same `number` kind. The policy rejects fractional minutes, but cannot currently distinguish an integer-valued float such as `25.0` from Python's required `int` without a new typed-number predicate.
 - Unicode character-count behavior for the 2,000-character note bound needs differential testing.
 - The Reaper fixture has not been executed in this migration run.
 - No production caller has been switched to the Reaper policy.
