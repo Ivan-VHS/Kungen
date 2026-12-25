@@ -1,0 +1,58 @@
+import "../frameworks/native_ui_scene_v1.rpr" as ui
+
+export craft scene() {
+    yield [
+        "reaper.native-ui.scene.v1", "web.kungen.product-site-index",
+        "KUNGEN — Quiet Prism · Karate-dō Handbook", "web", 360, 560,
+        "kungen-quiet-prism", "document",
+        [
+            ["kungen.product.root", "", "window", "root", "KUNGEN product handbook", "", "visible", 0, "kungen.session"],
+            ["kungen.product.header", "kungen.product.root", "header", "topbar", "KUNGEN Quiet Prism", "", "visible", 0, ""],
+            ["kungen.product.brand", "kungen.product.header", "brand", "topbar", "KUNGEN Quiet Prism", "", "visible", 0, ""],
+            ["kungen.product.navigation", "kungen.product.header", "navigation", "navigation", "Handbook sections", "", "visible", 0, ""],
+            ["kungen.product.nav.method", "kungen.product.navigation", "link", "navigation", "Метод обучения", "kungen.product.method", "visible", 1, ""],
+            ["kungen.product.nav.library", "kungen.product.navigation", "link", "navigation", "Библиотека", "kungen.product.library", "visible", 2, ""],
+            ["kungen.product.nav.downloads", "kungen.product.navigation", "link", "navigation", "Загрузки", "kungen.product.downloads", "visible", 3, ""],
+            ["kungen.product.main", "kungen.product.root", "workspace_grid", "content", "KUNGEN handbook content", "", "visible", 0, ""],
+            ["kungen.product.hero.eyebrow", "kungen.product.main", "article", "primary", "Karate-do independent handbook · Quiet Prism", "", "visible", 0, ""],
+            ["kungen.product.hero.title", "kungen.product.main", "article", "primary", "Форма. Смысл. Практика.", "", "visible", 0, ""],
+            ["kungen.product.hero.lead", "kungen.product.main", "article", "secondary", "Авторская система изучения Karate-do и структурированный цифровой учебник", "", "visible", 0, ""],
+            ["kungen.product.hero.handbook", "kungen.product.main", "link", "primary", "Открыть учебник и загрузки", "kungen.product.open.handbook", "visible", 4, ""],
+            ["kungen.product.hero.repository", "kungen.product.main", "link", "primary", "Исходный проект KUNGEN", "kungen.product.open.repository", "visible", 5, ""],
+            ["kungen.product.method", "kungen.product.main", "article", "secondary", "Метод обучения: Kihon, Kata, Bunkai, Kumite и Renkei", "", "visible", 0, ""],
+            ["kungen.product.method.kihon", "kungen.product.method", "tile", "secondary", "Kihon — базовые техники, стойки и перемещения", "", "visible", 0, ""],
+            ["kungen.product.method.kata", "kungen.product.method", "tile", "secondary", "Kata and Bunkai — последовательности и прикладные принципы", "", "visible", 0, ""],
+            ["kungen.product.method.kumite", "kungen.product.method", "tile", "secondary", "Kumite — партнёрская практика с контролем преподавателя", "", "visible", 0, ""],
+            ["kungen.product.method.renkei", "kungen.product.method", "tile", "secondary", "Renkei — библиотека коротких и расширенных комбинаций", "", "visible", 0, ""],
+            ["kungen.product.library", "kungen.product.main", "article", "secondary", "Авторские дисциплины и словарь", "", "visible", 0, ""],
+            ["kungen.product.library.kuse", "kungen.product.library", "tile", "secondary", "Kuse — вращательные последовательности", "", "visible", 0, ""],
+            ["kungen.product.library.torikomu", "kungen.product.library", "tile", "secondary", "Torikomu — работа ног и перенос веса", "", "visible", 0, ""],
+            ["kungen.product.library.motaseta", "kungen.product.library", "tile", "secondary", "Motaseta — бросковая культура и безопасные падения", "", "visible", 0, ""],
+            ["kungen.product.downloads", "kungen.product.main", "article", "secondary", "Offline study and package installation", "", "visible", 0, ""],
+            ["kungen.product.download.installer", "kungen.product.downloads", "link", "secondary", "Скачать Kungen Package Installer", "kungen.product.download.installer", "visible", 6, ""],
+            ["kungen.product.download.instructions", "kungen.product.downloads", "link", "secondary", "Инструкция установки", "kungen.product.download.instructions", "visible", 7, ""],
+            ["kungen.product.download.catalog", "kungen.product.downloads", "link", "secondary", "Каталог пакетов", "kungen.product.download.catalog", "visible", 8, ""],
+            ["kungen.product.download.releases", "kungen.product.downloads", "link", "secondary", "Официальные релизы", "kungen.product.download.releases", "visible", 9, ""],
+            ["kungen.product.footer", "kungen.product.root", "status_bar", "footer", "Независимая авторская учебная система", "", "visible", 0, ""]
+        ],
+        [
+            ["kungen.product.method", "navigate", "ui.navigate", false, "", "kungen.method"],
+            ["kungen.product.library", "navigate", "ui.navigate", false, "", "kungen.library"],
+            ["kungen.product.downloads", "navigate", "ui.navigate", false, "", "kungen.downloads"],
+            ["kungen.product.open.handbook", "open", "network.read", false, "", "kungen.handbook"],
+            ["kungen.product.open.repository", "open", "network.read", false, "", "https://github.com/Ivan-VHS/Kungen"],
+            ["kungen.product.download.installer", "open", "network.read", false, "", "kungen.installer"],
+            ["kungen.product.download.instructions", "open", "network.read", false, "", "kungen.install-guide"],
+            ["kungen.product.download.catalog", "open", "network.read", false, "", "kungen.package-catalog"],
+            ["kungen.product.download.releases", "open", "network.read", false, "", "kungen.releases"]
+        ]
+    ]
+}
+
+export craft provenance() {
+    yield ["reaper.web-source.v1", "Ivan-VHS/Kungen", "product-site/index.html", "627ff3d8c5fa4138389b2e8e397824639004a22bcb151404767278a559218cf5", "KUNGEN — Quiet Prism · Karate-do Handbook"]
+}
+
+export craft validate() { yield ui["ui_scene_valid"](scene()) }
+export craft component_count() { yield size(scene()[8]) }
+export craft action_count() { yield size(scene()[9]) }
