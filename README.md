@@ -9,6 +9,7 @@ Compact navigation by function; all source paths remain unchanged.
 - **Digital surfaces:** [control-center/](control-center/) · [mini-apps/](mini-apps/)
 - **Verification:** [tests/](tests/)
 - **Tooling:** [.github/](.github/) · [scripts/](scripts/) · [tools/](tools/)
+- **Machine identity:** [.ecosystem/component.json](.ecosystem/component.json) — versioned documentation-only component passport.
 - **Release + governance:** [integrations/](integrations/) · [distribution/](distribution/) · [audit/](audit/) · [.architecture/](.architecture/) · [.ecosystem/](.ecosystem/) · [.vhs/](.vhs/)
 ## Локальная установка материалов
 
