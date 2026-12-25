@@ -42,3 +42,7 @@ jobs:
           python -m reaper --check "training/catalog_validation_policy_tests.rpr"
           python -m reaper "training/catalog_validation_policy_tests.rpr" | tee "$RUNNER_TEMP/reaper-fixture-1.log"
           grep -Fxq "KUNGEN_REAPER_CATALOG_VALIDATION_V1:PASS" "$RUNNER_TEMP/reaper-fixture-1.log"
+          echo "Checking training/catalog_registry_policy_tests.rpr"
+          python -m reaper --check "training/catalog_registry_policy_tests.rpr"
+          python -m reaper "training/catalog_registry_policy_tests.rpr" | tee "$RUNNER_TEMP/reaper-fixture-2.log"
+          grep -Fxq "KUNGEN_REAPER_CATALOGUE_REGISTRY_V1:PASS" "$RUNNER_TEMP/reaper-fixture-2.log"
