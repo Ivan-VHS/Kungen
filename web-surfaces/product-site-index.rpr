@@ -1,0 +1,38 @@
+# KUNGEN Quiet Prism — Reaper-native Karate-dō handbook surface.
+import "../frameworks/native_ui_scene_v1.rpr" as ui
+
+export craft scene() {
+    yield [
+        "reaper.native-ui.scene.v1", "web.kungen.product-site",
+        "KUNGEN — Quiet Prism · Karate-dō Handbook", "web", 360, 560,
+        "paper-edition", "tabs",
+        [
+            ui["ui_node"]("kungen.site.root", "", "window", "root", "KUNGEN Karate-dō Handbook", "", "visible", 0, "kungen.site.session"),
+            ui["ui_node"]("kungen.site.header", "kungen.site.root", "header", "topbar", "KUNGEN · Quiet Prism", "", "visible", 0, ""),
+            ui["ui_node"]("kungen.site.nav", "kungen.site.root", "navigation", "navigation", "Karate-dō handbook sections", "", "visible", 0, ""),
+            ui["ui_node"]("kungen.site.nav.kihon", "kungen.site.nav", "nav_item", "navigation", "Kihon · fundamentals", "kungen.site.open.kihon", "visible", 1, ""),
+            ui["ui_node"]("kungen.site.nav.kata", "kungen.site.nav", "nav_item", "navigation", "Kata · forms", "kungen.site.open.kata", "visible", 2, ""),
+            ui["ui_node"]("kungen.site.nav.bunkai", "kungen.site.nav", "nav_item", "navigation", "Bunkai · interpretation", "kungen.site.open.bunkai", "visible", 3, ""),
+            ui["ui_node"]("kungen.site.nav.kumite", "kungen.site.nav", "nav_item", "navigation", "Kumite · partnered practice", "kungen.site.open.kumite", "visible", 4, ""),
+            ui["ui_node"]("kungen.site.nav.renkei", "kungen.site.nav", "nav_item", "navigation", "Renkei · combinations", "kungen.site.open.renkei", "visible", 5, ""),
+            ui["ui_node"]("kungen.site.main", "kungen.site.root", "workspace_grid", "content", "KUNGEN training handbook", "", "visible", 0, ""),
+            ui["ui_node"]("kungen.site.hero", "kungen.site.main", "header", "primary", "Quiet discipline. Clear progression.", "", "visible", 0, ""),
+            ui["ui_node"]("kungen.site.intro", "kungen.site.main", "article", "primary", "A structured Karate-dō handbook and study path", "", "visible", 0, ""),
+            ui["ui_node"]("kungen.site.modules", "kungen.site.main", "metric_grid", "content", "Kihon, Kata, Bunkai, Kumite and Renkei study areas", "", "visible", 0, "kungen.study.catalog"),
+            ui["ui_node"]("kungen.site.progression", "kungen.site.main", "research_section", "secondary", "Practice progression and review intervals", "", "visible", 0, "kungen.progression"),
+            ui["ui_node"]("kungen.site.library", "kungen.site.main", "source_list", "secondary", "Learning materials and glossary", "", "visible", 0, "kungen.materials"),
+            ui["ui_node"]("kungen.site.safety", "kungen.site.root", "status_bar", "status", "Partner consent, supervision and safe practice requirements", "", "visible", 0, "kungen.safety")
+        ],
+        [
+            ui["ui_action"]("kungen.site.open.kihon", "navigate", "ui.navigate", false, "Alt+1", "handbook.kihon"),
+            ui["ui_action"]("kungen.site.open.kata", "navigate", "ui.navigate", false, "Alt+2", "handbook.kata"),
+            ui["ui_action"]("kungen.site.open.bunkai", "navigate", "ui.navigate", false, "Alt+3", "handbook.bunkai"),
+            ui["ui_action"]("kungen.site.open.kumite", "navigate", "ui.navigate", false, "Alt+4", "handbook.kumite"),
+            ui["ui_action"]("kungen.site.open.renkei", "navigate", "ui.navigate", false, "Alt+5", "handbook.renkei")
+        ]
+    ]
+}
+
+export craft validate() { yield ui["ui_scene_valid"](scene()) }
+export craft component_count() { yield ui["ui_scene_node_count"](scene()) }
+export craft action_count() { yield ui["ui_scene_action_count"](scene()) }
