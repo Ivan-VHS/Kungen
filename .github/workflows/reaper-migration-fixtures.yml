@@ -38,3 +38,7 @@ jobs:
           python -m reaper --check "training/practice_journal_policy_tests.rpr"
           python -m reaper "training/practice_journal_policy_tests.rpr" | tee "$RUNNER_TEMP/reaper-fixture-0.log"
           grep -Fxq "KUNGEN_PRACTICE_JOURNAL_POLICY_V1:PASS" "$RUNNER_TEMP/reaper-fixture-0.log"
+          echo "Checking training/catalog_validation_policy_tests.rpr"
+          python -m reaper --check "training/catalog_validation_policy_tests.rpr"
+          python -m reaper "training/catalog_validation_policy_tests.rpr" | tee "$RUNNER_TEMP/reaper-fixture-1.log"
+          grep -Fxq "KUNGEN_REAPER_CATALOG_VALIDATION_V1:PASS" "$RUNNER_TEMP/reaper-fixture-1.log"
