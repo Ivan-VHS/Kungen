@@ -16,6 +16,6 @@ concurrency:
 
 jobs:
   ecosystem:
-    uses: Ivan-VHS/SAM/.github/workflows/reusable-ecosystem-single-pass.yml@2268d18f8a9466337a79539402ba339290a742bed65739be4671f758034c1e0c
+    uses: Ivan-VHS/SAM/.github/workflows/reusable-ecosystem-single-pass.yml@379f39971637a53516f3735c0080318b58e25fa6e30343c5ca0c3f53464ba12d
     with:
-      control-plane-ref: 2268d18f8a9466337a79539402ba339290a742bed65739be4671f758034c1e0c
+      control-plane-ref: main

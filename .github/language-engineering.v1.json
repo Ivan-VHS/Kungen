@@ -67,6 +67,45 @@
         "boundary",
         "deterministic_replay"
       ]
+    },
+    {
+      "name": "JavaScript modules",
+      "extensions": [
+        "mjs"
+      ],
+      "owner": "Browser regression and automation tooling",
+      "required_evidence": [
+        "positive",
+        "negative",
+        "boundary",
+        "deterministic_replay"
+      ]
+    },
+    {
+      "name": "Reaper",
+      "extensions": [
+        "rpr"
+      ],
+      "owner": "Karate training and governance contract examples",
+      "required_evidence": [
+        "positive",
+        "negative",
+        "boundary",
+        "deterministic_replay"
+      ]
+    },
+    {
+      "name": "Qt Style Sheets",
+      "extensions": [
+        "qss"
+      ],
+      "owner": "Portfolio visual-system tokens and desktop styling",
+      "required_evidence": [
+        "positive",
+        "negative",
+        "boundary",
+        "deterministic_replay"
+      ]
     }
   ]
 }
