@@ -7,7 +7,7 @@ export craft scene() {
         "reaper.native-ui.scene.v1",
         "web.kungen.product-site-index",
         "KUNGEN — Quiet Prism · Karate-do Handbook",
-        "web", 360, 560, "quiet-prism", "document",
+        "web", 360, 560, "imperial-noir", "document",
         [
             ["kungen.site.root", "", "window", "root", "KUNGEN Quiet Prism digital handbook", "", "visible", 0, "kungen.site.session"],
             ["kungen.site.header", "kungen.site.root", "header", "topbar", "KUNGEN handbook navigation", "", "visible", 0, ""],
