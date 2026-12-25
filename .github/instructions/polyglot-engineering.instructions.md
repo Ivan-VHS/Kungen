@@ -1,5 +1,5 @@
 ---
-applyTo: "**/*.css,**/*.html,**/*.js,**/*.py,**/*.sh"
+applyTo: "**/*.css,**/*.html,**/*.js,**/*.mjs,**/*.py,**/*.qss,**/*.rpr,**/*.sh"
 ---
 
 # Polyglot engineering instructions — 2026
@@ -54,3 +54,22 @@ Support focus visibility, reduced motion, readable contrast and responsive layou
 ## 2026 quality bar
 
 A change is ready for review only when its behavior is observable, its failure modes are tested, its dependency/build inputs are attributable, and an independent reviewer can reproduce the evidence. Prefer reproducible builds, checksummed artifacts, versioned schemas, least-privilege workflows, local-first execution and explicit human approval at release/merge boundaries. This file provides agent guidance; it does not replace compilers, tests or security review.
+
+
+### JavaScript modules (.mjs)
+
+**Canonical owner:** Browser regression and automation tooling.
+
+Use explicit module boundaries, deterministic fixtures and Node's built-in test runner where appropriate. Keep browser automation non-privileged and avoid persisting credentials.
+
+### Reaper source (.rpr)
+
+**Canonical owner:** Karate training and governance contract examples.
+
+Treat these files as Reaper source, not prose. Preserve the repository's karate-only subject boundary, encode safety/consent/supervision conditions explicitly, and validate with the Reaper reference checker when available.
+
+### Qt Style Sheets (.qss)
+
+**Canonical owner:** Portfolio visual-system tokens and desktop styling.
+
+Keep selectors scoped, preserve keyboard-focus visibility, readable contrast and reduced-motion expectations. Do not embed unsafe external resource loads.
