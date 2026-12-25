@@ -26,12 +26,12 @@ theme:
   palette:
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: purple
-      accent: indigo
+      primary: amber
+      accent: yellow
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: indigo
-      accent: deep orange
+      primary: amber
+      accent: yellow
 
 plugins:
   - search:
@@ -53,11 +53,13 @@ markdown_extensions:
 extra_css:
   - assets/css/kungen.css
   - assets/css/kungen-editorial-polish.css
+  - assets/css/duck-yellow-2027.css
 extra:
   generator: false
 
 nav:
   - Об учебнике: index.md
+  - Dojo Desk: dojo-desk.md
   - Школа:
       - Ядро — нео-модерн окинавский Shotokan: method/okinawan-new-school-shotokan.md
       - Идентичность Kungen: school/identity.md
