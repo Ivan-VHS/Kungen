@@ -67,6 +67,7 @@ jobs:
               return 0
             fi
 
+            # shellcheck disable=SC2016
             comparison="$(gh api "repos/$GITHUB_REPOSITORY/compare/main...$current_sha" \
               --jq '[.ahead_by, .behind_by] | @tsv')"
             IFS=$'\t' read -r ahead_by behind_by <<< "$comparison"
