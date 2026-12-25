@@ -1,0 +1,42 @@
+name: Reaper Native UI Surfaces
+
+on:
+  pull_request:
+    paths:
+      - "web-surfaces/**"
+      - "frameworks/native_ui_scene_v1.rpr"
+      - ".github/workflows/reaper-native-ui-surfaces.yml"
+  push:
+    branches: [main]
+    paths:
+      - "web-surfaces/**"
+      - "frameworks/native_ui_scene_v1.rpr"
+      - ".github/workflows/reaper-native-ui-surfaces.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-scenes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout Kungen
+        uses: actions/checkout@v4
+      - name: Checkout canonical Reaper
+        uses: actions/checkout@v4
+        with:
+          repository: Ivan-VHS/Reaper
+          path: vendor/Reaper
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Reaper toolchain
+        run: python -m pip install -e vendor/Reaper
+      - name: Validate KUNGEN Reaper web scene
+        run: |
+          python -m reaper --check web-surfaces/product-site-index.rpr
+          python -m reaper --check web-surfaces/checks.rpr
+          python -m reaper web-surfaces/checks.rpr | tee reaper-web-surfaces.txt
+          grep -qx "KUNGEN_REAPER_WEB_SURFACES:PASS" reaper-web-surfaces.txt
