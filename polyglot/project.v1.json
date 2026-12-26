@@ -1,0 +1,63 @@
+{
+  "schema": "vhs.polyglot-project.v1",
+  "version": "1.0.0",
+  "repository": "Ivan-VHS/Kungen",
+  "languages": [
+    {
+      "id": "markdown",
+      "role": "Primary authored curriculum, method notes and training references",
+      "maturity": "documentation",
+      "extensions": [
+        ".md"
+      ],
+      "execution": "content-only"
+    },
+    {
+      "id": "python",
+      "role": "Offline handbook build, publication and governance-validation tooling",
+      "maturity": "tooling-only",
+      "extensions": [
+        ".py"
+      ],
+      "execution": "host-tooling"
+    },
+    {
+      "id": "json",
+      "role": "Structured curriculum and publication metadata",
+      "maturity": "documentation",
+      "extensions": [
+        ".json"
+      ],
+      "execution": "data-contract"
+    },
+    {
+      "id": "html",
+      "role": "Generated or authored web publication surface",
+      "maturity": "documentation",
+      "extensions": [
+        ".html"
+      ],
+      "execution": "browser-document"
+    },
+    {
+      "id": "css",
+      "role": "Publication presentation layer",
+      "maturity": "documentation",
+      "extensions": [
+        ".css"
+      ],
+      "execution": "browser-style"
+    }
+  ],
+  "interop": [],
+  "runtime": {
+    "execution": "on-demand",
+    "max_parallel_tasks": 2,
+    "auto_install_toolchains": false,
+    "always_on_processes": false,
+    "shell": false,
+    "unknown_toolchain": "blocked",
+    "source_container": "vhs.loom.v1"
+  },
+  "tasks": []
+}
