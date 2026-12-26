@@ -1,0 +1,33 @@
+{
+  "schema": "polyglot-nexus.project.v1",
+  "version": 1,
+  "project": {
+    "id": "kungen",
+    "repository": "Ivan-VHS/Kungen"
+  },
+  "role": "karate curriculum, authored training method, handbook and digital learning content",
+  "execution_boundary": "host-user-space; educational content and authored source records remain in Kungen",
+  "supervisor": "Ivan-VHS/DAK/tools/polyglot_nexus.py",
+  "source_container": ".pnx",
+  "transport": "polyglot-nexus.json.v1",
+  "languages": [
+    {
+      "id": "python3",
+      "maturity": "confirmed",
+      "adapter": "nexus.python3.v1",
+      "evidence": "The offline handbook build is driven by Python tooling."
+    }
+  ],
+  "integration_status": "manifest-declared; native build graphs remain project-owned",
+  "policy": {
+    "kernel_execution": false,
+    "implicit_ffi": false,
+    "network_access": "host-policy",
+    "max_parallel_cells": 4
+  },
+  "notes": [
+    "The maturity value records evidence in this repository and is not a claim of universal compiler/runtime availability.",
+    "A language adapter must be installed and discoverable on the host before its cells can execute.",
+    "The existing project compiler, runtime, build graph and domain ownership remain authoritative."
+  ]
+}
