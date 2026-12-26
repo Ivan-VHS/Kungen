@@ -1,0 +1,49 @@
+/* IVHS Product Palette v2 — Kungen / Dojo Editorial. */
+:root,[data-product-theme="light"]{color-scheme:light;
+  --ivhs-page:#F5F1E8;
+  --ivhs-surface:#FFFCF6;
+  --ivhs-elevated:#EBE3D4;
+  --ivhs-text:#252A28;
+  --ivhs-secondary:#4D544F;
+  --ivhs-muted:#686F68;
+  --ivhs-border:#D8D0C1;
+  --ivhs-accent:#963A2D;
+  --ivhs-accent-hover:#7E3027;
+  --ivhs-on-accent:#FFFFFF;
+  --ivhs-selection:#F2DED6;
+  --ivhs-focus:#963A2D;
+  --ivhs-success:#286646;
+  --ivhs-warning:#80570E;
+  --ivhs-danger:#963A2D;
+  --ivhs-info:#315F75;
+  --ivhs-space-unit:4px;--ivhs-radius-control:3px;--ivhs-radius-card:6px;--ivhs-radius-panel:8px;--ivhs-radius-window:10px;--ivhs-target-min:44px;--ivhs-focus-width:2px}
+[data-product-theme="dark"]{color-scheme:dark;
+  --ivhs-page:#171514;
+  --ivhs-surface:#211E1B;
+  --ivhs-elevated:#2B2621;
+  --ivhs-text:#F5F1E8;
+  --ivhs-secondary:#DED5C8;
+  --ivhs-muted:#B6A99A;
+  --ivhs-border:#51483E;
+  --ivhs-accent:#E17A64;
+  --ivhs-accent-hover:#F09B84;
+  --ivhs-on-accent:#24130F;
+  --ivhs-selection:#442720;
+  --ivhs-focus:#F09B84;
+  --ivhs-success:#79B892;
+  --ivhs-warning:#E3B968;
+  --ivhs-danger:#E17A64;
+  --ivhs-info:#8CAFC0;
+  --ivhs-space-unit:4px;--ivhs-radius-control:3px;--ivhs-radius-card:6px;--ivhs-radius-panel:8px;--ivhs-radius-window:10px;--ivhs-target-min:44px;--ivhs-focus-width:2px}
+:focus-visible{outline:2px solid var(--ivhs-focus);outline-offset:3px}::selection{background:var(--ivhs-selection);color:var(--ivhs-text)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Unlayered last-mile GUI bindings intentionally outrank legacy unlayered product styles. */
+
+ html,body{background-color:var(--ivhs-page);color:var(--ivhs-text)} body{accent-color:var(--ivhs-accent)}
+ header,.topbar,.site-header,.top,.sidebar,.md-header,.md-tabs{background:var(--ivhs-surface)!important;color:var(--ivhs-text);border-color:var(--ivhs-border)!important}
+ .card,.panel,.surface,.stat,.metric-card,.window,.workbench{background:var(--ivhs-elevated)!important;color:var(--ivhs-text);border-color:var(--ivhs-border)!important}
+ button.primary,.button-primary,.action:not(.secondary),.primary-action,.primary{background:var(--ivhs-accent)!important;color:var(--ivhs-on-accent)!important;border-color:var(--ivhs-accent)!important}
+ .eyebrow,.section-kicker,.brand-mark,.brand-accent{color:var(--ivhs-accent)}
+ input,select,textarea{background:var(--ivhs-surface);color:var(--ivhs-text);border-color:var(--ivhs-border)}
+ :focus-visible{outline:2px solid var(--ivhs-focus);outline-offset:3px}

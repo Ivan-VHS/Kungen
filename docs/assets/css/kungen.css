@@ -1,15 +1,15 @@
 :root {
-  --kungen-violet: #3A2454;
-  --kungen-haze-grey: #A6A5AE;
-  --kungen-porcelain-white: #F6F5F2;
-  --kungen-raven-black: #111116;
-  --kungen-graphite: #66656F;
-  --kungen-mist: #D8D7DE;
-  --kungen-deep-violet: #281A3C;
-  --kungen-prism-lilac: #8D74B8;
-  --kungen-prism-blue: #6C8DB7;
-  --kungen-prism-sea-glass: #79AEB2;
-  --kungen-prism-dusk-rose: #BA83A2;
+  --kungen-violet: #B64C3B;
+  --kungen-haze-grey: #B89558;
+  --kungen-porcelain-white: #FFFCF6;
+  --kungen-raven-black: #252A28;
+  --kungen-graphite: #686F68;
+  --kungen-mist: #EBE3D4;
+  --kungen-deep-violet: #963A2D;
+  --kungen-prism-lilac: #B89558;
+  --kungen-prism-blue: #8A9A91;
+  --kungen-prism-sea-glass: #8C9B8E;
+  --kungen-prism-dusk-rose: #C87A65;
 
   --kungen-grid-unit: 8px;
   --kungen-divider: 1px;
