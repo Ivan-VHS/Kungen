@@ -33,6 +33,35 @@
               "python",
               "tools/build_offline.py"
             ]
+          },
+          {
+            "id": "language-portfolio-check",
+            "command": [
+              "python",
+              "verify_language_portfolio.py",
+              "--check"
+            ]
+          },
+          {
+            "id": "language-portfolio-tests",
+            "command": [
+              "python",
+              "verify_language_portfolio.py",
+              "--self-test"
+            ]
+          },
+          {
+            "id": "python-unit-tests",
+            "command": [
+              "python",
+              "-m",
+              "unittest",
+              "discover",
+              "-s",
+              "tests",
+              "-v"
+            ],
+            "timeout": 900
           }
         ]
       }
