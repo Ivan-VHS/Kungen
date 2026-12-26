@@ -5,6 +5,10 @@
 
 <p align="center"><img src="docs/assets/editorial/kungen-brandboard-v3.svg" alt="Kungen visual identity preview" width="100%"></p>
 
+## Project Atlas
+
+[Open the interactive project map](PROJECT_ATLAS.html) · [Machine-readable manifest](project-atlas/atlas.json) · [Builder and validation](tools/project_atlas.py)
+
 ## Overview
 
 Kungen organizes karate study through a structured curriculum, technique references, training notes, and a digital handbook. Its materials distinguish established terminology and sourced history from authored concepts.
