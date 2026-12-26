@@ -30,3 +30,10 @@ The offline output is written to dist/offline.
 Kungen is a personal learning and reference system, not an official federation, certification authority, or claim of authenticated lineage. Partner-dependent and higher-risk practice requires suitable instruction and supervision.
 
 **Explore:** [Core methodology](docs/method/core-methodology.md) · [Learning map](docs/curriculum/learning-map.md) · [Training safety](docs/safety/safeguarding.md) · [Documentation](docs/) · [License](LICENSE)
+## Repository Atlas
+
+A generated map of the product surfaces, module roots, architecture registries, entry points, tests and CI delivery paths.
+
+Run `python tools/repository_atlas.py` to create `ATLAS.html` (interactive dashboard) and `ATLAS.md` (GitHub-renderable map). Run `python tools/repository_atlas.py --check` to validate discovered architecture JSON files.
+
+The **Repository Atlas** GitHub Actions workflow publishes both reports as a downloadable artifact on pushes to `main`; it can also be started manually from Actions.
