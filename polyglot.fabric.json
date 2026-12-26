@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name": "Kungen",
+    "model": "polyglot",
+    "description": "Language-neutral integration layer; the repository's original compilers, interpreters and build systems remain authoritative."
+  },
+  "discovery": {
+    "exclude_dirs": [],
+    "extensions": {
+      ".rpr": "reaper",
+      ".opl": "opl",
+      ".oplag": "oplag"
+    }
+  },
+  "interoperability": {
+    "contracts": [
+      "versioned-json",
+      "stdin-stdout",
+      "local-ipc",
+      "native-ffi"
+    ],
+    "artifact_root": "build/polyglot"
+  },
+  "runtimes": {},
+  "build": {
+    "targets": {
+      "default": {
+        "steps": [
+          {
+            "id": "offline-handbook",
+            "command": [
+              "python",
+              "tools/build_offline.py"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "services": []
+}
