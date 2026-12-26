@@ -1,6 +1,6 @@
 # Kungen
 
-> **Project Atlas:** [Learning-system and module map](PROJECT_ATLAS.md) · [Interactive Control Center](control-center/index.html)
+> **Project Atlas:** [Interactive module explorer](PROJECT_ATLAS.html) · [Architecture map](PROJECT_ATLAS.md) · [Control Center](control-center/index.html)
 
 
 <p align="center"><strong>A karate handbook, authored training method, and digital learning library.</strong></p>
