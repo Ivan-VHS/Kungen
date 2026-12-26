@@ -1,0 +1,32 @@
+{
+  "schema": "vhs.polyglot-fabric.v1",
+  "id": "Kungen",
+  "name": "Kungen · Knowledge and Curriculum Fabric",
+  "lanes": [
+    {
+      "id": "python-content-tests",
+      "language": "Python",
+      "argv": [
+        "{python}",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "optional": false,
+      "timeout_seconds": 1200
+    },
+    {
+      "id": "python-documentation-validation",
+      "language": "Python",
+      "argv": [
+        "{python}",
+        "tools/validate_documentation.py"
+      ],
+      "optional": true,
+      "timeout_seconds": 600
+    }
+  ]
+}
