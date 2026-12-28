@@ -777,3 +777,33 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
   .md-header,.md-tabs,.md-sidebar,.md-content,.md-footer,.md-typeset .md-button { transition-duration:.01ms!important; }
   .md-typeset .md-button:hover { transform:none; }
 }
+
+
+/* Sovereign depth pass 2.1 — reading rhythm, navigation clarity, and study surfaces. */
+:root {
+  --kungen-content-width: 78ch;
+  --kungen-reading-line: 1.76;
+}
+.md-content { min-width:0; }
+.md-content__inner { max-width: 1040px; }
+.md-typeset { line-height:var(--kungen-reading-line); }
+.md-typeset p,.md-typeset li { max-width:var(--kungen-content-width); }
+.md-typeset h1,.md-typeset h2,.md-typeset h3 { scroll-margin-top:92px; }
+.md-sidebar__scrollwrap { scrollbar-gutter:stable; }
+.md-nav__link { border-radius:9px; padding:5px 9px; transition:background 150ms var(--sv-motion),color 150ms var(--sv-motion); }
+.md-nav__link:hover { background:rgba(184,154,246,.09); }
+.md-nav__link--active { background:rgba(184,154,246,.13); box-shadow:inset 2px 0 var(--sv-accent); }
+.md-typeset .admonition,.md-typeset details { padding:0 16px 12px; }
+.md-typeset .admonition-title,.md-typeset summary { border-radius:12px 12px 0 0; }
+.md-typeset pre { padding:16px 18px; }
+.md-typeset code { border-radius:5px; }
+.md-typeset table:not([class]) { display:block; overflow-x:auto; border-collapse:separate; border-spacing:0; }
+.md-typeset table:not([class]) th { position:sticky; top:0; }
+.md-typeset .md-button { min-height:46px; padding:11px 18px; }
+.md-typeset .md-button:active { transform:translateY(0) scale(.985); }
+.md-typeset img { border-radius:14px; box-shadow:var(--sv-shadow-panel); }
+@media(max-width:700px) {
+  .md-content__inner { padding-inline:12px; }
+  .md-typeset h1 { font-size:1.9rem; }
+  .md-typeset table:not([class]) { margin-inline:-4px; }
+}
