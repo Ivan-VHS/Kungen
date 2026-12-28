@@ -1,11 +1,9 @@
-# Kungen / kata / sequence_count
-# Pure Reaper reference contract for karate practice planning, safe home practice and learning records.
-# Accepted integer range: 1..512. Host adapters must supply verified values.
+# Kungen / sequence_count
+# Compatibility facade over the shared declarative portfolio metric engine.
+import "../metric_engine.rpr" as metrics
+
 export craft validate_sequence_count(value) {
-    when kind(value) != "number" { yield "REJECT_TYPE" }
-    when value % 1 != 0 { yield "REJECT_INTEGER" }
-    when value < 1 or value > 512 { yield "REJECT_RANGE" }
-    yield "ACCEPT"
+    yield metrics["evaluate"]("sequence_count", value, 1, 512)
 }
 
 assert(validate_sequence_count(1) == "ACCEPT", "lower boundary must be accepted")
