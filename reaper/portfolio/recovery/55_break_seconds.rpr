@@ -1,11 +1,9 @@
-# Kungen / recovery / break_seconds
-# Pure Reaper reference contract for karate practice planning, safe home practice and learning records.
-# Accepted integer range: 1..3600. Host adapters must supply verified values.
+# Kungen / break_seconds
+# Compatibility facade over the shared declarative portfolio metric engine.
+import "../metric_engine.rpr" as metrics
+
 export craft validate_break_seconds(value) {
-    when kind(value) != "number" { yield "REJECT_TYPE" }
-    when value % 1 != 0 { yield "REJECT_INTEGER" }
-    when value < 1 or value > 3600 { yield "REJECT_RANGE" }
-    yield "ACCEPT"
+    yield metrics["evaluate"]("break_seconds", value, 1, 3600)
 }
 
 assert(validate_break_seconds(1) == "ACCEPT", "lower boundary must be accepted")
