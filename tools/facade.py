@@ -42,13 +42,14 @@ def execute(command: str, /, **arguments: Any) -> Any:
         return build_catalog_workspace_from_inputs(dict(source))
 
     if command == "practice.default_store":
-        return root / "kungen" / "practice.jsonl"
+        from tools.practice_journal import default_store_path
+        return default_store_path()
 
     if command == "practice.append":
-        from tools.practice_journal import append_session
+        from tools.practice_journal import append_session, default_store_path
         try:
             return append_session(
-                arguments.get("store", root / "kungen" / "practice.jsonl"),
+                arguments.get("store", default_store_path()),
                 duration_minutes=arguments["duration_minutes"],
                 focus=arguments["focus"],
                 notes=arguments.get("notes", ""),
@@ -59,14 +60,14 @@ def execute(command: str, /, **arguments: Any) -> Any:
             raise FacadeError(f"practice.append missing argument: {exc.args[0]}") from exc
 
     if command == "practice.load":
-        from tools.practice_journal import load_sessions
-        return load_sessions(arguments.get("store", root / "kungen" / "practice.jsonl"))
+        from tools.practice_journal import default_store_path, load_sessions
+        return load_sessions(arguments.get("store", default_store_path()))
 
     if command == "practice.summarize":
-        from tools.practice_journal import load_sessions, summarize_sessions
+        from tools.practice_journal import default_store_path, load_sessions, summarize_sessions
         sessions = arguments.get("sessions")
         if sessions is None:
-            sessions = load_sessions(arguments.get("store", root / "kungen" / "practice.jsonl"))
+            sessions = load_sessions(arguments.get("store", default_store_path()))
         if not isinstance(sessions, list):
             raise FacadeError("practice.summarize requires a session list or store path")
         return summarize_sessions(sessions)
