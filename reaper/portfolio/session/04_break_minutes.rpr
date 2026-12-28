@@ -1,11 +1,9 @@
-# Kungen / session / break_minutes
-# Pure Reaper reference contract for karate practice planning, safe home practice and learning records.
-# Accepted integer range: 1..20. Host adapters must supply verified values.
+# Kungen / break_minutes
+# Compatibility facade over the shared declarative portfolio metric engine.
+import "../metric_engine.rpr" as metrics
+
 export craft validate_break_minutes(value) {
-    when kind(value) != "number" { yield "REJECT_TYPE" }
-    when value % 1 != 0 { yield "REJECT_INTEGER" }
-    when value < 1 or value > 20 { yield "REJECT_RANGE" }
-    yield "ACCEPT"
+    yield metrics["evaluate"]("break_minutes", value, 1, 20)
 }
 
 assert(validate_break_minutes(1) == "ACCEPT", "lower boundary must be accepted")
