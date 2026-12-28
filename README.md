@@ -26,7 +26,7 @@ Kungen organizes karate study through a structured curriculum, technique referen
 
 ## Build the offline handbook
 
-~~~sh
+~~~
 python -m pip install -r requirements.txt
 python tools/build_offline.py
 ~~~
@@ -37,7 +37,7 @@ The offline output is written to dist/offline.
 
 Kungen is a personal learning and reference system, not an official federation, certification authority, or claim of authenticated lineage. Partner-dependent and higher-risk practice requires suitable instruction and supervision.
 
-**Explore:** [Core methodology](docs/method/core-methodology.md) · [Learning map](docs/curriculum/learning-map.md) · [Training safety](docs/safety/safeguarding.md) · [Documentation](docs/) · [License](LICENSE) · [Licensing & collaboration](LICENSING_AND_COLLABORATION.md)
+**Explore:** [Focused Learning Handbook Experience v1](docs/LEARNING_HANDBOOK_EXPERIENCE_V1.md) · [Core methodology](docs/method/core-methodology.md) · [Learning map](docs/curriculum/learning-map.md) · [Training safety](docs/safety/safeguarding.md) · [Documentation](docs/) · [License](LICENSE) · [Licensing & collaboration](LICENSING_AND_COLLABORATION.md)
 
 ## Reaper handbook-integrity integration
 
