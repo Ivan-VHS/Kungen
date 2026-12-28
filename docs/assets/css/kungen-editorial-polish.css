@@ -52,3 +52,44 @@
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}
 }
+
+
+/* Navigation and editorial controls: quiet depth, clear focus, no visual clutter. */
+.md-nav__link,
+.md-tabs__link,
+.md-header__button {
+  border-radius: 8px;
+  transition: background-color 140ms ease, color 140ms ease, opacity 140ms ease;
+}
+.md-nav__link:hover,
+.md-tabs__link:hover {
+  background: color-mix(in srgb, var(--kungen-prism-lilac) 12%, transparent);
+}
+.md-search__form:focus-within {
+  border-color: var(--kungen-prism-lilac);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--kungen-prism-lilac) 18%, transparent);
+}
+.md-typeset .md-button:active {
+  transform: translateY(1px);
+}
+.md-typeset :is(input, select, textarea) {
+  min-height: 44px;
+  border-radius: 8px;
+}
+.md-typeset :is(input, select, textarea):focus-visible {
+  outline: 2px solid var(--kungen-prism-lilac);
+  outline-offset: 3px;
+}
+@media (min-width: 1200px) {
+  .md-content__inner {
+    padding-inline: clamp(1.5rem, 3vw, 3rem);
+  }
+}
+@media (max-width: 760px) {
+  .md-typeset h1 {
+    font-size: clamp(1.9rem, 8vw, 2.6rem);
+  }
+  .md-typeset table:not([class]) {
+    border-radius: 8px;
+  }
+}
