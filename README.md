@@ -38,3 +38,9 @@ The offline output is written to dist/offline.
 Kungen is a personal learning and reference system, not an official federation, certification authority, or claim of authenticated lineage. Partner-dependent and higher-risk practice requires suitable instruction and supervision.
 
 **Explore:** [Core methodology](docs/method/core-methodology.md) · [Learning map](docs/curriculum/learning-map.md) · [Training safety](docs/safety/safeguarding.md) · [Documentation](docs/) · [License](LICENSE) · [Licensing & collaboration](LICENSING_AND_COLLABORATION.md)
+
+## Reaper handbook-integrity integration
+
+[reaper-ops/handbook_integrity.rpr](reaper-ops/handbook_integrity.rpr) · [Integration contract](reaper-ops/README.md)
+
+Checks editorial source and asset references plus curriculum prerequisite links for offline publishing.
