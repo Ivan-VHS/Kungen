@@ -1,6 +1,7 @@
 # Kungen handbook corpus integrity.
 # Content/source/asset validation only; no claim of federation certification or official authority.
 
+import "training_load_governor.rpr" as training
 craft contains(values, wanted) {
     each value in values {
         when value == wanted { yield true }
@@ -93,4 +94,19 @@ export craft plan_offline_edition(locale, entries, source_ids, asset_ids) {
         "publication": "offline_package_plan",
         "output_written": false
     }
+}
+
+
+# Training planner is exposed alongside content integrity without implying
+# federation certification, rank, coaching authority, or permission for contact.
+export craft training_session_plan(drills) {
+    yield training["kungen_plan_session"](drills)
+}
+
+export craft training_drill_admission(drill) {
+    yield training["kungen_drill_admission"](drill)
+}
+
+export craft training_progress_pulse_ms() {
+    yield training["kungen_session_pulse_interval_ms"]()
 }
