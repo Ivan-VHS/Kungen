@@ -19,9 +19,11 @@ assert(learning["content_release_permitted"](true, true, true, true, true, true)
 assert(not learning["content_release_permitted"](true, true, false, true, true, true), "safety review is mandatory")
 assert(not learning["content_release_permitted"](true, true, true, true, false, true), "unverified package cannot release")
 
-assert(learning["retention_action_permitted"](7, 30, false, false), "in-retention record may remain")
-assert(not learning["retention_action_permitted"](31, 30, false, false), "expired record must be removed")
-assert(learning["retention_action_permitted"](7, 30, true, false), "deletion request takes effect")
-assert(not learning["retention_action_permitted"](7, 30, false, true), "export is explicit and should not be implicit retention")
+assert(learning["retention_permitted"](7, 30, false), "in-retention record may remain")
+assert(not learning["retention_permitted"](31, 30, false), "expired record must not be retained")
+assert(not learning["retention_permitted"](7, 30, true), "deletion request must stop retention")
+assert(learning["deletion_required"](7, 30, true), "explicit deletion request must be honored")
+assert(learning["deletion_required"](31, 30, false), "expired learning record must be deleted")
+assert(not learning["deletion_required"](7, 30, false), "in-retention record does not require deletion")
 
 emit "KUNGEN_LEARNING_PRIVACY_V1:PASS"
