@@ -70,7 +70,8 @@ class OfflineBuildTests(unittest.TestCase):
         (backup_site / "index.html").write_text("<h1>previous</h1>", encoding="utf-8")
         self.archive.write_bytes(b"incomplete archive")
         backup_archive.write_bytes(b"previous archive")
-        (self.dist / ".offline-publish-in-progress").write_text("publishing\\n", encoding="utf-8")
+        (self.dist / ".offline-publish-in-progress").write_text(
+            '{"site_existed": true, "archive_existed": true}', encoding="utf-8")
 
         with patch.object(build_offline.subprocess, "run",
                           side_effect=subprocess.CalledProcessError(1, ["mkdocs"])):
@@ -81,6 +82,22 @@ class OfflineBuildTests(unittest.TestCase):
                          "<h1>previous</h1>")
         self.assertEqual(self.archive.read_bytes(), b"previous archive")
         self.assertFalse((self.dist / ".offline-publish-in-progress").exists())
+
+    def test_recovery_keeps_old_archive_if_its_backup_move_never_started(self) -> None:
+        backup_site = self.dist / ".offline-previous"
+        self.site.mkdir()
+        (self.site / "index.html").write_text("<h1>incomplete</h1>", encoding="utf-8")
+        backup_site.mkdir()
+        (backup_site / "index.html").write_text("<h1>previous</h1>", encoding="utf-8")
+        self.archive.write_bytes(b"last known good archive")
+        (self.dist / ".offline-publish-in-progress").write_text(
+            '{"site_existed": true, "archive_existed": true}', encoding="utf-8")
+
+        build_offline.recover_interrupted_publication()
+
+        self.assertEqual((self.site / "index.html").read_text(encoding="utf-8"),
+                         "<h1>previous</h1>")
+        self.assertEqual(self.archive.read_bytes(), b"last known good archive")
 
     def test_success_publishes_site_and_archive_from_staging(self) -> None:
         self.site.mkdir()
