@@ -1,8 +1,8 @@
 # Kungen: core function compression architecture
 
-**Version:** 1.0  
-**Status:** target architecture / migration blueprint  
-**Target public domain operations:** **12** (within the portfolio standard of 4–40)  
+**Version:** 1.0
+**Status:** target architecture / migration blueprint
+**Target public domain operations:** **12** (within the portfolio standard of 4–40)
 **Primary implementation:** Python 3 tooling with canonical JSON and Markdown catalogues
 
 ## 1. Objective and scope
