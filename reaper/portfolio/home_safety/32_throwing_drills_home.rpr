@@ -1,11 +1,9 @@
-# Kungen / home_safety / throwing_drills_home
-# Pure Reaper reference contract for karate practice planning, safe home practice and learning records.
-# Accepted integer range: 0..0. Host adapters must supply verified values.
+# Kungen / throwing_drills_home
+# Compatibility facade over the shared declarative portfolio metric engine.
+import "../metric_engine.rpr" as metrics
+
 export craft validate_throwing_drills_home(value) {
-    when kind(value) != "number" { yield "REJECT_TYPE" }
-    when value % 1 != 0 { yield "REJECT_INTEGER" }
-    when value < 0 or value > 0 { yield "REJECT_RANGE" }
-    yield "ACCEPT"
+    yield metrics["evaluate"]("throwing_drills_home", value, 0, 0)
 }
 
 assert(validate_throwing_drills_home(0) == "ACCEPT", "lower boundary must be accepted")
