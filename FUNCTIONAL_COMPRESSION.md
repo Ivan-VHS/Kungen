@@ -1,6 +1,6 @@
 # Functional Compression Contract — Kungen
 
-**Target:** Kungen learning, practice and curriculum records  
+**Target:** Kungen learning, practice and curriculum records
 **Status:** Target architecture added; source-code migration remains gated on caller/dependency audit and parity tests.
 
 Собрать 50+ одноцелевых показателей и проверок в четыре механизма, а конкретные диапазоны и названия метрик хранить в каталоге данных, а не в отдельных реализациях.
