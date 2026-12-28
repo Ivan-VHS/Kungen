@@ -75,17 +75,21 @@ export craft validate_curriculum(nodes) {
     }
 }
 
-export craft plan_offline_edition(locale, entries, asset_digests) {
+export craft plan_offline_edition(locale, entries, source_ids, asset_ids) {
     when locale == "" { yield ["error", "KUN-EDITION-001 locale is required"] }
-    make report := audit_handbook(entries, [], asset_digests)
-    when size(report["missing_assets_references"]) > 0 {
-        yield ["blocked", "asset registry incomplete", report]
+    make report := audit_handbook(entries, source_ids, asset_ids)
+    when size(report["missing_asset_references"]) > 0 or size(report["missing_source_references"]) > 0 {
+        yield ["blocked", "source or asset registry incomplete", report]
+    }
+    vary entry_ids := []
+    each entry in entries {
+        change entry_ids := push(entry_ids, entry[0])
     }
     yield {
         "schema": "kungen.offline-edition-plan.v1",
         "locale": locale,
-        "entry_ids": entries :: map_identity(),
-        "asset_digests": asset_digests,
+        "entry_ids": entry_ids,
+        "asset_ids": asset_ids,
         "publication": "offline_package_plan",
         "output_written": false
     }
