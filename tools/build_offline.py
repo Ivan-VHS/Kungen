@@ -14,6 +14,17 @@ ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
 OFFLINE_SITE = DIST / "offline"
 ARCHIVE = DIST / "kungen-offline.zip"
+STAGING_SITE = DIST / ".offline-staging"
+STAGING_ARCHIVE = DIST / ".kungen-offline.zip.tmp"
+BACKUP_SITE = DIST / ".offline-previous"
+
+
+def remove_path(path: Path) -> None:
+    """Remove a file, directory, or symlink without following symlinks."""
+    if path.is_symlink() or path.is_file():
+        path.unlink(missing_ok=True)
+    elif path.is_dir():
+        shutil.rmtree(path)
 
 
 def main() -> int:
@@ -22,35 +33,55 @@ def main() -> int:
         return 2
 
     DIST.mkdir(parents=True, exist_ok=True)
-    if OFFLINE_SITE.exists():
-        shutil.rmtree(OFFLINE_SITE)
+    remove_path(STAGING_SITE)
+    remove_path(STAGING_ARCHIVE)
+    remove_path(BACKUP_SITE)
 
     env = os.environ.copy()
     env["OFFLINE"] = "true"
     command = [
         sys.executable, "-m", "mkdocs", "build",
-        "--strict", "--clean", "--site-dir", str(OFFLINE_SITE),
+        "--strict", "--clean", "--site-dir", str(STAGING_SITE),
     ]
 
-    print("Building offline handbook...")
-    subprocess.run(command, cwd=ROOT, env=env, check=True)
+    try:
+        print("Building offline handbook into a staging directory...")
+        subprocess.run(command, cwd=ROOT, env=env, check=True)
 
-    if not (OFFLINE_SITE / "index.html").is_file():
-        print("Build completed without index.html.", file=sys.stderr)
-        return 3
+        if not (STAGING_SITE / "index.html").is_file():
+            print("Build completed without index.html.", file=sys.stderr)
+            return 3
 
-    if ARCHIVE.exists():
-        ARCHIVE.unlink()
+        with zipfile.ZipFile(STAGING_ARCHIVE, "w", compression=zipfile.ZIP_DEFLATED) as archive:
+            for path in sorted(STAGING_SITE.rglob("*")):
+                if path.is_file():
+                    archive.write(path, path.relative_to(STAGING_SITE))
 
-    with zipfile.ZipFile(ARCHIVE, "w", compression=zipfile.ZIP_DEFLATED) as archive:
-        for path in sorted(OFFLINE_SITE.rglob("*")):
-            if path.is_file():
-                archive.write(path, path.relative_to(OFFLINE_SITE))
+        # Publish only after both the site and archive have been built. Keep
+        # the previous site available until the new pair is ready to replace it.
+        had_site = OFFLINE_SITE.exists() or OFFLINE_SITE.is_symlink()
+        if had_site:
+            os.replace(OFFLINE_SITE, BACKUP_SITE)
 
-    print(f"Offline folder: {OFFLINE_SITE}")
-    print(f"Offline archive: {ARCHIVE}")
-    print("Extract the archive and open index.html.")
-    return 0
+        try:
+            os.replace(STAGING_SITE, OFFLINE_SITE)
+            os.replace(STAGING_ARCHIVE, ARCHIVE)
+        except Exception:
+            if OFFLINE_SITE.exists() or OFFLINE_SITE.is_symlink():
+                remove_path(OFFLINE_SITE)
+            if had_site and BACKUP_SITE.exists():
+                os.replace(BACKUP_SITE, OFFLINE_SITE)
+            raise
+        else:
+            remove_path(BACKUP_SITE)
+
+        print(f"Offline folder: {OFFLINE_SITE}")
+        print(f"Offline archive: {ARCHIVE}")
+        print("Extract the archive and open index.html.")
+        return 0
+    finally:
+        remove_path(STAGING_SITE)
+        remove_path(STAGING_ARCHIVE)
 
 
 if __name__ == "__main__":
