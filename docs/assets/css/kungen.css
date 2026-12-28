@@ -701,3 +701,43 @@ body { -webkit-font-smoothing:antialiased; }
     outline: 2px solid Highlight;
   }
 }
+
+ 
+/* Sovereign Interface System — Kungen editorial adapter.
+   The prism-violet remains the discipline's learning/navigation accent. */
+:root {
+  color-scheme: dark;
+  --kungen-violet: #6B46C1;
+  --kungen-haze-grey: #BDBDBD;
+  --kungen-porcelain-white: #FFFFFF;
+  --kungen-raven-black: #0A0A0A;
+  --kungen-graphite: #8A8A8A;
+  --kungen-mist: #3A3A3A;
+  --kungen-deep-violet: #1A1A1A;
+  --kungen-prism-lilac: #6B46C1;
+  --md-default-bg-color: #0A0A0A;
+  --md-default-fg-color: #FFFFFF;
+  --md-default-fg-color--light: #BDBDBD;
+  --md-primary-fg-color: #1A1A1A;
+  --md-primary-fg-color--dark: #0A0A0A;
+  --md-accent-fg-color: #D4AF37;
+  --md-typeset-a-color: #B69BEA;
+}
+.md-header, .md-tabs, .md-footer { background: #0A0A0A; }
+.md-typeset .md-button {
+  min-height: 44px;
+  border-radius: 4px;
+  border-color: #D4AF37;
+  color: #0A0A0A;
+  background: #D4AF37;
+}
+.md-typeset .md-button:focus-visible, a:focus-visible, button:focus-visible,
+input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 2px solid #D4AF37;
+  outline-offset: 3px;
+}
+.md-typeset table:not([class]) th { background: #1A1A1A; color: #FFFFFF; }
+.md-typeset table:not([class]) td { border-color: #3A3A3A; }
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after { transition-duration:.01ms!important; animation-duration:.01ms!important; }
+}
