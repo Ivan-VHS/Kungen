@@ -1,46 +1,95 @@
 # Kungen
 
-<p align="center"><strong>A karate handbook, authored training method, and digital learning library.</strong></p>
-<p align="center">[English](README.md) · [简体中文](README.zh-CN.md) · [Русский](README.ru.md) · [Українська](README.uk.md)</p>
+<p align="center"><strong>KARATE LEARNING ARCHIVE / AUTHORED TRAINING METHOD</strong></p>
+<p align="center">[English (US)](README.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [简体中文](README.zh-CN.md)</p>
+<p align="center"><sub>SOVEREIGN EDITION 2027 · KARATE LEARNING ARCHIVE</sub></p>
 
-<p align="center"><img src="docs/assets/editorial/kungen-brandboard-v3.svg" alt="Kungen visual identity preview" width="100%"></p>
+## 1. 🜏 ONTOLOGICAL CONTRACT
 
-## Project Atlas
+Kungen is a structured karate learning archive that separates sourced terminology and historical material from authored explanation, practice notes, and proposed training progressions.
 
-[Open the interactive project map](https://cdn.jsdelivr.net/gh/Ivan-VHS/Kungen@main/PROJECT_ATLAS.html) · [Machine-readable manifest](project-atlas/atlas.json) · [Builder and validation](tools/project_atlas.py)
+## 2. ⚔️ SOVEREIGNTY DECLARATION
 
-## Project Atlas
+Reading and handbook generation are local repository workflows. The documented build uses Python and the repository's content/assets; no cloud account is required. This is not an official federation, certification authority, or authenticated lineage register.
 
-[Open the interactive project map](PROJECT_ATLAS.html) · [Machine-readable manifest](project-atlas/atlas.json) · [Builder and validation](tools/project_atlas.py)
+## 3. 🩸 BLOOD PACT SPEC
 
-## Overview
+- Keep established terminology, cited history, and original interpretation distinguishable.
+- Attach source, prerequisite, and safety context to technique entries.
+- Treat partner practice as consent-based and supervised.
+- Do not infer rank or teaching permission from digital progression.
+- Keep the offline handbook traceable to its source pages and assets.
 
-Kungen organizes karate study through a structured curriculum, technique references, training notes, and a digital handbook. Its materials distinguish established terminology and sourced history from authored concepts.
+## 4. 🔮 STAGE Ω ROADMAP
 
-## Highlights
+Current: curriculum map, kihon/kata/bunkai/kumite references, technique atlases, and offline handbook workflow. Next: stronger source provenance, accessible learning paths, and editorial review. Ω: a traceable learning library where each practice entry states origin, scope, prerequisites, and safety boundaries.
 
-- Learning map, curriculum plans, and practice references.
-- Kihon, kata, bunkai, kumite, and movement-study material.
-- Visual technique atlases and editorial templates.
-- Online and offline handbook publishing.
+## 5. ⚙️ BOOTSTRAP CHAIN
 
-## Build the offline handbook
+The offline handbook is assembled from repository content with Python scripts. There is no claim of a native self-hosting compiler or standalone binary application.
 
 ~~~sh
 python -m pip install -r requirements.txt
 python tools/build_offline.py
 ~~~
 
-The offline output is written to dist/offline.
+## 6. 🛡️ THREAT MODEL MATRIX
 
-## Scope and safety
+| Unsupported technique claim | Separate cited material from author interpretation; preserve lineage/source context. | A repository page is not federation approval. |
+| Unsupervised partner practice | Show prerequisites, consent, protective gear, and supervision guidance. | Digital reading cannot supervise physical practice. |
+| Broken offline references | Validate page links, image paths and generated handbook output. | Build success does not certify technique accuracy. |
 
-Kungen is a personal learning and reference system, not an official federation, certification authority, or claim of authenticated lineage. Partner-dependent and higher-risk practice requires suitable instruction and supervision.
+## 7. 📐 CONFORMANCE VECTORS
 
-**Explore:** [Core methodology](docs/method/core-methodology.md) · [Learning map](docs/curriculum/learning-map.md) · [Training safety](docs/safety/safeguarding.md) · [Documentation](docs/) · [License](LICENSE) · [Licensing & collaboration](LICENSING_AND_COLLABORATION.md)
+Run the offline handbook build and inspect the generated publication as a reader: navigation, image paths, citations, typography and safety notices. Editorial checks and qualified instruction remain separate from build tests.
 
-## Reaper handbook-integrity integration
+~~~sh
+python -m pip install -r requirements.txt
+python tools/build_offline.py
+~~~
 
-[reaper-ops/handbook_integrity.rpr](reaper-ops/handbook_integrity.rpr) · [Integration contract](reaper-ops/README.md)
+Commands define a verification route, not a universal pass-rate guarantee. CI belongs to the exact commit.
 
-Checks editorial source and asset references plus curriculum prerequisite links for offline publishing.
+## 8. 🗣️ ERROR DIALECT
+
+Keep the technique title/path, terminology, source references, and safety note together. No universal numeric technique-error dialect is claimed.
+
+Preserve topic, technique identifier, source reference, prerequisite, and safety context. If an entry has no stable machine code, keep its title and path rather than inventing one.
+
+## 9. 🧬 ABI / TYPE ALGEBRA
+
+Curriculum pages, technique records, visual atlases, and the offline publication are linked content surfaces. A technique record should retain source identity and prerequisites; a generated handbook is a publication artifact, not a separate source of truth.
+
+## 10. ⏳ TEMPORAL ANCHOR
+
+- Anchor date: **2026-12-28**
+- Baseline commit: `98507720f189895880ee32d6a46c03b9db3d26e891c81e833753dcbdc0ed63b1`
+- Git tree object: `4f8b786ff938f3b22078a9709fb0cab78f6faa264d86e797fcafd7aa4385e766`
+
+Commit and Git tree IDs identify the exact baseline snapshot; they are native Git object IDs, not a fabricated SHA-3 digest.
+
+## 11. 🎭 AESTHETIC ARCHETYPE
+
+Dark Architect / Dojo Archive: ink-black editorial surfaces, paper-white instruction, restrained red or brass indexing, precise diagrams, and no ornamental claim of rank or authority.
+
+## 12. 🔄 ECOSYSTEM SYMBIOSIS
+
+Kungen is a standalone learning archive. Reaper may assist with handbook-integrity checks, but neither Reaper nor the digital curriculum replaces in-person instruction or a responsible dojo.
+
+## 13. 🪦 ANTI-PATTERNS GRAVEYARD
+
+No official federation claim. No rank or certification claim. No guaranteed self-defence result. No partner drill without consent and supervision. No unsourced historical claim disguised as universal doctrine.
+
+## 14. 📜 LICENSE AS COVENANT
+
+Apache License 2.0. Preserve LICENSE, NOTICE, and third-party asset attribution. Photos, footage, fonts, diagrams, and other media may carry separate rights and permissions.
+
+## 15. ✍️ AUTHORIAL SIGNATURE
+
+Repository owner / maintainer handle: `Ivan-VHS`. No personal GPG fingerprint is asserted; verify commit signatures through GitHub metadata.
+
+**Maintainer seal:** Ivan-VHS · Kungen · Sovereign Edition 2027
+
+---
+
+<p align="center"><sub>Study with discipline. Verify the source. Train with control.</sub></p>
