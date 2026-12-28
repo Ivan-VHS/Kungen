@@ -741,3 +741,39 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 @media(prefers-reduced-motion:reduce) {
   *,*::before,*::after { transition-duration:.01ms!important; animation-duration:.01ms!important; }
 }
+
+/* Sovereign Depth Edition 2.0 — Kungen's royal editorial skin. */
+:root {
+  --sv-accent:#B89AF6;
+  --sv-accent-2:#78B8F2;
+  --sv-shadow-soft:0 8px 24px rgba(16,10,28,.22);
+  --sv-shadow-panel:0 18px 44px rgba(16,10,28,.32), inset 0 1px rgba(255,255,255,.32);
+  --sv-shadow-hero:0 30px 80px rgba(18,12,32,.34), inset 0 1px rgba(255,255,255,.46);
+  --sv-motion:cubic-bezier(.2,.75,.25,1);
+}
+.md-header,.md-tabs,.md-sidebar,.md-content,.md-footer {
+  transition:background-color 220ms var(--sv-motion),box-shadow 220ms var(--sv-motion),border-color 220ms var(--sv-motion);
+}
+.md-header,.md-tabs { box-shadow:0 8px 28px rgba(12,8,24,.24),inset 0 1px rgba(255,255,255,.08); }
+.md-typeset .admonition,.md-typeset details,.md-typeset .highlight,.md-typeset pre,
+.md-typeset table:not([class]),.md-typeset .tabbed-set {
+  border-radius:14px;
+  box-shadow:var(--sv-shadow-soft);
+  border:1px solid color-mix(in srgb,var(--sv-accent) 20%,transparent);
+}
+.md-typeset .md-button {
+  border-radius:10px;
+  box-shadow:0 8px 22px rgba(184,154,246,.22),inset 0 1px rgba(255,255,255,.36);
+  transition:transform 140ms var(--sv-motion),box-shadow 220ms var(--sv-motion),filter 220ms var(--sv-motion);
+}
+.md-typeset .md-button:hover { transform:translateY(-2px); box-shadow:0 14px 30px rgba(184,154,246,.30),inset 0 1px rgba(255,255,255,.45); }
+.md-typeset a:not(.md-button) { text-decoration-color:color-mix(in srgb,var(--sv-accent) 55%,transparent); text-underline-offset:3px; }
+.md-typeset a:focus-visible,.md-typeset button:focus-visible,.md-typeset input:focus-visible {
+  outline:2px solid var(--sv-accent); outline-offset:3px; border-radius:6px;
+}
+.md-typeset h1,.md-typeset h2,.md-typeset h3 { letter-spacing:-.035em; }
+.md-typeset table:not([class]) th { background:linear-gradient(120deg,#241B34,#1A2637); }
+@media(prefers-reduced-motion:reduce) {
+  .md-header,.md-tabs,.md-sidebar,.md-content,.md-footer,.md-typeset .md-button { transition-duration:.01ms!important; }
+  .md-typeset .md-button:hover { transform:none; }
+}
