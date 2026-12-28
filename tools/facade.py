@@ -9,9 +9,11 @@ from __future__ import annotations
 from contextlib import redirect_stderr, redirect_stdout
 from io import StringIO
 from pathlib import Path
+from threading import RLock
 from typing import Any, Mapping
 
 ROOT = Path(__file__).resolve().parents[1]
+_OUTPUT_CAPTURE_LOCK = RLock()
 
 
 class FacadeError(ValueError):
@@ -40,14 +42,13 @@ def execute(command: str, /, **arguments: Any) -> Any:
         return build_catalog_workspace_from_inputs(dict(source))
 
     if command == "practice.default_store":
-        from tools.practice_journal import default_store_path
-        return default_store_path()
+        return root / "kungen" / "practice.jsonl"
 
     if command == "practice.append":
         from tools.practice_journal import append_session
         try:
             return append_session(
-                arguments.get("store", root / "practice.jsonl"),
+                arguments.get("store", root / "kungen" / "practice.jsonl"),
                 duration_minutes=arguments["duration_minutes"],
                 focus=arguments["focus"],
                 notes=arguments.get("notes", ""),
@@ -59,13 +60,13 @@ def execute(command: str, /, **arguments: Any) -> Any:
 
     if command == "practice.load":
         from tools.practice_journal import load_sessions
-        return load_sessions(arguments.get("store", root / "practice.jsonl"))
+        return load_sessions(arguments.get("store", root / "kungen" / "practice.jsonl"))
 
     if command == "practice.summarize":
         from tools.practice_journal import load_sessions, summarize_sessions
         sessions = arguments.get("sessions")
         if sessions is None:
-            sessions = load_sessions(arguments.get("store", root / "practice.jsonl"))
+            sessions = load_sessions(arguments.get("store", root / "kungen" / "practice.jsonl"))
         if not isinstance(sessions, list):
             raise FacadeError("practice.summarize requires a session list or store path")
         return summarize_sessions(sessions)
@@ -90,7 +91,7 @@ def execute(command: str, /, **arguments: Any) -> Any:
         if command in {"knowledge.verify", "knowledge.show_paths", "knowledge.show_map", "knowledge.search"}:
             output = StringIO()
             error_output = StringIO()
-            with redirect_stdout(output), redirect_stderr(error_output):
+            with _OUTPUT_CAPTURE_LOCK, redirect_stdout(output), redirect_stderr(error_output):
                 if command == "knowledge.verify":
                     code = knowledge.verify()
                 elif command == "knowledge.show_paths":
@@ -119,7 +120,7 @@ def execute(command: str, /, **arguments: Any) -> Any:
         module = __import__(module_name, fromlist=[callable_name])
         output = StringIO()
         error_output = StringIO()
-        with redirect_stdout(output), redirect_stderr(error_output):
+        with _OUTPUT_CAPTURE_LOCK, redirect_stdout(output), redirect_stderr(error_output):
             result = getattr(module, callable_name)()
         if command == "validate.comparative":
             errors = result
