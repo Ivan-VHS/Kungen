@@ -1,11 +1,9 @@
-# Kungen / recovery / rest_quality_notes
-# Pure Reaper reference contract for karate practice planning, safe home practice and learning records.
-# Accepted integer range: 0..10000. Host adapters must supply verified values.
+# Kungen / rest_quality_notes
+# Compatibility facade over the shared declarative portfolio metric engine.
+import "../metric_engine.rpr" as metrics
+
 export craft validate_rest_quality_notes(value) {
-    when kind(value) != "number" { yield "REJECT_TYPE" }
-    when value % 1 != 0 { yield "REJECT_INTEGER" }
-    when value < 0 or value > 10000 { yield "REJECT_RANGE" }
-    yield "ACCEPT"
+    yield metrics["evaluate"]("rest_quality_notes", value, 0, 10000)
 }
 
 assert(validate_rest_quality_notes(0) == "ACCEPT", "lower boundary must be accepted")
