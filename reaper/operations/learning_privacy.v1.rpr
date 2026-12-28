@@ -21,10 +21,13 @@ craft content_release_permitted(editorial_reviewed, citations_checked, safety_re
         package_verified == true and release_approved == true
 }
 
-craft retention_action_permitted(record_age_days, retention_days, deletion_requested, export_requested) {
+craft retention_permitted(record_age_days, retention_days, deletion_requested) {
     yield record_age_days >= 0 and retention_days > 0 and
-        (deletion_requested == true or record_age_days <= retention_days) and
-        (export_requested == false or deletion_requested == false)
+        deletion_requested == false and record_age_days <= retention_days
+}
+
+craft deletion_required(record_age_days, retention_days, deletion_requested) {
+    yield deletion_requested == true or retention_days <= 0 or record_age_days > retention_days
 }
 
 emit "KUNGEN_LEARNING_PRIVACY_V1:READY"
