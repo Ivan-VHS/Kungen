@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import json
 import os
 import shutil
 import subprocess
@@ -30,20 +31,34 @@ def remove_path(path: Path) -> None:
         shutil.rmtree(path)
 
 
+def restore_previous_output(destination: Path, backup: Path, existed_before: bool) -> None:
+    """Restore one output while preserving it if its backup move never began."""
+    has_backup = backup.exists() or backup.is_symlink()
+    if has_backup:
+        remove_path(destination)
+        os.replace(backup, destination)
+    elif not existed_before:
+        remove_path(destination)
+
+
 def recover_interrupted_publication() -> None:
     """Restore the last complete site/archive pair after an interrupted publish."""
     if PUBLISH_COMPLETE.exists():
         remove_path(BACKUP_SITE)
         remove_path(BACKUP_ARCHIVE)
     elif PUBLISH_IN_PROGRESS.exists():
-        remove_path(OFFLINE_SITE)
-        remove_path(ARCHIVE)
-        if BACKUP_SITE.exists() or BACKUP_SITE.is_symlink():
-            os.replace(BACKUP_SITE, OFFLINE_SITE)
-        if BACKUP_ARCHIVE.exists() or BACKUP_ARCHIVE.is_symlink():
-            os.replace(BACKUP_ARCHIVE, ARCHIVE)
+        try:
+            state = json.loads(PUBLISH_IN_PROGRESS.read_text(encoding="utf-8"))
+        except (OSError, UnicodeError, json.JSONDecodeError):
+            state = {}
+        site_existed = state.get("site_existed") is True
+        archive_existed = state.get("archive_existed") is True
+        restore_previous_output(OFFLINE_SITE, BACKUP_SITE, site_existed)
+        restore_previous_output(ARCHIVE, BACKUP_ARCHIVE, archive_existed)
     remove_path(PUBLISH_IN_PROGRESS)
+    remove_path(PUBLISH_IN_PROGRESS.with_suffix(".tmp"))
     remove_path(PUBLISH_COMPLETE)
+    remove_path(PUBLISH_COMPLETE.with_suffix(".tmp"))
 
 
 def main() -> int:
@@ -77,9 +92,14 @@ def main() -> int:
                     archive.write(path, path.relative_to(STAGING_SITE))
 
         # A marker pair makes this two-path publication recoverable after a crash.
-        PUBLISH_IN_PROGRESS.write_text("publishing\\n", encoding="utf-8")
         had_site = OFFLINE_SITE.exists() or OFFLINE_SITE.is_symlink()
         had_archive = ARCHIVE.exists() or ARCHIVE.is_symlink()
+        marker_tmp = PUBLISH_IN_PROGRESS.with_suffix(".tmp")
+        marker_tmp.write_text(json.dumps({
+            "site_existed": had_site,
+            "archive_existed": had_archive,
+        }), encoding="utf-8")
+        os.replace(marker_tmp, PUBLISH_IN_PROGRESS)
         if had_site:
             os.replace(OFFLINE_SITE, BACKUP_SITE)
         if had_archive:
@@ -92,12 +112,8 @@ def main() -> int:
             marker_tmp.write_text("complete\\n", encoding="utf-8")
             os.replace(marker_tmp, PUBLISH_COMPLETE)
         except Exception:
-            remove_path(OFFLINE_SITE)
-            remove_path(ARCHIVE)
-            if BACKUP_SITE.exists() or BACKUP_SITE.is_symlink():
-                os.replace(BACKUP_SITE, OFFLINE_SITE)
-            if BACKUP_ARCHIVE.exists() or BACKUP_ARCHIVE.is_symlink():
-                os.replace(BACKUP_ARCHIVE, ARCHIVE)
+            restore_previous_output(OFFLINE_SITE, BACKUP_SITE, had_site)
+            restore_previous_output(ARCHIVE, BACKUP_ARCHIVE, had_archive)
             remove_path(PUBLISH_IN_PROGRESS)
             remove_path(PUBLISH_COMPLETE)
             raise
