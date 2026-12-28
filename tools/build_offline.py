@@ -50,7 +50,12 @@ def recover_interrupted_publication() -> None:
         try:
             state = json.loads(PUBLISH_IN_PROGRESS.read_text(encoding="utf-8"))
         except (OSError, UnicodeError, json.JSONDecodeError):
-            state = {}
+            # A damaged marker must not cause us to delete a last-known-good
+            # output. Prefer preserving existing paths when prior state is unknown.
+            state = {
+                "site_existed": BACKUP_SITE.exists() or OFFLINE_SITE.exists(),
+                "archive_existed": BACKUP_ARCHIVE.exists() or ARCHIVE.exists(),
+            }
         site_existed = state.get("site_existed") is True
         archive_existed = state.get("archive_existed") is True
         restore_previous_output(OFFLINE_SITE, BACKUP_SITE, site_existed)
