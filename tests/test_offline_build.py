@@ -24,6 +24,12 @@ class OfflineBuildTests(unittest.TestCase):
             patch.object(build_offline, "DIST", self.dist),
             patch.object(build_offline, "OFFLINE_SITE", self.site),
             patch.object(build_offline, "ARCHIVE", self.archive),
+            patch.object(build_offline, "STAGING_SITE", self.dist / ".offline-staging"),
+            patch.object(build_offline, "STAGING_ARCHIVE", self.dist / ".kungen-offline.zip.tmp"),
+            patch.object(build_offline, "BACKUP_SITE", self.dist / ".offline-previous"),
+            patch.object(build_offline, "BACKUP_ARCHIVE", self.dist / ".kungen-offline.zip.previous"),
+            patch.object(build_offline, "PUBLISH_IN_PROGRESS", self.dist / ".offline-publish-in-progress"),
+            patch.object(build_offline, "PUBLISH_COMPLETE", self.dist / ".offline-publish-complete"),
         ]
         for item in self.patches:
             item.start()
@@ -54,6 +60,27 @@ class OfflineBuildTests(unittest.TestCase):
         self.assertEqual((self.site / "index.html").read_text(encoding="utf-8"),
                          "<h1>previous</h1>")
         self.assertEqual(self.archive.read_bytes(), previous_archive)
+
+    def test_interrupted_publish_restores_previous_site_and_archive(self) -> None:
+        backup_site = self.dist / ".offline-previous"
+        backup_archive = self.dist / ".kungen-offline.zip.previous"
+        self.site.mkdir()
+        (self.site / "index.html").write_text("<h1>incomplete</h1>", encoding="utf-8")
+        backup_site.mkdir()
+        (backup_site / "index.html").write_text("<h1>previous</h1>", encoding="utf-8")
+        self.archive.write_bytes(b"incomplete archive")
+        backup_archive.write_bytes(b"previous archive")
+        (self.dist / ".offline-publish-in-progress").write_text("publishing\\n", encoding="utf-8")
+
+        with patch.object(build_offline.subprocess, "run",
+                          side_effect=subprocess.CalledProcessError(1, ["mkdocs"])):
+            with self.assertRaises(subprocess.CalledProcessError):
+                build_offline.main()
+
+        self.assertEqual((self.site / "index.html").read_text(encoding="utf-8"),
+                         "<h1>previous</h1>")
+        self.assertEqual(self.archive.read_bytes(), b"previous archive")
+        self.assertFalse((self.dist / ".offline-publish-in-progress").exists())
 
     def test_success_publishes_site_and_archive_from_staging(self) -> None:
         self.site.mkdir()
