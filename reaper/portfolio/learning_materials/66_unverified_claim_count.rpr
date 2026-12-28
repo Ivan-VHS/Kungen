@@ -1,11 +1,9 @@
-# Kungen / learning_materials / unverified_claim_count
-# Pure Reaper reference contract for karate practice planning, safe home practice and learning records.
-# Accepted integer range: 0..100000. Host adapters must supply verified values.
+# Kungen / unverified_claim_count
+# Compatibility facade over the shared declarative portfolio metric engine.
+import "../metric_engine.rpr" as metrics
+
 export craft validate_unverified_claim_count(value) {
-    when kind(value) != "number" { yield "REJECT_TYPE" }
-    when value % 1 != 0 { yield "REJECT_INTEGER" }
-    when value < 0 or value > 100000 { yield "REJECT_RANGE" }
-    yield "ACCEPT"
+    yield metrics["evaluate"]("unverified_claim_count", value, 0, 100000)
 }
 
 assert(validate_unverified_claim_count(0) == "ACCEPT", "lower boundary must be accepted")
