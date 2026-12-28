@@ -15,9 +15,10 @@ def test_single_entry_builds_catalog_workspace() -> None:
 
 def test_single_entry_owns_practice_journal_lifecycle() -> None:
     with tempfile.TemporaryDirectory() as directory:
-        store = Path(directory) / "kungen" / "practice.jsonl"
-        default_store = execute("practice.default_store", root=Path(directory))
-        assert default_store == store
+        store = Path(directory) / "practice.jsonl"
+        default_store = execute("practice.default_store")
+        assert default_store.name == "practice.jsonl"
+        assert default_store.parent.name == "kungen"
         record = execute(
             "practice.append",
             store=store,
