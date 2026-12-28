@@ -1,66 +1,95 @@
-# Kungen
+# 空手道学习资料库 / 原创训练方法
 
-<p align="center"><strong>空手道手册、原创训练方法与数字学习资料库。</strong></p>
-<p align="center">[English (US)](README.md) · [Українська](README.uk.md) · [简体中文](README.zh-CN.md) · [Русский](README.ru.md)</p>
+<p align="center"><strong>Kungen 是结构化的空手道学习资料库，将有来源支持的术语和历史材料与原创教学说明、练习笔记和训练进阶建议明确区分。</strong></p>
+<p align="center">[English (US)](README.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [简体中文](README.zh-CN.md)</p>
+<p align="center"><sub>SOVEREIGN EDITION 2027 · KARATE LEARNING ARCHIVE</sub></p>
 
-<p align="center"><img src="docs/assets/editorial/kungen-brandboard-v3.svg" alt="Kungen visual identity preview" width="100%"></p>
+## 1. 🜏 本体契约
 
-[Project Atlas](https://cdn.jsdelivr.net/gh/Ivan-VHS/Kungen@main/PROJECT_ATLAS.html) · [Manifest](project-atlas/atlas.json) · [Atlas builder](tools/project_atlas.py)
+阅读和手册构建属于本地仓库工作流。文档化构建使用 Python 和仓库内容/资源；无需云账户。这不是官方协会、认证机构或经过验证的传承注册系统。
 
-## 项目概览
+## 2. ⚔️ 主权宣言
 
-Kungen 通过结构化课程、技术参考、训练笔记、视觉图谱和数字手册来组织空手道学习。其编辑体系明确区分既定术语和有来源支持的历史材料，以及原创教学说明、个人解读和训练进阶建议。仓库支持在线阅读和离线手册生成。
+- 区分既定术语、有引用的历史资料和原创解释。
+- 技术条目附带来源、前置条件和安全上下文。
+- 搭档训练必须建立在同意和监督之上。
+- 不从数字学习进度推断段位或教学资格。
+- 离线手册必须可追溯到源页面和资源。
 
-## 学习领域
+## 3. 🩸 血契规范
 
-- 用于结构化学习的课程计划和学习地图。
-- Kihon、kata、bunkai、kumite、站姿、姿态和动作研究参考资料。
-- 技术图谱、编辑模板和视觉学习材料。
-- 训练笔记和循序渐进的练习记录。
-- 在线文档与离线手册构建。
+当前：课程地图、kihon/kata/bunkai/kumite 参考、技术图谱和离线手册流程。下一阶段：更严格的来源追踪、更易访问的学习路径和编辑审查。Ω：形成可追溯的学习资料库，每个练习条目都说明来源、适用范围、前置条件和安全边界。
 
-## 建议学习路径
+## 4. 🔮 Ω 阶段路线图
 
-通过学习地图选择学习主题，并在练习前阅读对应技术参考。将术语、历史背景和个人解读清楚区分。对于每项技术，检查来源、前置要求、安全说明和关联资料。将个人观察记录为学习笔记，而不是适用于所有流派或传承的普遍结论。构建手册时，应检查生成内容中的链接、图像和引用是否完整。
+离线手册由 Python 脚本从仓库内容构建。不宣称原生自举编译器或独立二进制应用。
 
-1. 选择课程主题并阅读对应的参考页面。
-2. 检查前置要求、术语、来源和安全说明。
-3. 只在自身经验和现有监督范围内进行练习。
-4. 记录观察，并结合来源材料进行复核。
+## 5. ⚙️ 自举链
 
-## 架构与编辑原则
-
-课程和方法文档组织学习路径；技术参考描述概念和练习材料；视觉图谱提供编辑和教学上下文；手册构建流程将选定内容整理为离线出版物。该仓库是原创学习资料库，并非官方协会或认证体系。既定空手道术语和有来源支持的历史资料，必须与原创解释和提出的训练方法区分开来。
-
-## 构建离线手册
-
-~~~sh
 python -m pip install -r requirements.txt
 python tools/build_offline.py
+
+~~~sh
+| 未经证实的技术主张 | 区分引用内容与作者解释，并保留流派/来源背景。 | 仓库页面不等于协会认可。 |
+| 无监督的搭档练习 | 标明前置条件、同意、防护装备和监督要求。 | 数字阅读无法监督实际训练。 |
+| 离线引用损坏 | 验证导航、图片路径和生成后的手册内容。 | 构建成功不等于技术准确性认证。 |
 ~~~
 
-离线输出写入 `dist/offline`。构建完成后，请检查该目录，确认出版内容包含预期页面和资源。
+## 6. 🛡️ 威胁模型矩阵
 
-## 内容质量与安全
+运行离线手册构建，并从读者角度检查导航、图片路径、引用、排版和安全警示。编辑审查与合格教练指导不能由构建测试替代。
 
-高质量的参考页面应说明适用范围、前置条件、术语、资料来源和安全背景。历史性陈述应附有引用，不应将某个流派的做法描述为普遍标准。若视觉示例并非权威技术标准，应明确标记为示意图。请从读者角度检查离线手册：导航、图片路径、排版、链接目标以及重要警告是否仍然醒目。
+## 7. 📐 一致性向量
 
-如果训练说明可能被误解为无需监督的高风险练习，应明确适用水平和所需监督。教育内容应鼓励安全练习并尊重训练伙伴。
+python -m pip install -r requirements.txt
+python tools/build_offline.py
 
-## 状态与负责任的使用
+~~~sh
+将技术标题/路径、术语、来源引用和安全说明一起保留。本文不宣称存在通用的数字技术错误方言。
+~~~
 
-Kungen 是个人学习和参考系统，并非官方协会、认证机构，也不声称拥有经过认证的传承体系。技术说明属于教育材料，不能替代合格教练的面对面指导。需要搭档的训练、摔投、关节控制、对练及其他高风险练习，必须在适当监督、双方同意、防护措施和合适环境下进行。完成数字课程并不代表获得段位、资质或教学资格。
+命令定义验证路径，并非通用通过率保证。CI 状态属于精确 commit。
 
-Kungen 用于支持谨慎的学习、反思和学习材料整理。它不能替代合格教练、负责任的道场或搭档训练所需的判断力。
+## 8. 🗣️ 错误方言
 
-## 参与贡献
+课程页面、技术记录、视觉图谱和离线出版物是相互关联的内容界面。技术记录应保留来源身份和前置条件；生成手册是出版产物，不是独立真理来源。
 
-贡献应提升内容清晰度、可追溯性、可访问性和学习安全。历史或技术性陈述应引用来源；原创解读应标记为作者内容。课程结构、技术条目和视觉资源的改动应便于审查。未经许可，不要发布可识别训练伙伴身份的视频或私人照片。不要宣称认证、官方隶属关系、已验证传承或保证的自卫效果。
+保留主题、技术标识、来源引用、前置条件和安全上下文。若条目没有稳定机器代码，应保留其标题与路径，不要虚构代码。
 
-## 文档
+## 9. 🧬 ABI / 类型代数
 
-[核心方法](docs/method/core-methodology.md) · [学习地图](docs/curriculum/learning-map.md) · [训练安全](docs/safety/safeguarding.md) · [文档](docs/) · [Reaper handbook-integrity 集成](reaper-ops/handbook_integrity.rpr) · [集成契约](reaper-ops/README.md) · [许可证](LICENSE) · [许可与协作](LICENSING_AND_COLLABORATION.md)
+Dark Architect / Dojo Archive：墨黑编辑表面、纸白教学内容、克制的红/黄铜索引和精确图示；不使用段位或权威的装饰性声明。
+
+## 10. ⏳ 时间锚点
+
+- Anchor date: **2026-12-28**
+- Baseline commit: `98507720f189895880ee32d6a46c03b9db3d26e891c81e833753dcbdc0ed63b1`
+- Git tree object: `4f8b786ff938f3b22078a9709fb0cab78f6faa264d86e797fcafd7aa4385e766`
+
+Commit 和 Git tree ID 标识精确基线快照，是原生 Git 对象 ID，不是虚构的 SHA-3 摘要。
+
+## 11. 🎭 美学原型
+
+Kungen 是独立学习资料库。Reaper 可辅助检查手册完整性，但 Reaper 和数字课程都不能替代面对面指导或负责任的道场。
+
+## 12. 🔄 生态共生
+
+不宣称官方协会身份。不宣称段位或认证。不保证自卫效果。没有同意和监督不进行搭档练习。不把未核实的历史陈述伪装成普遍教义。
+
+## 13. 🪦 反模式墓园
+
+Apache License 2.0。保留 LICENSE、NOTICE 和第三方资源署名。照片、视频、字体、图表和其他媒体可能具有独立权利及许可要求。
+
+## 14. 📜 许可证即契约
+
+[核心方法](docs/method/core-methodology.md) · [学习地图](docs/curriculum/learning-map.md) · [训练安全](docs/safety/safeguarding.md) · [Reaper 手册完整性集成](reaper-ops/handbook_integrity.rpr)
+
+## 15. ✍️ 作者签名
+
+仓库所有者 / 维护者标识：`Ivan-VHS`。本文不声明个人 GPG 指纹；请通过 GitHub 元数据核验签名。
+
+**Maintainer seal:** Ivan-VHS · Kungen · Sovereign Edition 2027
 
 ---
 
-<p align="center"><sub>Kungen · Karate learning library · Editorially traceable material · Four languages</sub></p>
+<p align="center"><sub>Study with discipline. Verify the source. Train with control.</sub></p>
