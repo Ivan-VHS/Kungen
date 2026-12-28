@@ -1,66 +1,95 @@
 # Kungen
 
-<p align="center"><strong>A karate handbook, authored training method, and digital learning library.</strong></p>
-<p align="center">[English (US)](README.md) · [Українська](README.uk.md) · [简体中文](README.zh-CN.md) · [Русский](README.ru.md)</p>
+<p align="center"><strong>KARATE LEARNING ARCHIVE / AUTHORED TRAINING METHOD</strong></p>
+<p align="center">[English (US)](README.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [简体中文](README.zh-CN.md)</p>
+<p align="center"><sub>SOVEREIGN EDITION 2027 · KARATE LEARNING ARCHIVE</sub></p>
 
-<p align="center"><img src="docs/assets/editorial/kungen-brandboard-v3.svg" alt="Kungen visual identity preview" width="100%"></p>
+## 1. 🜏 ONTOLOGICAL CONTRACT
 
-[Project Atlas](https://cdn.jsdelivr.net/gh/Ivan-VHS/Kungen@main/PROJECT_ATLAS.html) · [Manifest](project-atlas/atlas.json) · [Atlas builder](tools/project_atlas.py)
+Kungen is a structured karate learning archive that separates sourced terminology and historical material from authored explanation, practice notes, and proposed training progressions.
 
-## Overview
+## 2. ⚔️ SOVEREIGNTY DECLARATION
 
-Kungen organizes karate study through a structured curriculum, technique references, training notes, visual atlases, and a digital handbook. Its editorial model distinguishes established terminology and sourced historical material from authored teaching notes, interpretations, and practice progressions. The repository supports both online reading and a generated offline handbook.
+Reading and handbook generation are local repository workflows. The documented build uses Python and the repository's content/assets; no cloud account is required. This is not an official federation, certification authority, or authenticated lineage register.
 
-## Learning areas
+## 3. 🩸 BLOOD PACT SPEC
 
-- Curriculum plans and a learning map for structured study.
-- Kihon, kata, bunkai, kumite, stance, posture, and movement-study references.
-- Technique atlases, editorial templates, and visual learning material.
-- Training notes and progression-oriented practice records.
-- Online documentation and an offline handbook build.
+- Keep established terminology, cited history, and original interpretation distinguishable.
+- Attach source, prerequisite, and safety context to technique entries.
+- Treat partner practice as consent-based and supervised.
+- Do not infer rank or teaching permission from digital progression.
+- Keep the offline handbook traceable to its source pages and assets.
 
-## Suggested study path
+## 4. 🔮 STAGE Ω ROADMAP
 
-Use the learning map to choose a study area, then read the relevant technique reference before practising. Keep terminology, historical context, and personal interpretation distinct. For a technique entry, check its source references, prerequisites, safety notes, and related material. Record observations as learning notes, not as universal claims about every school or lineage. When building the handbook, verify that links, images, and references are present in the generated output.
+Current: curriculum map, kihon/kata/bunkai/kumite references, technique atlases, and offline handbook workflow. Next: stronger source provenance, accessible learning paths, and editorial review. Ω: a traceable learning library where each practice entry states origin, scope, prerequisites, and safety boundaries.
 
-1. Choose a curriculum topic and read its reference page.
-2. Review prerequisites, terminology, sources, and safety notes.
-3. Practise only within your experience and the supervision available.
-4. Record observations and review them against the source material.
+## 5. ⚙️ BOOTSTRAP CHAIN
 
-## Architecture and editorial model
-
-The curriculum and method documents organize the learning path; technique references describe concepts and practice material; visual atlases provide editorial and instructional context; the handbook build assembles selected material into an offline publication. The repository is an authored learning library, not an official federation or certification system. Established karate terminology and cited history should remain distinguishable from original explanations and proposed training methods.
-
-## Build the offline handbook
+The offline handbook is assembled from repository content with Python scripts. There is no claim of a native self-hosting compiler or standalone binary application.
 
 ~~~sh
 python -m pip install -r requirements.txt
 python tools/build_offline.py
 ~~~
 
-The offline output is written to `dist/offline`. Review that directory after the build and verify that the publication contains the expected pages and assets.
+## 6. 🛡️ THREAT MODEL MATRIX
 
-## Content quality and safety
+| Unsupported technique claim | Separate cited material from author interpretation; preserve lineage/source context. | A repository page is not federation approval. |
+| Unsupervised partner practice | Show prerequisites, consent, protective gear, and supervision guidance. | Digital reading cannot supervise physical practice. |
+| Broken offline references | Validate page links, image paths and generated handbook output. | Build success does not certify technique accuracy. |
 
-A useful reference page should state its scope, prerequisites, terminology, source basis, and safety context. Keep historical claims cited and avoid presenting one school's variation as universal. Visual examples should be labelled as illustrative where they are not a definitive technical standard. Review the offline handbook as a reader would: check navigation, image paths, typography, link targets, and whether important warnings remain visible.
+## 7. 📐 CONFORMANCE VECTORS
 
-Where training guidance could be misread as an instruction for unsupervised high-risk activity, clarify the intended level and required supervision. Educational content should encourage safe practice and respect for training partners.
+Run the offline handbook build and inspect the generated publication as a reader: navigation, image paths, citations, typography and safety notices. Editorial checks and qualified instruction remain separate from build tests.
 
-## Status and responsible use
+~~~sh
+python -m pip install -r requirements.txt
+python tools/build_offline.py
+~~~
 
-Kungen is a personal learning and reference system, not an official federation, certification authority, or claim of authenticated lineage. Technique descriptions are educational material and cannot replace qualified in-person instruction. Partner-dependent drills, throws, joint controls, sparring, and other higher-risk practice require suitable supervision, consent, protective measures, and an appropriate training environment. Do not infer rank, qualification, or permission to teach from completion of a digital curriculum.
+Commands define a verification route, not a universal pass-rate guarantee. CI belongs to the exact commit.
 
-Kungen is intended to support careful study, reflection, and organization of learning material. It does not replace a qualified instructor, a responsible dojo, or the judgement required for partner practice.
+## 8. 🗣️ ERROR DIALECT
 
-## Contributing
+Keep the technique title/path, terminology, source references, and safety note together. No universal numeric technique-error dialect is claimed.
 
-Contributions should improve clarity, traceability, accessibility, and safe learning. Cite sources for historical or technical assertions; label original interpretations as authored material. Keep changes to curriculum structure, technique content, and visual assets reviewable. Do not publish identifiable training-partner footage or private photographs without permission. Avoid claims of certification, official affiliation, lineage authentication, or guaranteed self-defence outcomes.
+Preserve topic, technique identifier, source reference, prerequisite, and safety context. If an entry has no stable machine code, keep its title and path rather than inventing one.
 
-## Documentation
+## 9. 🧬 ABI / TYPE ALGEBRA
 
-[Core methodology](docs/method/core-methodology.md) · [Learning map](docs/curriculum/learning-map.md) · [Training safety](docs/safety/safeguarding.md) · [Documentation](docs/) · [Reaper handbook-integrity integration](reaper-ops/handbook_integrity.rpr) · [Integration contract](reaper-ops/README.md) · [License](LICENSE) · [Licensing & collaboration](LICENSING_AND_COLLABORATION.md)
+Curriculum pages, technique records, visual atlases, and the offline publication are linked content surfaces. A technique record should retain source identity and prerequisites; a generated handbook is a publication artifact, not a separate source of truth.
+
+## 10. ⏳ TEMPORAL ANCHOR
+
+- Anchor date: **2026-12-28**
+- Baseline commit: `98507720f189895880ee32d6a46c03b9db3d26e891c81e833753dcbdc0ed63b1`
+- Git tree object: `4f8b786ff938f3b22078a9709fb0cab78f6faa264d86e797fcafd7aa4385e766`
+
+Commit and Git tree IDs identify the exact baseline snapshot; they are native Git object IDs, not a fabricated SHA-3 digest.
+
+## 11. 🎭 AESTHETIC ARCHETYPE
+
+Dark Architect / Dojo Archive: ink-black editorial surfaces, paper-white instruction, restrained red or brass indexing, precise diagrams, and no ornamental claim of rank or authority.
+
+## 12. 🔄 ECOSYSTEM SYMBIOSIS
+
+Kungen is a standalone learning archive. Reaper may assist with handbook-integrity checks, but neither Reaper nor the digital curriculum replaces in-person instruction or a responsible dojo.
+
+## 13. 🪦 ANTI-PATTERNS GRAVEYARD
+
+No official federation claim. No rank or certification claim. No guaranteed self-defence result. No partner drill without consent and supervision. No unsourced historical claim disguised as universal doctrine.
+
+## 14. 📜 LICENSE AS COVENANT
+
+Apache License 2.0. Preserve LICENSE, NOTICE, and third-party asset attribution. Photos, footage, fonts, diagrams, and other media may carry separate rights and permissions.
+
+## 15. ✍️ AUTHORIAL SIGNATURE
+
+Repository owner / maintainer handle: `Ivan-VHS`. No personal GPG fingerprint is asserted; verify commit signatures through GitHub metadata.
+
+**Maintainer seal:** Ivan-VHS · Kungen · Sovereign Edition 2027
 
 ---
 
-<p align="center"><sub>Kungen · Karate learning library · Editorially traceable material · Four languages</sub></p>
+<p align="center"><sub>Study with discipline. Verify the source. Train with control.</sub></p>
