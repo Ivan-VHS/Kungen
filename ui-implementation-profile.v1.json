@@ -1,0 +1,64 @@
+{
+  "schema": "ivhs.ui-implementation-profile.v1",
+  "version": "1.0.0",
+  "repository": "Ivan-VHS/Kungen",
+  "product": "Kungen Karate Handbook",
+  "status": "existing-editorial-site",
+  "primary_surface": "mkdocs.yml + docs/assets/css/kungen.css",
+  "renderer": {
+    "framework": "Material for MkDocs",
+    "language": "Markdown + YAML + CSS for the documentation site only",
+    "platform": "Responsive static site with offline mode",
+    "maturity": "implemented"
+  },
+  "supporting_stack": [
+    "MkDocs",
+    "Material for MkDocs",
+    "strict documentation build",
+    "offline plugin",
+    "JSON Schema checks",
+    "SVG identity assets"
+  ],
+  "shared_contracts": [
+    "Ivan-VHS/Reaper:docs/UI_ECOSYSTEM_REWORK_V1.md",
+    "Ivan-VHS/Reaper:schemas/ivhs-ui-implementation-profile.v1.schema.json",
+    "Kungen source/provenance and practice-safety rules"
+  ],
+  "reuse_from": [
+    {
+      "repository": "Ivan-VHS/Reaper",
+      "contract": "shared visual hierarchy, typography and accessibility review standard",
+      "mode": "policy"
+    },
+    {
+      "repository": "Ivan-VHS/Kaskad",
+      "contract": "research citation and epistemic-provenance presentation patterns where appropriate",
+      "mode": "versioned-data"
+    }
+  ],
+  "owned_surfaces": [
+    "handbook navigation",
+    "technique library",
+    "kata and bunkai reading",
+    "visual technique atlas",
+    "editorial identity",
+    "training safety callouts"
+  ],
+  "guardrails": [
+    "Keep Kungen exclusively about karate and supporting handbook tooling.",
+    "Separate sourced history, personal observations and Kungen-authored concepts.",
+    "Do not claim official lineage, certification or unsupported training benefits.",
+    "Preserve offline reading and image/video provenance."
+  ],
+  "next_steps": [
+    "Refine the existing Quiet Prism editorial system rather than replacing it with the portfolio's yellow palette.",
+    "Improve technique-page reading hierarchy, responsive tables and image-caption/provenance blocks.",
+    "Keep dark and light modes distinct and readable."
+  ],
+  "validation": [
+    "Run mkdocs build --strict.",
+    "Run repository content/schema checks.",
+    "Test phone, tablet and desktop reading widths.",
+    "Check keyboard navigation, contrast, reduced motion and offline page assets."
+  ]
+}
