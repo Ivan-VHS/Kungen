@@ -35,7 +35,8 @@
       "canonical_document": "docs/method/stance-triad-bull-katana-kaku.md",
       "illustrations": [
         "docs/assets/techniques/16-stance-triad-overview.svg",
-        "docs/assets/techniques/17-bull-bamboo-ditch-river.svg"
+        "docs/assets/techniques/17-bull-bamboo-ditch-river.svg",
+        "docs/assets/techniques/20-shotokan-karateka-stance-study.svg"
       ],
       "doctrine_role": "learning_overlay"
     },
@@ -72,7 +73,8 @@
       "canonical_document": "docs/method/stance-triad-bull-katana-kaku.md",
       "illustrations": [
         "docs/assets/techniques/16-stance-triad-overview.svg",
-        "docs/assets/techniques/18-katana-zero-geometry.svg"
+        "docs/assets/techniques/18-katana-zero-geometry.svg",
+        "docs/assets/techniques/20-shotokan-karateka-stance-study.svg"
       ],
       "doctrine_role": "learning_overlay"
     },
@@ -105,7 +107,8 @@
       "canonical_document": "docs/method/stance-triad-bull-katana-kaku.md",
       "illustrations": [
         "docs/assets/techniques/16-stance-triad-overview.svg",
-        "docs/assets/techniques/19-kaku-3x3x8x6.svg"
+        "docs/assets/techniques/19-kaku-3x3x8x6.svg",
+        "docs/assets/techniques/20-shotokan-karateka-stance-study.svg"
       ],
       "doctrine_role": "learning_overlay"
     }
