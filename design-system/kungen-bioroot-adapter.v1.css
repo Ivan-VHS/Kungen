@@ -1,0 +1,62 @@
+/* KUNGEN Bioroot / Quiet Prism — product-scoped palette adapter. */
+body[data-kungen-surface="dojo"] {
+  color-scheme: light;
+  --bg: #F6F5F2;
+  --panel: #FFFFFF;
+  --line: rgba(58,36,84,.22);
+  --text: #111116;
+  --muted: #65616C;
+  --accent: #3A2454;
+  background: var(--bg);
+  color: var(--text);
+}
+body[data-kungen-surface="dojo"] .top {
+  background: rgba(246,245,242,.94);
+  border-bottom-color: var(--line);
+  box-shadow: 0 10px 30px rgba(17,17,22,.07);
+}
+body[data-kungen-surface="dojo"] .brand { color: var(--text); }
+body[data-kungen-surface="dojo"] .brand small,
+body[data-kungen-surface="dojo"] .intro { color: var(--muted); }
+body[data-kungen-surface="dojo"] .top a,
+body[data-kungen-surface="dojo"] .eyebrow,
+body[data-kungen-surface="dojo"] .stat b { color: var(--accent); }
+body[data-kungen-surface="dojo"] .stat,
+body[data-kungen-surface="dojo"] input,
+body[data-kungen-surface="dojo"] .filter,
+body[data-kungen-surface="dojo"] .grid .card {
+  background: #FFFFFF;
+  color: var(--text);
+  border-color: var(--line);
+  box-shadow: 0 7px 22px rgba(17,17,22,.055);
+}
+body[data-kungen-surface="dojo"] .filter { color: var(--accent); }
+body[data-kungen-surface="dojo"] .filter[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #FFFFFF;
+}
+body[data-kungen-surface="dojo"] .grid .card { border-radius: 18px; }
+body[data-kungen-surface="dojo"] .grid .card .pill {
+  background: #F6F5F2;
+  border: 1px solid var(--line);
+  color: var(--accent);
+}
+body[data-kungen-surface="dojo"] .grid .card .action {
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  color: var(--accent);
+}
+body[data-kungen-surface="dojo"] .grid .card a.action {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #FFFFFF;
+}
+body[data-kungen-surface="dojo"] .grid .card button.action.secondary {
+  background: #F6F5F2;
+  color: var(--accent);
+}
+body[data-kungen-surface="dojo"] :where(a,button,input):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
