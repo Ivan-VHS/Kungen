@@ -1,6 +1,6 @@
 # Единый стандарт документации Kungen
 
-**Общий нормативный источник:** [Ivan-VHS Unified Documentation and Semantics Standard v1.2](https://github.com/Ivan-VHS/DAK/blob/main/docs/UNIFIED_DOCUMENTATION_STANDARD.md).
+**Общий нормативный источник:** [Ivan-VHS Unified Documentation and Semantics Standard v1.3](https://github.com/Ivan-VHS/DAK/blob/main/docs/UNIFIED_DOCUMENTATION_STANDARD.md).
 
 Этот документ адаптирует общий стандарт к учебнику Kungen. Он не превращает карате в программный проект и не заменяет доктрину школы, учебную программу, источники или очную проверку преподавателя.
 
