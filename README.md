@@ -1,8 +1,10 @@
 # KUNGEN — Okinawan New-School Shotokan
 
-<!-- README_LANGUAGE_SWITCHER -->
-**Read this in:** [English](README.md) · [简体中文](README.zh-CN.md) · [Русский](README.ru.md) · [Українська](README.uk.md)
-<!-- /README_LANGUAGE_SWITCHER -->
+> **Project Atlas:** [Interactive module explorer](PROJECT_ATLAS.html) · [Architecture map](PROJECT_ATLAS.md) · [Control Center](control-center/index.html)
+
+
+<p align="center"><strong>A karate handbook, authored training method, and digital learning library.</strong></p>
+<p align="center">[English](README.md) · [简体中文](README.zh-CN.md) · [Русский](README.ru.md) · [Українська](README.uk.md)</p>
 
 ![KUNGEN — Okinawan New-School Shotokan method and digital textbook](docs/uiux/hero.svg)
 
