@@ -1,0 +1,58 @@
+{
+  "schema": "dind.movement-reference.v1",
+  "version": 1,
+  "owner": "Ivan-VHS/Kungen",
+  "consumer": "Ivan-VHS/DIND",
+  "status": "specified-reference-data-contract-no-live-pose-exporter",
+  "records": {
+    "identity": [
+      "reference_id",
+      "title",
+      "source_document",
+      "source_revision",
+      "authorship"
+    ],
+    "movement_context": [
+      "technique_id",
+      "stance_id",
+      "phase_id",
+      "view",
+      "facing",
+      "environment"
+    ],
+    "optional_pose": [
+      "joint_landmarks",
+      "root_orientation",
+      "contact_points",
+      "reference_image_id"
+    ],
+    "review": [
+      "review_status",
+      "reviewer_role",
+      "review_date",
+      "notes"
+    ]
+  },
+  "review_status": [
+    "authored-reference",
+    "instructor-reviewed",
+    "unreviewed",
+    "superseded"
+  ],
+  "units": {
+    "joint_coordinates": "source-declared; must not be assumed",
+    "angles": "source-declared degrees or radians; conversion must be explicit",
+    "time": "source-declared; no default frame rate"
+  },
+  "policy": {
+    "use": "visual-reference-for-fictional-character-blocking-and-educational-context",
+    "no_medical_or_biomechanical_certification": true,
+    "no_automatic_motion_reconstruction_from_text": true,
+    "preserve_authorship_and_revision_provenance": true
+  },
+  "boundaries": [
+    "An educational technique description is not a measured motion-capture dataset.",
+    "Instructor review applies only to the referenced material and does not certify a rendered character.",
+    "DIND must visually review the final animation and preserve safe, physically plausible motion limits."
+  ]
+}
