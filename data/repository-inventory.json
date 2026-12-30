@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-22",
-  "source_commit": "f644aaadb92ba14748eb1a03253d1ddf35e2cbdb855b78f9877a2a0a6892eebf",
-  "description": "Current Git-tracked file inventory for KUNGEN. Update it in the same pull request whenever a file is added, removed, renamed or moved.",
+  "as_of": "2026-12-30",
+  "source_commit": "d2e6ddf1d98e5396e3afb89810a7a9a4b47cf1289c3136373e54283ae5b042b8",
+  "description": "Curated Git-tracked inventory of handbook, data, diagram, workflow and tooling assets. Update this list in the same pull request whenever a listed file is added, removed, renamed or moved.",
   "baseline_summary": {
     "git_tree_entries_before": 153,
     "files_before_change": 125,
@@ -12,18 +12,18 @@
     "markdown_after_change": 87
   },
   "categories": {
-    ".github": 6,
+    ".github": 7,
     "architecture": 1,
     "project": 4,
     "LICENSE": 1,
-    "data": 7,
+    "data": 9,
     "governance": 7,
-    "assets": 25,
+    "assets": 29,
     "audit": 1,
     "curriculum": 4,
     "design": 7,
     "education": 1,
-    "method": 24,
+    "method": 25,
     "philosophy": 1,
     "practice": 2,
     "recognition": 3,
@@ -36,18 +36,19 @@
     "requirements.txt": 1,
     "templates": 3,
     "tools": 3,
-    "operations": 5
+    "operations": 7
   },
   "kinds": {
-    "json": 8,
+    "json": 10,
     "sh": 1,
-    "yml": 5,
-    "md": 92,
+    "yml": 6,
+    "md": 93,
     "extensionless": 1,
     "css": 1,
-    "svg": 24,
+    "svg": 28,
     "txt": 1,
-    "py": 3
+    "py": 3,
+    "rpr": 2
   },
   "files": [
     {
@@ -67,6 +68,11 @@
     },
     {
       "path": ".github/workflows/publish-handbook.yml",
+      "area": ".github",
+      "kind": "yml"
+    },
+    {
+      "path": ".github/workflows/reaper-migration-fixtures.yml",
       "area": ".github",
       "kind": "yml"
     },
@@ -122,6 +128,16 @@
     },
     {
       "path": "data/schemas/readiness.schema.json",
+      "area": "data",
+      "kind": "json"
+    },
+    {
+      "path": "data/schemas/stance-semantic-tags.schema.json",
+      "area": "data",
+      "kind": "json"
+    },
+    {
+      "path": "data/stance-semantic-tags.v1.json",
       "area": "data",
       "kind": "json"
     },
@@ -252,6 +268,26 @@
     },
     {
       "path": "docs/assets/patterns/prism-facets.svg",
+      "area": "assets",
+      "kind": "svg"
+    },
+    {
+      "path": "docs/assets/techniques/16-stance-triad-overview.svg",
+      "area": "assets",
+      "kind": "svg"
+    },
+    {
+      "path": "docs/assets/techniques/17-bull-bamboo-ditch-river.svg",
+      "area": "assets",
+      "kind": "svg"
+    },
+    {
+      "path": "docs/assets/techniques/18-katana-zero-geometry.svg",
+      "area": "assets",
+      "kind": "svg"
+    },
+    {
+      "path": "docs/assets/techniques/19-kaku-3x3x8x6.svg",
       "area": "assets",
       "kind": "svg"
     },
@@ -452,6 +488,11 @@
     },
     {
       "path": "docs/method/soft-power-contour.md",
+      "area": "method",
+      "kind": "md"
+    },
+    {
+      "path": "docs/method/stance-triad-bull-katana-kaku.md",
       "area": "method",
       "kind": "md"
     },
@@ -689,6 +730,16 @@
       "path": "README.md",
       "area": "project",
       "kind": "md"
+    },
+    {
+      "path": "reaper-ops/stance_semantic_integrity.rpr",
+      "area": "operations",
+      "kind": "rpr"
+    },
+    {
+      "path": "reaper-ops/test_stance_semantic_integrity.rpr",
+      "area": "operations",
+      "kind": "rpr"
     },
     {
       "path": "REPOSITORY_ORDER.md",
