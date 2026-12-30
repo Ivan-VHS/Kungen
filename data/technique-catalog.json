@@ -2,7 +2,7 @@
   "schema_version": 1,
   "system": "Kungen",
   "status": "draft-catalog",
-  "editorial_note": "Все записи — кандидаты номенклатуры. Новые 148 элементов Low Transition Study представляют авторские бесконтактные учебные вариации видимых мотивов эскиза, а не 148 подтверждённых исторических боевых техник. Требуется очная преподавательская проверка названий, формы и допуска.",
+  "editorial_note": "All entries are candidate terminology for instructor review. Traditional terms are not claimed as KUNGEN property. This is a structured index, not an instruction for unsafe contact practice.",
   "principles": [
     "individual_technique_before_combination",
     "broad_technique_catalogue",
