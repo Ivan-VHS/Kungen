@@ -181,7 +181,19 @@ Shotokan остаётся техническим и учебным ядром. �
 
 Визуальная палитра опирается на KUNGEN QUIET PRISM: Kungen Violet `#3A2454`, Kungen White `#F6F5F2`, Raven Black `#111116`, Haze Grey `#A6A5AE`; призматический акцент используется редко. Для стрелок и траекторий смысл всегда задаётся ещё и формой линии/подписью, а не только цветом.
 
-## 11. Источники правды и контроль изменений
+
+
+## 12. Авторская триада функциональных стоек
+
+Дополнительные функциональные модели KUNGEN описаны в [главе триады стоек](stance-triad-bull-katana-kaku.md): Бык / BULL, Катана Zero и KAKU. Они относятся к объяснительному слою Kihon и не заменяют базовые традиционные стойки.
+
+- Реестр стоек: data/technique-catalog.json, записи KUN-ST-007—KUN-ST-009.
+- Семантические подсказки: data/stance-semantic-tags.v1.json, проверяемая схема — data/schemas/stance-semantic-tags.schema.json.
+- SVG-атлас: docs/assets/techniques/16-stance-triad-overview.svg—19-kaku-3x3x8x6.svg.
+
+Смысловые теги описывают учебную задачу, а не личность ученика. Они не являются медицинскими метками или доказательством эффективности. Авторские модели требуют очной технической проверки до присвоения более высокого статуса. Ни одна модель не задаёт всем один силуэт, обязательную суставную амплитуду или контактное применение.
+
+## 13. Источники правды и контроль изменений
 
 - одиночные техники: [data/technique-catalog.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/technique-catalog.json);
 - классификационная модель: [data/technique-taxonomy.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/technique-taxonomy.json);
