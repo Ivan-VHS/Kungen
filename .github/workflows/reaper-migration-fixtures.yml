@@ -50,4 +50,4 @@ jobs:
           echo "Checking reaper-ops/test_stance_semantic_integrity.rpr"
           python -m reaper --check "reaper-ops/test_stance_semantic_integrity.rpr"
           python -m reaper "reaper-ops/test_stance_semantic_integrity.rpr" | tee "$RUNNER_TEMP/reaper-fixture-3.log"
-          grep -Fxq "KUNGEN_STANCE_SEMANTIC_INTEGRITY_V1:PASS" "$RUNNER_TEMP/reaper-fixture-3.log"
+          grep -Fxq "KUNGEN_SHOTOKAN_OVERLAY_INTEGRITY_V1:PASS" "$RUNNER_TEMP/reaper-fixture-3.log"
