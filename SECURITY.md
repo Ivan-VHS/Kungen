@@ -1,17 +1,17 @@
-# Security and safeguarding policy — Kungen
+# Security Policy
 
-## Scope
+## Supported versions
 
-This policy covers repository tooling, published documentation, example data, media assets, contributor safety and safeguarding-related content.
+Security fixes are developed against the current default branch. Older releases are not guaranteed to receive patches unless a release is explicitly marked as supported.
 
-## Reporting
+## Reporting a vulnerability
 
-Do not publish private information, credentials or sensitive incident details in a public issue. Use GitHub's private vulnerability reporting facility when enabled. For safeguarding concerns, use an appropriate private and trusted channel rather than posting identifying details in the repository.
+Please do not disclose suspected vulnerabilities in public issues, pull requests, discussions, or commit messages.
 
-## Safe publication
+Use GitHub's **Report a vulnerability** control for this repository when private vulnerability reporting is enabled. Include the affected revision, impact, prerequisites, and a minimal reproduction that does not expose real user data. If private reporting is unavailable, contact the repository owner through the private contact options on the GitHub profile and ask for a secure reporting channel.
 
-- Do not commit credentials, private keys, personal records or private training notes about identifiable people.
-- Obtain permission and document attribution before publishing photographs, scans, videos or other third-party assets.
-- Avoid presenting medical, legal or safety claims beyond the available evidence.
-- Clearly distinguish educational descriptions from advice requiring an instructor or qualified professional.
-- Treat downloaded documents and data files as untrusted input to build tooling.
+Do not attach live credentials, personal data, or production secrets to a report. Revoke and rotate any credential that may already have been exposed.
+
+## Response expectations
+
+Reports are reviewed as capacity permits. No fixed response or remediation SLA is currently promised. Please allow maintainers to coordinate a fix and disclosure before publishing technical details.
