@@ -106,64 +106,11 @@ The result is written to `dist/offline` and packaged as `dist/kungen-offline.zip
 - [KUNGEN authored nomenclature standard](docs/reference/naming-standard.md)
 - [KUNGEN seven-field editorial pattern](docs/design/editorial-and-graphic-applications.md) — the authored seven-field model for presenting teaching materials.
 
-## Editorial principles
+**Explore:** [Core methodology](docs/method/core-methodology.md) · [Learning map](docs/curriculum/learning-map.md) · [Training safety](docs/safety/safeguarding.md) · [Documentation](docs/) · [License](LICENSE)
+## Repository Atlas
 
-1. Explanation and context come before classification, and classification comes before practice.
-2. Authored concepts are distinguished from karate history and established terminology.
-3. Techniques are described with clear applicability limits and risks.
-4. Risk-bearing throws and chokes are not turned into step-by-step unsupervised home instructions.
-5. No text replaces in-person review by a qualified instructor.
-6. Belts, points and game mechanics are not the center of the method.
-7. Respect, self-control and partner safety matter more than exercise results.
+A generated map of the product surfaces, module roots, architecture registries, entry points, tests and CI delivery paths.
 
-## Safety and scope
+Run `python tools/repository_atlas.py` to create `ATLAS.html` (interactive dashboard) and `ATLAS.md` (GitHub-renderable map). Run `python tools/repository_atlas.py --check` to validate discovered architecture JSON files.
 
-KUNGEN is an authored method and handbook, not a claim of federation recognition, official competitive status or certified instructor qualification. Risk-bearing partner work requires suitable space, progressive instruction and qualified in-person supervision. Safety and control take priority over scoring or gamification.
-
-## Project status and licensing
-
-**Foundation / Draft methodology.** The repository contains the foundational concept, method structure, learning map and digital handbook. It is not a claim of a federation-recognized lineage or a certified grading programme.
-
-The repository's source materials are distributed under Apache License 2.0. The KUNGEN name, emblem and brand symbols are not made freely reusable by the code/text license alone.
-
-## Governance and sport development
-
-The current direction is to develop KUNGEN as an authored school and method within the recognized sport of karate. The pilot-event package is **draft** and limited to non-contact formats for adults aged 18+. It does not establish official competition rules, state qualifications, federation membership or recognition of KUNGEN as a separate sport.
-
-- [Conformance and current evidence](CONFORMANCE.md)
-- [KUNGEN pilot sport package](docs/sport/index.md) — draft internal, unofficial adult 18+ formats.
-- [Sport recognition roadmap](docs/recognition/recognition-roadmap.md)
-- [Conformance and evidence matrix](docs/recognition/conformance-matrix.md)
-- [Governance charter draft](docs/governance/governance-charter.md)
-- [Change control and ratification](docs/governance/change-control.md)
-- [Competition rules framework](docs/rules/competition-framework.md)
-- [Safety and safeguarding](docs/safety/safeguarding.md)
-- [Instructor and judge competencies](docs/education/competency-framework.md)
-
-Machine-readable document readiness is stored in `data/governance/readiness.json`; CI checks the registry against YAML frontmatter in the documents.
-
-## Additional functional modules
-
-- [Five KUNGEN pillars](docs/school/five-functional-pillars.md) — five non-personalized functional foundations of the method.
-- [Shoreline and conifer path](docs/method/shoreline-and-conifer.md) — beach practice and nature-study line.
-- [Kumite rhythm contour and support pressure](docs/method/kumite-pressure-rhythm.md) — two authored partner-coordination formats.
-- [Resolve control](docs/method/resolve-control.md) — clear intent, short line, composed defense and braking.
-
-## Product core audit
-
-The selected main-application modules, observed implementation status, source paths and productization gates are recorded in [PRODUCT_CORE_AUDIT_V1.json](product-core/PRODUCT_CORE_AUDIT_V1.json). The manifest is an audited selection and integration contract; its status labels do not claim runtime or release verification.
-
-## Installation and releases
-
-Install the handbook package from the repository root:
-
-```sh
-python .ivhs-package-manager/installer.py
-python .ivhs-package-manager/installer.py list
-python .ivhs-package-manager/installer.py install kungen-handbook --target ~/Applications/Kungen
-python .ivhs-package-manager/installer.py verify --target ~/Applications/Kungen
-```
-
-The user install path is `~/Applications/Kungen/kungen-handbook`. The installer copies selected materials to a user directory and does not launch programs automatically. Package IDs are listed in the [catalogue](.ivhs-package-manager/catalog.json); see the [installer guide](.ivhs-package-manager/README.md).
-
-[GitHub Releases](https://github.com/Ivan-VHS/Kungen/releases) will contain installation archives after a compatible package is published.
+The **Repository Atlas** GitHub Actions workflow publishes both reports as a downloadable artifact on pushes to `main`; it can also be started manually from Actions.
