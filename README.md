@@ -3,8 +3,10 @@
 > **Project Atlas:** [Interactive module explorer](PROJECT_ATLAS.html) · [Architecture map](PROJECT_ATLAS.md) · [Control Center](control-center/index.html)
 
 
-<p align="center"><strong>A karate handbook, authored training method, and digital learning library.</strong></p>
-<p align="center">[English](README.md) · [简体中文](README.zh-CN.md) · [Русский](README.ru.md) · [Українська](README.uk.md)</p>
+- **Окинавское наследие карате** — историческая и культурная почва.
+- **Техническое влияние Shotokan** — дисциплина базовых положений, кихон, ката, прямолинейная работа и последовательное обучение.
+- **Kungen** — авторская архитектура, переосмысляющая материал через «Перья», Kuse, Motaseta, Torikomu и Mono no aware.
+- **Maai и taisabaki** — рабочая связь дистанции, положения тела, наблюдения и выбора момента.
 
 ![KUNGEN — Okinawan New-School Shotokan method and digital textbook](docs/uiux/hero.svg)
 
@@ -12,7 +14,7 @@
 
 KUNGEN organizes practice, terminology and teaching material around Kihon, Kata, Bunkai, Kumite and the authored Renkei curriculum. It distinguishes established karate terminology from concepts authored specifically for KUNGEN, and records the current status and limits of the method rather than presenting it as an externally certified standard.
 
-> **Product experience:** [IVHS Modern Product System 2027](docs/IVHS_MODERN_PRODUCT_SYSTEM_2027.md)
+Kihon, kata и kumite образуют взаимосвязанный учебный цикл. Maai и taisabaki связывают работу на дистанции с перемещением и моментом действия. Kuse, Motaseta и Torikomu — **внутренние авторские термины Kungen**. Их значения не считаются автоматически нормативными японскими переводами. Кандзи, чтения и этимология публикуются только после отдельной языковой проверки.
 
 - **Method and training:** [training/](training/) · [slices/](slices/) · [data/](data/) · [research/](research/)
 - **Publication and assets:** [docs/](docs/) · [assets/](assets/) · [templates/](templates/) · [design-system/](design-system/)
@@ -21,7 +23,18 @@ KUNGEN organizes practice, terminology and teaching material around Kihon, Kata,
 - **Tooling:** [.github/](.github/) · [scripts/](scripts/) · [tools/](tools/)
 - **Release and governance:** [integrations/](integrations/) · [distribution/](distribution/) · [audit/](audit/) · [.architecture/](.architecture/) · [.ecosystem/](.ecosystem/) · [.vhs/](.vhs/)
 
-## Method structure
+- [Идентичность Kungen](docs/school/identity.md)
+- [Историческая основа](docs/school/history.md)
+- [Архитектура метода](docs/method/architecture.md)
+- [«Перья»](docs/method/feathers.md)
+- [Kuse](docs/method/kuse.md)
+- [Maai, taisabaki и инициатива](docs/method/maai-and-initiative.md)
+- [Motaseta](docs/method/motaseta.md)
+- [Torikomu](docs/method/torikomu.md)
+- [Mono no aware](docs/philosophy/mono-no-aware.md)
+- [Домашняя практика и безопасность](docs/practice/home-practice.md)
+- [Учебная карта](docs/curriculum/learning-map.md)
+- [Глоссарий](docs/reference/glossary.md)
 
 - **Kihon (基本):** individual techniques and the foundations of movement.
 - **Kata (形):** formal sequences for studying form, rhythm and principles; analysis is developed through Bunkai.

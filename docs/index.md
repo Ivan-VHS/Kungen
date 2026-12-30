@@ -15,24 +15,15 @@
 
 Начинай с [единой доктрины KUNGEN](method/okinawan-new-school-shotokan.md). Окинавское наследие и Shotokan служат историко-технической основой; современная авторская методика обозначается отдельно. Проект не заявляет древнюю генеалогию, официальную принадлежность к JKA или другой организации либо непрерывную линию передачи.
 
-Прочитай [идентичность KUNGEN](school/identity.md), [историческую основу](school/history.md), [додзё-кун](school/dojo-kun.md) и [THE QUIET FORM](school/quiet-form-standard.md). Последний задаёт качество движения: минимальная достаточная амплитуда, разумная экономия усилия, короткое перемещение и контролируемое завершение.
+Начни с [идентичности Kungen](school/identity.md) и [исторической основы](school/history.md). Затем изучи [архитектуру метода](method/architecture.md) и технические опоры школы:
 
-## Метод и практика
+- [«Перья»](method/feathers.md) — короткая линейная композиция.
+- [Kuse](method/kuse.md) — вращательная генеалогия связок.
+- [Torikomu](method/torikomu.md) — шаг, постановка стопы, перенос веса и ритм.
+- [Maai, taisabaki и инициатива](method/maai-and-initiative.md) — дистанция, чтение движения и выбор момента.
+- [Motaseta](method/motaseta.md) — партнёрская культура, ближний контакт, баланс и бросковая безопасность.
 
-- [Полная методология](method/core-methodology.md)
-- [Архитектура метода](method/architecture.md)
-- [Каталог одиночных техник](method/technique-library.md)
-- [Ката и bunkai](method/kata-and-bunkai.md)
-- [Каталог коротких последовательностей KCS](method/combination-catalog.md)
-- [Адаптивная методика движения](method/adaptive-movement.md)
-- [Пять условий действия: опора, линия, момент, доза, возврат](method/five-training-conditions.md)
-- [Десять критериев технического обзора](method/ten-review-criteria.md)
-- [Матрица двигательных качеств](method/movement-quality-matrix.md)
-- [Восемнадцать бесконтактных учебных этюдов](method/training-studies.md)
-- [Дистанция и инициатива](method/maai-and-initiative.md)
-- [Ближняя дистанция: баланс и безопасность](method/close-range-principles.md)
-- [Метод бамбука](method/bamboo-principle.md)
-- [Кумитэ](method/kumite.md)
+Методика рассматривает kihon, kata и kumite как взаимосвязанные формы изучения. [Mono no aware](philosophy/mono-no-aware.md) связывает технику с вниманием к моменту, ограниченности сил и ответственности. Раздел [домашней практики](practice/home-practice.md) объясняет, что можно изучать одному, а что требует партнёра, татами и преподавателя.
 
 ## Учебные маршруты
 
