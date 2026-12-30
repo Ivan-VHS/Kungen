@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 980" role="img" aria-labelledby="title desc">
-<title id="title">KUNGEN — триада функциональных стоек</title>
-<desc id="desc">Три авторские учебные модели: Бык для подготовленного движения по пространству, Катана Zero для геометрической ориентации, KAKU для наблюдения колена и доступной амплитуды.</desc>
+<title id="title">KUNGEN — три методических режима Okinawan Shotokan</title>
+<desc id="desc">Три методические надстройки поверх существующих dachi, kamae и kihon: BULL — подготовка, Katana Zero — геометрическое чтение, KAKU — механика опоры. Shotokan остаётся техническим каркасом.</desc>
 <defs>
   <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111116"/><stop offset="1" stop-color="#241d2d"/></linearGradient>
   <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#ffffff" stroke-opacity=".055" stroke-width="1"/></pattern>
   <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6" fill="#e6c84e"/></marker>
 </defs>
 <rect width="1600" height="980" fill="url(#bg)"/><rect width="1600" height="980" fill="url(#grid)"/>
-<text x="70" y="92" fill="#f6f5f2" font-size="42" font-family="Arial,sans-serif" font-weight="700">KUNGEN / ТРИАДА СТОЕК</text>
-<text x="72" y="132" fill="#c9c3d0" font-size="21" font-family="Arial,sans-serif">Пространство · Геометрия · Амплитуда  /  авторские учебные модели</text>
+<text x="70" y="92" fill="#f6f5f2" font-size="42" font-family="Arial,sans-serif" font-weight="700">KUNGEN / МЕТОДИЧЕСКИЕ РЕЖИМЫ</text>
+<text x="72" y="132" fill="#c9c3d0" font-size="21" font-family="Arial,sans-serif">Подготовка · Геометрия · Механика dachi  /  учебные режимы поверх Shotokan</text>
 <g transform="translate(55 190)">
   <rect width="475" height="700" rx="22" fill="#f6f5f2"/>
   <rect x="0" y="0" width="475" height="14" rx="7" fill="#c9a72e"/>
@@ -77,5 +77,5 @@
     <text x="20" y="49" fill="#625a67" font-family="Arial,sans-serif" font-size="14">Три задачи · три направления · счёт · циклы</text>
   </g>
 </g>
-<text x="70" y="940" fill="#c9c3d0" font-family="Arial,sans-serif" font-size="16">СХЕМА ОБЪЯСНЯЕТ ФУНКЦИЮ, НЕ ЗАДАЁТ ЕДИНЫЙ СИЛУЭТ. АМПЛИТУДА И ДОСТУП АДАПТИРУЮТСЯ.</text>
+<text x="70" y="940" fill="#c9c3d0" font-family="Arial,sans-serif" font-size="16">МЕТОДИЧЕСКИЕ СХЕМЫ, НЕ НОВЫЕ DACHI. ПОЛНАЯ ФОРМА SHOTOKAN СОХРАНЯЕТСЯ; УБИРАЕТСЯ ТОЛЬКО ЛИШНЕЕ.</text>
 </svg>
