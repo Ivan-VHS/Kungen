@@ -60,4 +60,46 @@ The handbook's main navigation is defined in mkdocs.yml. Begin with the school o
 
 ## Contributing and license
 
-For editorial and technical contributions, see [CONTRIBUTING.md](CONTRIBUTING.md). Licensing terms are in [LICENSE](LICENSE).
+## Принципы редакции
+
+1. Сначала объяснение и контекст, затем классификация, затем практика.
+2. Авторские положения отделяются от истории карате и общепринятой терминологии.
+3. Техника описывается с ясными границами применимости и рисками.
+4. Опасные бросковые и удушающие действия не превращаются в пошаговые домашние инструкции.
+5. Ни один текст не заменяет очную проверку преподавателем.
+6. Пояса, баллы и игровые механики не являются смысловым центром Kungen.
+7. Уважение, самоконтроль и безопасность партнёра важнее результата упражнения.
+
+## Статус
+
+**Foundation / Draft methodology.** Репозиторий содержит базовую редакцию концепции, методическую структуру, учебную карту и цифровой учебник. Это не заявление о признанной федерацией линии передачи и не сертифицированная программа аттестации.
+
+Исходная лицензия репозитория — Apache License 2.0. Название Kungen, эмблема и фирменная символика не становятся свободными для использования только в силу лицензии на тексты и код.
+
+
+## Управление и спортивное развитие
+
+Текущий курс — развитие KUNGEN как авторской школы и методики внутри признанного вида спорта «карате». Пакет пилотных мероприятий имеет статус **draft** и ограничен бесконтактными форматами для взрослых 18+; он не устанавливает официальные правила соревнований, не создаёт государственные квалификации и не означает членство в федерации или признание KUNGEN как отдельного вида спорта.
+
+- [Карта соответствия и текущих доказательств](CONFORMANCE.md)
+- [Пилотный спортивный пакет KUNGEN — проект внутренних неофициальных форматов 18+](docs/sport/index.md)
+- [Дорожная карта спортивного признания](docs/recognition/recognition-roadmap.md)
+- [Матрица соответствия и доказательств](docs/recognition/conformance-matrix.md)
+- [Проект устава управления](docs/governance/governance-charter.md)
+- [Управление изменениями и ратификация](docs/governance/change-control.md)
+- [Каркас правил соревнований](docs/rules/competition-framework.md)
+- [Безопасность и safeguarding](docs/safety/safeguarding.md)
+- [Компетенции инструкторов и судей](docs/education/competency-framework.md)
+
+Машиночитаемый статус документов находится в `data/governance/readiness.json`; CI проверяет соответствие реестра YAML-frontmatter документов.
+
+## Дополнительные функциональные модули
+
+- [Пятиосие KUNGEN](docs/school/five-functional-pillars.md) — пять неперсонифицированных функциональных опор методики.
+- [«Кромка океана» и хвойная тропа](docs/method/shoreline-and-conifer.md) — пляжная практика и природоведческая линия.
+- [Kumite — ритм-контур и опорное давление](docs/method/kumite-pressure-rhythm.md) — два авторских формата партнёрской координации.
+- [Контур решимости](docs/method/resolve-control.md) — ясное намерение, короткая линия, собранная защита и торможение.
+
+## Polyglot Native
+
+Optional native interop module: [ABI, build instructions and project-specific boundaries](modules/polyglot-native/README.md) · [C ABI header](modules/polyglot-native/include/ivhs_polyglot.h) · [smoke test](modules/polyglot-native/tests/polyglot_smoke.c).
