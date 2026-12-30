@@ -1,0 +1,28 @@
+{
+  "schema": "builder-upt.project.v1",
+  "project_id": "kungen",
+  "name": "Kungen",
+  "version": "development",
+  "description": "Builder-UPT documentation build plan for the authored Kungen handbook. Partial until executed with the project's pinned documentation dependencies.",
+  "targets": [
+    {
+      "target_id": "handbook-site",
+      "maturity": "partial",
+      "steps": [
+        {
+          "step_id": "docs-build",
+          "dependencies": [],
+          "toolchain": "python",
+          "argv": [
+            "python",
+            "-m",
+            "mkdocs",
+            "build",
+            "--strict"
+          ],
+          "timeout_seconds": 1200
+        }
+      ]
+    }
+  ]
+}
