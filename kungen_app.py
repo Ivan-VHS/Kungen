@@ -7,7 +7,9 @@ from __future__ import annotations
 
 import csv
 import json
+import os
 import re
+import sys
 import tkinter as tk
 from datetime import date, datetime
 from uuid import uuid4
@@ -23,7 +25,17 @@ except ImportError as exc:  # PyYAML is already a MkDocs runtime dependency.
 
 ROOT = Path(__file__).resolve().parent
 DOCS_ROOT = (ROOT / "docs").resolve()
-STATE_ROOT = Path.home() / ".config" / "kungen"
+def _state_root() -> Path:
+    if os.name == "nt":
+        base = Path(os.environ.get("APPDATA", Path.home() / "AppData" / "Roaming"))
+    elif sys.platform == "darwin":
+        base = Path.home() / "Library" / "Application Support"
+    else:
+        base = Path(os.environ.get("XDG_CONFIG_HOME", Path.home() / ".config"))
+    return base / "Kungen"
+
+
+STATE_ROOT = _state_root()
 STATE_PATH = STATE_ROOT / "reader-state.v1.json"
 TECHNIQUE_CATALOG_PATH = ROOT / "data" / "technique-catalog.json"
 JOURNAL_LIMIT = 500
@@ -481,8 +493,9 @@ class KungenReader(tk.Tk):
         try:
             save_state(self.state)
         except OSError:
-            self.status.set("Page opened · recent-history save failed")
-        self.status.set(f"Reading · {self.current_path}")
+            self.status.set(f"Reading · {self.current_path} · recent history not saved")
+        else:
+            self.status.set(f"Reading · {self.current_path}")
 
     @staticmethod
     def _title_from_markdown(markdown: str, fallback: str) -> str:
