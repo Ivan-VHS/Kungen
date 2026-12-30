@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Переработаны три методических режима KUNGEN для окинавского Shotokan: Бык / BULL, Katana Zero и KAKU. Они встроены поверх существующих dachi/kamae/kihon, сохраняют линию kata, подчиняются THE QUIET FORM и пяти условиям качества; каноническая глава превышает 70 тысяч символов, реестр содержит 40 смысловых тегов, JSON Schema, три записи ST со статусом instructor_review и четыре SVG-схемы.
+- Переработаны три методических режима KUNGEN для окинавского Shotokan: Бык / BULL, Katana Zero и KAKU. Они встроены поверх существующих dachi/kamae/kihon, сохраняют линию kata, подчиняются THE QUIET FORM и пяти условиям качества; каноническая глава превышает 70 тысяч символов, реестр содержит 40 смысловых тегов, JSON Schema, три записи ST со статусом instructor_review и пять SVG-иллюстраций и схем.
 
 - Added the local knowledge graph, project-specific learning paths, glossary and offline knowledge CLI; the repository-completeness workflow now validates these contracts.
 
