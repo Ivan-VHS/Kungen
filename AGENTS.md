@@ -1,36 +1,11 @@
-# Kungen repository engineering agreement
+# Kungen repository instructions
 
-Kungen is a martial-arts handbook and authored curriculum. It is not a Reaper application, language runtime or backend service.
+Kungen is the authoritative home of KUNGEN karate-dō school doctrine, curriculum, technical vocabulary, THE QUIET FORM and school-specific governance. Follow `docs/REPOSITORY_BOUNDARIES_ADP_V1.md` and the [canonical ADP domain ownership policy](https://github.com/Ivan-VHS/Reaper/blob/adp/domain-boundaries-20261213/docs/ADAPTIVE_DISTILLATION_AND_DOMAIN_OWNERSHIP_V1.md).
 
-## Content ownership and evidence
-
-- Preserve the distinction between sourced history, accepted technical vocabulary, personal observation and Kungen-authored concepts.
-- Do not claim effectiveness, safety, historical authenticity, lineage or formal status without appropriately described evidence.
-- Preserve training-safety rules, consent, instructor-supervision boundaries and the local practitioner/editorial standards.
-- Do not rewrite handbook curriculum or research material as Reaper code.
-
-## Technical assets
-
-Apply the shared portfolio code standard only to software, scripts, documentation tooling, MkDocs configuration, build/validation workflows and technical assets. Keep strict documentation checks and the existing content structure.
-
-## Cross-repository code standard
-
-
-## Repository subject boundary — mandatory
-
-- This repository is exclusively about karate or material that directly supports karate.
-- Apply [KUNGEN Repository Scope Standard](docs/reference/project-scope-standard.md) before adding or changing any feature, document, data set, design, product concept, application or automation.
-- Do not add unrelated fashion, generic sportswear, unrelated combat-sport product lines, general shopping features or external brand collaborations.
-- Karate-related CI, site tooling, design systems and repository administration are allowed only as supporting infrastructure.
-
-## Kungen-specific safeguards
-
-- This repository is a personal learning and reference system, not an official federation, certification authority or claim of an authenticated lineage.
-- Separate sourced reference material, personal observations, experimental notes and instructor-dependent material.
-- Do not present unsafe solo drills as universally suitable. Clearly identify practices that require a qualified instructor, training partner or suitable training space.
-- Preserve image/video licenses, source attribution and consent boundaries. Never invent provenance or medical benefits.
-- Prefer practical, verifiable instruction over decorative claims or unsupported completeness.
-
-## Continuity doctrine (mandatory)
-
-The [Continuity Doctrine v1](docs/CONTINUITY_DOCTRINE_V1.md) is normative for this repository. **C001–C100 are mandatory**. Keep each control's status tied to traceable evidence; planned is not implemented, and partial or implemented requires an assigned executable verification with a passing result.
+- Preserve the identity **Okinawan New-School Shotokan Kungen**: a modern authorial synthesis, not a claimed ancient lineage or official affiliation.
+- Keep historical evidence, pedagogical interpretation and original Kungen material visibly distinct.
+- THE QUIET FORM remains the impersonal method/design standard.
+- Keep curriculum, technical standards, assessment, competition and safety protocols coherent with the school's normative documents.
+- Do not turn Kungen into a generic martial-arts encyclopedia or a host for unrelated software/project material.
+- Do not import peer software modules or create runtime dependencies on software repositories.
+- Adapt external ideas only after attribution and compatibility review; the source system does not become an authoritative Kungen rule by being imported.
