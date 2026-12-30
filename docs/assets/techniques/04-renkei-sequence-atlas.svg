@@ -1,90 +1,722 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1360" role="img" aria-labelledby="t d">
-<title id="t">KUNGEN — четыре примера последовательностей Renkei</title>
-<desc id="d">Графическая карта F-01, F-06, F-21 и F-36 с шагами, направлением и контрольными точками.</desc>
+<title id="t">KUNGEN — четыре полнофигурных разбора последовательностей Renkei</title>
+<desc id="d">Четыре учебные последовательности показаны полными человеческими фигурами в каратэ-ги: F-01, F-06, F-21 и F-36. Стрелки описывают переходы и направление шага.</desc>
 <defs>
- <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#8D74B8"/></marker>
- <style>.bg{fill:#F6F5F2}.panel{fill:#fff;stroke:#D8D7DE;stroke-width:2}.title{font:700 43px Arial,sans-serif;fill:#111116}.sub{font:18px Arial,sans-serif;fill:#66656F}.h{font:700 27px Arial,sans-serif;fill:#3A2454}.meta{font:700 16px Arial,sans-serif;fill:#6C8DB7;letter-spacing:1px}.txt{font:18px Arial,sans-serif;fill:#111116}.small{font:15px Arial,sans-serif;fill:#66656F}.path{fill:none;stroke:#8D74B8;stroke-width:8;stroke-linecap:round;marker-end:url(#a)}.dashed{fill:none;stroke:#A6A5AE;stroke-width:4;stroke-dasharray:9 8}.node{fill:#3A2454}.num{font:700 16px Arial,sans-serif;fill:#fff}.foot{fill:#D8D7DE;stroke:#111116;stroke-width:2}.arm{stroke:#3A2454;stroke-width:8;stroke-linecap:round;fill:none}.leg{stroke:#6C8DB7;stroke-width:8;stroke-linecap:round;fill:none}</style>
+  <linearGradient id="giTone" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".58" stop-color="#f0eff0"/><stop offset="1" stop-color="#d9d7de"/></linearGradient>
+  <linearGradient id="skinTone" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0c5a5"/><stop offset="1" stop-color="#bd8061"/></linearGradient>
+  <linearGradient id="beltTone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#39343f"/><stop offset="1" stop-color="#15131a"/></linearGradient>
+  <marker id="motionArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8D74B8"/></marker>
+  <style>
+    .paper{fill:#F6F5F2}.panel{fill:#fff;stroke:#D8D7DE;stroke-width:2}
+    .title{font:800 42px Arial,sans-serif;fill:#111116;letter-spacing:.4px}
+    .subtitle{font:18px Arial,sans-serif;fill:#66656F}
+    .phase{font:800 20px Arial,sans-serif;fill:#3A2454;letter-spacing:.4px}
+    .bodycopy{font:17px Arial,sans-serif;fill:#24212a}
+    .small{font:14px Arial,sans-serif;fill:#66656F}
+    .number{font:800 19px Arial,sans-serif;fill:#fff}
+    .brand{font:700 13px Arial,sans-serif;fill:#8D74B8;letter-spacing:2.4px}
+    .gi{fill:url(#giTone);stroke:#29262e;stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round}
+    .skin{fill:url(#skinTone);stroke:#29262e;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+    .hair{fill:#29252e;stroke:#17151b;stroke-width:3;stroke-linejoin:round}
+    .belt{fill:url(#beltTone);stroke:#15131a;stroke-width:2}
+    .seam{fill:none;stroke:#aaa7b2;stroke-width:2.4;stroke-linecap:round;opacity:.95}
+    .detail{fill:none;stroke:#29262e;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .motion{fill:none;stroke:#8D74B8;stroke-width:5;stroke-linecap:round;marker-end:url(#motionArrow)}
+    .support{fill:none;stroke:#6C8DB7;stroke-width:4;stroke-linecap:round;stroke-dasharray:7 8}
+    .floor{fill:#6C8DB7;opacity:.14}
+  </style>
 </defs>
-<rect class="bg" width="1800" height="1360"/>
-<text x="70" y="80" class="title">KUNGEN / RENKEI — ЧЕТЫРЕ РАЗБОРА</text>
-<text x="72" y="118" class="sub">Последовательность = действие + опора + направление + возврат</text>
-
+<style>
+  .atlas-bg{fill:#F6F5F2}.atlas-panel{fill:#fff;stroke:#D8D7DE;stroke-width:2}
+  .atlas-title{font:800 43px Arial,sans-serif;fill:#111116}
+  .atlas-sub{font:18px Arial,sans-serif;fill:#66656F}
+  .atlas-kicker{font:700 15px Arial,sans-serif;fill:#6C8DB7;letter-spacing:1.2px}
+  .atlas-heading{font:700 26px Arial,sans-serif;fill:#3A2454}
+  .atlas-copy{font:17px Arial,sans-serif;fill:#111116}
+  .atlas-small{font:14px Arial,sans-serif;fill:#66656F}
+  .atlas-label{font:700 13px Arial,sans-serif;fill:#3A2454}
+  .atlas-step{stroke:#8D74B8;stroke-width:4;fill:none;stroke-linecap:round;marker-end:url(#motionArrow)}
+</style>
+<rect class="atlas-bg" width="1800" height="1360"/>
+<text x="70" y="80" class="atlas-title">KUNGEN / RENKEI — ЧЕТЫРЕ ПОЛНОФИГУРНЫХ РАЗБОРА</text>
+<text x="72" y="118" class="atlas-sub">Последовательность = действие + опора + направление + возврат</text>
 <g transform="translate(70 160)">
- <rect class="panel" width="800" height="520" rx="20"/>
- <text x="34" y="54" class="meta">F-01 / HAND LINE</text><text x="34" y="91" class="h">Классическая пара</text>
- <g transform="translate(70 150)">
-  <circle class="node" cx="0" cy="0" r="17"/><text class="num" x="-5" y="6">0</text><path class="dashed" d="M0 0 L120 0"/>
-  <circle class="node" cx="150" cy="0" r="17"/><text class="num" x="-5" y="6">1</text><path class="path" d="M175 0 L258 0"/>
-  <circle class="node" cx="292" cy="0" r="17"/><text class="num" x="-5" y="6">2</text><path class="path" d="M318 0 L398 0"/>
-  <circle class="node" cx="432" cy="0" r="17"/><text class="num" x="-5" y="6">3</text><path class="dashed" d="M458 0 L530 0"/>
-  <circle class="node" cx="565" cy="0" r="17"/><text class="num" x="-5" y="6">4</text>
-  <text class="small" x="-12" y="48">kamae</text><text class="small" x="125" y="48">KZ</text><text class="small" x="262" y="48">GZ</text><text class="small" x="390" y="48">выход</text><text class="small" x="538" y="48">Z</text>
+ <rect class="atlas-panel" width="800" height="520" rx="20"/>
+ <text class="atlas-kicker" x="34" y="52">F-01 / HAND LINE</text>
+ <text class="atlas-heading" x="34" y="91">Классическая пара</text>
+ <g transform="translate(118 255) scale(0.34)">
+  <ellipse class="floor" cx="25" cy="222" rx="116" ry="12"/>
+  <g>
+  <path class="gi" d="M-38 36Q-49 57 -56 88L-77 158Q-83 181 -65 193L-42 196Q-28 187 -25 165L-7 111L-2 47Z"/>
+  <path class="gi" d="M4 47L8 111L27 165Q32 190 52 196L72 188Q78 178 68 153L50 88Q44 58 37 36Z"/>
+  <path class="seam" d="M-50 62L-55 109L-67 159M20 60L37 108L54 163"/>
+  <path class="skin" d="M-66 185Q-75 197 -95 202Q-108 208 -97 216L-59 216Q-43 214 -37 198L-42 190Z"/>
+  <path class="skin" d="M49 189Q58 201 78 202Q95 205 92 213Q89 219 60 216L41 211Q31 207 31 196Z"/>
+  <path class="detail" d="M-96 209L-76 207M-82 214L-67 212M79 209L89 208"/>
  </g>
- <g transform="translate(80 265)">
-  <path class="arm" d="M0 0 L80 0"/><path class="arm" d="M0 24 L-28 24"/>
-  <path class="leg" d="M0 48 L-18 95 M0 48 L26 95"/>
-  <text class="txt" x="125" y="10">Передняя рука — первая фаза.</text><text class="txt" x="125" y="44">Задняя рука — вторая фаза.</text>
-  <text class="small" x="125" y="82">Не сливать в один рывок; между ними сохраняется управляемый возврат.</text>
- </g>
- <rect x="34" y="425" width="730" height="62" rx="12" fill="#281A3C"/>
- <text x="54" y="463" font="17px Arial" fill="#F6F5F2">КРИТЕРИЙ: ясная линия + устойчивая база + возврат</text>
+  <g>
+  <path class="gi" d="M-43 -101Q-64 -95 -68 -65L-58 27Q-36 49 0 51Q36 49 58 27L68 -65Q64 -95 43 -101L18 -112Q0 -101 -18 -112Z"/>
+  <path d="M-24 -105L0 -72L22 -111L11 -118L0 -103L-11 -118Z" fill="#dedce2" stroke="#29262e" stroke-width="3" stroke-linejoin="round"/>
+  <path class="gi" d="M-22 -105L-1 -70L-13 -42L-35 -88Z"/>
+  <path class="gi" d="M22 -105L1 -70L13 -42L36 -88Z"/>
+  <path class="seam" d="M-1 -70L-1 -24M-43 -89L-27 -44M43 -89L27 -44M-37 -9Q-23 3 -13 7M37 -9Q23 3 13 7"/>
+  <path class="seam" d="M-47 -62L-56 -35M47 -62L56 -35M-28 24L-19 32M28 24L19 32"/>
+  <path class="belt" d="M-49 15Q0 23 49 15L49 31Q0 39 -49 31Z"/>
+  <path class="belt" d="M-7 27L-22 72L-7 77L8 32Z"/>
+  <path class="belt" d="M8 28L27 67L40 61L18 24Z"/>
+  <path class="seam" d="M-53 32Q-25 44 0 42Q25 44 53 32" stroke="#77727f"/>
 </g>
-
+  <g>
+  <path class="gi" d="M-44 -91Q-66 -96 -81 -77L-91 -54Q-94 -41 -80 -32L-61 -42L-50 -63Z"/>
+  <path class="skin" d="M-83 -35Q-73 -31 -62 -24L-43 -35L-48 -50L-66 -55L-82 -49Z"/>
+  <path class="detail" d="M-75 -34L-68 -27M-65 -32L-60 -25"/>
+  <path class="gi" d="M43 -91Q68 -95 82 -73L89 -51Q86 -38 70 -32L54 -47L43 -64Z"/>
+  <path class="skin" d="M73 -36Q84 -30 91 -18L84 -5Q73 -1 66 -12L58 -25Z"/>
+  <path class="detail" d="M77 -22L85 -15M70 -17L77 -9"/>
+ </g>
+  <g>
+  <path class="skin" d="M-25 -166Q-32 -147 -25 -128Q-17 -107 2 -108Q21 -109 29 -128L35 -148Q30 -169 12 -178Q-9 -185 -23 -171Z"/>
+  <path class="hair" d="M-32 -158Q-39 -183 -13 -193Q15 -201 33 -180Q40 -166 31 -150L24 -157Q14 -153 5 -160Q-8 -149 -23 -151L-27 -138Q-34 -145 -32 -158Z"/>
+  <path class="hair" d="M-29 -163Q-18 -179 -3 -179Q7 -178 16 -187Q18 -174 7 -169Q-7 -162 -21 -166Z" stroke="none"/>
+  <path class="skin" d="M20 -145Q31 -149 35 -141L29 -133L22 -136Z" stroke-width="2"/>
+  <path class="detail" d="M6 -148Q15 -152 22 -147M8 -138Q15 -139 20 -136M12 -125Q19 -122 25 -126"/>
+  <path d="M-2 -145Q7 -148 12 -145" fill="none" stroke="#29262e" stroke-width="3" stroke-linecap="round"/>
+  <path class="skin" d="M-28 -144Q-35 -146 -34 -136Q-31 -126 -23 -128" stroke-width="2.5"/>
+  <path class="gi" d="M-13 -116L-13 -94L14 -94L13 -117Q0 -108 -13 -116Z"/>
+</g>
+ </g><g transform="translate(305 255) scale(0.34)">
+  <ellipse class="floor" cx="25" cy="222" rx="116" ry="12"/>
+  <g>
+  <path class="gi" d="M-38 36Q-49 57 -56 88L-77 158Q-83 181 -65 193L-42 196Q-28 187 -25 165L-7 111L-2 47Z"/>
+  <path class="gi" d="M4 47L8 111L27 165Q32 190 52 196L72 188Q78 178 68 153L50 88Q44 58 37 36Z"/>
+  <path class="seam" d="M-50 62L-55 109L-67 159M20 60L37 108L54 163"/>
+  <path class="skin" d="M-66 185Q-75 197 -95 202Q-108 208 -97 216L-59 216Q-43 214 -37 198L-42 190Z"/>
+  <path class="skin" d="M49 189Q58 201 78 202Q95 205 92 213Q89 219 60 216L41 211Q31 207 31 196Z"/>
+  <path class="detail" d="M-96 209L-76 207M-82 214L-67 212M79 209L89 208"/>
+ </g>
+  <g>
+  <path class="gi" d="M-43 -101Q-64 -95 -68 -65L-58 27Q-36 49 0 51Q36 49 58 27L68 -65Q64 -95 43 -101L18 -112Q0 -101 -18 -112Z"/>
+  <path d="M-24 -105L0 -72L22 -111L11 -118L0 -103L-11 -118Z" fill="#dedce2" stroke="#29262e" stroke-width="3" stroke-linejoin="round"/>
+  <path class="gi" d="M-22 -105L-1 -70L-13 -42L-35 -88Z"/>
+  <path class="gi" d="M22 -105L1 -70L13 -42L36 -88Z"/>
+  <path class="seam" d="M-1 -70L-1 -24M-43 -89L-27 -44M43 -89L27 -44M-37 -9Q-23 3 -13 7M37 -9Q23 3 13 7"/>
+  <path class="seam" d="M-47 -62L-56 -35M47 -62L56 -35M-28 24L-19 32M28 24L19 32"/>
+  <path class="belt" d="M-49 15Q0 23 49 15L49 31Q0 39 -49 31Z"/>
+  <path class="belt" d="M-7 27L-22 72L-7 77L8 32Z"/>
+  <path class="belt" d="M8 28L27 67L40 61L18 24Z"/>
+  <path class="seam" d="M-53 32Q-25 44 0 42Q25 44 53 32" stroke="#77727f"/>
+</g>
+  <g>
+  <path class="gi" d="M-44 -91Q-66 -96 -81 -77L-91 -54Q-94 -41 -80 -32L-61 -42L-50 -63Z"/>
+  <path class="skin" d="M-83 -35Q-73 -31 -62 -24L-43 -35L-48 -50L-66 -55L-82 -49Z"/>
+  <path class="gi" d="M43 -91Q68 -95 82 -73L91 -58L79 -39L60 -44L43 -64Z"/>
+  <path class="gi" d="M82 -52Q112 -54 143 -52L157 -48L157 -31Q153 -24 139 -25L96 -27Q84 -31 78 -41Z"/>
+  <path class="skin" d="M150 -52Q164 -55 171 -46L172 -33Q169 -22 155 -22L145 -31Z"/>
+  <path class="detail" d="M156 -45L166 -40M156 -35L168 -34M-75 -34L-68 -27"/>
+ </g>
+  <g>
+  <path class="skin" d="M-25 -166Q-32 -147 -25 -128Q-17 -107 2 -108Q21 -109 29 -128L35 -148Q30 -169 12 -178Q-9 -185 -23 -171Z"/>
+  <path class="hair" d="M-32 -158Q-39 -183 -13 -193Q15 -201 33 -180Q40 -166 31 -150L24 -157Q14 -153 5 -160Q-8 -149 -23 -151L-27 -138Q-34 -145 -32 -158Z"/>
+  <path class="hair" d="M-29 -163Q-18 -179 -3 -179Q7 -178 16 -187Q18 -174 7 -169Q-7 -162 -21 -166Z" stroke="none"/>
+  <path class="skin" d="M20 -145Q31 -149 35 -141L29 -133L22 -136Z" stroke-width="2"/>
+  <path class="detail" d="M6 -148Q15 -152 22 -147M8 -138Q15 -139 20 -136M12 -125Q19 -122 25 -126"/>
+  <path d="M-2 -145Q7 -148 12 -145" fill="none" stroke="#29262e" stroke-width="3" stroke-linecap="round"/>
+  <path class="skin" d="M-28 -144Q-35 -146 -34 -136Q-31 -126 -23 -128" stroke-width="2.5"/>
+  <path class="gi" d="M-13 -116L-13 -94L14 -94L13 -117Q0 -108 -13 -116Z"/>
+</g>
+ </g><g transform="translate(492 255) scale(0.34)">
+  <ellipse class="floor" cx="25" cy="222" rx="116" ry="12"/>
+  <g>
+  <path class="gi" d="M-38 36Q-49 57 -56 88L-77 158Q-83 181 -65 193L-42 196Q-28 187 -25 165L-7 111L-2 47Z"/>
+  <path class="gi" d="M4 47L8 111L27 165Q32 190 52 196L72 188Q78 178 68 153L50 88Q44 58 37 36Z"/>
+  <path class="seam" d="M-50 62L-55 109L-67 159M20 60L37 108L54 163"/>
+  <path class="skin" d="M-66 185Q-75 197 -95 202Q-108 208 -97 216L-59 216Q-43 214 -37 198L-42 190Z"/>
+  <path class="skin" d="M49 189Q58 201 78 202Q95 205 92 213Q89 219 60 216L41 211Q31 207 31 196Z"/>
+  <path class="detail" d="M-96 209L-76 207M-82 214L-67 212M79 209L89 208"/>
+ </g>
+  <g>
+  <path class="gi" d="M-43 -101Q-64 -95 -68 -65L-58 27Q-36 49 0 51Q36 49 58 27L68 -65Q64 -95 43 -101L18 -112Q0 -101 -18 -112Z"/>
+  <path d="M-24 -105L0 -72L22 -111L11 -118L0 -103L-11 -118Z" fill="#dedce2" stroke="#29262e" stroke-width="3" stroke-linejoin="round"/>
+  <path class="gi" d="M-22 -105L-1 -70L-13 -42L-35 -88Z"/>
+  <path class="gi" d="M22 -105L1 -70L13 -42L36 -88Z"/>
+  <path class="seam" d="M-1 -70L-1 -24M-43 -89L-27 -44M43 -89L27 -44M-37 -9Q-23 3 -13 7M37 -9Q23 3 13 7"/>
+  <path class="seam" d="M-47 -62L-56 -35M47 -62L56 -35M-28 24L-19 32M28 24L19 32"/>
+  <path class="belt" d="M-49 15Q0 23 49 15L49 31Q0 39 -49 31Z"/>
+  <path class="belt" d="M-7 27L-22 72L-7 77L8 32Z"/>
+  <path class="belt" d="M8 28L27 67L40 61L18 24Z"/>
+  <path class="seam" d="M-53 32Q-25 44 0 42Q25 44 53 32" stroke="#77727f"/>
+</g>
+  <g>
+  <path class="gi" d="M43 -91Q68 -95 82 -73L91 -54Q94 -41 80 -32L61 -42L50 -63Z"/>
+  <path class="skin" d="M83 -35Q73 -31 62 -24L43 -35L48 -50L66 -55L82 -49Z"/>
+  <path class="gi" d="M-43 -91Q-68 -95 -82 -73L-91 -58L-79 -39L-60 -44L-43 -64Z"/>
+  <path class="gi" d="M-82 -52Q-112 -54 -143 -52L-157 -48L-157 -31Q-153 -24 -139 -25L-96 -27Q-84 -31 -78 -41Z"/>
+  <path class="skin" d="M-150 -52Q-164 -55 -171 -46L-172 -33Q-169 -22 -155 -22L-145 -31Z"/>
+  <path class="detail" d="M-156 -45L-166 -40M-156 -35L-168 -34"/>
+ </g>
+  <g>
+  <path class="skin" d="M-25 -166Q-32 -147 -25 -128Q-17 -107 2 -108Q21 -109 29 -128L35 -148Q30 -169 12 -178Q-9 -185 -23 -171Z"/>
+  <path class="hair" d="M-32 -158Q-39 -183 -13 -193Q15 -201 33 -180Q40 -166 31 -150L24 -157Q14 -153 5 -160Q-8 -149 -23 -151L-27 -138Q-34 -145 -32 -158Z"/>
+  <path class="hair" d="M-29 -163Q-18 -179 -3 -179Q7 -178 16 -187Q18 -174 7 -169Q-7 -162 -21 -166Z" stroke="none"/>
+  <path class="skin" d="M20 -145Q31 -149 35 -141L29 -133L22 -136Z" stroke-width="2"/>
+  <path class="detail" d="M6 -148Q15 -152 22 -147M8 -138Q15 -139 20 -136M12 -125Q19 -122 25 -126"/>
+  <path d="M-2 -145Q7 -148 12 -145" fill="none" stroke="#29262e" stroke-width="3" stroke-linecap="round"/>
+  <path class="skin" d="M-28 -144Q-35 -146 -34 -136Q-31 -126 -23 -128" stroke-width="2.5"/>
+  <path class="gi" d="M-13 -116L-13 -94L14 -94L13 -117Q0 -108 -13 -116Z"/>
+</g>
+ </g><g transform="translate(679 255) scale(0.34)">
+  <ellipse class="floor" cx="25" cy="222" rx="116" ry="12"/>
+  <g>
+  <path class="gi" d="M-38 36Q-49 57 -56 88L-77 158Q-83 181 -65 193L-42 196Q-28 187 -25 165L-7 111L-2 47Z"/>
+  <path class="gi" d="M4 47L8 111L27 165Q32 190 52 196L72 188Q78 178 68 153L50 88Q44 58 37 36Z"/>
+  <path class="seam" d="M-50 62L-55 109L-67 159M20 60L37 108L54 163"/>
+  <path class="skin" d="M-66 185Q-75 197 -95 202Q-108 208 -97 216L-59 216Q-43 214 -37 198L-42 190Z"/>
+  <path class="skin" d="M49 189Q58 201 78 202Q95 205 92 213Q89 219 60 216L41 211Q31 207 31 196Z"/>
+  <path class="detail" d="M-96 209L-76 207M-82 214L-67 212M79 209L89 208"/>
+ </g>
+  <g>
+  <path class="gi" d="M-43 -101Q-64 -95 -68 -65L-58 27Q-36 49 0 51Q36 49 58 27L68 -65Q64 -95 43 -101L18 -112Q0 -101 -18 -112Z"/>
+  <path d="M-24 -105L0 -72L22 -111L11 -118L0 -103L-11 -118Z" fill="#dedce2" stroke="#29262e" stroke-width="3" stroke-linejoin="round"/>
+  <path class="gi" d="M-22 -105L-1 -70L-13 -42L-35 -88Z"/>
+  <path class="gi" d="M22 -105L1 -70L13 -42L36 -88Z"/>
+  <path class="seam" d="M-1 -70L-1 -24M-43 -89L-27 -44M43 -89L27 -44M-37 -9Q-23 3 -13 7M37 -9Q23 3 13 7"/>
+  <path class="seam" d="M-47 -62L-56 -35M47 -62L56 -35M-28 24L-19 32M28 24L19 32"/>
+  <path class="belt" d="M-49 15Q0 23 49 15L49 31Q0 39 -49 31Z"/>
+  <path class="belt" d="M-7 27L-22 72L-7 77L8 32Z"/>
+  <path class="belt" d="M8 28L27 67L40 61L18 24Z"/>
+  <path class="seam" d="M-53 32Q-25 44 0 42Q25 44 53 32" stroke="#77727f"/>
+</g>
+  <g>
+  <path class="gi" d="M-44 -91Q-66 -96 -81 -77L-91 -54Q-94 -41 -80 -32L-61 -42L-50 -63Z"/>
+  <path class="skin" d="M-83 -35Q-73 -31 -62 -24L-43 -35L-48 -50L-66 -55L-82 -49Z"/>
+  <path class="detail" d="M-75 -34L-68 -27M-65 -32L-60 -25"/>
+  <path class="gi" d="M43 -91Q68 -95 82 -73L89 -51Q86 -38 70 -32L54 -47L43 -64Z"/>
+  <path class="skin" d="M73 -36Q84 -30 91 -18L84 -5Q73 -1 66 -12L58 -25Z"/>
+  <path class="detail" d="M77 -22L85 -15M70 -17L77 -9"/>
+ </g>
+  <g>
+  <path class="skin" d="M-25 -166Q-32 -147 -25 -128Q-17 -107 2 -108Q21 -109 29 -128L35 -148Q30 -169 12 -178Q-9 -185 -23 -171Z"/>
+  <path class="hair" d="M-32 -158Q-39 -183 -13 -193Q15 -201 33 -180Q40 -166 31 -150L24 -157Q14 -153 5 -160Q-8 -149 -23 -151L-27 -138Q-34 -145 -32 -158Z"/>
+  <path class="hair" d="M-29 -163Q-18 -179 -3 -179Q7 -178 16 -187Q18 -174 7 -169Q-7 -162 -21 -166Z" stroke="none"/>
+  <path class="skin" d="M20 -145Q31 -149 35 -141L29 -133L22 -136Z" stroke-width="2"/>
+  <path class="detail" d="M6 -148Q15 -152 22 -147M8 -138Q15 -139 20 -136M12 -125Q19 -122 25 -126"/>
+  <path d="M-2 -145Q7 -148 12 -145" fill="none" stroke="#29262e" stroke-width="3" stroke-linecap="round"/>
+  <path class="skin" d="M-28 -144Q-35 -146 -34 -136Q-31 -126 -23 -128" stroke-width="2.5"/>
+  <path class="gi" d="M-13 -116L-13 -94L14 -94L13 -117Q0 -108 -13 -116Z"/>
+</g>
+ </g><path class="atlas-step" d="M160 365Q211.5 348 263 365"/><path class="atlas-step" d="M347 365Q398.5 348 450 365"/><path class="atlas-step" d="M534 365Q585.5 348 637 365"/><text class="atlas-label" text-anchor="middle" x="118" y="397">KAMAE</text><text class="atlas-label" text-anchor="middle" x="305" y="397">KIZAMI</text><text class="atlas-label" text-anchor="middle" x="492" y="397">GYAKU</text><text class="atlas-label" text-anchor="middle" x="679" y="397">ZANSHIN</text>
+ <text class="atlas-copy" x="34" y="455">Каждая рука выполняет свою фазу; возврат между действиями сохраняется.</text>
+ <text class="atlas-small" x="34" y="484">Критерий: ясная линия · устойчивая база · контролируемое завершение.</text>
+ <rect x="34" y="492" width="730" height="1.5" fill="#D8D7DE"/>
+ </g>
 <g transform="translate(930 160)">
- <rect class="panel" width="800" height="520" rx="20"/>
- <text x="34" y="54" class="meta">F-06 / DIAGONAL EXIT</text><text x="34" y="91" class="h">Щуп с уходом</text>
- <g transform="translate(100 170)">
-  <line class="dashed" x1="180" y1="-85" x2="180" y2="180"/>
-  <circle class="node" cx="180" cy="120" r="18"/><text class="num" x="175" y="126">0</text>
-  <path class="path" d="M180 120 L180 54"/><circle class="node" cx="180" cy="35" r="18"/><text class="num" x="175" y="41">1</text>
-  <path class="path" d="M180 35 L250 -35"/><circle class="node" cx="265" cy="-50" r="18"/><text class="num" x="260" y="-44">2</text>
-  <path class="dashed" d="M265 -50 L335 -50"/><circle class="node" cx="360" cy="-50" r="18"/><text class="num" x="355" y="-44">3</text>
-  <path class="path" d="M360 -50 L430 -50"/><circle class="node" cx="455" cy="-50" r="18"/><text class="num" x="450" y="-44">4</text>
-  <text class="small" x="140" y="158">0 kamae</text><text class="small" x="148" y="8">1 KZ</text><text class="small" x="212" y="-84">2 шаг</text><text class="small" x="325" y="-88">3 опора</text><text class="small" x="425" y="-84">4 GZ</text>
+ <rect class="atlas-panel" width="800" height="520" rx="20"/>
+ <text class="atlas-kicker" x="34" y="52">F-06 / DIAGONAL EXIT</text>
+ <text class="atlas-heading" x="34" y="91">Короткий диагональный уход</text>
+ <g transform="translate(118 255) scale(0.34)">
+  <ellipse class="floor" cx="25" cy="222" rx="116" ry="12"/>
+  <g>
+  <path class="gi" d="M-38 36Q-49 57 -56 88L-77 158Q-83 181 -65 193L-42 196Q-28 187 -25 165L-7 111L-2 47Z"/>
+  <path class="gi" d="M4 47L8 111L27 165Q32 190 52 196L72 188Q78 178 68 153L50 88Q44 58 37 36Z"/>
+  <path class="seam" d="M-50 62L-55 109L-67 159M20 60L37 108L54 163"/>
+  <path class="skin" d="M-66 185Q-75 197 -95 202Q-108 208 -97 216L-59 216Q-43 214 -37 198L-42 190Z"/>
+  <path class="skin" d="M49 189Q58 201 78 202Q95 205 92 213Q89 219 60 216L41 211Q31 207 31 196Z"/>
+  <path class="detail" d="M-96 209L-76 207M-82 214L-67 212M79 209L89 208"/>
  </g>
- <text class="txt" x="34" y="378">Шаг показан отдельно от траектории руки.</text>
- <text class="small" x="34" y="410">После смены позиции сначала восстанови опору, затем продолжай форму.</text>
- <rect x="34" y="445" width="730" height="42" rx="10" fill="#E9E7EE"/>
- <text class="small" x="54" y="472">КРИТЕРИЙ: диагональ без скручивания колена и без скрещивания стоп</text>
+  <g>
+  <path class="gi" d="M-43 -101Q-64 -95 -68 -65L-58 27Q-36 49 0 51Q36 49 58 27L68 -65Q64 -95 43 -101L18 -112Q0 -101 -18 -112Z"/>
+  <path d="M-24 -105L0 -72L22 -111L11 -118L0 -103L-11 -118Z" fill="#dedce2" stroke="#29262e" stroke-width="3" stroke-linejoin="round"/>
+  <path class="gi" d="M-22 -105L-1 -70L-13 -42L-35 -88Z"/>
+  <path class="gi" d="M22 -105L1 -70L13 -42L36 -88Z"/>
+  <path class="seam" d="M-1 -70L-1 -24M-43 -89L-27 -44M43 -89L27 -44M-37 -9Q-23 3 -13 7M37 -9Q23 3 13 7"/>
+  <path class="seam" d="M-47 -62L-56 -35M47 -62L56 -35M-28 24L-19 32M28 24L19 32"/>
+  <path class="belt" d="M-49 15Q0 23 49 15L49 31Q0 39 -49 31Z"/>
+  <path class="belt" d="M-7 27L-22 72L-7 77L8 32Z"/>
+  <path class="belt" d="M8 28L27 67L40 61L18 24Z"/>
+  <path class="seam" d="M-53 32Q-25 44 0 42Q25 44 53 32" stroke="#77727f"/>
 </g>
-
+  <g>
+  <path class="gi" d="M-44 -91Q-66 -96 -81 -77L-91 -54Q-94 -41 -80 -32L-61 -42L-50 -63Z"/>
+  <path class="skin" d="M-83 -35Q-73 -31 -62 -24L-43 -35L-48 -50L-66 -55L-82 -49Z"/>
+  <path class="detail" d="M-75 -34L-68 -27M-65 -32L-60 -25"/>
+  <path class="gi" d="M43 -91Q68 -95 82 -73L89 -51Q86 -38 70 -32L54 -47L43 -64Z"/>
+  <path class="skin" d="M73 -36Q84 -30 91 -18L84 -5Q73 -1 66 -12L58 -25Z"/>
+  <path class="detail" d="M77 -22L85 -15M70 -17L77 -9"/>
+ </g>
+  <g>
+  <path class="skin" d="M-25 -166Q-32 -147 -25 -128Q-17 -107 2 -108Q21 -109 29 -128L35 -148Q30 -169 12 -178Q-9 -185 -23 -171Z"/>
+  <path class="hair" d="M-32 -158Q-39 -183 -13 -193Q15 -201 33 -180Q40 -166 31 -150L24 -157Q14 -153 5 -160Q-8 -149 -23 -151L-27 -138Q-34 -145 -32 -158Z"/>
+  <path class="hair" d="M-29 -163Q-18 -179 -3 -179Q7 -178 16 -187Q18 -174 7 -169Q-7 -162 -21 -166Z" stroke="none"/>
+  <path class="skin" d="M20 -145Q31 -149 35 -141L29 -133L22 -136Z" stroke-width="2"/>
+  <path class="detail" d="M6 -148Q15 -152 22 -147M8 -138Q15 -139 20 -136M12 -125Q19 -122 25 -126"/>
+  <path d="M-2 -145Q7 -148 12 -145" fill="none" stroke="#29262e" stroke-width="3" stroke-linecap="round"/>
+  <path class="skin" d="M-28 -144Q-35 -146 -34 -136Q-31 -126 -23 -128" stroke-width="2.5"/>
+  <path class="gi" d="M-13 -116L-13 -94L14 -94L13 -117Q0 -108 -13 -116Z"/>
+</g>
+ </g><g transform="translate(305 255) scale(0.34)">
+  <ellipse class="floor" cx="25" cy="222" rx="116" ry="12"/>
+  <g>
+  <path class="gi" d="M-38 36Q-49 57 -56 88L-77 158Q-83 181 -65 193L-42 196Q-28 187 -25 165L-7 111L-2 47Z"/>
+  <path class="gi" d="M4 47L8 111L27 165Q32 190 52 196L72 188Q78 178 68 153L50 88Q44 58 37 36Z"/>
+  <path class="seam" d="M-50 62L-55 109L-67 159M20 60L37 108L54 163"/>
+  <path class="skin" d="M-66 185Q-75 197 -95 202Q-108 208 -97 216L-59 216Q-43 214 -37 198L-42 190Z"/>
+  <path class="skin" d="M49 189Q58 201 78 202Q95 205 92 213Q89 219 60 216L41 211Q31 207 31 196Z"/>
+  <path class="detail" d="M-96 209L-76 207M-82 214L-67 212M79 209L89 208"/>
+ </g>
+  <g>
+  <path class="gi" d="M-43 -101Q-64 -95 -68 -65L-58 27Q-36 49 0 51Q36 49 58 27L68 -65Q64 -95 43 -101L18 -112Q0 -101 -18 -112Z"/>
+  <path d="M-24 -105L0 -72L22 -111L11 -118L0 -103L-11 -118Z" fill="#dedce2" stroke="#29262e" stroke-width="3" stroke-linejoin="round"/>
+  <path class="gi" d="M-22 -105L-1 -70L-13 -42L-35 -88Z"/>
+  <path class="gi" d="M22 -105L1 -70L13 -42L36 -88Z"/>
+  <path class="seam" d="M-1 -70L-1 -24M-43 -89L-27 -44M43 -89L27 -44M-37 -9Q-23 3 -13 7M37 -9Q23 3 13 7"/>
+  <path class="seam" d="M-47 -62L-56 -35M47 -62L56 -35M-28 24L-19 32M28 24L19 32"/>
+  <path class="belt" d="M-49 15Q0 23 49 15L49 31Q0 39 -49 31Z"/>
+  <path class="belt" d="M-7 27L-22 72L-7 77L8 32Z"/>
+  <path class="belt" d="M8 28L27 67L40 61L18 24Z"/>
+  <path class="seam" d="M-53 32Q-25 44 0 42Q25 44 53 32" stroke="#77727f"/>
+</g>
+  <g>
+  <path class="gi" d="M-44 -91Q-66 -96 -81 -77L-91 -54Q-94 -41 -80 -32L-61 -42L-50 -63Z"/>
+  <path class="skin" d="M-83 -35Q-73 -31 -62 -24L-43 -35L-48 -50L-66 -55L-82 -49Z"/>
+  <path class="gi" d="M43 -91Q68 -95 82 -73L91 -58L79 -39L60 -44L43 -64Z"/>
+  <path class="gi" d="M82 -52Q112 -54 143 -52L157 -48L157 -31Q153 -24 139 -25L96 -27Q84 -31 78 -41Z"/>
+  <path class="skin" d="M150 -52Q164 -55 171 -46L172 -33Q169 -22 155 -22L145 -31Z"/>
+  <path class="detail" d="M156 -45L166 -40M156 -35L168 -34M-75 -34L-68 -27"/>
+ </g>
+  <g>
+  <path class="skin" d="M-25 -166Q-32 -147 -25 -128Q-17 -107 2 -108Q21 -109 29 -128L35 -148Q30 -169 12 -178Q-9 -185 -23 -171Z"/>
+  <path class="hair" d="M-32 -158Q-39 -183 -13 -193Q15 -201 33 -180Q40 -166 31 -150L24 -157Q14 -153 5 -160Q-8 -149 -23 -151L-27 -138Q-34 -145 -32 -158Z"/>
+  <path class="hair" d="M-29 -163Q-18 -179 -3 -179Q7 -178 16 -187Q18 -174 7 -169Q-7 -162 -21 -166Z" stroke="none"/>
+  <path class="skin" d="M20 -145Q31 -149 35 -141L29 -133L22 -136Z" stroke-width="2"/>
+  <path class="detail" d="M6 -148Q15 -152 22 -147M8 -138Q15 -139 20 -136M12 -125Q19 -122 25 -126"/>
+  <path d="M-2 -145Q7 -148 12 -145" fill="none" stroke="#29262e" stroke-width="3" stroke-linecap="round"/>
+  <path class="skin" d="M-28 -144Q-35 -146 -34 -136Q-31 -126 -23 -128" stroke-width="2.5"/>
+  <path class="gi" d="M-13 -116L-13 -94L14 -94L13 -117Q0 -108 -13 -116Z"/>
+</g>
+ </g><g transform="translate(492 255) scale(0.34)">
+  <ellipse class="floor" cx="25" cy="222" rx="116" ry="12"/>
+  <g>
+  <path class="gi" d="M-38 36Q-49 57 -56 88L-77 158Q-83 181 -65 193L-42 196Q-28 187 -25 165L-7 111L-2 47Z"/>
+  <path class="gi" d="M4 47L8 111L27 165Q32 190 52 196L72 188Q78 178 68 153L50 88Q44 58 37 36Z"/>
+  <path class="seam" d="M-50 62L-55 109L-67 159M20 60L37 108L54 163"/>
+  <path class="skin" d="M-66 185Q-75 197 -95 202Q-108 208 -97 216L-59 216Q-43 214 -37 198L-42 190Z"/>
+  <path class="skin" d="M49 189Q58 201 78 202Q95 205 92 213Q89 219 60 216L41 211Q31 207 31 196Z"/>
+  <path class="detail" d="M-96 209L-76 207M-82 214L-67 212M79 209L89 208"/>
+ </g>
+  <g>
+  <path class="gi" d="M-43 -101Q-64 -95 -68 -65L-58 27Q-36 49 0 51Q36 49 58 27L68 -65Q64 -95 43 -101L18 -112Q0 -101 -18 -112Z"/>
+  <path d="M-24 -105L0 -72L22 -111L11 -118L0 -103L-11 -118Z" fill="#dedce2" stroke="#29262e" stroke-width="3" stroke-linejoin="round"/>
+  <path class="gi" d="M-22 -105L-1 -70L-13 -42L-35 -88Z"/>
+  <path class="gi" d="M22 -105L1 -70L13 -42L36 -88Z"/>
+  <path class="seam" d="M-1 -70L-1 -24M-43 -89L-27 -44M43 -89L27 -44M-37 -9Q-23 3 -13 7M37 -9Q23 3 13 7"/>
+  <path class="seam" d="M-47 -62L-56 -35M47 -62L56 -35M-28 24L-19 32M28 24L19 32"/>
+  <path class="belt" d="M-49 15Q0 23 49 15L49 31Q0 39 -49 31Z"/>
+  <path class="belt" d="M-7 27L-22 72L-7 77L8 32Z"/>
+  <path class="belt" d="M8 28L27 67L40 61L18 24Z"/>
+  <path class="seam" d="M-53 32Q-25 44 0 42Q25 44 53 32" stroke="#77727f"/>
+</g>
+  <g>
+  <path class="gi" d="M-44 -91Q-66 -96 -81 -77L-91 -54Q-94 -41 -80 -32L-61 -42L-50 -63Z"/>
+  <path class="skin" d="M-83 -35Q-73 -31 -62 -24L-43 -35L-48 -50L-66 -55L-82 -49Z"/>
+  <path class="detail" d="M-75 -34L-68 -27M-65 -32L-60 -25"/>
+  <path class="gi" d="M43 -91Q68 -95 82 -73L89 -51Q86 -38 70 -32L54 -47L43 -64Z"/>
+  <path class="skin" d="M73 -36Q84 -30 91 -18L84 -5Q73 -1 66 -12L58 -25Z"/>
+  <path class="detail" d="M77 -22L85 -15M70 -17L77 -9"/>
+ </g>
+  <g>
+  <path class="skin" d="M-25 -166Q-32 -147 -25 -128Q-17 -107 2 -108Q21 -109 29 -128L35 -148Q30 -169 12 -178Q-9 -185 -23 -171Z"/>
+  <path class="hair" d="M-32 -158Q-39 -183 -13 -193Q15 -201 33 -180Q40 -166 31 -150L24 -157Q14 -153 5 -160Q-8 -149 -23 -151L-27 -138Q-34 -145 -32 -158Z"/>
+  <path class="hair" d="M-29 -163Q-18 -179 -3 -179Q7 -178 16 -187Q18 -174 7 -169Q-7 -162 -21 -166Z" stroke="none"/>
+  <path class="skin" d="M20 -145Q31 -149 35 -141L29 -133L22 -136Z" stroke-width="2"/>
+  <path class="detail" d="M6 -148Q15 -152 22 -147M8 -138Q15 -139 20 -136M12 -125Q19 -122 25 -126"/>
+  <path d="M-2 -145Q7 -148 12 -145" fill="none" stroke="#29262e" stroke-width="3" stroke-linecap="round"/>
+  <path class="skin" d="M-28 -144Q-35 -146 -34 -136Q-31 -126 -23 -128" stroke-width="2.5"/>
+  <path class="gi" d="M-13 -116L-13 -94L14 -94L13 -117Q0 -108 -13 -116Z"/>
+</g>
+ </g><g transform="translate(679 255) scale(0.34)">
+  <ellipse class="floor" cx="25" cy="222" rx="116" ry="12"/>
+  <g>
+  <path class="gi" d="M-38 36Q-49 57 -56 88L-77 158Q-83 181 -65 193L-42 196Q-28 187 -25 165L-7 111L-2 47Z"/>
+  <path class="gi" d="M4 47L8 111L27 165Q32 190 52 196L72 188Q78 178 68 153L50 88Q44 58 37 36Z"/>
+  <path class="seam" d="M-50 62L-55 109L-67 159M20 60L37 108L54 163"/>
+  <path class="skin" d="M-66 185Q-75 197 -95 202Q-108 208 -97 216L-59 216Q-43 214 -37 198L-42 190Z"/>
+  <path class="skin" d="M49 189Q58 201 78 202Q95 205 92 213Q89 219 60 216L41 211Q31 207 31 196Z"/>
+  <path class="detail" d="M-96 209L-76 207M-82 214L-67 212M79 209L89 208"/>
+ </g>
+  <g>
+  <path class="gi" d="M-43 -101Q-64 -95 -68 -65L-58 27Q-36 49 0 51Q36 49 58 27L68 -65Q64 -95 43 -101L18 -112Q0 -101 -18 -112Z"/>
+  <path d="M-24 -105L0 -72L22 -111L11 -118L0 -103L-11 -118Z" fill="#dedce2" stroke="#29262e" stroke-width="3" stroke-linejoin="round"/>
+  <path class="gi" d="M-22 -105L-1 -70L-13 -42L-35 -88Z"/>
+  <path class="gi" d="M22 -105L1 -70L13 -42L36 -88Z"/>
+  <path class="seam" d="M-1 -70L-1 -24M-43 -89L-27 -44M43 -89L27 -44M-37 -9Q-23 3 -13 7M37 -9Q23 3 13 7"/>
+  <path class="seam" d="M-47 -62L-56 -35M47 -62L56 -35M-28 24L-19 32M28 24L19 32"/>
+  <path class="belt" d="M-49 15Q0 23 49 15L49 31Q0 39 -49 31Z"/>
+  <path class="belt" d="M-7 27L-22 72L-7 77L8 32Z"/>
+  <path class="belt" d="M8 28L27 67L40 61L18 24Z"/>
+  <path class="seam" d="M-53 32Q-25 44 0 42Q25 44 53 32" stroke="#77727f"/>
+</g>
+  <g>
+  <path class="gi" d="M43 -91Q68 -95 82 -73L91 -54Q94 -41 80 -32L61 -42L50 -63Z"/>
+  <path class="skin" d="M83 -35Q73 -31 62 -24L43 -35L48 -50L66 -55L82 -49Z"/>
+  <path class="gi" d="M-43 -91Q-68 -95 -82 -73L-91 -58L-79 -39L-60 -44L-43 -64Z"/>
+  <path class="gi" d="M-82 -52Q-112 -54 -143 -52L-157 -48L-157 -31Q-153 -24 -139 -25L-96 -27Q-84 -31 -78 -41Z"/>
+  <path class="skin" d="M-150 -52Q-164 -55 -171 -46L-172 -33Q-169 -22 -155 -22L-145 -31Z"/>
+  <path class="detail" d="M-156 -45L-166 -40M-156 -35L-168 -34"/>
+ </g>
+  <g>
+  <path class="skin" d="M-25 -166Q-32 -147 -25 -128Q-17 -107 2 -108Q21 -109 29 -128L35 -148Q30 -169 12 -178Q-9 -185 -23 -171Z"/>
+  <path class="hair" d="M-32 -158Q-39 -183 -13 -193Q15 -201 33 -180Q40 -166 31 -150L24 -157Q14 -153 5 -160Q-8 -149 -23 -151L-27 -138Q-34 -145 -32 -158Z"/>
+  <path class="hair" d="M-29 -163Q-18 -179 -3 -179Q7 -178 16 -187Q18 -174 7 -169Q-7 -162 -21 -166Z" stroke="none"/>
+  <path class="skin" d="M20 -145Q31 -149 35 -141L29 -133L22 -136Z" stroke-width="2"/>
+  <path class="detail" d="M6 -148Q15 -152 22 -147M8 -138Q15 -139 20 -136M12 -125Q19 -122 25 -126"/>
+  <path d="M-2 -145Q7 -148 12 -145" fill="none" stroke="#29262e" stroke-width="3" stroke-linecap="round"/>
+  <path class="skin" d="M-28 -144Q-35 -146 -34 -136Q-31 -126 -23 -128" stroke-width="2.5"/>
+  <path class="gi" d="M-13 -116L-13 -94L14 -94L13 -117Q0 -108 -13 -116Z"/>
+</g>
+ </g><path class="atlas-step" d="M160 365Q211.5 348 263 365"/><path class="atlas-step" d="M347 365Q398.5 348 450 365"/><path class="atlas-step" d="M534 365Q585.5 348 637 365"/><text class="atlas-label" text-anchor="middle" x="118" y="397">KAMAE</text><text class="atlas-label" text-anchor="middle" x="305" y="397">KIZAMI</text><text class="atlas-label" text-anchor="middle" x="492" y="397">STEP</text><text class="atlas-label" text-anchor="middle" x="679" y="397">GYAKU</text>
+ <text class="atlas-copy" x="34" y="455">Диагональный шаг отделён от движения руки; сначала восстанавливается опора.</text>
+ <text class="atlas-small" x="34" y="484">Критерий: свободная линия без скручивания колена и скрещивания стоп.</text>
+ <rect x="34" y="492" width="730" height="1.5" fill="#D8D7DE"/>
+ </g>
 <g transform="translate(70 720)">
- <rect class="panel" width="800" height="520" rx="20"/>
- <text x="34" y="54" class="meta">F-21 / LEG TO HAND</text><text x="34" y="91" class="h">Нога — рука</text>
- <g transform="translate(100 155)">
-  <circle class="node" cx="0" cy="0" r="18"/><text class="num" x="-5" y="6">0</text><path class="path" d="M25 0 L115 0"/>
-  <circle class="node" cx="150" cy="0" r="18"/><text class="num" x="-5" y="6">1</text><path class="path" d="M175 0 L265 0"/>
-  <circle class="node" cx="300" cy="0" r="18"/><text class="num" x="-5" y="6">2</text><path class="path" d="M325 0 L415 0"/>
-  <circle class="node" cx="450" cy="0" r="18"/><text class="num" x="-5" y="6">3</text><path class="dashed" d="M475 0 L560 0"/>
-  <circle class="node" cx="595" cy="0" r="18"/><text class="num" x="-5" y="6">4</text>
-  <text class="small" x="-18" y="48">kamae</text><text class="small" x="130" y="48">L1</text><text class="small" x="267" y="48">R</text><text class="small" x="415" y="48">H1</text><text class="small" x="572" y="48">Z</text>
+ <rect class="atlas-panel" width="800" height="520" rx="20"/>
+ <text class="atlas-kicker" x="34" y="52">F-21 / LEG TO HAND</text>
+ <text class="atlas-heading" x="34" y="91">Нога — рука</text>
+ <g transform="translate(118 255) scale(0.34)">
+  <ellipse class="floor" cx="25" cy="222" rx="116" ry="12"/>
+  <g>
+  <path class="gi" d="M-38 36Q-49 57 -56 88L-77 158Q-83 181 -65 193L-42 196Q-28 187 -25 165L-7 111L-2 47Z"/>
+  <path class="gi" d="M4 47L8 111L27 165Q32 190 52 196L72 188Q78 178 68 153L50 88Q44 58 37 36Z"/>
+  <path class="seam" d="M-50 62L-55 109L-67 159M20 60L37 108L54 163"/>
+  <path class="skin" d="M-66 185Q-75 197 -95 202Q-108 208 -97 216L-59 216Q-43 214 -37 198L-42 190Z"/>
+  <path class="skin" d="M49 189Q58 201 78 202Q95 205 92 213Q89 219 60 216L41 211Q31 207 31 196Z"/>
+  <path class="detail" d="M-96 209L-76 207M-82 214L-67 212M79 209L89 208"/>
  </g>
- <g transform="translate(70 275)">
-  <path class="leg" d="M0 0 L45 -25 L102 -25"/><path class="dashed" d="M102 -25 Q130 -55 145 -18"/>
-  <path class="arm" d="M0 35 L65 35"/>
-  <text class="txt" x="190" y="0">Mae-geri → полный возврат стопы → gyaku-zuki.</text>
-  <text class="small" x="190" y="34">Нельзя начинать следующую фазу, пока нога не контролируется.</text>
- </g>
- <rect x="34" y="425" width="730" height="62" rx="12" fill="#281A3C"/>
- <text x="54" y="463" font="17px Arial" fill="#F6F5F2">КРИТЕРИЙ: опора и возврат важнее темпа</text>
+  <g>
+  <path class="gi" d="M-43 -101Q-64 -95 -68 -65L-58 27Q-36 49 0 51Q36 49 58 27L68 -65Q64 -95 43 -101L18 -112Q0 -101 -18 -112Z"/>
+  <path d="M-24 -105L0 -72L22 -111L11 -118L0 -103L-11 -118Z" fill="#dedce2" stroke="#29262e" stroke-width="3" stroke-linejoin="round"/>
+  <path class="gi" d="M-22 -105L-1 -70L-13 -42L-35 -88Z"/>
+  <path class="gi" d="M22 -105L1 -70L13 -42L36 -88Z"/>
+  <path class="seam" d="M-1 -70L-1 -24M-43 -89L-27 -44M43 -89L27 -44M-37 -9Q-23 3 -13 7M37 -9Q23 3 13 7"/>
+  <path class="seam" d="M-47 -62L-56 -35M47 -62L56 -35M-28 24L-19 32M28 24L19 32"/>
+  <path class="belt" d="M-49 15Q0 23 49 15L49 31Q0 39 -49 31Z"/>
+  <path class="belt" d="M-7 27L-22 72L-7 77L8 32Z"/>
+  <path class="belt" d="M8 28L27 67L40 61L18 24Z"/>
+  <path class="seam" d="M-53 32Q-25 44 0 42Q25 44 53 32" stroke="#77727f"/>
 </g>
-
+  <g>
+  <path class="gi" d="M-44 -91Q-66 -96 -81 -77L-91 -54Q-94 -41 -80 -32L-61 -42L-50 -63Z"/>
+  <path class="skin" d="M-83 -35Q-73 -31 -62 -24L-43 -35L-48 -50L-66 -55L-82 -49Z"/>
+  <path class="detail" d="M-75 -34L-68 -27M-65 -32L-60 -25"/>
+  <path class="gi" d="M43 -91Q68 -95 82 -73L89 -51Q86 -38 70 -32L54 -47L43 -64Z"/>
+  <path class="skin" d="M73 -36Q84 -30 91 -18L84 -5Q73 -1 66 -12L58 -25Z"/>
+  <path class="detail" d="M77 -22L85 -15M70 -17L77 -9"/>
+ </g>
+  <g>
+  <path class="skin" d="M-25 -166Q-32 -147 -25 -128Q-17 -107 2 -108Q21 -109 29 -128L35 -148Q30 -169 12 -178Q-9 -185 -23 -171Z"/>
+  <path class="hair" d="M-32 -158Q-39 -183 -13 -193Q15 -201 33 -180Q40 -166 31 -150L24 -157Q14 -153 5 -160Q-8 -149 -23 -151L-27 -138Q-34 -145 -32 -158Z"/>
+  <path class="hair" d="M-29 -163Q-18 -179 -3 -179Q7 -178 16 -187Q18 -174 7 -169Q-7 -162 -21 -166Z" stroke="none"/>
+  <path class="skin" d="M20 -145Q31 -149 35 -141L29 -133L22 -136Z" stroke-width="2"/>
+  <path class="detail" d="M6 -148Q15 -152 22 -147M8 -138Q15 -139 20 -136M12 -125Q19 -122 25 -126"/>
+  <path d="M-2 -145Q7 -148 12 -145" fill="none" stroke="#29262e" stroke-width="3" stroke-linecap="round"/>
+  <path class="skin" d="M-28 -144Q-35 -146 -34 -136Q-31 -126 -23 -128" stroke-width="2.5"/>
+  <path class="gi" d="M-13 -116L-13 -94L14 -94L13 -117Q0 -108 -13 -116Z"/>
+</g>
+ </g><g transform="translate(305 255) scale(0.34)">
+  <ellipse class="floor" cx="25" cy="222" rx="116" ry="12"/>
+  <g>
+  <path class="gi" d="M-38 36Q-50 61 -56 91L-76 158Q-82 180 -65 193L-42 196Q-28 187 -25 165L-7 111L-2 47Z"/>
+  <path class="gi" d="M5 46Q31 55 53 76L78 90Q89 100 79 115L64 124Q51 126 41 113L11 91L-7 65Z"/>
+  <path class="gi" d="M75 107Q91 124 82 150L69 166Q58 170 48 160L52 140L60 113Z"/>
+  <path class="seam" d="M-50 64L-58 113L-67 158M31 70L58 94L72 111"/>
+  <path class="skin" d="M-66 185Q-75 197 -95 202Q-108 208 -97 216L-59 216Q-43 214 -37 198L-42 190Z"/>
+  <path class="skin" d="M47 157Q35 164 28 178Q22 187 37 190L58 183L69 169Z"/>
+  <path class="detail" d="M31 181L43 177M-96 209L-76 207"/>
+ </g>
+  <g>
+  <path class="gi" d="M-43 -101Q-64 -95 -68 -65L-58 27Q-36 49 0 51Q36 49 58 27L68 -65Q64 -95 43 -101L18 -112Q0 -101 -18 -112Z"/>
+  <path d="M-24 -105L0 -72L22 -111L11 -118L0 -103L-11 -118Z" fill="#dedce2" stroke="#29262e" stroke-width="3" stroke-linejoin="round"/>
+  <path class="gi" d="M-22 -105L-1 -70L-13 -42L-35 -88Z"/>
+  <path class="gi" d="M22 -105L1 -70L13 -42L36 -88Z"/>
+  <path class="seam" d="M-1 -70L-1 -24M-43 -89L-27 -44M43 -89L27 -44M-37 -9Q-23 3 -13 7M37 -9Q23 3 13 7"/>
+  <path class="seam" d="M-47 -62L-56 -35M47 -62L56 -35M-28 24L-19 32M28 24L19 32"/>
+  <path class="belt" d="M-49 15Q0 23 49 15L49 31Q0 39 -49 31Z"/>
+  <path class="belt" d="M-7 27L-22 72L-7 77L8 32Z"/>
+  <path class="belt" d="M8 28L27 67L40 61L18 24Z"/>
+  <path class="seam" d="M-53 32Q-25 44 0 42Q25 44 53 32" stroke="#77727f"/>
+</g>
+  <g>
+  <path class="gi" d="M-44 -91Q-66 -96 -81 -77L-91 -54Q-94 -41 -80 -32L-61 -42L-50 -63Z"/>
+  <path class="skin" d="M-83 -35Q-73 -31 -62 -24L-43 -35L-48 -50L-66 -55L-82 -49Z"/>
+  <path class="detail" d="M-75 -34L-68 -27M-65 -32L-60 -25"/>
+  <path class="gi" d="M43 -91Q68 -95 82 -73L89 -51Q86 -38 70 -32L54 -47L43 -64Z"/>
+  <path class="skin" d="M73 -36Q84 -30 91 -18L84 -5Q73 -1 66 -12L58 -25Z"/>
+  <path class="detail" d="M77 -22L85 -15M70 -17L77 -9"/>
+ </g>
+  <g>
+  <path class="skin" d="M-25 -166Q-32 -147 -25 -128Q-17 -107 2 -108Q21 -109 29 -128L35 -148Q30 -169 12 -178Q-9 -185 -23 -171Z"/>
+  <path class="hair" d="M-32 -158Q-39 -183 -13 -193Q15 -201 33 -180Q40 -166 31 -150L24 -157Q14 -153 5 -160Q-8 -149 -23 -151L-27 -138Q-34 -145 -32 -158Z"/>
+  <path class="hair" d="M-29 -163Q-18 -179 -3 -179Q7 -178 16 -187Q18 -174 7 -169Q-7 -162 -21 -166Z" stroke="none"/>
+  <path class="skin" d="M20 -145Q31 -149 35 -141L29 -133L22 -136Z" stroke-width="2"/>
+  <path class="detail" d="M6 -148Q15 -152 22 -147M8 -138Q15 -139 20 -136M12 -125Q19 -122 25 -126"/>
+  <path d="M-2 -145Q7 -148 12 -145" fill="none" stroke="#29262e" stroke-width="3" stroke-linecap="round"/>
+  <path class="skin" d="M-28 -144Q-35 -146 -34 -136Q-31 -126 -23 -128" stroke-width="2.5"/>
+  <path class="gi" d="M-13 -116L-13 -94L14 -94L13 -117Q0 -108 -13 -116Z"/>
+</g>
+ </g><g transform="translate(492 255) scale(0.34)">
+  <ellipse class="floor" cx="25" cy="222" rx="116" ry="12"/>
+  <g>
+  <path class="gi" d="M-38 36Q-50 61 -56 91L-76 158Q-82 180 -65 193L-42 196Q-28 187 -25 165L-7 111L-2 47Z"/>
+  <path class="gi" d="M5 46Q33 49 55 62L86 70Q102 72 116 70L149 65Q161 65 162 79L151 91L111 95L75 94L47 88L9 72Z"/>
+  <path class="gi" d="M146 67Q155 58 169 60L190 69Q198 74 190 84L170 91L152 88Z"/>
+  <path class="seam" d="M-50 64L-58 113L-67 158M42 65L79 82L112 83"/>
+  <path class="skin" d="M-66 185Q-75 197 -95 202Q-108 208 -97 216L-59 216Q-43 214 -37 198L-42 190Z"/>
+  <path class="skin" d="M188 68Q204 61 216 69Q226 76 214 84L194 91L188 84Z"/>
+  <path class="detail" d="M198 75L214 76M-96 209L-76 207"/>
+ </g>
+  <g>
+  <path class="gi" d="M-43 -101Q-64 -95 -68 -65L-58 27Q-36 49 0 51Q36 49 58 27L68 -65Q64 -95 43 -101L18 -112Q0 -101 -18 -112Z"/>
+  <path d="M-24 -105L0 -72L22 -111L11 -118L0 -103L-11 -118Z" fill="#dedce2" stroke="#29262e" stroke-width="3" stroke-linejoin="round"/>
+  <path class="gi" d="M-22 -105L-1 -70L-13 -42L-35 -88Z"/>
+  <path class="gi" d="M22 -105L1 -70L13 -42L36 -88Z"/>
+  <path class="seam" d="M-1 -70L-1 -24M-43 -89L-27 -44M43 -89L27 -44M-37 -9Q-23 3 -13 7M37 -9Q23 3 13 7"/>
+  <path class="seam" d="M-47 -62L-56 -35M47 -62L56 -35M-28 24L-19 32M28 24L19 32"/>
+  <path class="belt" d="M-49 15Q0 23 49 15L49 31Q0 39 -49 31Z"/>
+  <path class="belt" d="M-7 27L-22 72L-7 77L8 32Z"/>
+  <path class="belt" d="M8 28L27 67L40 61L18 24Z"/>
+  <path class="seam" d="M-53 32Q-25 44 0 42Q25 44 53 32" stroke="#77727f"/>
+</g>
+  <g>
+  <path class="gi" d="M-44 -91Q-66 -96 -81 -77L-91 -54Q-94 -41 -80 -32L-61 -42L-50 -63Z"/>
+  <path class="skin" d="M-83 -35Q-73 -31 -62 -24L-43 -35L-48 -50L-66 -55L-82 -49Z"/>
+  <path class="detail" d="M-75 -34L-68 -27M-65 -32L-60 -25"/>
+  <path class="gi" d="M43 -91Q68 -95 82 -73L89 -51Q86 -38 70 -32L54 -47L43 -64Z"/>
+  <path class="skin" d="M73 -36Q84 -30 91 -18L84 -5Q73 -1 66 -12L58 -25Z"/>
+  <path class="detail" d="M77 -22L85 -15M70 -17L77 -9"/>
+ </g>
+  <g>
+  <path class="skin" d="M-25 -166Q-32 -147 -25 -128Q-17 -107 2 -108Q21 -109 29 -128L35 -148Q30 -169 12 -178Q-9 -185 -23 -171Z"/>
+  <path class="hair" d="M-32 -158Q-39 -183 -13 -193Q15 -201 33 -180Q40 -166 31 -150L24 -157Q14 -153 5 -160Q-8 -149 -23 -151L-27 -138Q-34 -145 -32 -158Z"/>
+  <path class="hair" d="M-29 -163Q-18 -179 -3 -179Q7 -178 16 -187Q18 -174 7 -169Q-7 -162 -21 -166Z" stroke="none"/>
+  <path class="skin" d="M20 -145Q31 -149 35 -141L29 -133L22 -136Z" stroke-width="2"/>
+  <path class="detail" d="M6 -148Q15 -152 22 -147M8 -138Q15 -139 20 -136M12 -125Q19 -122 25 -126"/>
+  <path d="M-2 -145Q7 -148 12 -145" fill="none" stroke="#29262e" stroke-width="3" stroke-linecap="round"/>
+  <path class="skin" d="M-28 -144Q-35 -146 -34 -136Q-31 -126 -23 -128" stroke-width="2.5"/>
+  <path class="gi" d="M-13 -116L-13 -94L14 -94L13 -117Q0 -108 -13 -116Z"/>
+</g>
+ </g><g transform="translate(679 255) scale(0.34)">
+  <ellipse class="floor" cx="25" cy="222" rx="116" ry="12"/>
+  <g>
+  <path class="gi" d="M-38 36Q-49 57 -56 88L-72 157Q-78 180 -61 193L-40 196Q-26 187 -24 165L-7 111L-2 47Z"/>
+  <path class="gi" d="M4 47L9 111L27 165Q33 190 52 196L72 188Q78 178 68 153L50 88Q44 58 37 36Z"/>
+  <path class="seam" d="M-50 62L-55 109L-67 159M20 60L37 108L54 163"/>
+  <path class="skin" d="M-62 187Q-73 198 -94 202Q-107 208 -95 216L-58 216Q-42 214 -35 198L-40 190Z"/>
+  <path class="skin" d="M49 189Q58 201 78 202Q95 205 92 213Q89 219 60 216L41 211Q31 207 31 196Z"/>
+  <path class="detail" d="M-96 209L-76 207M79 209L89 208"/>
+ </g>
+  <g>
+  <path class="gi" d="M-43 -101Q-64 -95 -68 -65L-58 27Q-36 49 0 51Q36 49 58 27L68 -65Q64 -95 43 -101L18 -112Q0 -101 -18 -112Z"/>
+  <path d="M-24 -105L0 -72L22 -111L11 -118L0 -103L-11 -118Z" fill="#dedce2" stroke="#29262e" stroke-width="3" stroke-linejoin="round"/>
+  <path class="gi" d="M-22 -105L-1 -70L-13 -42L-35 -88Z"/>
+  <path class="gi" d="M22 -105L1 -70L13 -42L36 -88Z"/>
+  <path class="seam" d="M-1 -70L-1 -24M-43 -89L-27 -44M43 -89L27 -44M-37 -9Q-23 3 -13 7M37 -9Q23 3 13 7"/>
+  <path class="seam" d="M-47 -62L-56 -35M47 -62L56 -35M-28 24L-19 32M28 24L19 32"/>
+  <path class="belt" d="M-49 15Q0 23 49 15L49 31Q0 39 -49 31Z"/>
+  <path class="belt" d="M-7 27L-22 72L-7 77L8 32Z"/>
+  <path class="belt" d="M8 28L27 67L40 61L18 24Z"/>
+  <path class="seam" d="M-53 32Q-25 44 0 42Q25 44 53 32" stroke="#77727f"/>
+</g>
+  <g>
+  <path class="gi" d="M-44 -91Q-66 -96 -81 -77L-91 -54Q-94 -41 -80 -32L-61 -42L-50 -63Z"/>
+  <path class="skin" d="M-83 -35Q-73 -31 -62 -24L-43 -35L-48 -50L-66 -55L-82 -49Z"/>
+  <path class="detail" d="M-75 -34L-68 -27M-65 -32L-60 -25"/>
+  <path class="gi" d="M43 -91Q68 -95 82 -73L89 -51Q86 -38 70 -32L54 -47L43 -64Z"/>
+  <path class="skin" d="M73 -36Q84 -30 91 -18L84 -5Q73 -1 66 -12L58 -25Z"/>
+  <path class="detail" d="M77 -22L85 -15M70 -17L77 -9"/>
+ </g>
+  <g>
+  <path class="skin" d="M-25 -166Q-32 -147 -25 -128Q-17 -107 2 -108Q21 -109 29 -128L35 -148Q30 -169 12 -178Q-9 -185 -23 -171Z"/>
+  <path class="hair" d="M-32 -158Q-39 -183 -13 -193Q15 -201 33 -180Q40 -166 31 -150L24 -157Q14 -153 5 -160Q-8 -149 -23 -151L-27 -138Q-34 -145 -32 -158Z"/>
+  <path class="hair" d="M-29 -163Q-18 -179 -3 -179Q7 -178 16 -187Q18 -174 7 -169Q-7 -162 -21 -166Z" stroke="none"/>
+  <path class="skin" d="M20 -145Q31 -149 35 -141L29 -133L22 -136Z" stroke-width="2"/>
+  <path class="detail" d="M6 -148Q15 -152 22 -147M8 -138Q15 -139 20 -136M12 -125Q19 -122 25 -126"/>
+  <path d="M-2 -145Q7 -148 12 -145" fill="none" stroke="#29262e" stroke-width="3" stroke-linecap="round"/>
+  <path class="skin" d="M-28 -144Q-35 -146 -34 -136Q-31 -126 -23 -128" stroke-width="2.5"/>
+  <path class="gi" d="M-13 -116L-13 -94L14 -94L13 -117Q0 -108 -13 -116Z"/>
+</g>
+ </g><path class="atlas-step" d="M160 365Q211.5 348 263 365"/><path class="atlas-step" d="M347 365Q398.5 348 450 365"/><path class="atlas-step" d="M534 365Q585.5 348 637 365"/><text class="atlas-label" text-anchor="middle" x="118" y="397">KAMAE</text><text class="atlas-label" text-anchor="middle" x="305" y="397">CHAMBER</text><text class="atlas-label" text-anchor="middle" x="492" y="397">MAE-GERI</text><text class="atlas-label" text-anchor="middle" x="679" y="397">RETURN</text>
+ <text class="atlas-copy" x="34" y="455">Mae-geri проходит через сбор и полный возврат до следующего ручного действия.</text>
+ <text class="atlas-small" x="34" y="484">Критерий: опора и контроль ноги важнее темпа.</text>
+ <rect x="34" y="492" width="730" height="1.5" fill="#D8D7DE"/>
+ </g>
 <g transform="translate(930 720)">
- <rect class="panel" width="800" height="520" rx="20"/>
- <text x="34" y="54" class="meta">F-36 / ANGLE CHANGE</text><text x="34" y="91" class="h">Смена угла</text>
- <g transform="translate(100 170)">
-  <line class="dashed" x1="170" y1="-90" x2="170" y2="180"/>
-  <circle class="node" cx="170" cy="115" r="18"/><text class="num" x="165" y="121">0</text>
-  <path class="path" d="M170 115 L170 35"/><circle class="node" cx="170" cy="14" r="18"/><text class="num" x="165" y="20">1</text>
-  <path class="path" d="M170 14 L250 -50"/><circle class="node" cx="270" cy="-65" r="18"/><text class="num" x="265" y="-59">2</text>
-  <path class="dashed" d="M270 -65 L340 -65"/><circle class="node" cx="360" cy="-65" r="18"/><text class="num" x="355" y="-59">3</text>
-  <path class="path" d="M360 -65 L445 -65"/><circle class="node" cx="465" cy="-65" r="18"/><text class="num" x="460" y="-59">4</text>
-  <text class="small" x="132" y="153">0</text><text class="small" x="150" y="-12">KZ</text><text class="small" x="218" y="-99">диагональ</text><text class="small" x="333" y="-102">опора</text><text class="small" x="436" y="-102">GZ</text>
+ <rect class="atlas-panel" width="800" height="520" rx="20"/>
+ <text class="atlas-kicker" x="34" y="52">F-36 / ANGLE CHANGE</text>
+ <text class="atlas-heading" x="34" y="91">Смена угла</text>
+ <g transform="translate(118 255) scale(0.34)">
+  <ellipse class="floor" cx="25" cy="222" rx="116" ry="12"/>
+  <g>
+  <path class="gi" d="M-38 36Q-49 57 -56 88L-77 158Q-83 181 -65 193L-42 196Q-28 187 -25 165L-7 111L-2 47Z"/>
+  <path class="gi" d="M4 47L8 111L27 165Q32 190 52 196L72 188Q78 178 68 153L50 88Q44 58 37 36Z"/>
+  <path class="seam" d="M-50 62L-55 109L-67 159M20 60L37 108L54 163"/>
+  <path class="skin" d="M-66 185Q-75 197 -95 202Q-108 208 -97 216L-59 216Q-43 214 -37 198L-42 190Z"/>
+  <path class="skin" d="M49 189Q58 201 78 202Q95 205 92 213Q89 219 60 216L41 211Q31 207 31 196Z"/>
+  <path class="detail" d="M-96 209L-76 207M-82 214L-67 212M79 209L89 208"/>
  </g>
- <text class="txt" x="34" y="378">Новая линия возникает после короткого шага.</text>
- <text class="small" x="34" y="410">Не вращайся на жёстко зафиксированной стопе.</text>
- <rect x="34" y="445" width="730" height="42" rx="10" fill="#E9E7EE"/>
- <text class="small" x="54" y="472">КРИТЕРИЙ: направление корпуса и стоп согласованы</text>
+  <g>
+  <path class="gi" d="M-43 -101Q-64 -95 -68 -65L-58 27Q-36 49 0 51Q36 49 58 27L68 -65Q64 -95 43 -101L18 -112Q0 -101 -18 -112Z"/>
+  <path d="M-24 -105L0 -72L22 -111L11 -118L0 -103L-11 -118Z" fill="#dedce2" stroke="#29262e" stroke-width="3" stroke-linejoin="round"/>
+  <path class="gi" d="M-22 -105L-1 -70L-13 -42L-35 -88Z"/>
+  <path class="gi" d="M22 -105L1 -70L13 -42L36 -88Z"/>
+  <path class="seam" d="M-1 -70L-1 -24M-43 -89L-27 -44M43 -89L27 -44M-37 -9Q-23 3 -13 7M37 -9Q23 3 13 7"/>
+  <path class="seam" d="M-47 -62L-56 -35M47 -62L56 -35M-28 24L-19 32M28 24L19 32"/>
+  <path class="belt" d="M-49 15Q0 23 49 15L49 31Q0 39 -49 31Z"/>
+  <path class="belt" d="M-7 27L-22 72L-7 77L8 32Z"/>
+  <path class="belt" d="M8 28L27 67L40 61L18 24Z"/>
+  <path class="seam" d="M-53 32Q-25 44 0 42Q25 44 53 32" stroke="#77727f"/>
 </g>
-<text x="72" y="1310" class="small">Схемы не являются тактической инструкцией для нанесения вреда. Это бесконтактные учебные последовательности и правила контроля.</text>
+  <g>
+  <path class="gi" d="M-44 -91Q-66 -96 -81 -77L-91 -54Q-94 -41 -80 -32L-61 -42L-50 -63Z"/>
+  <path class="skin" d="M-83 -35Q-73 -31 -62 -24L-43 -35L-48 -50L-66 -55L-82 -49Z"/>
+  <path class="detail" d="M-75 -34L-68 -27M-65 -32L-60 -25"/>
+  <path class="gi" d="M43 -91Q68 -95 82 -73L89 -51Q86 -38 70 -32L54 -47L43 -64Z"/>
+  <path class="skin" d="M73 -36Q84 -30 91 -18L84 -5Q73 -1 66 -12L58 -25Z"/>
+  <path class="detail" d="M77 -22L85 -15M70 -17L77 -9"/>
+ </g>
+  <g>
+  <path class="skin" d="M-25 -166Q-32 -147 -25 -128Q-17 -107 2 -108Q21 -109 29 -128L35 -148Q30 -169 12 -178Q-9 -185 -23 -171Z"/>
+  <path class="hair" d="M-32 -158Q-39 -183 -13 -193Q15 -201 33 -180Q40 -166 31 -150L24 -157Q14 -153 5 -160Q-8 -149 -23 -151L-27 -138Q-34 -145 -32 -158Z"/>
+  <path class="hair" d="M-29 -163Q-18 -179 -3 -179Q7 -178 16 -187Q18 -174 7 -169Q-7 -162 -21 -166Z" stroke="none"/>
+  <path class="skin" d="M20 -145Q31 -149 35 -141L29 -133L22 -136Z" stroke-width="2"/>
+  <path class="detail" d="M6 -148Q15 -152 22 -147M8 -138Q15 -139 20 -136M12 -125Q19 -122 25 -126"/>
+  <path d="M-2 -145Q7 -148 12 -145" fill="none" stroke="#29262e" stroke-width="3" stroke-linecap="round"/>
+  <path class="skin" d="M-28 -144Q-35 -146 -34 -136Q-31 -126 -23 -128" stroke-width="2.5"/>
+  <path class="gi" d="M-13 -116L-13 -94L14 -94L13 -117Q0 -108 -13 -116Z"/>
+</g>
+ </g><g transform="translate(305 255) scale(0.34)">
+  <ellipse class="floor" cx="25" cy="222" rx="116" ry="12"/>
+  <g>
+  <path class="gi" d="M-38 36Q-49 57 -56 88L-77 158Q-83 181 -65 193L-42 196Q-28 187 -25 165L-7 111L-2 47Z"/>
+  <path class="gi" d="M4 47L8 111L27 165Q32 190 52 196L72 188Q78 178 68 153L50 88Q44 58 37 36Z"/>
+  <path class="seam" d="M-50 62L-55 109L-67 159M20 60L37 108L54 163"/>
+  <path class="skin" d="M-66 185Q-75 197 -95 202Q-108 208 -97 216L-59 216Q-43 214 -37 198L-42 190Z"/>
+  <path class="skin" d="M49 189Q58 201 78 202Q95 205 92 213Q89 219 60 216L41 211Q31 207 31 196Z"/>
+  <path class="detail" d="M-96 209L-76 207M-82 214L-67 212M79 209L89 208"/>
+ </g>
+  <g>
+  <path class="gi" d="M-43 -101Q-64 -95 -68 -65L-58 27Q-36 49 0 51Q36 49 58 27L68 -65Q64 -95 43 -101L18 -112Q0 -101 -18 -112Z"/>
+  <path d="M-24 -105L0 -72L22 -111L11 -118L0 -103L-11 -118Z" fill="#dedce2" stroke="#29262e" stroke-width="3" stroke-linejoin="round"/>
+  <path class="gi" d="M-22 -105L-1 -70L-13 -42L-35 -88Z"/>
+  <path class="gi" d="M22 -105L1 -70L13 -42L36 -88Z"/>
+  <path class="seam" d="M-1 -70L-1 -24M-43 -89L-27 -44M43 -89L27 -44M-37 -9Q-23 3 -13 7M37 -9Q23 3 13 7"/>
+  <path class="seam" d="M-47 -62L-56 -35M47 -62L56 -35M-28 24L-19 32M28 24L19 32"/>
+  <path class="belt" d="M-49 15Q0 23 49 15L49 31Q0 39 -49 31Z"/>
+  <path class="belt" d="M-7 27L-22 72L-7 77L8 32Z"/>
+  <path class="belt" d="M8 28L27 67L40 61L18 24Z"/>
+  <path class="seam" d="M-53 32Q-25 44 0 42Q25 44 53 32" stroke="#77727f"/>
+</g>
+  <g>
+  <path class="gi" d="M-44 -91Q-66 -96 -81 -77L-91 -54Q-94 -41 -80 -32L-61 -42L-50 -63Z"/>
+  <path class="skin" d="M-83 -35Q-73 -31 -62 -24L-43 -35L-48 -50L-66 -55L-82 -49Z"/>
+  <path class="gi" d="M43 -91Q68 -95 82 -73L91 -58L79 -39L60 -44L43 -64Z"/>
+  <path class="gi" d="M82 -52Q112 -54 143 -52L157 -48L157 -31Q153 -24 139 -25L96 -27Q84 -31 78 -41Z"/>
+  <path class="skin" d="M150 -52Q164 -55 171 -46L172 -33Q169 -22 155 -22L145 -31Z"/>
+  <path class="detail" d="M156 -45L166 -40M156 -35L168 -34M-75 -34L-68 -27"/>
+ </g>
+  <g>
+  <path class="skin" d="M-25 -166Q-32 -147 -25 -128Q-17 -107 2 -108Q21 -109 29 -128L35 -148Q30 -169 12 -178Q-9 -185 -23 -171Z"/>
+  <path class="hair" d="M-32 -158Q-39 -183 -13 -193Q15 -201 33 -180Q40 -166 31 -150L24 -157Q14 -153 5 -160Q-8 -149 -23 -151L-27 -138Q-34 -145 -32 -158Z"/>
+  <path class="hair" d="M-29 -163Q-18 -179 -3 -179Q7 -178 16 -187Q18 -174 7 -169Q-7 -162 -21 -166Z" stroke="none"/>
+  <path class="skin" d="M20 -145Q31 -149 35 -141L29 -133L22 -136Z" stroke-width="2"/>
+  <path class="detail" d="M6 -148Q15 -152 22 -147M8 -138Q15 -139 20 -136M12 -125Q19 -122 25 -126"/>
+  <path d="M-2 -145Q7 -148 12 -145" fill="none" stroke="#29262e" stroke-width="3" stroke-linecap="round"/>
+  <path class="skin" d="M-28 -144Q-35 -146 -34 -136Q-31 -126 -23 -128" stroke-width="2.5"/>
+  <path class="gi" d="M-13 -116L-13 -94L14 -94L13 -117Q0 -108 -13 -116Z"/>
+</g>
+ </g><g transform="translate(492 255) scale(0.34)">
+  <ellipse class="floor" cx="25" cy="222" rx="116" ry="12"/>
+  <g>
+  <path class="gi" d="M-38 36Q-49 57 -56 88L-77 158Q-83 181 -65 193L-42 196Q-28 187 -25 165L-7 111L-2 47Z"/>
+  <path class="gi" d="M4 47L8 111L27 165Q32 190 52 196L72 188Q78 178 68 153L50 88Q44 58 37 36Z"/>
+  <path class="seam" d="M-50 62L-55 109L-67 159M20 60L37 108L54 163"/>
+  <path class="skin" d="M-66 185Q-75 197 -95 202Q-108 208 -97 216L-59 216Q-43 214 -37 198L-42 190Z"/>
+  <path class="skin" d="M49 189Q58 201 78 202Q95 205 92 213Q89 219 60 216L41 211Q31 207 31 196Z"/>
+  <path class="detail" d="M-96 209L-76 207M-82 214L-67 212M79 209L89 208"/>
+ </g>
+  <g>
+  <path class="gi" d="M-43 -101Q-64 -95 -68 -65L-58 27Q-36 49 0 51Q36 49 58 27L68 -65Q64 -95 43 -101L18 -112Q0 -101 -18 -112Z"/>
+  <path d="M-24 -105L0 -72L22 -111L11 -118L0 -103L-11 -118Z" fill="#dedce2" stroke="#29262e" stroke-width="3" stroke-linejoin="round"/>
+  <path class="gi" d="M-22 -105L-1 -70L-13 -42L-35 -88Z"/>
+  <path class="gi" d="M22 -105L1 -70L13 -42L36 -88Z"/>
+  <path class="seam" d="M-1 -70L-1 -24M-43 -89L-27 -44M43 -89L27 -44M-37 -9Q-23 3 -13 7M37 -9Q23 3 13 7"/>
+  <path class="seam" d="M-47 -62L-56 -35M47 -62L56 -35M-28 24L-19 32M28 24L19 32"/>
+  <path class="belt" d="M-49 15Q0 23 49 15L49 31Q0 39 -49 31Z"/>
+  <path class="belt" d="M-7 27L-22 72L-7 77L8 32Z"/>
+  <path class="belt" d="M8 28L27 67L40 61L18 24Z"/>
+  <path class="seam" d="M-53 32Q-25 44 0 42Q25 44 53 32" stroke="#77727f"/>
+</g>
+  <g>
+  <path class="gi" d="M-44 -91Q-66 -96 -81 -77L-91 -54Q-94 -41 -80 -32L-61 -42L-50 -63Z"/>
+  <path class="skin" d="M-83 -35Q-73 -31 -62 -24L-43 -35L-48 -50L-66 -55L-82 -49Z"/>
+  <path class="gi" d="M43 -91Q68 -95 82 -75L88 -56L72 -43L54 -53L43 -65Z"/>
+  <path class="gi" d="M77 -53Q91 -70 112 -88L133 -111Q141 -119 151 -108L151 -95Q144 -87 132 -79L96 -42Q85 -34 73 -42Z"/>
+  <path class="skin" d="M139 -117Q151 -131 163 -124Q173 -116 164 -103L151 -95L140 -101Z"/>
+  <path class="detail" d="M150 -114L160 -115M152 -105L162 -106"/>
+ </g>
+  <g>
+  <path class="skin" d="M-25 -166Q-32 -147 -25 -128Q-17 -107 2 -108Q21 -109 29 -128L35 -148Q30 -169 12 -178Q-9 -185 -23 -171Z"/>
+  <path class="hair" d="M-32 -158Q-39 -183 -13 -193Q15 -201 33 -180Q40 -166 31 -150L24 -157Q14 -153 5 -160Q-8 -149 -23 -151L-27 -138Q-34 -145 -32 -158Z"/>
+  <path class="hair" d="M-29 -163Q-18 -179 -3 -179Q7 -178 16 -187Q18 -174 7 -169Q-7 -162 -21 -166Z" stroke="none"/>
+  <path class="skin" d="M20 -145Q31 -149 35 -141L29 -133L22 -136Z" stroke-width="2"/>
+  <path class="detail" d="M6 -148Q15 -152 22 -147M8 -138Q15 -139 20 -136M12 -125Q19 -122 25 -126"/>
+  <path d="M-2 -145Q7 -148 12 -145" fill="none" stroke="#29262e" stroke-width="3" stroke-linecap="round"/>
+  <path class="skin" d="M-28 -144Q-35 -146 -34 -136Q-31 -126 -23 -128" stroke-width="2.5"/>
+  <path class="gi" d="M-13 -116L-13 -94L14 -94L13 -117Q0 -108 -13 -116Z"/>
+</g>
+ </g><g transform="translate(679 255) scale(0.34)">
+  <ellipse class="floor" cx="25" cy="222" rx="116" ry="12"/>
+  <g>
+  <path class="gi" d="M-38 36Q-49 57 -56 88L-77 158Q-83 181 -65 193L-42 196Q-28 187 -25 165L-7 111L-2 47Z"/>
+  <path class="gi" d="M4 47L8 111L27 165Q32 190 52 196L72 188Q78 178 68 153L50 88Q44 58 37 36Z"/>
+  <path class="seam" d="M-50 62L-55 109L-67 159M20 60L37 108L54 163"/>
+  <path class="skin" d="M-66 185Q-75 197 -95 202Q-108 208 -97 216L-59 216Q-43 214 -37 198L-42 190Z"/>
+  <path class="skin" d="M49 189Q58 201 78 202Q95 205 92 213Q89 219 60 216L41 211Q31 207 31 196Z"/>
+  <path class="detail" d="M-96 209L-76 207M-82 214L-67 212M79 209L89 208"/>
+ </g>
+  <g>
+  <path class="gi" d="M-43 -101Q-64 -95 -68 -65L-58 27Q-36 49 0 51Q36 49 58 27L68 -65Q64 -95 43 -101L18 -112Q0 -101 -18 -112Z"/>
+  <path d="M-24 -105L0 -72L22 -111L11 -118L0 -103L-11 -118Z" fill="#dedce2" stroke="#29262e" stroke-width="3" stroke-linejoin="round"/>
+  <path class="gi" d="M-22 -105L-1 -70L-13 -42L-35 -88Z"/>
+  <path class="gi" d="M22 -105L1 -70L13 -42L36 -88Z"/>
+  <path class="seam" d="M-1 -70L-1 -24M-43 -89L-27 -44M43 -89L27 -44M-37 -9Q-23 3 -13 7M37 -9Q23 3 13 7"/>
+  <path class="seam" d="M-47 -62L-56 -35M47 -62L56 -35M-28 24L-19 32M28 24L19 32"/>
+  <path class="belt" d="M-49 15Q0 23 49 15L49 31Q0 39 -49 31Z"/>
+  <path class="belt" d="M-7 27L-22 72L-7 77L8 32Z"/>
+  <path class="belt" d="M8 28L27 67L40 61L18 24Z"/>
+  <path class="seam" d="M-53 32Q-25 44 0 42Q25 44 53 32" stroke="#77727f"/>
+</g>
+  <g>
+  <path class="gi" d="M43 -91Q68 -95 82 -73L91 -54Q94 -41 80 -32L61 -42L50 -63Z"/>
+  <path class="skin" d="M83 -35Q73 -31 62 -24L43 -35L48 -50L66 -55L82 -49Z"/>
+  <path class="gi" d="M-43 -91Q-68 -95 -82 -73L-91 -58L-79 -39L-60 -44L-43 -64Z"/>
+  <path class="gi" d="M-82 -52Q-112 -54 -143 -52L-157 -48L-157 -31Q-153 -24 -139 -25L-96 -27Q-84 -31 -78 -41Z"/>
+  <path class="skin" d="M-150 -52Q-164 -55 -171 -46L-172 -33Q-169 -22 -155 -22L-145 -31Z"/>
+  <path class="detail" d="M-156 -45L-166 -40M-156 -35L-168 -34"/>
+ </g>
+  <g>
+  <path class="skin" d="M-25 -166Q-32 -147 -25 -128Q-17 -107 2 -108Q21 -109 29 -128L35 -148Q30 -169 12 -178Q-9 -185 -23 -171Z"/>
+  <path class="hair" d="M-32 -158Q-39 -183 -13 -193Q15 -201 33 -180Q40 -166 31 -150L24 -157Q14 -153 5 -160Q-8 -149 -23 -151L-27 -138Q-34 -145 -32 -158Z"/>
+  <path class="hair" d="M-29 -163Q-18 -179 -3 -179Q7 -178 16 -187Q18 -174 7 -169Q-7 -162 -21 -166Z" stroke="none"/>
+  <path class="skin" d="M20 -145Q31 -149 35 -141L29 -133L22 -136Z" stroke-width="2"/>
+  <path class="detail" d="M6 -148Q15 -152 22 -147M8 -138Q15 -139 20 -136M12 -125Q19 -122 25 -126"/>
+  <path d="M-2 -145Q7 -148 12 -145" fill="none" stroke="#29262e" stroke-width="3" stroke-linecap="round"/>
+  <path class="skin" d="M-28 -144Q-35 -146 -34 -136Q-31 -126 -23 -128" stroke-width="2.5"/>
+  <path class="gi" d="M-13 -116L-13 -94L14 -94L13 -117Q0 -108 -13 -116Z"/>
+</g>
+ </g><path class="atlas-step" d="M160 365Q211.5 348 263 365"/><path class="atlas-step" d="M347 365Q398.5 348 450 365"/><path class="atlas-step" d="M534 365Q585.5 348 637 365"/><text class="atlas-label" text-anchor="middle" x="118" y="397">KAMAE</text><text class="atlas-label" text-anchor="middle" x="305" y="397">KIZAMI</text><text class="atlas-label" text-anchor="middle" x="492" y="397">DIAGONAL</text><text class="atlas-label" text-anchor="middle" x="679" y="397">GYAKU</text>
+ <text class="atlas-copy" x="34" y="455">Новая линия появляется после короткого шага и проверки баланса.</text>
+ <text class="atlas-small" x="34" y="484">Критерий: направление корпуса, колена и стоп согласовано.</text>
+ <rect x="34" y="492" width="730" height="1.5" fill="#D8D7DE"/>
+ </g>
+<text x="72" y="1310" class="atlas-small">Бесконтактные учебные последовательности. Иллюстрации не заменяют инструкторскую проверку и не являются тактической инструкцией для причинения вреда.</text>
 </svg>
