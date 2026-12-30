@@ -14,7 +14,9 @@
 
 > **Shared experience system:** [IVHS Modern Editorial 2027](https://github.com/Ivan-VHS/Reaper/blob/main/docs/IVHS_MODERN_EDITORIAL_2027.md).
 
-![Kungen unified UI/UX hero](docs/uiux/hero.svg)
+![KUNGEN — visual concept board](docs/uiux/concept-board.svg)
+
+> **Visual concept:** [Open board](docs/uiux/concept-board.svg) · [Refresh specification](docs/uiux/CONCEPT_REFRESH_2026.md) — concept reference, not a live build screenshot.
 
 ## About Kungen
 
