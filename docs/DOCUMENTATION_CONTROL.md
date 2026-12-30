@@ -22,7 +22,7 @@
 | Имплозивная собранность | method/implosive-organization.md | критерии SHIN-GI-TAI, Torikomu, maai, домашняя практика и безопасность |
 | Техника | technique-library.md | ката, bunkai, «Перья», учебные карты |
 | Ката и bunkai | kata-and-bunkai.md | методические занятия и аттестация |
-| Комбинации | Renkei.md и combination-catalog.md | упражнения и учебные модули |
+| Комбинации | method/combination-catalog.md (Renkei) | упражнения и учебные модули; KCS — компактная категория, Feathers — архивное прежнее имя |
 | Маай и перемещения | maai-and-initiative.md, torikomu.md | кумитэ и учебная программа |
 | Motaseta | motaseta.md | только материалы с соответствующим допуском |
 | Терминология | reference/glossary.md | README, подписи, схемы и видео |
