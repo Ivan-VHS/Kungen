@@ -13,7 +13,7 @@ KUNGEN — современная авторская школа карате. У
 - [Полная методология](method/core-methodology.md)
 - [Архитектура метода](method/architecture.md)
 - [Каталог одиночных техник](method/technique-library.md)
-- [Триада функциональных стоек: Бык, Катана Zero и KAKU](method/stance-triad-bull-katana-kaku.md)
+- [Методические режимы окинавского Shotokan: Бык, Katana Zero и KAKU](method/stance-triad-bull-katana-kaku.md)
 - [Ката и bunkai](method/kata-and-bunkai.md)
 - [Каталог коротких последовательностей KCS](method/combination-catalog.md)
 - [Адаптивная методика движения](method/adaptive-movement.md)
