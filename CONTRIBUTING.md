@@ -18,3 +18,7 @@ python tools/build_offline.py
 ## Pull requests
 
 Describe the affected learning or reference material, source changes, safety implications and validation evidence. Keep navigation synchronized with page additions and removals. Respect image and source licenses; do not commit generated site output, secrets, personal training records or unrelated assets.
+
+## Shared Ivan-VHS style contract
+
+Apply the shared [Ivan-VHS / Infernal Systems Manifesto](IVAN_VHS_STYLE_MANIFESTO.md) and repository [AI context](SYSTEM_CONTEXT.prompt). This shared layer supplements, and never weakens, this repository's local architecture, safety, security, licensing, API/ABI, source-of-truth and verification requirements. Reuse existing capabilities before introducing new subsystems; keep side effects, resource limits and maturity evidence explicit; update tests and documentation with affected contracts.
