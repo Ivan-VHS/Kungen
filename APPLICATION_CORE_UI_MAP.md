@@ -25,6 +25,10 @@ The Kungen application kernel owns curriculum loading, stable-ID lookup, prerequ
 | Shinsa | Progress | Store instructor-reviewed progression records without implying certification |
 | Publication Press | Export | Generate offline handbook, print and publication outputs |
 
+## Native visual contract
+
+The Tk/ttk reader loads its semantic palette from `data/brand-tokens.json` through `load_reader_palette()`. Color roles (canvas, panel, text, muted text, accent, hover and selection) map to stable Kungen token IDs; the reader must not carry a parallel hard-coded palette. Brand-token changes are covered by `tests/test_native_reader.py`.
+
 ## Native rules
 
 - Keep `kungen_app.py` as the native application shell; keep Markdown/MkDocs as source and publication tooling only.
