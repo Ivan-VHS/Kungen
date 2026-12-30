@@ -104,7 +104,7 @@
       ]
     },
     {
-      "id": "KUN-CR",
+      "id": "KUN-SR",
       "key": "karate_close_range_and_exit",
       "name_ru": "Короткая дистанция и безопасный выход",
       "includes": [
