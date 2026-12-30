@@ -165,9 +165,13 @@ Open the [Visual Help Atlas](VISUAL_HELP_ATLAS.md) for a compact project overvie
 
 ## Дополнительные учебные модули
 
-- [Реестр функциональных параметров](docs/school/quality-register.md) — десять наблюдаемых критериев качества движения.
-- [Контроль качества Kungen](docs/method/quality-audit.md) — единая процедура проверки техники и учебных условий.
-- [Девять двигательных функций](docs/method/movement-functions.md) — практическая матрица опоры, дистанции, ритма, ресурса и формы.
-- [Инициатива и торможение](docs/method/initiative-control.md) — компактное решение, контролируемое действие и своевременная остановка.
-- [Кумитэ «Баграм» и дозированное давление](docs/method/kumite-bagram-pressure.md) — два режима чтения ритма и сохранения опоры.
+- [Пятиосие KUNGEN](docs/school/five-functional-pillars.md) — пять неперсонифицированных функциональных опор методики.
 - [«Кромка океана» и хвойная тропа](docs/method/shoreline-and-conifer.md) — пляжная практика и природоведческая линия.
+- [Kumite — ритм-контур и опорное давление](docs/method/kumite-pressure-rhythm.md) — два авторских формата партнёрской координации.
+- [Контур решимости](docs/method/resolve-control.md) — ясное намерение, короткая линия, собранная защита и торможение.
+
+
+## Application consolidation
+
+- [Application consolidation contract](docs/APP_CONSOLIDATION_V1.md)
+- [Machine-readable application manifest](docs/application-consolidation.v1.json)
