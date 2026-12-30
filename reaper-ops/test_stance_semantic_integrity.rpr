@@ -6,7 +6,7 @@ vary models := [
         "id": "KUN-ST-007",
         "key": "bull",
         "canonical_document": stance.KUNGEN_STANCE_DOCUMENT,
-        "primary_tags": ["test:semantic-01", "test:semantic-02", "guard:prepared-frame"],
+        "primary_tags": ["test:semantic-01", "test:semantic-02", "guard:prepared-frame", "sequence:guard-before-renkei"],
         "illustrations": stance.KUNGEN_STANCE_REQUIRED_ASSETS
     },
     {
@@ -20,7 +20,7 @@ vary models := [
         "id": "KUN-ST-009",
         "key": "kaku",
         "canonical_document": stance.KUNGEN_STANCE_DOCUMENT,
-        "primary_tags": ["test:semantic-15", "rhythm:3x3x8x6", "posture:compact-hip-hinge"],
+        "primary_tags": ["test:semantic-15", "rhythm:3x3x8x6", "posture:compact-hip-hinge", "space:short-distance-orientation"],
         "illustrations": stance.KUNGEN_STANCE_REQUIRED_ASSETS
     }
 ]
