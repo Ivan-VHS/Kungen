@@ -30,16 +30,16 @@
         "kamae",
         "weight_distribution",
         "ready_position",
-        "bull_functional_stance",
-        "katana_zero_geometric_base",
-        "kaku_knee_base",
         "authored_semantic_tags",
         "prepared_guard_before_renkei",
         "foot_knee_hip_coordination",
         "method_overlays_for_existing_dachi_and_kamae",
         "shotokan_kihon_analysis",
         "knee_foot_pelvis_coordination",
-        "geometric_reading_of_existing_form"
+        "geometric_reading_of_existing_form",
+        "bull_learning_overlay",
+        "katana_zero_learning_overlay",
+        "kaku_dachi_analysis_overlay"
       ]
     },
     {
