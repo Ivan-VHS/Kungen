@@ -23,14 +23,42 @@ DOCS_ROOT = (ROOT / "docs").resolve()
 STATE_ROOT = Path.home() / ".config" / "kungen"
 STATE_PATH = STATE_ROOT / "reader-state.v1.json"
 
-BG = "#0B0C0F"
-PANEL = "#14161A"
-PANEL_ALT = "#1B1E23"
-LINE = "#343840"
-TEXT = "#E9E6DF"
-MUTED = "#A7A39A"
-ACCENT = "#D7BD83"
-ACCENT_INK = "#171610"
+def _load_brand_colors() -> dict[str, str]:
+    """Load the active Quiet Prism v3 palette from its canonical token file."""
+    fallback = {
+        "page": "#F6F5F2", "surface": "#F6F5F2", "raised": "#D8D7DE",
+        "border": "#A6A5AE", "text": "#111116", "muted": "#66656F",
+        "accent": "#3A2454", "accent_hover": "#281A3C", "on_accent": "#F6F5F2",
+    }
+    token_path = ROOT / "data" / "brand-tokens.json"
+    try:
+        document = json.loads(token_path.read_text(encoding="utf-8"))
+        palette = document.get("palette", {})
+        mapping = {
+            "page": "CLR-CORE-03", "surface": "CLR-CORE-03", "raised": "CLR-NEUTRAL-02",
+            "border": "CLR-CORE-02", "text": "CLR-CORE-04", "muted": "CLR-NEUTRAL-01",
+            "accent": "CLR-CORE-01", "accent_hover": "CLR-NEUTRAL-03", "on_accent": "CLR-CORE-03",
+        }
+        colors = {name: palette[key]["hex"] for name, key in mapping.items()}
+        if document.get("brand") != "KUNGEN" or document.get("direction") != "KUNGEN Quiet Prism":
+            raise ValueError("brand token identity mismatch")
+        if any(not re.fullmatch(r"#[0-9A-Fa-f]{6}", value) for value in colors.values()):
+            raise ValueError("brand token contains an invalid colour")
+        return colors
+    except (OSError, UnicodeError, json.JSONDecodeError, KeyError, TypeError, ValueError):
+        return fallback
+
+
+_BRAND_COLORS = _load_brand_colors()
+BG = _BRAND_COLORS["page"]
+PANEL = _BRAND_COLORS["surface"]
+PANEL_ALT = _BRAND_COLORS["raised"]
+LINE = _BRAND_COLORS["border"]
+TEXT = _BRAND_COLORS["text"]
+MUTED = _BRAND_COLORS["muted"]
+ACCENT = _BRAND_COLORS["accent"]
+ACCENT_HOVER = _BRAND_COLORS["accent_hover"]
+ACCENT_INK = _BRAND_COLORS["on_accent"]
 
 
 def _inside_docs(relative_path: str) -> Path | None:
@@ -142,12 +170,12 @@ class KungenReader(tk.Tk):
         style.configure("TLabel", background=BG, foreground=TEXT)
         style.configure("Muted.TLabel", background=BG, foreground=MUTED)
         style.configure("TButton", background=PANEL_ALT, foreground=TEXT, padding=(10, 7), borderwidth=0)
-        style.map("TButton", background=[("active", "#292D34")])
+        style.map("TButton", background=[("active", ACCENT_HOVER)])
         style.configure("Accent.TButton", background=ACCENT, foreground=ACCENT_INK, padding=(12, 8), borderwidth=0)
         style.configure("Treeview", background=PANEL, fieldbackground=PANEL, foreground=TEXT,
                         rowheight=27, borderwidth=0)
         style.configure("Treeview.Heading", background=PANEL_ALT, foreground=ACCENT, relief="flat")
-        style.map("Treeview", background=[("selected", "#3A3323")], foreground=[("selected", TEXT)])
+        style.map("Treeview", background=[("selected", PANEL_ALT)], foreground=[("selected", TEXT)])
         style.configure("TNotebook", background=BG, borderwidth=0)
         style.configure("TNotebook.Tab", background=PANEL_ALT, foreground=MUTED, padding=(10, 7))
         style.map("TNotebook.Tab", background=[("selected", PANEL)], foreground=[("selected", ACCENT)])
