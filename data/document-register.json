@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-13",
-  "source_commit": "4b5c308e06fe6a7214df633d8cfe95067f6aac57ce014ebf2750db1bbc9fd561",
+  "source_commit": "f644aaadb92ba14748eb1a03253d1ddf35e2cbdb855b78f9877a2a0a6892eebf",
   "description": "Every tracked Markdown document in KUNGEN. The class identifies the document role; status describes its lifecycle. Active does not mean externally recognized or internally ratified.",
   "status_semantics": {
     "active": "Current working source or reference in the repository; does not imply ratification.",
