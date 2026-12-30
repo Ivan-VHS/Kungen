@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Добавлена авторская триада функциональных стоек KUNGEN: Бык, Катана Zero и KAKU; глава объёмом более 50 тысяч символов, 40 смысловых тегов, JSON Schema, три записи Kihon и четыре SVG-схемы. Материал помечен как кандидат на очную проверку преподавателем.
+- Переработаны три методических режима KUNGEN для окинавского Shotokan: Бык / BULL, Katana Zero и KAKU. Они встроены поверх существующих dachi/kamae/kihon, сохраняют линию kata, подчиняются THE QUIET FORM и пяти условиям качества; каноническая глава превышает 70 тысяч символов, реестр содержит 40 смысловых тегов, JSON Schema, три записи ST со статусом instructor_review и четыре SVG-схемы.
 
 - Added the local knowledge graph, project-specific learning paths, glossary and offline knowledge CLI; the repository-completeness workflow now validates these contracts.
 
