@@ -46,9 +46,9 @@
 
 ## Реестр и автоматический контроль полноты
 
-- Канонические владельцы и статусы Markdown-документов: [data/document-register.json](../data/document-register.json).
-- Полный снимок отслеживаемых файлов: [data/repository-inventory.json](../data/repository-inventory.json).
-- Проверка реестров и локальных Markdown-ссылок: [tools/validate_documentation.py](../tools/validate_documentation.py).
-- Любое добавление, удаление или перемещение файла требует обновления реестра в том же pull request.
+- Канонические владельцы и статусы Markdown-документов: [data/document-register.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/document-register.json).
+- Полный снимок отслеживаемых файлов: [data/repository-inventory.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/repository-inventory.json).
+- Проверка реестров и локальных Markdown-ссылок: [tools/validate_documentation.py](https://github.com/Ivan-VHS/Kungen/blob/main/tools/validate_documentation.py).
+- Любое добавление, удаление или перемещение файла требует обновления реестров в том же pull request.
 
-Статус active обозначает текущий источник в репозитории, но не означает ратификацию, медицинское заключение, юридическое одобрение или внешнее спортивное признание.
+Статус `active` означает актуальный источник в репозитории, но не заменяет review, внутреннюю ратификацию, медицинское заключение, юридическое одобрение или внешнее спортивное признание. KUNGEN SHIN-GI-TAI в текущем frontmatter имеет статус `draft`.
