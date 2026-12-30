@@ -58,3 +58,39 @@ AMP не нужен для интерактивного учебника и не
 5. Ежемесячно анализировать качество онбординга, повторные чтения, обращения и затраты на поддержку.
 
 **Основное целевое действие:** A student selects a clearly labeled lesson, understands its prerequisites and follows a documented practice progression safely.
+
+
+## 2027 market positioning, institutional offer and competitive plan
+
+### Market position
+Position Kungen as an **authored karate curriculum and instructor methodology with a structured offline handbook**. The product is educational content and a teaching framework—not a generic gym-management application and not a claim of ancient lineage or external federation recognition.
+
+**Primary buyers:** independent karate schools, club owners, instructors and curriculum designers. **Daily users:** instructors preparing lessons and students following structured practice material.
+
+### Competitive frame
+The nearest alternatives fall into two groups: martial-arts curriculum/education content and dojo administration platforms such as Zen Planner and Kicksite. Administration products solve scheduling, billing and membership workflows; Kungen's differentiated value is a coherent technical syllabus, teaching methodology, safety guidance and controlled school documentation. Do not claim feature parity with gym-management SaaS. References: [Zen Planner](https://www.zenplanner.com/), [Kicksite](https://kicksite.com/).
+
+### Commercial packaging
+- **Public Handbook:** selected methodology material, terminology and introductory training resources.
+- **School License:** authorized use of curriculum documents, lesson structures and instructor materials within one school.
+- **Instructor Program (future):** structured training, assessment materials, instructor workshops and documented renewal/quality processes.
+- **Institutional / Multi-school License:** controlled distribution, versioned curriculum updates and instructor onboarding support.
+
+Any instructor credential or school recognition must be described as an internal Kungen program unless an external body formally recognizes it. Define child safeguarding, insurance, instructor eligibility and liability boundaries before selling institutional programs.
+
+### SaaS fit and revenue model
+Kungen is not inherently a SaaS product. A **licensed curriculum plus instructor training** is the natural first commercial model. A later companion learning portal can provide controlled syllabus versions, student progress journals and instructor resources; do not add subscription billing before there is a real recurring learning/service value. The offline reader remains useful and should not require an account.
+
+### SEO and conversion architecture
+Build a main page for a structured Shotokan karate curriculum, supported by topic guides for kihon, kata, bunkai, kumite, distance management, lesson planning, home practice and training safety. Target phrases: Shotokan karate curriculum, karate instructor handbook, kihon kata bunkai guide, karate lesson plans, martial arts training methodology. Explain which material is traditional Shotokan foundation and which is Kungen-authored extension. Use meaningful photographs, detailed movement illustrations and accessible captions rather than generic stock imagery.
+
+### Market activity: first 90 days
+1. **Days 1–30:** publish the school philosophy, curriculum map, glossary and one complete sample lesson with safety notes.
+2. **Days 31–60:** record a demonstration of a foundational technique and a lesson-planning walkthrough; invite instructors to review clarity and progression.
+3. **Days 61–90:** run a small instructor feedback workshop, revise the curriculum from documented feedback and publish a versioned handbook release.
+
+### Growth scorecard
+Track handbook completion, returning readers, instructor feedback, lesson-plan reuse, school-license inquiries, training-program interest and safety/documentation issues. Do not infer student outcomes from page views or claim martial arts accreditation from internal documents.
+
+### Proof gates
+Maintain version control, source references, terminology consistency, safeguarding rules and clear authorship. Every recognition, grading or credential statement must identify the issuing authority and current status.
