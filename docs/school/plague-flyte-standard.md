@@ -183,7 +183,7 @@ Plague Flyte не добавляет новый технический ката�
 
 ## 8. Визуальный стандарт
 
-Plague Flyte оформляется в действующей палитре KUNGEN v2.0: Kungen Violet, Haze Grey, Kungen White и Raven Black. Отдельная самостоятельная палитра не вводится.
+Plague Flyte оформляется в действующей системе KUNGEN Quiet Prism. Единственный машинно-читаемый источник цветовых токенов — `data/brand-tokens.json` (v2.1.0): Kungen Violet, Haze Grey, Porcelain White, Raven Black и предусмотренные нейтрали. Отдельная палитра Plague Flyte не вводится.
 
 Вторичный знак Plague Flyte строится из:
 - открытого контура как рамки пространства;
