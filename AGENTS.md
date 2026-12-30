@@ -25,6 +25,16 @@ Apply the shared portfolio code standard only to software, scripts, documentatio
 - Do not add unrelated fashion, generic sportswear, unrelated combat-sport product lines, general shopping features or external brand collaborations.
 - Karate-related CI, site tooling, design systems and repository administration are allowed only as supporting infrastructure.
 
+## KUNGEN karate doctrine — mandatory content contract
+
+- The active KUNGEN style and curriculum are karate-only: Kihon, Kata, Bunkai, Renkei/KCS, Maai, Taisabaki, Kumite and Shinsa.
+- Okinawan history is cultural-historical context; Shotokan is the primary technical and teaching reference. Do not claim an ancient lineage, uninterrupted succession, JKA affiliation, external federation recognition or instructor accreditation.
+- Do not add foreign martial arts as technique donors, curriculum branches or hidden requirements. Comparative martial-arts material is archive-only and has no authority over active KUNGEN lessons, technique catalogues, Renkei, visuals or assessments.
+- The former Motaseta and cross-discipline synthesis proposals are retired. Do not reactivate those names or techniques. Close-range material is limited to karate Maai/Taisabaki, protective position, stopping, safe exit and return to Kamae.
+- Preserve stable IDs when revising the 100 Renkei forms and machine-readable technique catalogues. Any changed form must remain traceable to karate Kihon, Kata/Bunkai or safe karate movement.
+- Every new curriculum claim must be reflected in the style profile, JSON schema/data, handbook navigation, documentation register, automated validator and CI evidence.
+- Follow docs/reference/project-scope-standard.md and docs/method/kungen-karate-style-standard.md before adding curriculum, product, visual, or training content.
+
 ## Kungen-specific safeguards
 
 - This repository is a personal learning and reference system, not an official federation, certification authority or claim of an authenticated lineage.
