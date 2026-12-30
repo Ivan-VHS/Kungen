@@ -2,22 +2,23 @@
   "schema": "ivhs.ui-implementation-profile.v1",
   "version": "1.0.0",
   "repository": "Ivan-VHS/Kungen",
-  "product": "Kungen Karate Handbook",
-  "status": "existing-editorial-site",
-  "primary_surface": "mkdocs.yml + docs/assets/css/kungen.css",
+  "product": "Kungen Digital Handbook · Native Reader",
+  "status": "native-reader-implemented-partial",
+  "primary_surface": "kungen_app.py (Tk/ttk native offline reader); mkdocs.yml remains the canonical content/navigation and publication source",
   "renderer": {
-    "framework": "Material for MkDocs",
-    "language": "Markdown + YAML + CSS for the documentation site only",
-    "platform": "Responsive static site with offline mode",
-    "maturity": "implemented"
+    "framework": "Tk/ttk native desktop",
+    "language": "Python 3 + PyYAML + canonical Markdown corpus",
+    "platform": "Windows, Linux and macOS desktops with Tk",
+    "maturity": "implemented-partial"
   },
   "supporting_stack": [
-    "MkDocs",
-    "Material for MkDocs",
-    "strict documentation build",
-    "offline plugin",
-    "JSON Schema checks",
-    "SVG identity assets"
+    "Python standard library",
+    "Tk/ttk Treeview and Text reader",
+    "PyYAML (already required by MkDocs)",
+    "mkdocs.yml canonical navigation",
+    "docs/**/*.md canonical content",
+    "local JSON bookmarks and recent-reading state",
+    "MkDocs Material offline publication tooling"
   ],
   "shared_contracts": [
     "Ivan-VHS/Reaper:docs/UI_ECOSYSTEM_REWORK_V1.md",
@@ -37,28 +38,31 @@
     }
   ],
   "owned_surfaces": [
-    "handbook navigation",
-    "technique library",
-    "kata and bunkai reading",
-    "visual technique atlas",
-    "editorial identity",
-    "training safety callouts"
+    "native handbook navigation",
+    "full-corpus offline Markdown search",
+    "read-only page reader",
+    "bookmark and recent-reading lists",
+    "reader typography and font scaling",
+    "curriculum, technique, terminology, safety and assessment content",
+    "MkDocs/print/offline publication exports"
   ],
   "guardrails": [
-    "Keep Kungen exclusively about karate and supporting handbook tooling.",
-    "Separate sourced history, personal observations and Kungen-authored concepts.",
-    "Do not claim official lineage, certification or unsupported training benefits.",
-    "Preserve offline reading and image/video provenance."
+    "Markdown and mkdocs.yml remain the canonical source; the native reader never edits source material.",
+    "Reader navigation resolves only files contained within docs/ and rejects path traversal.",
+    "Search is local and offline; no network service or WebView runtime is started.",
+    "Sourced history, authored interpretation and personal observation remain distinguishable in the source content.",
+    "Digital progress never implies rank, certification, lineage or permission to teach.",
+    "Static MkDocs/print/offline outputs remain deterministic publication projections."
   ],
   "next_steps": [
-    "Refine the existing Quiet Prism editorial system rather than replacing it with the portfolio's yellow palette.",
-    "Improve technique-page reading hierarchy, responsive tables and image-caption/provenance blocks.",
-    "Keep dark and light modes distinct and readable."
+    "Add source-aware rendering for locally referenced diagrams and images while retaining a textual fallback.",
+    "Add structured glossary/technique views backed by existing canonical records once those schemas are qualified.",
+    "Add keyboard/accessibility tests and an offline package smoke test for the native reader."
   ],
   "validation": [
-    "Run mkdocs build --strict.",
-    "Run repository content/schema checks.",
-    "Test phone, tablet and desktop reading widths.",
-    "Check keyboard navigation, contrast, reduced motion and offline page assets."
+    "Run pytest tests/test_native_reader.py and the existing Kungen test suite.",
+    "Run mkdocs build --strict and the offline publication validator.",
+    "Test search, navigation, bookmarks, recent state and font scaling without network access.",
+    "Verify path traversal is rejected and all navigation paths resolve under docs/."
   ]
 }
