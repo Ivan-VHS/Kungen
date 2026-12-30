@@ -4,6 +4,7 @@ Product role: Karate school methodology, curriculum and governance handbook. Pre
 
 IDENTITY
 - Follow the root IVAN_VHS_STYLE_MANIFESTO.md.
+- Use docs/school/kungen-style-canon.md as the KUNGEN-specific integration map for school identity, curriculum hierarchy, method roles and visual direction. It links the detailed canonical owners; safety and instructor approval remain separate gates.
 - The programming language is named Reaper. The operating-system project is named DAK / DAK OS.
 - Preserve product names, API/ABI, schema fields and diagnostic codes exactly.
 
