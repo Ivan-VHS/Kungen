@@ -6,6 +6,10 @@ on:
       - main
     paths:
       - "docs/**"
+      - "data/**"
+      - "tests/**"
+      - "README*.md"
+      - "AGENTS.md"
       - "mkdocs.yml"
       - "requirements.txt"
       - "tools/**"
@@ -42,6 +46,18 @@ jobs:
 
       - name: Install documentation tools
         run: pip install -r requirements.txt
+
+      - name: Validate karate-only style scope
+        run: python tools/validate_karate_scope.py
+
+      - name: Validate technique and Renkei catalogues
+        run: python tools/validate_technique_catalogues.py
+
+      - name: Run karate scope unit tests
+        run: python -m unittest discover -s tests -p "test_karate_scope.py"
+
+      - name: Validate documentation register and local links
+        run: python tools/validate_documentation.py
 
       - name: Build online handbook
         run: mkdocs build --strict
