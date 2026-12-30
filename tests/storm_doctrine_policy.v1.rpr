@@ -17,7 +17,7 @@ assert(not storm["storm_practice_admitted"]("equipment",true,true,true,false,fal
 assert(storm["storm_practice_admitted"]("equipment",true,true,true,true,false,false,false,true,false,true,false), "instructor-led bounded equipment work admitted")
 assert(not storm["storm_practice_admitted"]("partner",true,true,false,true,false,true,true,false,false,true,false), "partner practice requires explicit consent")
 assert(storm["storm_practice_admitted"]("partner",true,true,false,true,true,true,true,false,false,true,false), "consented supervised partner work admitted")
-assert(not storm["storm_practice_admitted"]("high_risk",true,true,false,true,true,true,true,false,true,true,true), "high-risk work requires appropriate conditions and equipment")
+assert(not storm["storm_practice_admitted"]("high_risk",true,true,false,true,true,true,true,false,false,true,true), "high-risk work requires mats and a separate admission")
 assert(storm["storm_practice_admitted"]("high_risk",true,true,false,true,true,true,true,false,true,true,true), "separately admitted supervised practice accepted")
 
 assert(storm["storm_visual_release_admitted"](false,false,false,true,true), "anonymous rights-reviewed visual can publish")
