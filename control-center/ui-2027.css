@@ -1,0 +1,72 @@
+/* System Control Center · 2027 product-surface refinement.
+ * The catalog remains data-driven; styles do not imply readiness or connectivity.
+ */
+:root {
+  --page: #080808;
+  --page-raised: #111111;
+  --surface: #151515;
+  --surface-raised: #202020;
+  --surface-active: #2C2C2C;
+  --ink: #FFFFFF;
+  --ink-soft: #F5F0E0;
+  --muted: #D0D0D0;
+  --dim: #B0B0B0;
+  --line: #4A4A4A;
+  --line-strong: #606060;
+  --yellow: #FFD600;
+  --yellow-hover: #FFE66E;
+  --yellow-soft: rgba(255,214,0,.11);
+  --success: #91C99D;
+  --warning: #E7C56C;
+  --danger: #E08A82;
+  --shadow-panel: 0 16px 42px rgba(0,0,0,.30);
+}
+html, body { background: var(--page); }
+body {
+  background:
+    linear-gradient(135deg, rgba(255,214,0,.035), transparent 38rem),
+    var(--page);
+}
+.bar {
+  background: rgba(8,8,8,.96);
+  border-bottom-color: rgba(255,214,0,.22);
+  backdrop-filter: blur(12px);
+}
+.hero { padding-top: clamp(38px, 5vw, 68px); }
+.heroGrid { gap: clamp(22px, 3.5vw, 48px); }
+aside, .stat, .card, .module, .quick a {
+  border-color: rgba(255,255,255,.15);
+}
+aside {
+  background: linear-gradient(145deg, #202020, #111111);
+  box-shadow: var(--shadow-panel), inset 0 1px rgba(255,255,255,.045);
+}
+.stat, .card {
+  background: linear-gradient(145deg, #1C1C1C, #111111);
+}
+.stat b, .yellow, .eyebrow { color: var(--yellow); }
+.buttons .primary {
+  color: #080808;
+  background: var(--yellow);
+  box-shadow: none;
+}
+.buttons .primary:hover { background: var(--yellow-hover); }
+.buttons .secondary { border-color: var(--line-strong) !important; }
+.search, input[type="search"] {
+  border-color: var(--line-strong);
+  background: #141414;
+  color: var(--ink);
+}
+a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--yellow);
+  outline-offset: 3px;
+}
+@media (max-width: 760px) {
+  .bar { align-items: flex-start; flex-direction: column; padding-block: 14px; }
+  nav { justify-content: flex-start; }
+  main { padding-inline: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: .01ms !important; }
+}
