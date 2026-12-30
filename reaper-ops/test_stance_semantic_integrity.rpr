@@ -13,7 +13,7 @@ vary models := [
         "id": "KUN-ST-008",
         "key": "katana-zero",
         "canonical_document": stance.KUNGEN_STANCE_DOCUMENT,
-        "primary_tags": ["test:semantic-08", "test:semantic-09", "sequence:elbow-straight-kick"],
+        "primary_tags": ["test:semantic-08", "test:semantic-09", "sequence:elbow-straight-kick", "path:free-sweep"],
         "illustrations": stance.KUNGEN_STANCE_REQUIRED_ASSETS
     },
     {
@@ -102,6 +102,17 @@ change tags := push(tags, {
     "observable": "The participant can stop."
 })
 
+
+change tags := push(tags, {
+    "id": "KNG-TAG-027",
+    "key": "path:free-sweep",
+    "group": "path",
+    "name_ru": "Свободная дуга",
+    "meaning": "A test-only controlled non-contact arc.",
+    "models": ["katana-zero"],
+    "observable": "The arc can be paused and returned."
+})
+
 make registry := {"models": models, "tags": tags}
 make techniques := {"items": [
     {"id": "KUN-ST-007", "category": "stance", "language_status": "kungen_authored_term"},
@@ -117,7 +128,7 @@ make valid := stance["kungen_validate_stance_semantics"](
 )
 assert(valid[0] == true, "complete stance semantic registry is accepted")
 assert(valid[1]["model_count"] == 3, "exactly three models are reported")
-assert(valid[1]["semantic_tag_count"] == 26, "semantic tag count is reported")
+assert(valid[1]["semantic_tag_count"] == 27, "semantic tag count is reported")
 
 make missing_asset := []
 each asset in assets {
