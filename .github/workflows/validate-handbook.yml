@@ -88,7 +88,7 @@ jobs:
           available_tags = set(tag_keys)
           for model in models:
               item = catalog_by_id.get(model["id"])
-              if item is None or item.get("category") != "stance":
+              if item is None or item.get("category") != "stance" or item.get("entry_role") != "learning_overlay":
                   raise SystemExit(f"Missing Kihon stance catalogue record: {model['id']}")
               if item.get("language_status") != "kungen_authored_term":
                   raise SystemExit(f"Model must remain an explicitly authored term: {model['id']}")
