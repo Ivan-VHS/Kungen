@@ -523,20 +523,20 @@
     },
     {
       "id": "F-28",
-      "title": "Шаг и подсечка как отдельная дисциплина",
+      "title": "Короткий шаг и восстановление дистанции",
       "family": "renkei_linear",
       "family_label": "short_linear_renkei",
       "group_id": "F-KERI",
       "source_group": "III. Keri-waza — работа ногами",
-      "primary_domain": "leg_striking_and_coordination",
-      "geometry": "linear_mixed",
+      "primary_domain": "footwork_balance_and_timing",
+      "geometry": "multi_directional",
       "sequence_steps": 6,
       "teaching_modes": [
-        "P"
+        "S"
       ],
       "editorial_status": "candidate_needs_instructor_review",
       "sequence_source": "docs/method/combination-catalog.md",
-      "source_note": "понять тайминг и культуру безопасного падения, а не соединять подсечку с ударом.",
+      "source_note": "сохранять опору и ясную дистанцию при смене линии; без партнёрской подсечки или падения.",
       "diagram_status": "diagram_to_be_added"
     },
     {
@@ -896,7 +896,7 @@
     },
     {
       "id": "F-48",
-      "title": "Подсечка и восстановление",
+      "title": "Выход с линии и возврат в kamae",
       "family": "renkei_linear",
       "family_label": "short_linear_renkei",
       "group_id": "F-EXIT",
@@ -905,11 +905,11 @@
       "geometry": "short_range_or_exit",
       "sequence_steps": 6,
       "teaching_modes": [
-        "P"
+        "S"
       ],
       "editorial_status": "candidate_needs_instructor_review",
       "sequence_source": "docs/method/combination-catalog.md",
-      "source_note": "изучать безопасность падения и ответственность за партнёра. Здесь нет удара после падения.",
+      "source_note": "управляемый выход без контакта и без потери вертикальной оси.",
       "diagram_status": "diagram_to_be_added"
     },
     {
@@ -1151,11 +1151,11 @@
       "sequence_steps": 6,
       "teaching_modes": [
         "S",
-        "P"
+        "I"
       ],
       "editorial_status": "candidate_needs_instructor_review",
       "sequence_source": "docs/method/combination-catalog.md",
-      "source_note": "отличать работу ногой от партнёрской подсечки.",
+      "source_note": "связать mae-geri с контролируемым возвращением стопы, восстановлением опоры и maai.",
       "diagram_status": "diagram_to_be_added"
     },
     {
@@ -1329,12 +1329,12 @@
     },
     {
       "id": "X-21",
-      "title": "Крюк и упор",
+      "title": "Защитное положение и дистанция",
       "family": "renkei_extended",
       "family_label": "extended_renkei_form",
-      "group_id": "X-MOTASETA",
-      "source_group": "III. Ближний контакт — Motaseta",
-      "primary_domain": "partner_contact_boundaries",
+      "group_id": "X-KARATE-CLOSE-RANGE",
+      "source_group": "III. Карате на короткой дистанции — Maai и безопасный выход",
+      "primary_domain": "karate_short_range_and_maai",
       "geometry": "partner_or_spatial",
       "sequence_steps": 6,
       "teaching_modes": [
@@ -1342,7 +1342,7 @@
       ],
       "editorial_status": "candidate_needs_instructor_review",
       "sequence_source": "docs/method/combination-catalog.md",
-      "source_note": "безопасно обозначать пространство между участниками, не давить на шею или ключицу.",
+      "source_note": "обозначить защитное пространство на мягком щите без давления на шею или ключицу.",
       "diagram_status": "diagram_to_be_added"
     },
     {
@@ -1350,9 +1350,9 @@
       "title": "Контакт и обзор",
       "family": "renkei_extended",
       "family_label": "extended_renkei_form",
-      "group_id": "X-MOTASETA",
-      "source_group": "III. Ближний контакт — Motaseta",
-      "primary_domain": "partner_contact_boundaries",
+      "group_id": "X-KARATE-CLOSE-RANGE",
+      "source_group": "III. Карате на короткой дистанции — Maai и безопасный выход",
+      "primary_domain": "karate_short_range_and_maai",
       "geometry": "partner_or_spatial",
       "sequence_steps": 6,
       "teaching_modes": [
@@ -1368,13 +1368,13 @@
       "title": "Скользящий перехват",
       "family": "renkei_extended",
       "family_label": "extended_renkei_form",
-      "group_id": "X-MOTASETA",
-      "source_group": "III. Ближний контакт — Motaseta",
-      "primary_domain": "partner_contact_boundaries",
+      "group_id": "X-KARATE-CLOSE-RANGE",
+      "source_group": "III. Карате на короткой дистанции — Maai и безопасный выход",
+      "primary_domain": "karate_short_range_and_maai",
       "geometry": "partner_or_spatial",
       "sequence_steps": 6,
       "teaching_modes": [
-        "P"
+        "I"
       ],
       "editorial_status": "candidate_needs_instructor_review",
       "sequence_source": "docs/method/combination-catalog.md",
@@ -1383,12 +1383,12 @@
     },
     {
       "id": "X-24",
-      "title": "Таран плечом — версия Kungen",
+      "title": "Смена линии корпуса",
       "family": "renkei_extended",
       "family_label": "extended_renkei_form",
-      "group_id": "X-MOTASETA",
-      "source_group": "III. Ближний контакт — Motaseta",
-      "primary_domain": "partner_contact_boundaries",
+      "group_id": "X-KARATE-CLOSE-RANGE",
+      "source_group": "III. Карате на короткой дистанции — Maai и безопасный выход",
+      "primary_domain": "karate_short_range_and_maai",
       "geometry": "partner_or_spatial",
       "sequence_steps": 6,
       "teaching_modes": [
@@ -1396,7 +1396,7 @@
       ],
       "editorial_status": "candidate_needs_instructor_review",
       "sequence_source": "docs/method/combination-catalog.md",
-      "source_note": "изучить дистанцию ближнего контакта, не таранить партнёра.",
+      "source_note": "изучить направление корпуса и дистанцию у щита без толчка или тарана.",
       "diagram_status": "diagram_to_be_added"
     },
     {
@@ -1404,9 +1404,9 @@
       "title": "Колено в шторм",
       "family": "renkei_extended",
       "family_label": "extended_renkei_form",
-      "group_id": "X-MOTASETA",
-      "source_group": "III. Ближний контакт — Motaseta",
-      "primary_domain": "partner_contact_boundaries",
+      "group_id": "X-KARATE-CLOSE-RANGE",
+      "source_group": "III. Карате на короткой дистанции — Maai и безопасный выход",
+      "primary_domain": "karate_short_range_and_maai",
       "geometry": "partner_or_spatial",
       "sequence_steps": 7,
       "teaching_modes": [
@@ -1420,12 +1420,12 @@
     },
     {
       "id": "X-26",
-      "title": "Зажим контура — безопасная рамка",
+      "title": "Защитная рамка и выход",
       "family": "renkei_extended",
       "family_label": "extended_renkei_form",
-      "group_id": "X-MOTASETA",
-      "source_group": "III. Ближний контакт — Motaseta",
-      "primary_domain": "partner_contact_boundaries",
+      "group_id": "X-KARATE-CLOSE-RANGE",
+      "source_group": "III. Карате на короткой дистанции — Maai и безопасный выход",
+      "primary_domain": "karate_short_range_and_maai",
       "geometry": "partner_or_spatial",
       "sequence_steps": 6,
       "teaching_modes": [
@@ -1434,35 +1434,36 @@
       ],
       "editorial_status": "candidate_needs_instructor_review",
       "sequence_source": "docs/method/combination-catalog.md",
-      "source_note": "позиционная защита без суставного замка и прижатия конечности партнёра.",
+      "source_note": "позиционная защита без суставного контроля, удержания или прижатия партнёра.",
       "diagram_status": "diagram_to_be_added"
     },
     {
       "id": "X-27",
-      "title": "Сброс захвата",
+      "title": "Выход из сокращённой дистанции",
       "family": "renkei_extended",
       "family_label": "extended_renkei_form",
-      "group_id": "X-MOTASETA",
-      "source_group": "III. Ближний контакт — Motaseta",
-      "primary_domain": "partner_contact_boundaries",
+      "group_id": "X-KARATE-CLOSE-RANGE",
+      "source_group": "III. Карате на короткой дистанции — Maai и безопасный выход",
+      "primary_domain": "karate_short_range_and_maai",
       "geometry": "partner_or_spatial",
       "sequence_steps": 5,
       "teaching_modes": [
+        "S",
         "P"
       ],
       "editorial_status": "candidate_needs_instructor_review",
       "sequence_source": "docs/method/combination-catalog.md",
-      "source_note": "безопасно прекращать нежелательный контакт. Не добавлять удар в момент освобождения.",
+      "source_note": "распознать сокращение дистанции и закончить упражнение без захвата партнёра.",
       "diagram_status": "diagram_to_be_added"
     },
     {
       "id": "X-28",
-      "title": "Боковой узел",
+      "title": "Боковой шаг и восстановление",
       "family": "renkei_extended",
       "family_label": "extended_renkei_form",
-      "group_id": "X-MOTASETA",
-      "source_group": "III. Ближний контакт — Motaseta",
-      "primary_domain": "partner_contact_boundaries",
+      "group_id": "X-KARATE-CLOSE-RANGE",
+      "source_group": "III. Карате на короткой дистанции — Maai и безопасный выход",
+      "primary_domain": "karate_short_range_and_maai",
       "geometry": "partner_or_spatial",
       "sequence_steps": 6,
       "teaching_modes": [
@@ -1471,36 +1472,17 @@
       ],
       "editorial_status": "candidate_needs_instructor_review",
       "sequence_source": "docs/method/combination-catalog.md",
-      "source_note": "боковой выход без захвата дальнего плеча и без скручивания партнёра.",
+      "source_note": "сохранить обзор и maai при коротком боковом taisabaki.",
       "diagram_status": "diagram_to_be_added"
     },
     {
       "id": "X-29",
-      "title": "Перевод в бок — пространственное упражнение",
+      "title": "Выход на свободный угол",
       "family": "renkei_extended",
       "family_label": "extended_renkei_form",
-      "group_id": "X-MOTASETA",
-      "source_group": "III. Ближний контакт — Motaseta",
-      "primary_domain": "partner_contact_boundaries",
-      "geometry": "partner_or_spatial",
-      "sequence_steps": 6,
-      "teaching_modes": [
-        "S",
-        "P"
-      ],
-      "editorial_status": "candidate_needs_instructor_review",
-      "sequence_source": "docs/method/combination-catalog.md",
-      "source_note": "понять геометрию бокового положения. Бросок через бедро и силовое сваливание изучаются отдельно с инструктором.",
-      "diagram_status": "diagram_to_be_added"
-    },
-    {
-      "id": "X-30",
-      "title": "Жёсткий отжим — мягкий выход",
-      "family": "renkei_extended",
-      "family_label": "extended_renkei_form",
-      "group_id": "X-MOTASETA",
-      "source_group": "III. Ближний контакт — Motaseta",
-      "primary_domain": "partner_contact_boundaries",
+      "group_id": "X-KARATE-CLOSE-RANGE",
+      "source_group": "III. Карате на короткой дистанции — Maai и безопасный выход",
+      "primary_domain": "karate_short_range_and_maai",
       "geometry": "partner_or_spatial",
       "sequence_steps": 6,
       "teaching_modes": [
@@ -1509,7 +1491,26 @@
       ],
       "editorial_status": "candidate_needs_instructor_review",
       "sequence_source": "docs/method/combination-catalog.md",
-      "source_note": "не использовать давление на подбородок, шею или голову.",
+      "source_note": "освоить угловое перемещение и остановку без физического смещения партнёра.",
+      "diagram_status": "diagram_to_be_added"
+    },
+    {
+      "id": "X-30",
+      "title": "Ладонная форма и безопасный выход",
+      "family": "renkei_extended",
+      "family_label": "extended_renkei_form",
+      "group_id": "X-KARATE-CLOSE-RANGE",
+      "source_group": "III. Карате на короткой дистанции — Maai и безопасный выход",
+      "primary_domain": "karate_short_range_and_maai",
+      "geometry": "partner_or_spatial",
+      "sequence_steps": 6,
+      "teaching_modes": [
+        "S",
+        "I"
+      ],
+      "editorial_status": "candidate_needs_instructor_review",
+      "sequence_source": "docs/method/combination-catalog.md",
+      "source_note": "соединить teisho по мягкому щиту с шагом назад и контролируемым восстановлением дистанции.",
       "diagram_status": "diagram_to_be_added"
     },
     {
@@ -1518,7 +1519,7 @@
       "family": "renkei_extended",
       "family_label": "extended_renkei_form",
       "group_id": "X-RECOVERY",
-      "source_group": "IV. Защита, переход к полу и возвращение",
+      "source_group": "IV. Защита, дистанция и восстановление",
       "primary_domain": "defense_recovery_and_restart",
       "geometry": "multi_phase",
       "sequence_steps": 6,
@@ -1537,7 +1538,7 @@
       "family": "renkei_extended",
       "family_label": "extended_renkei_form",
       "group_id": "X-RECOVERY",
-      "source_group": "IV. Защита, переход к полу и возвращение",
+      "source_group": "IV. Защита, дистанция и восстановление",
       "primary_domain": "defense_recovery_and_restart",
       "geometry": "multi_phase",
       "sequence_steps": 7,
@@ -1556,7 +1557,7 @@
       "family": "renkei_extended",
       "family_label": "extended_renkei_form",
       "group_id": "X-RECOVERY",
-      "source_group": "IV. Защита, переход к полу и возвращение",
+      "source_group": "IV. Защита, дистанция и восстановление",
       "primary_domain": "defense_recovery_and_restart",
       "geometry": "multi_phase",
       "sequence_steps": 6,
@@ -1574,7 +1575,7 @@
       "family": "renkei_extended",
       "family_label": "extended_renkei_form",
       "group_id": "X-RECOVERY",
-      "source_group": "IV. Защита, переход к полу и возвращение",
+      "source_group": "IV. Защита, дистанция и восстановление",
       "primary_domain": "defense_recovery_and_restart",
       "geometry": "multi_phase",
       "sequence_steps": 6,
@@ -1593,7 +1594,7 @@
       "family": "renkei_extended",
       "family_label": "extended_renkei_form",
       "group_id": "X-RECOVERY",
-      "source_group": "IV. Защита, переход к полу и возвращение",
+      "source_group": "IV. Защита, дистанция и восстановление",
       "primary_domain": "defense_recovery_and_restart",
       "geometry": "multi_phase",
       "sequence_steps": 6,
@@ -1612,7 +1613,7 @@
       "family": "renkei_extended",
       "family_label": "extended_renkei_form",
       "group_id": "X-RECOVERY",
-      "source_group": "IV. Защита, переход к полу и возвращение",
+      "source_group": "IV. Защита, дистанция и восстановление",
       "primary_domain": "defense_recovery_and_restart",
       "geometry": "multi_phase",
       "sequence_steps": 6,
@@ -1630,7 +1631,7 @@
       "family": "renkei_extended",
       "family_label": "extended_renkei_form",
       "group_id": "X-RECOVERY",
-      "source_group": "IV. Защита, переход к полу и возвращение",
+      "source_group": "IV. Защита, дистанция и восстановление",
       "primary_domain": "defense_recovery_and_restart",
       "geometry": "multi_phase",
       "sequence_steps": 6,
@@ -1648,7 +1649,7 @@
       "family": "renkei_extended",
       "family_label": "extended_renkei_form",
       "group_id": "X-RECOVERY",
-      "source_group": "IV. Защита, переход к полу и возвращение",
+      "source_group": "IV. Защита, дистанция и восстановление",
       "primary_domain": "defense_recovery_and_restart",
       "geometry": "multi_phase",
       "sequence_steps": 6,
@@ -1667,7 +1668,7 @@
       "family": "renkei_extended",
       "family_label": "extended_renkei_form",
       "group_id": "X-RECOVERY",
-      "source_group": "IV. Защита, переход к полу и возвращение",
+      "source_group": "IV. Защита, дистанция и восстановление",
       "primary_domain": "defense_recovery_and_restart",
       "geometry": "multi_phase",
       "sequence_steps": 6,
@@ -1681,21 +1682,20 @@
     },
     {
       "id": "X-40",
-      "title": "Быстрый подъём и рестарт",
+      "title": "Остановка и восстановление kamae",
       "family": "renkei_extended",
       "family_label": "extended_renkei_form",
       "group_id": "X-RECOVERY",
-      "source_group": "IV. Защита, переход к полу и возвращение",
+      "source_group": "IV. Защита, дистанция и восстановление",
       "primary_domain": "defense_recovery_and_restart",
       "geometry": "multi_phase",
       "sequence_steps": 5,
       "teaching_modes": [
-        "S",
-        "P"
+        "S"
       ],
       "editorial_status": "candidate_needs_instructor_review",
       "sequence_source": "docs/method/combination-catalog.md",
-      "source_note": "безопасно вернуться в стойку. Перекаты и падения изучаются отдельно на матах с инструктором.",
+      "source_note": "сохранить способность остановиться и восстановить стойку после смены ритма.",
       "diagram_status": "diagram_to_be_added"
     },
     {
@@ -1813,7 +1813,7 @@
     },
     {
       "id": "X-47",
-      "title": "Клинч через встречный шаг — учебная версия",
+      "title": "Встречный шаг и контроль maai",
       "family": "renkei_extended",
       "family_label": "extended_renkei_form",
       "group_id": "X-TEMPO",
@@ -1822,12 +1822,12 @@
       "geometry": "mixed",
       "sequence_steps": 6,
       "teaching_modes": [
-        "P",
-        "I"
+        "S",
+        "P"
       ],
       "editorial_status": "candidate_needs_instructor_review",
       "sequence_source": "docs/method/combination-catalog.md",
-      "source_note": "распознавать ближнюю дистанцию и выходить из неё, не скручивая руку или корпус партнёра.",
+      "source_note": "распознать момент сокращения maai, сохраняя дистанцию и возможность остановки.",
       "diagram_status": "diagram_to_be_added"
     },
     {
@@ -1880,11 +1880,11 @@
       "sequence_steps": 7,
       "teaching_modes": [
         "S",
-        "P"
+        "I"
       ],
       "editorial_status": "candidate_needs_instructor_review",
       "sequence_source": "docs/method/combination-catalog.md",
-      "source_note": "соединить защиту, перемещение, понимание Motaseta и безопасное завершение. Подсечка не является обязательной частью формы и не продолжается ударом по падающему партнёру.",
+      "source_note": "интегрировать защитное движение, работу стоп, maai и контролируемое завершение без подсечки или падения.",
       "diagram_status": "diagram_to_be_added"
     }
   ]
