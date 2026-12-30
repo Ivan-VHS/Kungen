@@ -1,118 +1,159 @@
 {
-  "schema": "ivhs.module-boundaries.v1",
+  "schema": "kungen.module-boundaries.v1",
   "version": 1,
   "repository": "Ivan-VHS/Kungen",
-  "status": "domain-source-mapped; cross-surface-and-content-reference-audit-required",
-  "architecture_style": "modular-monolith",
-  "composition_root": "Kungen learning/workbench composition projects one canonical curriculum and technique record set into print, web and control-center surfaces.",
+  "status": "knowledge-module-inventory-defined; provenance-and-safety-validation-pending",
+  "composition_roots": [
+    "README.md",
+    "data/",
+    "docs/",
+    "tools/"
+  ],
+  "execution_surfaces": [
+    {
+      "id": "canonical-knowledge",
+      "paths": [
+        "data/",
+        "docs/method/",
+        "docs/school/",
+        "docs/safety/"
+      ],
+      "role": "Primary technique, kata, methodology and safety knowledge records."
+    },
+    {
+      "id": "publication",
+      "paths": [
+        "README.md",
+        "tools/",
+        "templates/"
+      ],
+      "role": "Reader-facing and offline learning surfaces derived from primary records."
+    },
+    {
+      "id": "governance-evidence",
+      "paths": [
+        "data/governance/readiness.json",
+        "COMPETITIVE_READINESS.md"
+      ],
+      "role": "Editorial readiness, training evidence and governance records; not a substitute for instructor qualification."
+    }
+  ],
   "modules": [
     {
-      "id": "technique-atlas",
+      "id": "kihon-technique-atlas",
+      "system_id": "KUN-01",
       "paths": [
         "data/technique-catalog.json",
-        "data/technique-taxonomy.json",
-        "docs/method/technique-library.md"
+        "docs/method/technique-library.md",
+        "tools/"
       ],
-      "role": "Canonical technique records, terminology, purpose, prerequisites, mechanics, common errors and provenance.",
-      "depends_on": []
+      "role": "Canonical technique records with terminology, purpose, prerequisites, mechanics and common errors.",
+      "maturity": "partial",
+      "depends_on": [],
+      "acceptance_gate": "Every technique distinguishes sourced terminology from Kungen-authored language and includes safe practice boundaries."
     },
     {
       "id": "kata-library",
+      "system_id": "KUN-02",
       "paths": [
         "data/kata-catalog.json",
-        "docs/method/"
+        "docs/method/",
+        "docs/school/history.md"
       ],
-      "role": "Kata catalogue, progression notes and source-attributed learning references.",
+      "role": "Structured kata catalogue and learning navigation with provenance and progression notes.",
+      "maturity": "partial",
       "depends_on": [
-        "technique-atlas"
-      ]
+        "kihon-technique-atlas"
+      ],
+      "acceptance_gate": "Kata records separate established sources, authored notes and unverified interpretations."
     },
     {
       "id": "bunkai-study",
+      "system_id": "KUN-03",
       "paths": [
         "docs/method/kata-and-bunkai.md",
-        "docs/safety/"
+        "docs/safety/",
+        "README.md"
       ],
-      "role": "Contextual movement analysis with alternative interpretations, uncertainty and supervised practice boundaries.",
+      "role": "Contextual analysis of kata movement with alternative interpretations and explicit uncertainty.",
+      "maturity": "partial",
       "depends_on": [
-        "kata-library",
-        "technique-atlas"
-      ]
+        "kihon-technique-atlas",
+        "kata-library"
+      ],
+      "acceptance_gate": "No speculative application is presented as the single historical meaning or as a safe unsupervised drill."
     },
     {
       "id": "renkei-grammar",
+      "system_id": "KUN-04",
       "paths": [
         "data/renkei.json",
-        "data/renkei-index.json",
-        "data/low-transition-renkei.json"
+        "docs/method/renkei.md",
+        "data/technique-catalog.json"
       ],
-      "role": "Kungen-authored combinations that reference canonical technique IDs rather than copying technique definitions.",
+      "role": "Authored short combinations linked to canonical techniques and training context.",
+      "maturity": "partial",
       "depends_on": [
-        "technique-atlas"
-      ]
+        "kihon-technique-atlas"
+      ],
+      "acceptance_gate": "Every combination resolves to existing technique IDs and declares prerequisites and training context."
     },
     {
-      "id": "practice-progression-and-safety",
+      "id": "ido-ukemi-partner-safety",
+      "system_id": "KUN-05",
       "paths": [
-        "docs/practice/",
-        "docs/safety/",
-        "training/"
+        "docs/method/",
+        "docs/practice/home-practice.md",
+        "docs/safety/safeguarding.md"
       ],
-      "role": "Practice guidance, instructor review, progression criteria and partner-safety constraints.",
+      "role": "Footwork, distance, falling and partner-work progression with explicit instructor/supervision boundaries.",
+      "maturity": "partial",
       "depends_on": [
-        "technique-atlas",
-        "kata-library",
+        "kihon-technique-atlas",
         "bunkai-study",
         "renkei-grammar"
-      ]
+      ],
+      "acceptance_gate": "Throws, falls, locks, chokes and free sparring are never presented as solo text-only practice."
     },
     {
-      "id": "curriculum-governance",
+      "id": "practice-shinsa-governance",
+      "system_id": "KUN-06",
       "paths": [
+        "docs/practice/training-notes.md",
         "data/governance/readiness.json",
         "tools/validate_governance.py",
-        "data/schemas/"
+        "COMPETITIVE_READINESS.md"
       ],
-      "role": "Schema validation, editorial/provenance governance and readiness evidence for canonical learning records.",
+      "role": "Practice observations, instructor assessment criteria, curriculum readiness and editorial review.",
+      "maturity": "partial",
       "depends_on": [
-        "technique-atlas",
+        "kihon-technique-atlas",
         "kata-library",
         "bunkai-study",
         "renkei-grammar",
-        "practice-progression-and-safety"
-      ]
-    },
-    {
-      "id": "presentation-and-publication-adapters",
-      "paths": [
-        "control-center/",
-        "design-system/",
-        "mini-apps/",
-        "docs/assets/"
+        "ido-ukemi-partner-safety"
       ],
-      "role": "Web, print and editorial presentation over canonical curriculum records; must not own duplicate technique or progression data.",
-      "depends_on": [
-        "technique-atlas",
-        "kata-library",
-        "bunkai-study",
-        "renkei-grammar",
-        "practice-progression-and-safety",
-        "curriculum-governance"
-      ]
+      "acceptance_gate": "Self-reflection, instructor assessment and externally recognized qualification remain distinct."
     }
   ],
   "dependency_rules": [
-    "Technique definitions have one canonical record; combinations and kata references use stable IDs.",
-    "Presentation, templates and publication surfaces derive from canonical content records.",
-    "Historical attribution, original Kungen terminology and cross-discipline context remain explicitly distinguished.",
-    "Partner practice and higher-risk material retain consent, supervision and progressive-intensity boundaries.",
-    "The content and curriculum dependency graph must be acyclic."
+    "Technique IDs and canonical technique records are owned by the Kihon & Technique Atlas; combinations reference them rather than copying definitions.",
+    "Kata, bunkai and authored Renkei remain distinct content domains with explicit source provenance and uncertainty.",
+    "Practice and curriculum material derive from canonical technique, kata and safety records rather than inventing parallel doctrine.",
+    "Throws, falls, locks, chokes and free sparring require explicit supervision and partner-safety boundaries; text-only material is not a practical authorization.",
+    "Self-reflection, instructor assessment and externally recognized qualification remain separate records."
+  ],
+  "remaining_hotspots": [
+    "Validate that all Renkei entries resolve to canonical technique IDs and declare prerequisites and context.",
+    "Apply consistent source-provenance and authored-content labels across technique, kata and bunkai records.",
+    "Make safeguarding and instructor-supervision limits discoverable from every relevant practice module.",
+    "Keep curriculum readiness and publication status separate from evidence of external recognition."
   ],
   "migration_gates": [
-    "verify all declared paths and schema references against the baseline tree",
-    "find duplicate technique, kata and renkei records across documents and presentation surfaces",
-    "choose one canonical record and preserve compatibility references",
-    "validate IDs, references, schemas and acyclic content dependencies",
-    "run governance, content, accessibility and publication checks before retiring duplicates"
+    "Every technique and combination has a stable identifier and canonical source.",
+    "Data validation rejects broken technique references and malformed progression metadata.",
+    "Safety and supervision boundaries are present for all partner-work and higher-risk technique domains.",
+    "Historical sources, established terminology and Kungen-authored material remain distinguishable.",
+    "A curriculum or shinsa status is never represented as an external qualification without independent evidence."
   ]
 }
