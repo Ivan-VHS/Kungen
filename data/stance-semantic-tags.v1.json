@@ -18,7 +18,9 @@
         "space:ditch-gap",
         "space:river-flow",
         "rhythm:triplet",
-        "rhythm:eight-count"
+        "rhythm:eight-count",
+        "guard:prepared-frame",
+        "sequence:guard-before-renkei"
       ],
       "canonical_document": "docs/method/stance-triad-bull-katana-kaku.md",
       "illustrations": [
@@ -41,7 +43,8 @@
         "view:multi-projection",
         "action:release-reset",
         "tempo:short-accent",
-        "path:free-sweep"
+        "path:free-sweep",
+        "sequence:elbow-straight-kick"
       ],
       "canonical_document": "docs/method/stance-triad-bull-katana-kaku.md",
       "illustrations": [
@@ -61,7 +64,9 @@
         "range:available-today",
         "rhythm:3x3x8x6",
         "quality:controlled-return",
-        "safety:no-forced-range"
+        "safety:no-forced-range",
+        "posture:compact-hip-hinge",
+        "space:short-distance-orientation"
       ],
       "canonical_document": "docs/method/stance-triad-bull-katana-kaku.md",
       "illustrations": [
@@ -361,6 +366,61 @@
         "kaku"
       ],
       "observable": "No requirement to finish a count, cycle or demonstration."
+    },
+    {
+      "id": "KNG-TAG-027",
+      "key": "guard:prepared-frame",
+      "group": "guard",
+      "name_ru": "Подготовленная защитная рамка",
+      "meaning": "Choose an already learned comfortable Kamae or Uke form before a Renkei study; it is not universal protection.",
+      "models": [
+        "bull"
+      ],
+      "observable": "The learner can establish and relax the chosen frame without locking the shoulders."
+    },
+    {
+      "id": "KNG-TAG-028",
+      "key": "sequence:guard-before-renkei",
+      "group": "sequence",
+      "name_ru": "Защитное положение до Renkei",
+      "meaning": "The learning order is base, known guard, position check, then an optional Renkei made from already learned elements.",
+      "models": [
+        "bull"
+      ],
+      "observable": "A sequence is not started until the base and guard are understood."
+    },
+    {
+      "id": "KNG-TAG-029",
+      "key": "sequence:elbow-straight-kick",
+      "group": "sequence",
+      "name_ru": "Локтевая форма и прямая линия ноги",
+      "meaning": "An instructor-reviewed non-contact coordination note linking a separately learned Empi form and a separately learned Mae-geri line; not a mandatory combo.",
+      "models": [
+        "katana-zero"
+      ],
+      "observable": "Each element is controlled separately, with a pause and a complete foot return."
+    },
+    {
+      "id": "KNG-TAG-030",
+      "key": "posture:compact-hip-hinge",
+      "group": "posture",
+      "name_ru": "Компактный корпус от тазобедренных суставов",
+      "meaning": "A slight optional hip hinge with a comfortable spine and softly bent arms; never forced spinal rounding.",
+      "models": [
+        "kaku"
+      ],
+      "observable": "The participant can breathe, balance and return without compressing or straining."
+    },
+    {
+      "id": "KNG-TAG-031",
+      "key": "space:short-distance-orientation",
+      "group": "space",
+      "name_ru": "Компактная пространственная ориентация",
+      "meaning": "Use small self-controlled steps to organize one's own space; it does not require approaching or leaning into another person.",
+      "models": [
+        "kaku"
+      ],
+      "observable": "The learner can shorten their own stance footprint and still stop freely."
     }
   ]
 }
