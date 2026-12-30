@@ -1,7 +1,7 @@
 {
   "schema": "ivhs.source-inventory.v1",
   "version": "1.0.0",
-  "captured_at": "2026-12-23",
+  "captured_at": "2026-12-30",
   "inventory_scope": "GitHub main-tree filename inventory; source/build/test file enumeration only.",
   "limitations": [
     "This inventory does not claim that every listed source file is active production code.",
@@ -16,14 +16,14 @@
     "migration_gate": "complete dependency and ownership audit before moving or deleting implementation files"
   },
   "repository": "Ivan-VHS/Kungen",
-  "tree_ref": "main",
+  "tree_ref": "feat/kungen-stance-triad-semantic-atlas",
   "counts": {
-    "tracked_files": 534,
-    "source_like_files": 99,
-    "test_or_fixture_paths": 5,
+    "tracked_files": 544,
+    "source_like_files": 101,
+    "test_or_fixture_paths": 6,
     "source_files_by_extension": {
       "py": 25,
-      "rpr": 73,
+      "rpr": 75,
       "js": 1
     }
   },
@@ -59,5 +59,7 @@
     "consolidate build targets without removing required host, privilege or realtime isolation",
     "run repository CI, focused tests, ABI checks and clean release builds before declaring migration complete"
   ],
-  "review_notes": []
+  "review_notes": [
+    "Stance-triad delta: +10 tracked paths (one workflow, two JSON contracts, four SVGs, one Markdown chapter and two Reaper .rpr modules); two Reaper sources and one conformance fixture are included in source counts."
+  ]
 }
