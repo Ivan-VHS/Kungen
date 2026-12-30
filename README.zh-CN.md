@@ -6,13 +6,13 @@
 
 ## 关于 Kungen
 
-Kungen 是一个原创的新现代冲绳 Shotokan 学校与教学框架。Shotokan 构成其技术和教育基础；其他方法与训练模块作为扩展内容记录，不据此宣称拥有古老传承。
+KUNGEN 是一个独立的现代原创空手道流派，具有冲绳历史文化背景，并以 Shotokan 作为主要技术和教学参考。现行课程仅包含空手道：Kihon、Kata、Bunkai、Renkei/KCS、Maai/Taisabaki、Kumite 和 Shinsa。
 
 ## 手册内容
 
 - 学校身份、原则和历史背景。
 - 涵盖 kihon、组合技术、kata 与 bunkai 的结构化技术课程。
-- Kumite、移动、距离控制和适应性训练方法。
+- Kumite、步法、Maai、评估和安全的空手道教学方法。
 - 课程设计、课堂形式、评估和教练培养。
 - 家庭练习指导、安全与 safeguarding。
 - 治理、文档控制和外部认可路线图。
