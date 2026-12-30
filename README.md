@@ -12,7 +12,7 @@
 
 > **Design convergence:** [IVHS Visual Convergence 2027](https://github.com/Ivan-VHS/Reaper/blob/main/docs/PORTFOLIO_DESIGN_CONVERGENCE_2027.md) · [Product naming](https://github.com/Ivan-VHS/Reaper/blob/main/docs/PRODUCT_NAMING_STANDARD.md)
 
-> **Shared experience system:** [IVHS Modern Editorial 2027](https://github.com/Ivan-VHS/Reaper/blob/main/docs/IVHS_MODERN_EDITORIAL_2027.md).
+**Unified UI/UX 2026:** shared components, accessibility and motion contract; [50-pattern product UX specification](docs/UTKA_UNIFIED_UI_UX_2026.md) (design inventory, not an implementation-status claim). The generated handbook now loads a shared 2027 visual adapter for navigation, search, reading surfaces, catalogues, tables, callouts and controls; see [Handbook Visual System 2027](docs/design/IVHS_HANDBOOK_VISUAL_SYSTEM_2027.md).
 
 ![KUNGEN — visual concept board](docs/uiux/concept-board.svg)
 
