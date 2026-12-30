@@ -154,10 +154,15 @@ assert(valid[1]["technique_count"] == 9, "legacy Shotokan stance IDs remain pres
 assert(valid[1]["semantic_tag_count"] == 29, "semantic tag count is reported")
 
 
+make missing_figure_asset := []
+each asset in assets {
+    when asset != "docs/assets/techniques/20-shotokan-karateka-stance-study.svg" {
+        change missing_figure_asset := push(missing_figure_asset, asset)
+    }
+}
 assert(not stance["kungen_validate_stance_semantics"](
-    techniques, registry, sources,
-    assets[0:4], schemas
-)[0], "missing shared Shotokan karateka illustration is rejected")
+    techniques, registry, sources, missing_figure_asset, schemas
+)[0], "missing detailed Shotokan karateka illustration is rejected")
 
 make missing_asset := []
 each asset in assets {
