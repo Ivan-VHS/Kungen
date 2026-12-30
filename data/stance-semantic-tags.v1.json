@@ -2,13 +2,13 @@
   "schema_version": 1,
   "system": "KUNGEN",
   "status": "authored_candidate_for_instructor_review",
-  "editorial_note": "Authorial semantic helper tags for three KUNGEN stance models. These are teaching cues, not traditional Japanese terminology, medical labels, or performance guarantees.",
+  "editorial_note": "KUNGEN authorial teaching overlays for Okinawan New-School Shotokan. Bull, Katana Zero and KAKU do not define new dachi or replace Shotokan kihon, kata, bunkai or kumite. Tags identify teaching focus, not traditional Japanese terminology, medical labels or performance guarantees.",
   "models": [
     {
       "id": "KUN-ST-007",
       "key": "bull",
-      "name_ru": "Бык / BULL",
-      "intent": "prepared_spatial_progression",
+      "name_ru": "Бык / BULL — подготовка и переход к изученному действию",
+      "intent": "method_overlay_for_kamae_guard_maai_and_return",
       "primary_tags": [
         "intent:prepared-entry",
         "state:son",
@@ -20,19 +20,25 @@
         "rhythm:triplet",
         "rhythm:eight-count",
         "guard:prepared-frame",
-        "sequence:guard-before-renkei"
+        "sequence:guard-before-renkei",
+        "doctrine:method-overlay-not-dachi",
+        "doctrine:shotokan-backbone",
+        "quality:minimum-sufficient-full-form",
+        "doctrine:five-quality-conditions",
+        "curriculum:kihon-before-kcs"
       ],
       "canonical_document": "docs/method/stance-triad-bull-katana-kaku.md",
       "illustrations": [
         "docs/assets/techniques/16-stance-triad-overview.svg",
         "docs/assets/techniques/17-bull-bamboo-ditch-river.svg"
-      ]
+      ],
+      "doctrine_role": "learning_overlay"
     },
     {
       "id": "KUN-ST-008",
       "key": "katana-zero",
-      "name_ru": "Катана Zero",
-      "intent": "geometric_spatial_orientation",
+      "name_ru": "Катана Zero — геометрическая карта существующего движения",
+      "intent": "method_overlay_for_spatial_reading_of_kihon_and_kata",
       "primary_tags": [
         "intent:spatial-orientation",
         "base:reference-base",
@@ -44,19 +50,26 @@
         "action:release-reset",
         "tempo:short-accent",
         "path:free-sweep",
-        "sequence:elbow-straight-kick"
+        "sequence:elbow-straight-kick",
+        "doctrine:method-overlay-not-dachi",
+        "doctrine:shotokan-backbone",
+        "quality:minimum-sufficient-full-form",
+        "doctrine:five-quality-conditions",
+        "kata:preserve-canonical-line",
+        "bunkai:interpretation-not-lineage"
       ],
       "canonical_document": "docs/method/stance-triad-bull-katana-kaku.md",
       "illustrations": [
         "docs/assets/techniques/16-stance-triad-overview.svg",
         "docs/assets/techniques/18-katana-zero-geometry.svg"
-      ]
+      ],
+      "doctrine_role": "learning_overlay"
     },
     {
       "id": "KUN-ST-009",
       "key": "kaku",
-      "name_ru": "KAKU",
-      "intent": "knee-foot-hip-coordination",
+      "name_ru": "KAKU — аналитика механики существующей dachi",
+      "intent": "method_overlay_for_existing_dachi_and_joint_coordination",
       "primary_tags": [
         "intent:knee-coordination",
         "axis:foot-knee-line",
@@ -66,13 +79,19 @@
         "quality:controlled-return",
         "safety:no-forced-range",
         "posture:compact-hip-hinge",
-        "space:short-distance-orientation"
+        "space:short-distance-orientation",
+        "doctrine:method-overlay-not-dachi",
+        "doctrine:shotokan-backbone",
+        "quality:minimum-sufficient-full-form",
+        "doctrine:five-quality-conditions",
+        "dachi:existing-shotokan-form-only"
       ],
       "canonical_document": "docs/method/stance-triad-bull-katana-kaku.md",
       "illustrations": [
         "docs/assets/techniques/16-stance-triad-overview.svg",
         "docs/assets/techniques/19-kaku-3x3x8x6.svg"
-      ]
+      ],
+      "doctrine_role": "learning_overlay"
     }
   ],
   "tags": [
@@ -432,6 +451,102 @@
         "katana-zero"
       ],
       "observable": "The arc can be reduced, paused and returned without contacting a person or object."
+    },
+    {
+      "id": "KNG-TAG-033",
+      "key": "doctrine:method-overlay-not-dachi",
+      "group": "doctrine",
+      "name_ru": "Методическая надстройка, не новая dachi",
+      "meaning": "BULL, Katana Zero and KAKU are teaching overlays; they do not create a new traditional stance category.",
+      "models": [
+        "bull",
+        "katana-zero",
+        "kaku"
+      ],
+      "observable": "The learner can name the existing Shotokan stance or technique being studied."
+    },
+    {
+      "id": "KNG-TAG-034",
+      "key": "doctrine:shotokan-backbone",
+      "group": "doctrine",
+      "name_ru": "Shotokan остаётся техническим каркасом",
+      "meaning": "The traditional Shotokan technical form remains the source form; KUNGEN supplies teaching organization and review.",
+      "models": [
+        "bull",
+        "katana-zero",
+        "kaku"
+      ],
+      "observable": "The overlay is applied to an identified existing dachi, kamae or kihon element."
+    },
+    {
+      "id": "KNG-TAG-035",
+      "key": "quality:minimum-sufficient-full-form",
+      "group": "quality",
+      "name_ru": "Минимально достаточная, но полная форма",
+      "meaning": "Use the smallest amplitude that still completes the technical requirements of the selected form; available range is a boundary, not a target.",
+      "models": [
+        "bull",
+        "katana-zero",
+        "kaku"
+      ],
+      "observable": "The technique remains complete and recognizable without forced range."
+    },
+    {
+      "id": "KNG-TAG-036",
+      "key": "doctrine:five-quality-conditions",
+      "group": "doctrine",
+      "name_ru": "Пять условий KUNGEN",
+      "meaning": "Check support, line, timing, dose and return; the triad adds no sixth criterion.",
+      "models": [
+        "bull",
+        "katana-zero",
+        "kaku"
+      ],
+      "observable": "The instructor can locate the current observation in one of the five conditions."
+    },
+    {
+      "id": "KNG-TAG-037",
+      "key": "curriculum:kihon-before-kcs",
+      "group": "curriculum",
+      "name_ru": "Сначала Kihon, затем KCS",
+      "meaning": "A short sequence uses only elements already learned individually and reviewed by the instructor.",
+      "models": [
+        "bull"
+      ],
+      "observable": "Every KCS phase resolves to an existing technique or an explicit reviewed transition."
+    },
+    {
+      "id": "KNG-TAG-038",
+      "key": "kata:preserve-canonical-line",
+      "group": "kata",
+      "name_ru": "Сохранение принятой линии Kata",
+      "meaning": "A geometric diagram may explain directions but must not add, remove or reorder canonical kata actions.",
+      "models": [
+        "katana-zero"
+      ],
+      "observable": "The source kata version and instructor line remain unchanged."
+    },
+    {
+      "id": "KNG-TAG-039",
+      "key": "bunkai:interpretation-not-lineage",
+      "group": "bunkai",
+      "name_ru": "Bunkai как интерпретация, не генеалогия",
+      "meaning": "Modern teaching analysis is labeled as interpretation and does not claim a single historical meaning.",
+      "models": [
+        "katana-zero"
+      ],
+      "observable": "The interpretation is explicitly marked as a working teaching hypothesis."
+    },
+    {
+      "id": "KNG-TAG-040",
+      "key": "dachi:existing-shotokan-form-only",
+      "group": "dachi",
+      "name_ru": "Работа только с существующей dachi Shotokan",
+      "meaning": "KAKU observes foot, knee, pelvis and torso inside an existing instructor-selected stance.",
+      "models": [
+        "kaku"
+      ],
+      "observable": "The selected dachi name and its prescribed form remain unchanged."
     }
   ]
 }
