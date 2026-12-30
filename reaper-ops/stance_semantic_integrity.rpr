@@ -137,6 +137,7 @@ export craft kungen_validate_stance_semantics(
             when get(technique, "id") == model_id {
                 change matching_technique := true
                 when get(technique, "category") != "stance" or
+                     get(technique, "entry_role") != "learning_overlay" or
                      get(technique, "language_status") != "kungen_authored_term" {
                     yield [false, "KUNGEN-STANCE-E012: model catalogue record must remain an authored stance: " ++ model_id]
                 }
