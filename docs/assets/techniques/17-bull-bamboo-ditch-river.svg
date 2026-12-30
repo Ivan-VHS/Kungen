@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 920" role="img" aria-labelledby="title desc">
+<title id="title">BULL — Бамбук, Канава, Речка и восьмисчётная фраза</title>
+<desc id="desc">Три метафоры показаны как безопасные напольные схемы: ось, промежуток между линиями и плавный путь. Внизу приведены восемь фаз внимания.</desc>
+<defs><pattern id="p" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#222" stroke-opacity=".06"/></pattern><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0L8 3L0 6" fill="#8f772a"/></marker></defs>
+<rect width="1500" height="920" fill="#f6f5f2"/><rect width="1500" height="920" fill="url(#p)"/>
+<text x="64" y="76" fill="#17151b" font-size="38" font-family="Arial,sans-serif" font-weight="700">BULL / ТРИПЛЕТ ПРОСТРАНСТВА</text>
+<text x="65" y="112" fill="#655e69" font-size="19" font-family="Arial,sans-serif">Тишина → Проверка → Дозированное усилие. Образы переводятся в безопасные метки на полу.</text>
+<g transform="translate(55 160)">
+ <rect width="430" height="440" rx="20" fill="#fff" stroke="#ded9cf" stroke-width="2"/>
+ <text x="28" y="55" font-size="28" fill="#211d27" font-family="Arial,sans-serif" font-weight="700">01 / БАМБУК</text>
+ <text x="28" y="85" font-size="16" fill="#6c6370" font-family="Arial,sans-serif">Корень · ось · узел · возврат</text>
+ <path d="M213 130V354" stroke="#887347" stroke-width="8" stroke-linecap="round"/>
+ <path d="M213 178L152 150M213 240L272 208M213 300L155 280" stroke="#887347" stroke-width="6" stroke-linecap="round"/>
+ <path d="M213 130V354" stroke="#c6a83b" stroke-width="2" stroke-dasharray="8 8"/>
+ <path d="M150 360H276" stroke="#3a3341" stroke-width="4" stroke-linecap="round"/>
+ <circle cx="213" cy="354" r="9" fill="#c6a83b"/>
+ <text x="28" y="402" font-size="15" fill="#4d4653" font-family="Arial,sans-serif">Опора без жёсткости. Никакой фиксации.</text>
+</g>
+<g transform="translate(535 160)">
+ <rect width="430" height="440" rx="20" fill="#fff" stroke="#ded9cf" stroke-width="2"/>
+ <text x="28" y="55" font-size="28" fill="#211d27" font-family="Arial,sans-serif" font-weight="700">02 / КАНАВА</text>
+ <text x="28" y="85" font-size="16" fill="#6c6370" font-family="Arial,sans-serif">Граница · промежуток · короткий шаг</text>
+ <path d="M80 165H350M80 325H350" stroke="#5d5364" stroke-width="8" stroke-linecap="round"/>
+ <path d="M215 245V185" stroke="#c6a83b" stroke-width="6" marker-end="url(#a)"/>
+ <path d="M215 250V305" stroke="#c6a83b" stroke-width="6" marker-end="url(#a)"/>
+ <path d="M80 245H350" stroke="#c6a83b" stroke-width="2" stroke-dasharray="8 8"/>
+ <text x="215" y="225" text-anchor="middle" font-size="17" fill="#3d3444" font-family="Arial,sans-serif">ПРОМЕЖУТОК</text>
+ <text x="28" y="402" font-size="15" fill="#4d4653" font-family="Arial,sans-serif">Метки на полу, не яма и не прыжок.</text>
+</g>
+<g transform="translate(1015 160)">
+ <rect width="430" height="440" rx="20" fill="#fff" stroke="#ded9cf" stroke-width="2"/>
+ <text x="28" y="55" font-size="28" fill="#211d27" font-family="Arial,sans-serif" font-weight="700">03 / РЕЧКА</text>
+ <text x="28" y="85" font-size="16" fill="#6c6370" font-family="Arial,sans-serif">Поток · изгиб · берег</text>
+ <path d="M65 145C355 145 85 230 335 255S110 345 360 350" fill="none" stroke="#8d78a5" stroke-width="16" stroke-linecap="round" opacity=".25"/>
+ <path d="M65 145C355 145 85 230 335 255S110 345 360 350" fill="none" stroke="#69547f" stroke-width="5" stroke-linecap="round" marker-end="url(#a)"/>
+ <path d="M45 125V380M385 125V380" stroke="#c6a83b" stroke-width="2" stroke-dasharray="6 8"/>
+ <text x="28" y="402" font-size="15" fill="#4d4653" font-family="Arial,sans-serif">Обычный шаг, ровный нескользкий пол.</text>
+</g>
+<g transform="translate(55 650)">
+ <text x="0" y="0" font-size="24" fill="#211d27" font-family="Arial,sans-serif" font-weight="700">ВОСЕМЬ ФАЗ ВНИМАНИЯ</text>
+ <g font-family="Arial,sans-serif" text-anchor="middle">
+ <g transform="translate(0 35)"><rect width="156" height="112" rx="14" fill="#211d27"/><text x="78" y="39" font-size="27" fill="#e2c64b">1</text><text x="78" y="76" font-size="17" fill="#f6f5f2" font-weight="700">СОН</text></g><g transform="translate(178 35)"><rect width="156" height="112" rx="14" fill="#211d27"/><text x="78" y="39" font-size="27" fill="#e2c64b">2</text><text x="78" y="76" font-size="17" fill="#f6f5f2" font-weight="700">СОМН.</text></g><g transform="translate(356 35)"><rect width="156" height="112" rx="14" fill="#211d27"/><text x="78" y="39" font-size="27" fill="#e2c64b">3</text><text x="78" y="76" font-size="17" fill="#f6f5f2" font-weight="700">БАМБУК</text></g><g transform="translate(534 35)"><rect width="156" height="112" rx="14" fill="#211d27"/><text x="78" y="39" font-size="27" fill="#e2c64b">4</text><text x="78" y="76" font-size="17" fill="#f6f5f2" font-weight="700">КАНАВА</text></g><g transform="translate(712 35)"><rect width="156" height="112" rx="14" fill="#211d27"/><text x="78" y="39" font-size="27" fill="#e2c64b">5</text><text x="78" y="76" font-size="17" fill="#f6f5f2" font-weight="700">РЕЧКА</text></g><g transform="translate(890 35)"><rect width="156" height="112" rx="14" fill="#211d27"/><text x="78" y="39" font-size="27" fill="#e2c64b">6</text><text x="78" y="76" font-size="17" fill="#f6f5f2" font-weight="700">СИЛА</text></g><g transform="translate(1068 35)"><rect width="156" height="112" rx="14" fill="#211d27"/><text x="78" y="39" font-size="27" fill="#e2c64b">7</text><text x="78" y="76" font-size="17" fill="#f6f5f2" font-weight="700">ВОЗВРАТ</text></g><g transform="translate(1246 35)"><rect width="156" height="112" rx="14" fill="#211d27"/><text x="78" y="39" font-size="27" fill="#e2c64b">8</text><text x="78" y="76" font-size="17" fill="#f6f5f2" font-weight="700">ПАУЗА</text></g>
+ </g>
+ <text x="0" y="190" font-size="16" fill="#625b67" font-family="Arial,sans-serif">Триплет — три пространственных образа. Восемь — счётная фраза, а не норма повторений.</text>
+</g>
+</svg>
