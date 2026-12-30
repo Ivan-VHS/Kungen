@@ -478,6 +478,10 @@ class KungenReader(tk.Tk):
         recent = [item for item in self.state.get("recent", []) if item != self.current_path]
         self.state["recent"] = [self.current_path, *recent][:30]
         self._refresh_recent()
+        try:
+            save_state(self.state)
+        except OSError:
+            self.status.set("Page opened · recent-history save failed")
         self.status.set(f"Reading · {self.current_path}")
 
     @staticmethod
@@ -590,6 +594,7 @@ class KungenReader(tk.Tk):
         except OSError as exc:
             messagebox.showerror("Kungen Reader", f"Bookmark could not be saved: {exc}", parent=self)
         self._refresh_bookmarks()
+        self._refresh_overview_stats()
 
     def _refresh_bookmarks(self) -> None:
         self._clear_tree(self.bookmark_tree)
@@ -638,7 +643,8 @@ class KungenReader(tk.Tk):
     def _build_overview(self) -> None:
         page = ttk.Frame(self.overview_tab, padding=28)
         page.pack(fill="both", expand=True)
-        page.columnconfigure((0, 1), weight=1)
+        page.columnconfigure(0, weight=1)
+        page.columnconfigure(1, weight=1)
 
         ttk.Label(page, text="KUNGEN", font=("Segoe UI Semibold", 30),
                   foreground=ACCENT).grid(row=0, column=0, sticky="w")
@@ -652,19 +658,22 @@ class KungenReader(tk.Tk):
             wraplength=900, font=("Segoe UI", 12),
         ).grid(row=2, column=0, columnspan=2, sticky="w", pady=(0, 22))
 
+        self.overview_stat_vars: dict[str, tk.StringVar] = {}
         stats = (
-            ("СТРАНИЦЫ УЧЕБНИКА", str(len(self.pages))),
-            ("ЗАПИСИ КАТАЛОГА", str(len(self.technique_catalog))),
-            ("ЗАКЛАДКИ", str(len(self.state.get("bookmarks", [])))),
-            ("ЗАПИСИ ПРАКТИКИ", str(len(self.state.get("journal", [])))),
+            ("pages", "СТРАНИЦЫ УЧЕБНИКА", len(self.pages)),
+            ("techniques", "ЗАПИСИ КАТАЛОГА", len(self.technique_catalog)),
+            ("bookmarks", "ЗАКЛАДКИ", len(self.state.get("bookmarks", []))),
+            ("journal", "ЗАПИСИ ПРАКТИКИ", len(self.state.get("journal", []))),
         )
-        for index, (caption, value) in enumerate(stats):
+        for index, (key, caption, value) in enumerate(stats):
             card = ttk.Frame(page, style="Panel.TFrame", padding=18)
             card.grid(row=3, column=index % 2, sticky="ew", padx=(0, 10) if index % 2 == 0 else (10, 0),
                       pady=(0, 12))
             ttk.Label(card, text=caption, foreground=MUTED,
                       font=("Consolas", 9, "bold")).pack(anchor="w")
-            ttk.Label(card, text=value, foreground=ACCENT,
+            variable = tk.StringVar(value=str(value))
+            self.overview_stat_vars[key] = variable
+            ttk.Label(card, textvariable=variable, foreground=ACCENT,
                       font=("Segoe UI Semibold", 24)).pack(anchor="w", pady=(5, 0))
 
         ttk.Separator(page).grid(row=5, column=0, columnspan=2, sticky="ew", pady=12)
@@ -706,12 +715,24 @@ class KungenReader(tk.Tk):
             foreground=MUTED,
         ).grid(row=9, column=0, columnspan=2, sticky="w", pady=(18, 0))
 
+    def _refresh_overview_stats(self) -> None:
+        variables = getattr(self, "overview_stat_vars", {})
+        values = {
+            "pages": len(self.pages),
+            "techniques": len(self.technique_catalog),
+            "bookmarks": len(self.state.get("bookmarks", [])),
+            "journal": len(self.state.get("journal", [])),
+        }
+        for key, value in values.items():
+            if key in variables:
+                variables[key].set(str(value))
+
     def _build_technique_library(self) -> None:
         page = ttk.Frame(self.technique_tab, padding=18)
         page.pack(fill="both", expand=True)
         page.columnconfigure(0, weight=3)
         page.columnconfigure(1, weight=4)
-        page.rowconfigure(2, weight=1)
+        page.rowconfigure(4, weight=1)
 
         ttk.Label(page, text="TECHNIQUE REGISTRY", foreground=ACCENT,
                   font=("Consolas", 10, "bold")).grid(row=0, column=0, columnspan=2, sticky="w")
@@ -979,6 +1000,7 @@ class KungenReader(tk.Tk):
         self.journal_technique.set("— Без привязки —")
         self.journal_note.delete("1.0", "end")
         self._refresh_journal()
+        self._refresh_overview_stats()
         if hasattr(self, "journal_table") and self.journal_table.exists(entry["id"]):
             self.journal_table.selection_set(entry["id"])
             self.journal_table.focus(entry["id"])
@@ -1045,6 +1067,7 @@ class KungenReader(tk.Tk):
         except OSError as exc:
             messagebox.showerror("Журнал практики", f"Изменение не удалось сохранить: {exc}", parent=self)
         self._refresh_journal()
+        self._refresh_overview_stats()
 
     def _export_journal(self) -> None:
         if not self.state.get("journal"):
