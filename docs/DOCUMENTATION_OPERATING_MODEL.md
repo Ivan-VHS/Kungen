@@ -16,7 +16,7 @@
 | Архивные названия методического стандарта | [SHIN-GI-TAI](school/shin-gi-tai-standard.md) и [THE QUIET FORM](school/quiet-form-standard.md) | Предыдущие редакции; SHIN–GI–TAI также сохраняется как традиционная педагогическая концепция, но не как параллельное имя стандарта |
 | Одиночная техника | [Каталог техники](method/technique-library.md) | Технический источник для kihon и производных учебных материалов |
 | Ката и интерпретация | [Kata и bunkai](method/kata-and-bunkai.md) | Форма и анализ принципов; авторские толкования не выдаются за исторический канон |
-| Комбинации | [«Перья»](method/feathers.md) и [каталог связок](method/combination-catalog.md) | F-01—F-50 и X-01—X-50; техника не подменяется сценарием боя |
+| Комбинации | [Каталог Renkei](method/combination-catalog.md) | KCS — компактная категория; [Feathers](method/feathers.md) сохраняется как архивное прежнее имя; одиночная техника не подменяется сценарием боя |
 | Дистанция и перемещение | [Maai и инициатива](method/maai-and-initiative.md), [Torikomu](method/torikomu.md), [Kuse](method/kuse.md) | Разные владельцы: дистанция/решение, шаг/опора, вращательные переходы |
 | Kumite | [Основы kumite](method/kumite.md) и [ритм-контур](method/kumite-pressure-rhythm.md) | Согласие, постепенный допуск, остановка и контроль контакта |
 | Ближний контакт и падения | [Motaseta](method/motaseta.md) | Только очный инструкторский режим; домашняя инструкция не заменяет допуска |
