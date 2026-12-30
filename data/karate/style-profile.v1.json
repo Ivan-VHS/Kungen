@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "kungen-karate-style",
+  "name": "KUNGEN",
+  "status": "independent_authored_karate_school",
+  "style_domain": "karate",
+  "description": "Modern authored karate school with an Okinawan historical-cultural context and a Shotokan-derived technical and pedagogical framework.",
+  "historical_context": {
+    "region": "Okinawa and the Ryukyu Islands",
+    "role": "historical_and_cultural_context_only",
+    "lineage_claimed": false,
+    "notes": "No uninterrupted lineage, ancient origin, formal JKA affiliation or federation recognition is claimed."
+  },
+  "technical_basis": {
+    "style": "Shotokan",
+    "role": "primary_technical_and_pedagogical_reference",
+    "federation_affiliation_claimed": false
+  },
+  "active_scope": {
+    "policy": "karate_only",
+    "curriculum": [
+      "kihon",
+      "kata",
+      "bunkai",
+      "renkei",
+      "maai",
+      "taisabaki",
+      "kumite",
+      "shinsa"
+    ],
+    "taxonomy_domains": [
+      "KUN-ST",
+      "KUN-TS",
+      "KUN-UC",
+      "KUN-UK",
+      "KUN-GR",
+      "KUN-MV",
+      "KUN-DT",
+      "KUN-PT",
+      "KUN-CR"
+    ],
+    "authorial_methods": [
+      "THE QUIET FORM",
+      "Bamboo Principle",
+      "KUNGEN Compact Sequences",
+      "Kata-to-Kihon Transfer"
+    ]
+  },
+  "comparative_research": {
+    "policy": "archive_only",
+    "may_supply_active_techniques": false,
+    "may_supply_curriculum_requirements": false,
+    "archive_path": "docs/research/comparative-martial-arts-150.md"
+  },
+  "practice": {
+    "home": "non_contact_only",
+    "pads": "after_in_person_instructor_setup",
+    "kumite": "consensual_and_rule_bounded_with_instructor_oversight",
+    "stop_signal": "any participant may stop a partner exercise immediately"
+  },
+  "excluded_from_active_curriculum": [
+    "non_karate_martial_arts_technique_modules",
+    "cross_discipline_combat_synthesis",
+    "grappling",
+    "wrestling",
+    "throws",
+    "sweeps",
+    "falls_and_ukemi",
+    "joint_locks",
+    "chokes",
+    "ground_fighting"
+  ],
+  "claims": {
+    "ancient_lineage": false,
+    "continuous_lineage": false,
+    "jka_affiliation": false,
+    "external_federation_recognition": false,
+    "instructor_accreditation": false
+  },
+  "evidence_policy": {
+    "historical_claims": "source_and_date_required",
+    "traditional_terminology": "karate_usage_and_spelling_review_required",
+    "authorial_methods": "must_be_marked_as_kungen_authored",
+    "technical_candidates": "require_in_person_instructor_validation"
+  }
+}
