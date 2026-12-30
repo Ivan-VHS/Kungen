@@ -52,8 +52,8 @@ markdown_extensions:
 
 extra_css:
   - assets/css/kungen.css
-  - assets/css/kungen-editorial-polish.css
-  - assets/css/portfolio-polish-2027.css
+  - assets/css/uiux-v2.css
+  - assets/css/concept-visual-system.v1.css
 extra:
   generator: false
 
