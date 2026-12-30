@@ -1,63 +1,47 @@
-# Kungen: Karate School and Methodology Handbook
+# KUNGEN — Karate School and Methodology
 
-> **Shared style canon:** [Ivan-VHS / Infernal Systems](IVAN_VHS_STYLE_MANIFESTO.md) · [AI context](SYSTEM_CONTEXT.prompt)
-
-
-> A structured handbook for the Kungen martial-arts school, documenting its training method, technical curriculum, school identity and governance.
+> An authored karate school and learning handbook with an Okinawan historical context and a Shotokan-derived technical and teaching framework.
 
 **English** · [Українська](README.uk.md) · [Русский](README.ru.md) · [简体中文](README.zh-CN.md)
 
-## About Kungen
+## About KUNGEN
 
-Kungen is an authored, neo-modern Okinawan Shotokan school and teaching framework. Shotokan forms its technical and educational foundation; additional methods and training modules are documented as extensions rather than claims of an ancient lineage.
+KUNGEN is a modern, independent karate style. Its active curriculum is karate-only: Kihon, Kata, Bunkai, Renkei/KUNGEN Compact Sequences, Maai/Taisabaki, Kumite and Shinsa. Okinawan history provides cultural context; Shotokan is the principal technical and pedagogical reference. KUNGEN's own teaching criteria are identified as contemporary authored methods.
 
-## What the handbook contains
+KUNGEN does not claim ancient lineage, uninterrupted succession, JKA affiliation, external federation recognition or instructor accreditation.
 
-- School identity, principles and historical context.
-- A structured technical curriculum for kihon, combinations, kata and bunkai.
-- Kumite, movement, distance management and adaptive training methods.
-- Lesson design, class formats, assessment and instructor development.
-- Home-practice guidance, safety and safeguarding.
-- Governance, document control and a roadmap for external recognition.
+## Handbook
+
+- Official [KUNGEN Karate Style Standard](docs/method/kungen-karate-style-standard.md).
+- [Karate core syllabus](docs/curriculum/karate-core-syllabus.md).
+- Technique catalogue, kata, bunkai and Renkei.
+- Maai, footwork, movement, kumite and assessment.
+- Lesson design, safe practice, safeguarding and dojo organisation.
+- History, terminology, editorial governance and comparative research archive.
+
+Comparative research about other disciplines is archival reference only. It is not a source of techniques or requirements for the active KUNGEN curriculum.
 
 ## Native offline reader
 
-Launch the native Tk/ttk reader from the repository root:
-
-~~~bash
+```bash
 python -m pip install -r requirements.txt
 python kungen_app.py
-~~~
+```
 
-The reader loads its section tree from `mkdocs.yml`, searches the local `docs/**/*.md` corpus, and stores bookmarks and recent-reading state in the user's local configuration directory. It is read-only: Markdown remains the canonical source and no browser/WebView runtime is used.
+The read-only Tk/ttk reader loads its section tree from `mkdocs.yml` and searches the local Markdown corpus.
 
 ## Documentation site
 
-The handbook is built with MkDocs Material.
-
-Requirements: Python 3.11 or newer is recommended.
-
-~~~bash
+```bash
 python -m pip install -r requirements.txt
 mkdocs serve
-~~~
-
-Build the static documentation site:
-
-~~~bash
 mkdocs build --strict
-~~~
+```
 
-The generated site is written to the configured site directory.
+## Status
 
-## Recognition and status
-
-Kungen is documented as an independent authored school and methodology. This repository does not claim that Kungen is already recognized as a separate sport, belongs to a particular federation, or holds official instructor or competition authority. Draft policies and internal standards are not state regulations or external accreditation.
-
-## Start reading
-
-The handbook's main navigation is defined in mkdocs.yml. Begin with the school overview and continue through the methodology, practice, curriculum, governance and safety sections.
+KUNGEN is documented as an independent authored school and methodology. This repository does not claim recognition as a separate sport, affiliation with a federation or external instructor/competition authority. Internal policies are not external accreditation.
 
 ## Contributing and license
 
-For editorial and technical contributions, see [CONTRIBUTING.md](CONTRIBUTING.md). Licensing terms are in [LICENSE](LICENSE).
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [LICENSE](LICENSE).
