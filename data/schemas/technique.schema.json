@@ -48,7 +48,7 @@
         "properties": {
           "id": {
             "type": "string",
-            "pattern": "^KUN-(ST|TS|UC|UK|GR|MV|MO)-[0-9]{3}$"
+            "pattern": "^KUN-(ST|TS|UC|UK|GR|MV|MO|RH)-[0-9]{3}$"
           },
           "category": {
             "enum": [
@@ -61,7 +61,8 @@
               "distance",
               "grappling-principle",
               "falling",
-              "throw-category"
+              "throw-category",
+              "rhythm-study"
             ]
           },
           "name_ru": {
@@ -69,8 +70,12 @@
             "minLength": 1
           },
           "term": {
-            "type": "string",
-            "minLength": 1
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1,
+            "description": "Null is used when an authored study intentionally has no Japanese term."
           },
           "practice": {
             "enum": [
@@ -92,7 +97,8 @@
             "enum": [
               "requires_lineage_review",
               "verified_common_term",
-              "kungen_authored_term"
+              "kungen_authored_term",
+              "authorial_kungen_name_no_japanese_claim"
             ]
           },
           "note": {
