@@ -1,30 +1,29 @@
-# Python
+# Generated handbook output
+/site/
+/build/
+/dist/
+.cache/
+*.pdf
+*.epub
+
+# Python tooling
 __pycache__/
 *.py[cod]
+*.egg-info/
+.venv/
+venv/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
-.tox/
-.nox/
-.venv/
-venv/
-ENV/
-*.egg-info/
+.coverage
+htmlcov/
 
-# Local environment
-.env
-.env.*
-!.env.example
-
-# Generated MkDocs and offline-book output
-/site/
-/dist/
-
-# Logs
-*.log
-
-# Editors and operating systems
-.idea/
-.vs/
+# Local editor and operating-system files
 .DS_Store
 Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.log
