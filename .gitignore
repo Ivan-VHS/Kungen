@@ -1,4 +1,13 @@
-# Python documentation tooling
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.p12
+*.pfx
+
+# Python and documentation build caches
 .venv/
 venv/
 __pycache__/
@@ -6,30 +15,20 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
-
-# MkDocs and generated site output
-site/
-build/
 .cache/
-.coverage
-htmlcov/
+site/
+_build/
+dist/
 
-# Temporary files and logs
+# Temporary and generated files
 *.log
 *.tmp
 *.bak
-
-# Local environment and secret material
-.env
-.env.*
-!.env.example
-*.pem
-*.key
-
-# IDE and operating system state
-.idea/
-.vs/
-.DS_Store
-Thumbs.db
 *.swp
 *.swo
+
+# IDE and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

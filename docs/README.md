@@ -3,7 +3,6 @@
 ## Start here
 
 - [Project overview](../README.md) — purpose, scope and first reading path.
-- [Focused Learning Handbook Experience v1](LEARNING_HANDBOOK_EXPERIENCE_V1.md) — content-first study layout, curriculum context, editorial states and visible safety guidance.
 - [Repository structure profile](REPOSITORY_STRUCTURE_PROFILE.md) — canonical locations and safe rules for adding or moving material.
 - [Repository order](../REPOSITORY_ORDER.md) — existing repository-level organization guidance.
 - [Practitioner standard](reference/practitioner-standard.md) — editorial and practical verification rules.
@@ -16,10 +15,6 @@
 - [Reference](reference/) — glossary, sources, repository maps and attribution.
 - [Safety](safety/) — safeguarding and practice boundaries.
 - [Visual atlas](visual-atlas/) — diagrams and editorial presentation.
-
-## Operations
-
-- [Operations](operations/) — lesson planning, reusable lesson patterns, learning assessment and handbook publishing.
 
 ## Tooling and publication
 

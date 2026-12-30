@@ -1,15 +1,17 @@
-# Security Policy
+# Security and safeguarding policy — Kungen
 
-## Reporting a vulnerability
+## Scope
 
-Please do not publish exploit details, credentials, private keys, personal data, or weaponizable proof-of-concept material in a public issue.
+This policy covers repository tooling, published documentation, example data, media assets, contributor safety and safeguarding-related content.
 
-Use GitHub's private vulnerability reporting for this repository when it is enabled. If private reporting is unavailable, contact the repository maintainer through a private GitHub channel.
+## Reporting
 
-A useful report includes the affected commit or release, the affected component and platform, concise reproduction steps, observed impact, sanitized logs or a minimal reproducer, and any known mitigation.
+Do not publish private information, credentials or sensitive incident details in a public issue. Use GitHub's private vulnerability reporting facility when enabled. For safeguarding concerns, use an appropriate private and trusted channel rather than posting identifying details in the repository.
 
-Do not attach secrets, production data, or personal information. Do not test against systems or assets you do not own or have permission to assess.
+## Safe publication
 
-## Response and disclosure
-
-Reports are assessed for scope, reproducibility, affected versions, impact, and a safe remediation path. Coordinate public disclosure after a fix or mitigation is available. This policy does not promise a response time or imply support for every platform.
+- Do not commit credentials, private keys, personal records or private training notes about identifiable people.
+- Obtain permission and document attribution before publishing photographs, scans, videos or other third-party assets.
+- Avoid presenting medical, legal or safety claims beyond the available evidence.
+- Clearly distinguish educational descriptions from advice requiring an instructor or qualified professional.
+- Treat downloaded documents and data files as untrusted input to build tooling.
