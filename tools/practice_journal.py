@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 from collections import Counter
 from datetime import date, datetime, timezone
+import errno
 import json
 import os
 from pathlib import Path
@@ -106,21 +107,72 @@ def append_session(
     return record
 
 
+def _read_store_bytes(path: Path) -> bytes | None:
+    """Read a bounded regular file through one checked descriptor.
+
+    The pre-open lstat and post-open fstat identity comparison close the
+    symlink/replacement window on platforms without O_NOFOLLOW. On POSIX,
+    O_NOFOLLOW additionally makes the open itself reject a final-component
+    symlink. The descriptor pins the file object while bytes are read.
+    """
+    try:
+        before = path.lstat()
+    except FileNotFoundError:
+        return None
+    if stat.S_ISLNK(before.st_mode):
+        raise ValueError("practice store must not be a symbolic link")
+
+    flags = os.O_RDONLY
+    if hasattr(os, "O_NOFOLLOW"):
+        flags |= os.O_NOFOLLOW
+    if hasattr(os, "O_BINARY"):
+        flags |= os.O_BINARY
+    try:
+        descriptor = os.open(path, flags)
+    except OSError as error:
+        no_follow_error = getattr(errno, "ELOOP", None)
+        if no_follow_error is not None and error.errno == no_follow_error:
+            raise ValueError("practice store must not be a symbolic link") from error
+        raise
+
+    try:
+        opened = os.fstat(descriptor)
+        if not stat.S_ISREG(opened.st_mode):
+            raise ValueError("practice store must be a regular file")
+        if (opened.st_dev, opened.st_ino) != (before.st_dev, before.st_ino):
+            raise ValueError("practice store changed while it was being opened")
+        if opened.st_size > MAX_STORE_BYTES:
+            raise ValueError("practice store exceeds the 16 MiB read limit")
+
+        chunks: list[bytes] = []
+        total = 0
+        while total <= MAX_STORE_BYTES:
+            chunk = os.read(descriptor, min(64 * 1024, MAX_STORE_BYTES + 1 - total))
+            if not chunk:
+                break
+            chunks.append(chunk)
+            total += len(chunk)
+        if total > MAX_STORE_BYTES:
+            raise ValueError("practice store exceeds the 16 MiB read limit")
+        return b"".join(chunks)
+    finally:
+        os.close(descriptor)
+
+
 def load_sessions(store: str | Path) -> list[dict[str, Any]]:
     """Load and validate every line; malformed history is never silently skipped."""
     path = Path(store).expanduser()
-    if path.is_symlink():
-        raise ValueError("practice store must not be a symbolic link")
-    if not path.exists():
+    payload = _read_store_bytes(path)
+    if payload is None:
         return []
-    info = path.stat()
-    if not stat.S_ISREG(info.st_mode):
-        raise ValueError("practice store must be a regular file")
-    if info.st_size > MAX_STORE_BYTES:
-        raise ValueError("practice store exceeds the 16 MiB read limit")
+    try:
+        text = payload.decode("utf-8")
+    except UnicodeDecodeError as error:
+        raise ValueError("practice store is not valid UTF-8") from error
+
     sessions: list[dict[str, Any]] = []
     seen_ids: set[str] = set()
-    for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), start=1):
+    for number, line in enumerate(text.splitlines(), start=1):
         if not line.strip():
             continue
         try:
