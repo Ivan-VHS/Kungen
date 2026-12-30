@@ -71,3 +71,22 @@
 ## 8. Файлы-источники
 
 Редактируемые SVG и машинно-читаемые токены хранятся в репозитории. Для каждого файла фиксируются автор, дата, статус, версия и происхождение всех сторонних компонентов. Публикация нового носителя допускается после проверки прав, контраста, читаемости и соответствия Quiet Prism.
+
+
+## 9. Иллюстрация и материальное повествование
+
+Quiet Prism governs the brand mark and graphic structure; it does not flatten instructional imagery. The KUNGEN visual system therefore has a deliberate boundary:
+
+- **Brand geometry:** compact, repeatable, quiet and token-driven.
+- **Human representation:** fully formed anatomy, connected joints, visible support, believable balance and coherent movement.
+- **Material representation:** gi, obi, equipment and dojo surfaces show plausible weight, construction, folds, texture and wear.
+- **Editorial context:** light, space and environmental detail explain the scene rather than decorate it.
+- **Technical diagrams:** abstract axes, vectors and top-down maps remain valid where they are the most accurate representation of the specific information.
+
+No human technique is represented by stick figures, skeletal line bodies, generic icons or empty geometry. Conversely, an instructional diagram must not be overloaded with texture that hides the phase or direction. The complete acceptance standard is [Human Illustration and Material Narrative Standard](HUMAN_ILLUSTRATION_STANDARD_V1.md).
+
+## 10. Visual integrity
+
+A new or revised visual must preserve semantic truth, physical plausibility, instructional readability, accessibility, rights provenance and ethical treatment of training. Material detail cannot imply an undocumented history; expressive staging cannot imply an unverified lineage or technical authority. Injury, coercion and violence are never aesthetic selling points.
+
+Reviewers record whether an asset is a diagram, a technical illustration, documentary media or an editorial image. Each class is judged by its own purpose; no one style is forced onto every medium.
