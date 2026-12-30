@@ -29,7 +29,8 @@ SHIN-GI-TAI — 心技体 — существующий принцип японс
 | Ближний контакт и безопасные падения | method/motaseta.md |
 | Учебная последовательность и оценка | curriculum/learning-map.md, annual-program.md и материалы аттестации |
 | Термины и источники | reference/glossary.md и reference/sources.md |
-| Функциональные модели | school/five-functional-pillars.md, method/nine-functional-profiles.md, method/ten-quality-axes.md и method/implosive-organization.md |
+| Функциональные модели | school/five-functional-pillars.md, method/nine-functional-profiles.md и method/ten-quality-axes.md |
+| Функциональная реконструкция и миграция образных материалов | reference/material-integration.md |
 
 Сводный список не отменяет перекрёстных ссылок и не объявляет каждый документ одинаково нормативным.
 

@@ -2,6 +2,7 @@
 
 **KUNGEN Karate-dō** — авторская школа **нео-модерн окинавского Shotokan** (*Kungen Okinawan New-School Shotokan*). Окинавское наследие — историко-культурный корень; Shotokan — техническое и учебное ядро; Neo-modern — метод современного развития. Goju-принципы, бокс/муай-тай и модули KUNGEN расширяют систему, но не заменяют ядро. Это не заявление о древней генеалогии, официальной принадлежности к JKA/Goju-ryu или прямой линии передачи. Полный порядок закреплён в [единой доктрине ядра](docs/method/okinawan-new-school-shotokan.md) и [методологии KUNGEN](docs/method/core-methodology.md).
 
+Kungen не заявляет древнюю генеалогию или официальную преемственность конкретной окинавской линии. Исторические факты, традиционная терминология и авторские разработки школы в учебнике разделены. В нормативной методике нет персонажных ролей, психотипов или фантазийных боевых сил: их полезные функции выражены через THE QUIET FORM, Пятиосие, Девять функциональных профилей, Десять осей качества и KUNGEN-18. Полная карта преобразования закреплена в [реестре интеграции и функциональной реконструкции](docs/reference/material-integration.md).
 
 - **Окинавское наследие карате** — историческая и культурная почва.
 - **Техническое влияние Shotokan** — дисциплина базовых положений, кихон, ката, прямолинейная работа и последовательное обучение.
@@ -49,7 +50,12 @@ Kihon, kata и kumite образуют взаимосвязанный учебн
 - [Каталог 100 учебных связок](docs/method/combination-catalog.md) — 50 линейных «Перьев» и 50 расширенных учебных форм.
 - [Полная методология Kungen](docs/method/core-methodology.md) — Бамбук, минимально достаточное движение и свободное следующее решение.
 - [Адаптивное тайдзюцу](docs/method/adaptive-taijutsu.md) — чтение движения, экономия усилия, maai и методика расширенных форм.
-- [Заметки мастера Cripple](docs/method/cripple-commentary.md) — комментарии к X-01—X-50 и личная ударная манера на средней дистанции.
+- [Девять функциональных профилей KUNGEN](docs/method/nine-functional-profiles.md) — наблюдение за девятью временными качествами конкретного движения.
+- [Пять предельных условий KUNGEN](docs/method/five-boundary-conditions.md) — пять авторских бесконтактных этюдов: граница, импульс, обзор, автономия и ресурс.
+- [KUNGEN-18 — учебные формы](docs/method/kungen-18-forms.md) — 18 авторских принципов, 36 учебных форм и 18 координационных этюдов.
+- [Метод бамбука](docs/method/bamboo-principle.md) — тихая стойка, минимальная амплитуда, короткий шаг, бамбуковая ось и игольчатое внимание.
+- [Контур мягкой силы KUNGEN](docs/method/soft-power-contour.md) — авторская ветвь мягкого перехода, краткой технической собранности и дыхания.
+- [THE QUIET FORM: средняя дистанция и 50 расширенных форм](docs/method/quiet-form-midrange.md) — комментарии к X-01—X-50 и сравнительная методика средней дистанции.
 - [Kuse](docs/method/kuse.md)
 - [Maai, taisabaki и инициатива](docs/method/maai-and-initiative.md)
 - [Motaseta](docs/method/motaseta.md)
@@ -58,6 +64,15 @@ Kihon, kata и kumite образуют взаимосвязанный учебн
 - [Домашняя практика и безопасность](docs/practice/home-practice.md)
 - [Учебная карта](docs/curriculum/learning-map.md)
 - [Глоссарий](docs/reference/glossary.md)
+- [Источники и редакционные примечания](docs/reference/sources.md)
+- [KUNGEN-18 — принципы](docs/method/kungen-18-principles.md) — восемнадцать авторских принципов, встроенных в этику и методику школы.
+- [Десять осей качества KUNGEN](docs/method/ten-quality-axes.md) — десять неперсонифицированных критериев наблюдения и коррекции.
+- [Учебный цикл KUNGEN-18 на 18 недель](docs/curriculum/kungen-18-week-cycle.md) — дополнительная программа с адаптациями для детей, подростков и взрослых.
+- [Визуальная система KUNGEN QUIET PRISM](docs/design/kungen-quiet-prism.md) — атлас мотивов и графическая система, согласованная с палитрой v2.0.
+- [Реестр интеграции и функциональной реконструкции](docs/reference/material-integration.md)
+- [Единый стандарт документации](docs/UNIFIED_DOCUMENTATION_STANDARD.md)
+- [Контроль документации](docs/DOCUMENTATION_CONTROL.md)
+- [Стандарт уплотнения документации](docs/DOCUMENTATION_COMPRESSION_STANDARD.md)
 
 - **Kihon (基本):** individual techniques and the foundations of movement.
 - **Kata (形):** formal sequences for studying form, rhythm and principles; analysis is developed through Bunkai.
