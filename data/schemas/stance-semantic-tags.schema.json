@@ -37,7 +37,8 @@
           "intent",
           "primary_tags",
           "canonical_document",
-          "illustrations"
+          "illustrations",
+          "doctrine_role"
         ],
         "properties": {
           "id": {
@@ -76,6 +77,9 @@
             "items": {
               "type": "string"
             }
+          },
+          "doctrine_role": {
+            "const": "learning_overlay"
           }
         },
         "additionalProperties": false
