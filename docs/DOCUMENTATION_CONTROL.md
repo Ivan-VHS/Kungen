@@ -27,7 +27,7 @@
 | Терминология | reference/glossary.md | README, подписи, схемы и видео |
 | История и заимствованные источники | history.md и reference/sources.md | исторические справки и сравнительные анализы |
 | Функциональные модели | school/five-functional-pillars.md, method/nine-functional-profiles.md | критерии и учебные функции без биографий или персональных ролей |
-| Функциональная реконструкция и миграция образных материалов | reference/material-integration.md | единая карта переноса функций, владельцев, границ и редакционных запретов |
+| Имплозивная собранность | method/implosive-organization.md | аналитический слой THE QUIET FORM; не новая техника и не буквальный физический процесс |
 
 ## Обязательная синхронизация
 
@@ -46,9 +46,9 @@
 
 ## Реестр и автоматический контроль полноты
 
-- Канонические владельцы и статусы Markdown-документов: [data/document-register.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/document-register.json).
-- Полный снимок отслеживаемых файлов: [data/repository-inventory.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/repository-inventory.json).
-- Проверка реестров и локальных Markdown-ссылок: [tools/validate_documentation.py](https://github.com/Ivan-VHS/Kungen/blob/main/tools/validate_documentation.py).
-- Любое добавление, удаление или перемещение файла требует обновления реестров в том же pull request.
+- Полный перечень Markdown-документов и их владельцев: [data/document-register.json](../data/document-register.json).
+- Снимок отслеживаемых файлов: [data/repository-inventory.json](../data/repository-inventory.json).
+- Проверка реестров, существования файлов и локальных Markdown-ссылок: [tools/validate_documentation.py](../tools/validate_documentation.py).
+- Любое добавление, удаление или перемещение файла требует обновления реестра в том же pull request.
 
-Статус `active` означает актуальный источник в репозитории, но не заменяет review, внутреннюю ратификацию, медицинское заключение, юридическое одобрение или внешнее спортивное признание. KUNGEN SHIN-GI-TAI в текущем frontmatter имеет статус `draft`.
+Статус active означает «текущий источник в репозитории», но не заменяет внутреннюю ратификацию, медицинскую экспертизу, юридическое утверждение или внешнее спортивное признание.
