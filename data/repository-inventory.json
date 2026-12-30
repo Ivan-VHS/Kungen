@@ -8,11 +8,12 @@
     "files_before_change": 810,
     "directories_before_change": 165,
     "markdown_before_change": 312,
-    "git_tree_entries_after": 984,
-    "files_after_change": 819,
+    "git_tree_entries_after": 985,
+    "files_after_change": 820,
     "directories_after_change": 165,
     "markdown_after_change": 313,
-    "change_paths_added": 9
+    "change_paths_added": 10,
+    "new_assets_added": 1
   },
   "categories": {
     "architecture": 10,
@@ -58,7 +59,7 @@
     "SUPPORT.md": 1,
     "SYSTEM_CONTEXT.prompt": 1,
     "VISUAL_HELP_ATLAS.md": 1,
-    "assets": 94,
+    "assets": 95,
     "audit": 4,
     "builder-upt.json": 1,
     "control-center": 7,
@@ -139,7 +140,7 @@
     "csv": 1,
     "js": 1,
     "qss": 4,
-    "svg": 108,
+    "svg": 109,
     "h": 2,
     "webp": 1,
     "rpr": 112,
@@ -223,12 +224,42 @@
       "kind": "gitattributes"
     },
     {
+      "path": ".github/auto-merge-omega-policy.v1.json",
+      "area": ".github",
+      "kind": "json"
+    },
+    {
+      "path": ".github/auto-merge-omega.sh",
+      "area": ".github",
+      "kind": "sh"
+    },
+    {
       "path": ".github/CODEOWNERS",
       "area": ".github",
       "kind": "extensionless"
     },
     {
+      "path": ".github/copilot-instructions.md",
+      "area": ".github",
+      "kind": "md"
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "area": ".github",
+      "kind": "yml"
+    },
+    {
       "path": ".github/ENGINEERING_STANDARD_2027_ADOPTION.md",
+      "area": ".github",
+      "kind": "md"
+    },
+    {
+      "path": ".github/instructions/language-harness.instructions.md",
+      "area": ".github",
+      "kind": "md"
+    },
+    {
+      "path": ".github/instructions/polyglot-engineering.instructions.md",
       "area": ".github",
       "kind": "md"
     },
@@ -244,36 +275,6 @@
     },
     {
       "path": ".github/ISSUE_TEMPLATE/feature_request.md",
-      "area": ".github",
-      "kind": "md"
-    },
-    {
-      "path": ".github/auto-merge-omega-policy.v1.json",
-      "area": ".github",
-      "kind": "json"
-    },
-    {
-      "path": ".github/auto-merge-omega.sh",
-      "area": ".github",
-      "kind": "sh"
-    },
-    {
-      "path": ".github/copilot-instructions.md",
-      "area": ".github",
-      "kind": "md"
-    },
-    {
-      "path": ".github/dependabot.yml",
-      "area": ".github",
-      "kind": "yml"
-    },
-    {
-      "path": ".github/instructions/language-harness.instructions.md",
-      "area": ".github",
-      "kind": "md"
-    },
-    {
-      "path": ".github/instructions/polyglot-engineering.instructions.md",
       "area": ".github",
       "kind": "md"
     },
@@ -473,11 +474,6 @@
       "kind": "gitignore"
     },
     {
-      "path": ".ivhs-package-manager/README.md",
-      "area": ".ivhs-package-manager",
-      "kind": "md"
-    },
-    {
       "path": ".ivhs-package-manager/catalog.json",
       "area": ".ivhs-package-manager",
       "kind": "json"
@@ -491,6 +487,11 @@
       "path": ".ivhs-package-manager/profiles.v1.json",
       "area": ".ivhs-package-manager",
       "kind": "json"
+    },
+    {
+      "path": ".ivhs-package-manager/README.md",
+      "area": ".ivhs-package-manager",
+      "kind": "md"
     },
     {
       "path": ".knowledge/curriculum.yaml",
@@ -528,11 +529,6 @@
       "kind": "py"
     },
     {
-      "path": ".polyglot/README.md",
-      "area": ".polyglot",
-      "kind": "md"
-    },
-    {
       "path": ".polyglot/fabric.py",
       "area": ".polyglot",
       "kind": "py"
@@ -546,6 +542,11 @@
       "path": ".polyglot/interfaces/component.wit",
       "area": ".polyglot",
       "kind": "wit"
+    },
+    {
+      "path": ".polyglot/README.md",
+      "area": ".polyglot",
+      "kind": "md"
     },
     {
       "path": ".pre-commit-config.yaml",
@@ -608,176 +609,6 @@
       "kind": "md"
     },
     {
-      "path": "CHANGELOG.md",
-      "area": "project",
-      "kind": "md"
-    },
-    {
-      "path": "CODE_OF_CONDUCT.md",
-      "area": "CODE_OF_CONDUCT.md",
-      "kind": "md"
-    },
-    {
-      "path": "COMPETITIVE_READINESS.md",
-      "area": "COMPETITIVE_READINESS.md",
-      "kind": "md"
-    },
-    {
-      "path": "CONFORMANCE.md",
-      "area": "project",
-      "kind": "md"
-    },
-    {
-      "path": "CONTRIBUTING.md",
-      "area": "project",
-      "kind": "md"
-    },
-    {
-      "path": "CONTROL_CENTER.md",
-      "area": "CONTROL_CENTER.md",
-      "kind": "md"
-    },
-    {
-      "path": "DESIGN_REVIEW.md",
-      "area": "DESIGN_REVIEW.md",
-      "kind": "md"
-    },
-    {
-      "path": "ECOSYSTEM_BOUNDARIES.md",
-      "area": "ECOSYSTEM_BOUNDARIES.md",
-      "kind": "md"
-    },
-    {
-      "path": "FUNCTIONAL_COMPRESSION.md",
-      "area": "FUNCTIONAL_COMPRESSION.md",
-      "kind": "md"
-    },
-    {
-      "path": "GETTING_STARTED.md",
-      "area": "GETTING_STARTED.md",
-      "kind": "md"
-    },
-    {
-      "path": "IVAN_VHS_ENGINEERING_STANDARD.md",
-      "area": "IVAN_VHS_ENGINEERING_STANDARD.md",
-      "kind": "md"
-    },
-    {
-      "path": "IVAN_VHS_STYLE_MANIFESTO.md",
-      "area": "IVAN_VHS_STYLE_MANIFESTO.md",
-      "kind": "md"
-    },
-    {
-      "path": "LANGUAGE_PORTFOLIO.json",
-      "area": "LANGUAGE_PORTFOLIO.json",
-      "kind": "json"
-    },
-    {
-      "path": "LICENSE",
-      "area": "LICENSE",
-      "kind": "extensionless"
-    },
-    {
-      "path": "LICENSING_AND_COLLABORATION.md",
-      "area": "LICENSING_AND_COLLABORATION.md",
-      "kind": "md"
-    },
-    {
-      "path": "MODULAR_MONOLITH.md",
-      "area": "MODULAR_MONOLITH.md",
-      "kind": "md"
-    },
-    {
-      "path": "MODULAR_MONOLITH_TARGET.md",
-      "area": "MODULAR_MONOLITH_TARGET.md",
-      "kind": "md"
-    },
-    {
-      "path": "MODULE_WEIGHT_PROFILE.v1.json",
-      "area": "MODULE_WEIGHT_PROFILE.v1.json",
-      "kind": "json"
-    },
-    {
-      "path": "POLYGLOT_FABRIC.json",
-      "area": "POLYGLOT_FABRIC.json",
-      "kind": "json"
-    },
-    {
-      "path": "PRODUCT_SYSTEM.md",
-      "area": "PRODUCT_SYSTEM.md",
-      "kind": "md"
-    },
-    {
-      "path": "PROJECT_ATLAS.html",
-      "area": "PROJECT_ATLAS.html",
-      "kind": "html"
-    },
-    {
-      "path": "PROJECT_ATLAS.md",
-      "area": "PROJECT_ATLAS.md",
-      "kind": "md"
-    },
-    {
-      "path": "README.md",
-      "area": "project",
-      "kind": "md"
-    },
-    {
-      "path": "README.ru.md",
-      "area": "project",
-      "kind": "md"
-    },
-    {
-      "path": "README.uk.md",
-      "area": "project",
-      "kind": "md"
-    },
-    {
-      "path": "README.zh-CN.md",
-      "area": "project",
-      "kind": "md"
-    },
-    {
-      "path": "RELEASE_TRUST.md",
-      "area": "RELEASE_TRUST.md",
-      "kind": "md"
-    },
-    {
-      "path": "REPOSITORY_COMPRESSION_STANDARD.md",
-      "area": "REPOSITORY_COMPRESSION_STANDARD.md",
-      "kind": "md"
-    },
-    {
-      "path": "REPOSITORY_ORDER.md",
-      "area": "project",
-      "kind": "md"
-    },
-    {
-      "path": "SECURITY.md",
-      "area": "SECURITY.md",
-      "kind": "md"
-    },
-    {
-      "path": "SINGLE_APPLICATION.md",
-      "area": "SINGLE_APPLICATION.md",
-      "kind": "md"
-    },
-    {
-      "path": "SUPPORT.md",
-      "area": "SUPPORT.md",
-      "kind": "md"
-    },
-    {
-      "path": "SYSTEM_CONTEXT.prompt",
-      "area": "SYSTEM_CONTEXT.prompt",
-      "kind": "prompt"
-    },
-    {
-      "path": "VISUAL_HELP_ATLAS.md",
-      "area": "VISUAL_HELP_ATLAS.md",
-      "kind": "md"
-    },
-    {
       "path": "assets/identity/tokens.css",
       "area": "assets",
       "kind": "css"
@@ -806,6 +637,36 @@
       "path": "builder-upt.json",
       "area": "builder-upt.json",
       "kind": "json"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "area": "project",
+      "kind": "md"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "area": "CODE_OF_CONDUCT.md",
+      "kind": "md"
+    },
+    {
+      "path": "COMPETITIVE_READINESS.md",
+      "area": "COMPETITIVE_READINESS.md",
+      "kind": "md"
+    },
+    {
+      "path": "CONFORMANCE.md",
+      "area": "project",
+      "kind": "md"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "area": "project",
+      "kind": "md"
+    },
+    {
+      "path": "CONTROL_CENTER.md",
+      "area": "CONTROL_CENTER.md",
+      "kind": "md"
     },
     {
       "path": "control-center/app.js",
@@ -993,52 +854,12 @@
       "kind": "json"
     },
     {
+      "path": "DESIGN_REVIEW.md",
+      "area": "DESIGN_REVIEW.md",
+      "kind": "md"
+    },
+    {
       "path": "design-system/COMMERCIAL_66_COLOR_SYSTEM_V1.md",
-      "area": "design-system",
-      "kind": "md"
-    },
-    {
-      "path": "design-system/COMPLETE_SURFACE_VISUAL_STANDARD_V1.md",
-      "area": "design-system",
-      "kind": "md"
-    },
-    {
-      "path": "design-system/FUTURE_LUMINOUS_FUNCTIONALISM_V1.md",
-      "area": "design-system",
-      "kind": "md"
-    },
-    {
-      "path": "design-system/IVHS_COLOR_SYSTEM_V1.md",
-      "area": "design-system",
-      "kind": "md"
-    },
-    {
-      "path": "design-system/IVHS_NEXTGEN_2027.md",
-      "area": "design-system",
-      "kind": "md"
-    },
-    {
-      "path": "design-system/README.md",
-      "area": "design-system",
-      "kind": "md"
-    },
-    {
-      "path": "design-system/SCREEN_SURFACE_MASTER_STANDARD_V1.md",
-      "area": "design-system",
-      "kind": "md"
-    },
-    {
-      "path": "design-system/SOVEREIGN_APPEARANCE_STANDARD_V1.md",
-      "area": "design-system",
-      "kind": "md"
-    },
-    {
-      "path": "design-system/TYPOGRAPHY_SYSTEM_V1.md",
-      "area": "design-system",
-      "kind": "md"
-    },
-    {
-      "path": "design-system/VISUAL_QUALITY_STANDARD_V2.md",
       "area": "design-system",
       "kind": "md"
     },
@@ -1046,6 +867,11 @@
       "path": "design-system/commercial-66.json",
       "area": "design-system",
       "kind": "json"
+    },
+    {
+      "path": "design-system/COMPLETE_SURFACE_VISUAL_STANDARD_V1.md",
+      "area": "design-system",
+      "kind": "md"
     },
     {
       "path": "design-system/complete-surface-v1.css",
@@ -1093,9 +919,24 @@
       "kind": "json"
     },
     {
+      "path": "design-system/FUTURE_LUMINOUS_FUNCTIONALISM_V1.md",
+      "area": "design-system",
+      "kind": "md"
+    },
+    {
       "path": "design-system/future-luminous-functionalism-v1.css",
       "area": "design-system",
       "kind": "css"
+    },
+    {
+      "path": "design-system/IVHS_COLOR_SYSTEM_V1.md",
+      "area": "design-system",
+      "kind": "md"
+    },
+    {
+      "path": "design-system/IVHS_NEXTGEN_2027.md",
+      "area": "design-system",
+      "kind": "md"
     },
     {
       "path": "design-system/ivhs-color-system-v1.css",
@@ -1143,11 +984,6 @@
       "kind": "json"
     },
     {
-      "path": "design-system/native-views-2027/README.md",
-      "area": "design-system",
-      "kind": "md"
-    },
-    {
       "path": "design-system/native-views-2027/kungen-application-atlas.svg",
       "area": "design-system",
       "kind": "svg"
@@ -1163,6 +999,11 @@
       "kind": "json"
     },
     {
+      "path": "design-system/native-views-2027/README.md",
+      "area": "design-system",
+      "kind": "md"
+    },
+    {
       "path": "design-system/product-palette.v2.css",
       "area": "design-system",
       "kind": "css"
@@ -1171,6 +1012,21 @@
       "path": "design-system/product-palette.v2.json",
       "area": "design-system",
       "kind": "json"
+    },
+    {
+      "path": "design-system/README.md",
+      "area": "design-system",
+      "kind": "md"
+    },
+    {
+      "path": "design-system/SCREEN_SURFACE_MASTER_STANDARD_V1.md",
+      "area": "design-system",
+      "kind": "md"
+    },
+    {
+      "path": "design-system/SOVEREIGN_APPEARANCE_STANDARD_V1.md",
+      "area": "design-system",
+      "kind": "md"
     },
     {
       "path": "design-system/sovereign-depth.v2.css",
@@ -1198,6 +1054,11 @@
       "kind": "md"
     },
     {
+      "path": "design-system/sovereign/sovereign_tk.py",
+      "area": "design-system",
+      "kind": "py"
+    },
+    {
       "path": "design-system/sovereign/sovereign.css",
       "area": "design-system",
       "kind": "css"
@@ -1213,9 +1074,9 @@
       "kind": "json"
     },
     {
-      "path": "design-system/sovereign/sovereign_tk.py",
+      "path": "design-system/TYPOGRAPHY_SYSTEM_V1.md",
       "area": "design-system",
-      "kind": "py"
+      "kind": "md"
     },
     {
       "path": "design-system/typography-v1.css",
@@ -1268,19 +1129,24 @@
       "kind": "py"
     },
     {
-      "path": "design-system/window-visual-standard-2027.md",
+      "path": "design-system/VISUAL_QUALITY_STANDARD_V2.md",
       "area": "design-system",
       "kind": "md"
     },
     {
-      "path": "desktop/README.md",
-      "area": "desktop",
+      "path": "design-system/window-visual-standard-2027.md",
+      "area": "design-system",
       "kind": "md"
     },
     {
       "path": "desktop/kungen_dojo.py",
       "area": "desktop",
       "kind": "py"
+    },
+    {
+      "path": "desktop/README.md",
+      "area": "desktop",
+      "kind": "md"
     },
     {
       "path": "distribution/background-update-profile.v1.json",
@@ -1299,181 +1165,6 @@
     },
     {
       "path": "docs/APP_CONSOLIDATION_V1.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/CONTINUITY_DOCTRINE_V1.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/CONTINUITY_EVIDENCE_LEDGER_V1.json",
-      "area": "docs",
-      "kind": "json"
-    },
-    {
-      "path": "docs/CONTROLLED_IMPLOSION_V1.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/COPYRIGHT_AUDIT_2026-12-18.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/DOCUMENTATION_COMPRESSION_STANDARD.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/DOCUMENTATION_CONTROL.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/DOCUMENTATION_OPERATING_MODEL.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/DOCUMENTATION_PROFILE_V1.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/EVOLUTION_ATLAS_2026-12-13.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/EVOLUTION_ATLAS_2026-12-13.svg",
-      "area": "docs",
-      "kind": "svg"
-    },
-    {
-      "path": "docs/FREE_SDK_ADOPTION_V1.json",
-      "area": "docs",
-      "kind": "json"
-    },
-    {
-      "path": "docs/GROWTH_VISIBILITY_PLAYBOOK_2026.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/IVAN_VHS_SYSTEM_ARCHITECTURE_V1.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/IVHS_EXPERIENCE_PROFILE.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/IVHS_MODERN_PRODUCT_SYSTEM_2027.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/KNOWLEDGE_MAP.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/LEARNING_HANDBOOK_EXPERIENCE_V1.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/MODULAR_MONOLITH.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/NATIVE_UI_MIGRATION.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/POLYGLOT_FABRIC.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/README.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/REAPER_INTEGRATION_BOUNDARY_V1.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/REAPER_MIGRATION_BASELINE_V1.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/REAPER_NATIVE_UI_CUTOVER_V1.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/RECIPROCAL_REPOSITORY_LANGUAGE_EVOLUTION_V1.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/REORG_PLAN.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/REPOSITORY_BOUNDARIES_ADP_V1.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/REPOSITORY_ENGINEERING_COMPLETENESS_V1.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/REPOSITORY_REORGANIZATION_PLAN.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/REPOSITORY_STRUCTURE_PROFILE.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/REPOSITORY_TREE_IMPLEMENTATION_GUIDE_RU.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/UI_NON_REGRESSION_POLICY_V1.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/UNIFIED_DOCUMENTATION_STANDARD.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/UTKA_UNIFIED_UI_UX_2026.md",
-      "area": "docs",
-      "kind": "md"
-    },
-    {
-      "path": "docs/WEB_SURFACE_REAPER_MIGRATION.md",
       "area": "docs",
       "kind": "md"
     },
@@ -1718,11 +1409,6 @@
       "kind": "svg"
     },
     {
-      "path": "docs/assets/illustrations/README.md",
-      "area": "assets",
-      "kind": "md"
-    },
-    {
       "path": "docs/assets/illustrations/karate-athlete-atlas.svg",
       "area": "assets",
       "kind": "svg"
@@ -1746,6 +1432,11 @@
       "path": "docs/assets/illustrations/kungen-quiet-horizon.svg",
       "area": "assets",
       "kind": "svg"
+    },
+    {
+      "path": "docs/assets/illustrations/README.md",
+      "area": "assets",
+      "kind": "md"
     },
     {
       "path": "docs/assets/kata/stance-atlas.svg",
@@ -1883,6 +1574,11 @@
       "kind": "svg"
     },
     {
+      "path": "docs/assets/techniques/20-shotokan-karateka-stance-study.svg",
+      "area": "assets",
+      "kind": "svg"
+    },
+    {
       "path": "docs/assets/techniques/kungen-character-concept-sheet.svg",
       "area": "assets",
       "kind": "svg"
@@ -1958,6 +1654,26 @@
       "kind": "md"
     },
     {
+      "path": "docs/CONTINUITY_DOCTRINE_V1.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/CONTINUITY_EVIDENCE_LEDGER_V1.json",
+      "area": "docs",
+      "kind": "json"
+    },
+    {
+      "path": "docs/CONTROLLED_IMPLOSION_V1.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/COPYRIGHT_AUDIT_2026-12-18.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
       "path": "docs/curriculum/12-week-plan.md",
       "area": "curriculum",
       "kind": "md"
@@ -1980,16 +1696,6 @@
     {
       "path": "docs/curriculum/learning-map.md",
       "area": "curriculum",
-      "kind": "md"
-    },
-    {
-      "path": "docs/design/HUMAN_ILLUSTRATION_STANDARD_V1.md",
-      "area": "design",
-      "kind": "md"
-    },
-    {
-      "path": "docs/design/IVHS_HANDBOOK_VISUAL_SYSTEM_2027.md",
-      "area": "design",
       "kind": "md"
     },
     {
@@ -2019,6 +1725,16 @@
     },
     {
       "path": "docs/design/horai-graphic-language.md",
+      "area": "design",
+      "kind": "md"
+    },
+    {
+      "path": "docs/design/HUMAN_ILLUSTRATION_STANDARD_V1.md",
+      "area": "design",
+      "kind": "md"
+    },
+    {
+      "path": "docs/design/IVHS_HANDBOOK_VISUAL_SYSTEM_2027.md",
       "area": "design",
       "kind": "md"
     },
@@ -2073,6 +1789,26 @@
       "kind": "md"
     },
     {
+      "path": "docs/DOCUMENTATION_COMPRESSION_STANDARD.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/DOCUMENTATION_CONTROL.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/DOCUMENTATION_OPERATING_MODEL.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/DOCUMENTATION_PROFILE_V1.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
       "path": "docs/dojo-desk.md",
       "area": "docs",
       "kind": "md"
@@ -2093,6 +1829,21 @@
       "kind": "md"
     },
     {
+      "path": "docs/EVOLUTION_ATLAS_2026-12-13.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/EVOLUTION_ATLAS_2026-12-13.svg",
+      "area": "docs",
+      "kind": "svg"
+    },
+    {
+      "path": "docs/FREE_SDK_ADOPTION_V1.json",
+      "area": "docs",
+      "kind": "json"
+    },
+    {
       "path": "docs/governance/change-control.md",
       "area": "governance",
       "kind": "md"
@@ -2108,9 +1859,19 @@
       "kind": "md"
     },
     {
+      "path": "docs/GROWTH_VISIBILITY_PLAYBOOK_2026.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
       "path": "docs/handbook/ARCHITECTURE_MAP.md",
       "area": "docs",
       "kind": "md"
+    },
+    {
+      "path": "docs/handbook/assets/cover.svg",
+      "area": "docs",
+      "kind": "svg"
     },
     {
       "path": "docs/handbook/BRANCHES_AND_VERSIONING.md",
@@ -2119,6 +1880,11 @@
     },
     {
       "path": "docs/handbook/DESIGN_SYSTEM.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/handbook/index.md",
       "area": "docs",
       "kind": "md"
     },
@@ -2138,17 +1904,32 @@
       "kind": "md"
     },
     {
-      "path": "docs/handbook/assets/cover.svg",
-      "area": "docs",
-      "kind": "svg"
-    },
-    {
-      "path": "docs/handbook/index.md",
+      "path": "docs/index.md",
       "area": "docs",
       "kind": "md"
     },
     {
-      "path": "docs/index.md",
+      "path": "docs/IVAN_VHS_SYSTEM_ARCHITECTURE_V1.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/IVHS_EXPERIENCE_PROFILE.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/IVHS_MODERN_PRODUCT_SYSTEM_2027.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/KNOWLEDGE_MAP.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/LEARNING_HANDBOOK_EXPERIENCE_V1.md",
       "area": "docs",
       "kind": "md"
     },
@@ -2563,6 +2344,16 @@
       "kind": "md"
     },
     {
+      "path": "docs/MODULAR_MONOLITH.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/NATIVE_UI_MIGRATION.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
       "path": "docs/operations/assessment-and-quality.md",
       "area": "operations",
       "kind": "md"
@@ -2593,6 +2384,11 @@
       "kind": "md"
     },
     {
+      "path": "docs/POLYGLOT_FABRIC.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
       "path": "docs/practice/home-practice.md",
       "area": "practice",
       "kind": "md"
@@ -2609,6 +2405,31 @@
     },
     {
       "path": "docs/product/APPLICATION_LAYERS_2026.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/README.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/REAPER_INTEGRATION_BOUNDARY_V1.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/REAPER_MIGRATION_BASELINE_V1.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/REAPER_NATIVE_UI_CUTOVER_V1.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/RECIPROCAL_REPOSITORY_LANGUAGE_EVOLUTION_V1.md",
       "area": "docs",
       "kind": "md"
     },
@@ -2680,6 +2501,36 @@
     {
       "path": "docs/reference/sources.md",
       "area": "reference",
+      "kind": "md"
+    },
+    {
+      "path": "docs/REORG_PLAN.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/REPOSITORY_BOUNDARIES_ADP_V1.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/REPOSITORY_ENGINEERING_COMPLETENESS_V1.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/REPOSITORY_REORGANIZATION_PLAN.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/REPOSITORY_STRUCTURE_PROFILE.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/REPOSITORY_TREE_IMPLEMENTATION_GUIDE_RU.md",
+      "area": "docs",
       "kind": "md"
     },
     {
@@ -2838,6 +2689,11 @@
       "kind": "md"
     },
     {
+      "path": "docs/UI_NON_REGRESSION_POLICY_V1.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
       "path": "docs/uiux/CONCEPT_REFRESH_2026.md",
       "area": "docs",
       "kind": "md"
@@ -2851,6 +2707,16 @@
       "path": "docs/uiux/hero.svg",
       "area": "docs",
       "kind": "svg"
+    },
+    {
+      "path": "docs/UNIFIED_DOCUMENTATION_STANDARD.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/UTKA_UNIFIED_UI_UX_2026.md",
+      "area": "docs",
+      "kind": "md"
     },
     {
       "path": "docs/visual-atlas/assets/badges.svg",
@@ -2958,13 +2824,13 @@
       "kind": "svg"
     },
     {
-      "path": "ecosystem-foundation/FOUNDATION_CONTRACT.md",
-      "area": "ecosystem-foundation",
+      "path": "docs/WEB_SURFACE_REAPER_MIGRATION.md",
+      "area": "docs",
       "kind": "md"
     },
     {
-      "path": "ecosystem-foundation/README.md",
-      "area": "ecosystem-foundation",
+      "path": "ECOSYSTEM_BOUNDARIES.md",
+      "area": "ECOSYSTEM_BOUNDARIES.md",
       "kind": "md"
     },
     {
@@ -2973,9 +2839,19 @@
       "kind": "py"
     },
     {
+      "path": "ecosystem-foundation/FOUNDATION_CONTRACT.md",
+      "area": "ecosystem-foundation",
+      "kind": "md"
+    },
+    {
       "path": "ecosystem-foundation/foundation.json",
       "area": "ecosystem-foundation",
       "kind": "json"
+    },
+    {
+      "path": "ecosystem-foundation/README.md",
+      "area": "ecosystem-foundation",
+      "kind": "md"
     },
     {
       "path": "ecosystem-foundation/tests/test_foundation.py",
@@ -2993,6 +2869,16 @@
       "kind": "rpr"
     },
     {
+      "path": "FUNCTIONAL_COMPRESSION.md",
+      "area": "FUNCTIONAL_COMPRESSION.md",
+      "kind": "md"
+    },
+    {
+      "path": "GETTING_STARTED.md",
+      "area": "GETTING_STARTED.md",
+      "kind": "md"
+    },
+    {
       "path": "growth/google_sheets_dashboard.gs",
       "area": "growth",
       "kind": "gs"
@@ -3001,6 +2887,11 @@
       "path": "growth/search_visibility_audit.py",
       "area": "growth",
       "kind": "py"
+    },
+    {
+      "path": "integrations/chatgpt_github_fabric.rpr",
+      "area": "integrations",
+      "kind": "rpr"
     },
     {
       "path": "integrations/chatgpt-github/profile.v1.json",
@@ -3033,12 +2924,12 @@
       "kind": "rpr"
     },
     {
-      "path": "integrations/chatgpt_github_fabric.rpr",
+      "path": "integrations/dak-anthem/adapter.v1.json",
       "area": "integrations",
-      "kind": "rpr"
+      "kind": "json"
     },
     {
-      "path": "integrations/dak-anthem/adapter.v1.json",
+      "path": "integrations/dind/movement-reference.v1.json",
       "area": "integrations",
       "kind": "json"
     },
@@ -3046,11 +2937,6 @@
       "path": "integrations/dind/README.md",
       "area": "integrations",
       "kind": "md"
-    },
-    {
-      "path": "integrations/dind/movement-reference.v1.json",
-      "area": "integrations",
-      "kind": "json"
     },
     {
       "path": "integrations/frameforge/README.md",
@@ -3073,13 +2959,33 @@
       "kind": "json"
     },
     {
+      "path": "IVAN_VHS_ENGINEERING_STANDARD.md",
+      "area": "IVAN_VHS_ENGINEERING_STANDARD.md",
+      "kind": "md"
+    },
+    {
+      "path": "IVAN_VHS_STYLE_MANIFESTO.md",
+      "area": "IVAN_VHS_STYLE_MANIFESTO.md",
+      "kind": "md"
+    },
+    {
       "path": "kungen_app.py",
       "area": "kungen_app.py",
       "kind": "py"
     },
     {
-      "path": "mini-apps/README.md",
-      "area": "mini-apps",
+      "path": "LANGUAGE_PORTFOLIO.json",
+      "area": "LANGUAGE_PORTFOLIO.json",
+      "kind": "json"
+    },
+    {
+      "path": "LICENSE",
+      "area": "LICENSE",
+      "kind": "extensionless"
+    },
+    {
+      "path": "LICENSING_AND_COLLABORATION.md",
+      "area": "LICENSING_AND_COLLABORATION.md",
       "kind": "md"
     },
     {
@@ -3093,9 +2999,29 @@
       "kind": "json"
     },
     {
+      "path": "mini-apps/README.md",
+      "area": "mini-apps",
+      "kind": "md"
+    },
+    {
       "path": "mkdocs.yml",
       "area": "mkdocs.yml",
       "kind": "yml"
+    },
+    {
+      "path": "MODULAR_MONOLITH_TARGET.md",
+      "area": "MODULAR_MONOLITH_TARGET.md",
+      "kind": "md"
+    },
+    {
+      "path": "MODULAR_MONOLITH.md",
+      "area": "MODULAR_MONOLITH.md",
+      "kind": "md"
+    },
+    {
+      "path": "MODULE_WEIGHT_PROFILE.v1.json",
+      "area": "MODULE_WEIGHT_PROFILE.v1.json",
+      "kind": "json"
     },
     {
       "path": "modules/polyglot-native/CMakeLists.txt",
@@ -3103,14 +3029,14 @@
       "kind": "txt"
     },
     {
-      "path": "modules/polyglot-native/README.md",
-      "area": "modules",
-      "kind": "md"
-    },
-    {
       "path": "modules/polyglot-native/include/ivhs_polyglot.h",
       "area": "modules",
       "kind": "h"
+    },
+    {
+      "path": "modules/polyglot-native/README.md",
+      "area": "modules",
+      "kind": "md"
     },
     {
       "path": "modules/polyglot-native/src/ivhs_polyglot.c",
@@ -3121,11 +3047,6 @@
       "path": "modules/polyglot-native/tests/polyglot_smoke.c",
       "area": "modules",
       "kind": "c"
-    },
-    {
-      "path": "nextgen-rollout-2026-12-19/README.md",
-      "area": "nextgen-rollout-2026-12-19",
-      "kind": "md"
     },
     {
       "path": "nextgen-rollout-2026-12-19/ecosystem/manifest.v1.json",
@@ -3163,6 +3084,11 @@
       "kind": "md"
     },
     {
+      "path": "nextgen-rollout-2026-12-19/README.md",
+      "area": "nextgen-rollout-2026-12-19",
+      "kind": "md"
+    },
+    {
       "path": "nextgen-rollout-2026-12-19/tests/test_ecosystem_contracts.py",
       "area": "nextgen-rollout-2026-12-19",
       "kind": "py"
@@ -3173,14 +3099,14 @@
       "kind": "py"
     },
     {
-      "path": "polyglot-fabric.v1.json",
-      "area": "polyglot-fabric.v1.json",
+      "path": "POLYGLOT_FABRIC.json",
+      "area": "POLYGLOT_FABRIC.json",
       "kind": "json"
     },
     {
-      "path": "polyglot-fabric/README.md",
-      "area": "polyglot-fabric",
-      "kind": "md"
+      "path": "polyglot-fabric.v1.json",
+      "area": "polyglot-fabric.v1.json",
+      "kind": "json"
     },
     {
       "path": "polyglot-fabric/examples/mixed-app.pgl",
@@ -3198,8 +3124,8 @@
       "kind": "json"
     },
     {
-      "path": "polyglot-mesh/README.md",
-      "area": "polyglot-mesh",
+      "path": "polyglot-fabric/README.md",
+      "area": "polyglot-fabric",
       "kind": "md"
     },
     {
@@ -3213,14 +3139,14 @@
       "kind": "json"
     },
     {
+      "path": "polyglot-mesh/README.md",
+      "area": "polyglot-mesh",
+      "kind": "md"
+    },
+    {
       "path": "polyglot-mesh/runner.py",
       "area": "polyglot-mesh",
       "kind": "py"
-    },
-    {
-      "path": "polyglot-nexus/README.md",
-      "area": "polyglot-nexus",
-      "kind": "md"
     },
     {
       "path": "polyglot-nexus/project.v1.json",
@@ -3228,19 +3154,14 @@
       "kind": "json"
     },
     {
+      "path": "polyglot-nexus/README.md",
+      "area": "polyglot-nexus",
+      "kind": "md"
+    },
+    {
       "path": "polyglot.fabric.json",
       "area": "polyglot.fabric.json",
       "kind": "json"
-    },
-    {
-      "path": "polyglot/FABRIC.md",
-      "area": "polyglot",
-      "kind": "md"
-    },
-    {
-      "path": "polyglot/LOOM.md",
-      "area": "polyglot",
-      "kind": "md"
     },
     {
       "path": "polyglot/examples/mixed.loom",
@@ -3253,6 +3174,11 @@
       "kind": "json"
     },
     {
+      "path": "polyglot/FABRIC.md",
+      "area": "polyglot",
+      "kind": "md"
+    },
+    {
       "path": "polyglot/fabric.py",
       "area": "polyglot",
       "kind": "py"
@@ -3261,6 +3187,11 @@
       "path": "polyglot/loom.json",
       "area": "polyglot",
       "kind": "json"
+    },
+    {
+      "path": "polyglot/LOOM.md",
+      "area": "polyglot",
+      "kind": "md"
     },
     {
       "path": "polyglot/loom.py",
@@ -3273,14 +3204,14 @@
       "kind": "json"
     },
     {
-      "path": "polyglot/loom/FORMAT.md",
-      "area": "polyglot",
-      "kind": "md"
-    },
-    {
       "path": "polyglot/loom/examples/mixed-app.loom",
       "area": "polyglot",
       "kind": "loom"
+    },
+    {
+      "path": "polyglot/loom/FORMAT.md",
+      "area": "polyglot",
+      "kind": "md"
     },
     {
       "path": "polyglot/loom/runner.py",
@@ -3318,11 +3249,6 @@
       "kind": "py"
     },
     {
-      "path": "polyweave/README.md",
-      "area": "polyweave",
-      "kind": "md"
-    },
-    {
       "path": "polyweave/examples/mixed.pwx",
       "area": "polyweave",
       "kind": "pwx"
@@ -3331,6 +3257,11 @@
       "path": "polyweave/project.json",
       "area": "polyweave",
       "kind": "json"
+    },
+    {
+      "path": "polyweave/README.md",
+      "area": "polyweave",
+      "kind": "md"
     },
     {
       "path": "polyweave/runtime.py",
@@ -3343,6 +3274,11 @@
       "kind": "py"
     },
     {
+      "path": "PRODUCT_SYSTEM.md",
+      "area": "PRODUCT_SYSTEM.md",
+      "kind": "md"
+    },
+    {
       "path": "product-core/PRODUCT_CORE_AUDIT_V1.json",
       "area": "product-core",
       "kind": "json"
@@ -3353,19 +3289,49 @@
       "kind": "html"
     },
     {
+      "path": "PROJECT_ATLAS.html",
+      "area": "PROJECT_ATLAS.html",
+      "kind": "html"
+    },
+    {
+      "path": "PROJECT_ATLAS.md",
+      "area": "PROJECT_ATLAS.md",
+      "kind": "md"
+    },
+    {
       "path": "project-atlas/atlas.json",
       "area": "project-atlas",
       "kind": "json"
     },
     {
-      "path": "reaper-ops/README.md",
-      "area": "operations",
+      "path": "README.md",
+      "area": "project",
+      "kind": "md"
+    },
+    {
+      "path": "README.ru.md",
+      "area": "project",
+      "kind": "md"
+    },
+    {
+      "path": "README.uk.md",
+      "area": "project",
+      "kind": "md"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "area": "project",
       "kind": "md"
     },
     {
       "path": "reaper-ops/handbook_integrity.rpr",
       "area": "operations",
       "kind": "rpr"
+    },
+    {
+      "path": "reaper-ops/README.md",
+      "area": "operations",
+      "kind": "md"
     },
     {
       "path": "reaper-ops/stance_semantic_integrity.rpr",
@@ -3473,12 +3439,12 @@
       "kind": "rpr"
     },
     {
-      "path": "reaper/portfolio/home_safety/37_supervised_session_admission.rpr",
+      "path": "reaper/portfolio/home_safety/37_supervised_session_admission_tests.rpr",
       "area": "reaper",
       "kind": "rpr"
     },
     {
-      "path": "reaper/portfolio/home_safety/37_supervised_session_admission_tests.rpr",
+      "path": "reaper/portfolio/home_safety/37_supervised_session_admission.rpr",
       "area": "reaper",
       "kind": "rpr"
     },
@@ -3763,6 +3729,21 @@
       "kind": "rpr"
     },
     {
+      "path": "RELEASE_TRUST.md",
+      "area": "RELEASE_TRUST.md",
+      "kind": "md"
+    },
+    {
+      "path": "REPOSITORY_COMPRESSION_STANDARD.md",
+      "area": "REPOSITORY_COMPRESSION_STANDARD.md",
+      "kind": "md"
+    },
+    {
+      "path": "REPOSITORY_ORDER.md",
+      "area": "project",
+      "kind": "md"
+    },
+    {
       "path": "repository-completeness.v1.json",
       "area": "repository-completeness.v1.json",
       "kind": "json"
@@ -3823,9 +3804,19 @@
       "kind": "sh"
     },
     {
+      "path": "SECURITY.md",
+      "area": "SECURITY.md",
+      "kind": "md"
+    },
+    {
       "path": "security/bav-ecosystem-consumer.v1.json",
       "area": "security",
       "kind": "json"
+    },
+    {
+      "path": "SINGLE_APPLICATION.md",
+      "area": "SINGLE_APPLICATION.md",
+      "kind": "md"
     },
     {
       "path": "slices/analysis/README.md",
@@ -3861,6 +3852,16 @@
       "path": "src/README.md",
       "area": "src",
       "kind": "md"
+    },
+    {
+      "path": "SUPPORT.md",
+      "area": "SUPPORT.md",
+      "kind": "md"
+    },
+    {
+      "path": "SYSTEM_CONTEXT.prompt",
+      "area": "SYSTEM_CONTEXT.prompt",
+      "kind": "prompt"
     },
     {
       "path": "templates/canonical-document.md",
@@ -3908,11 +3909,6 @@
       "kind": "md"
     },
     {
-      "path": "tests/README.md",
-      "area": "tests",
-      "kind": "md"
-    },
-    {
       "path": "tests/chatgpt_github_fabric.rpr",
       "area": "tests",
       "kind": "rpr"
@@ -3923,12 +3919,17 @@
       "kind": "rpr"
     },
     {
-      "path": "tests/reaper/practice_validation_conformance.rpr",
+      "path": "tests/README.md",
+      "area": "tests",
+      "kind": "md"
+    },
+    {
+      "path": "tests/reaper_instructional_storyboard.rpr",
       "area": "tests",
       "kind": "rpr"
     },
     {
-      "path": "tests/reaper_instructional_storyboard.rpr",
+      "path": "tests/reaper/practice_validation_conformance.rpr",
       "area": "tests",
       "kind": "rpr"
     },
@@ -3973,12 +3974,12 @@
       "kind": "py"
     },
     {
-      "path": "tests/test_ui2027_layer_contract.py",
+      "path": "tests/test_ui_layout_16x9_8k.py",
       "area": "tests",
       "kind": "py"
     },
     {
-      "path": "tests/test_ui_layout_16x9_8k.py",
+      "path": "tests/test_ui2027_layer_contract.py",
       "area": "tests",
       "kind": "py"
     },
@@ -3991,11 +3992,6 @@
       "path": "tests/test_validate_research.py",
       "area": "tests",
       "kind": "py"
-    },
-    {
-      "path": "tools/README.md",
-      "area": "tools",
-      "kind": "md"
     },
     {
       "path": "tools/__init__.py",
@@ -4058,6 +4054,11 @@
       "kind": "py"
     },
     {
+      "path": "tools/README.md",
+      "area": "tools",
+      "kind": "md"
+    },
+    {
       "path": "tools/repository_atlas.py",
       "area": "tools",
       "kind": "py"
@@ -4118,17 +4119,12 @@
       "kind": "sh"
     },
     {
-      "path": "training/catalog_registry_policy.rpr",
-      "area": "training",
-      "kind": "rpr"
-    },
-    {
       "path": "training/catalog_registry_policy_tests.rpr",
       "area": "training",
       "kind": "rpr"
     },
     {
-      "path": "training/catalog_validation_policy.rpr",
+      "path": "training/catalog_registry_policy.rpr",
       "area": "training",
       "kind": "rpr"
     },
@@ -4138,7 +4134,7 @@
       "kind": "rpr"
     },
     {
-      "path": "training/experience_v1.rpr",
+      "path": "training/catalog_validation_policy.rpr",
       "area": "training",
       "kind": "rpr"
     },
@@ -4148,17 +4144,22 @@
       "kind": "rpr"
     },
     {
+      "path": "training/experience_v1.rpr",
+      "area": "training",
+      "kind": "rpr"
+    },
+    {
       "path": "training/neural_learning_advisor_v1.rpr",
       "area": "training",
       "kind": "rpr"
     },
     {
-      "path": "training/practice_journal_policy.rpr",
+      "path": "training/practice_journal_policy_tests.rpr",
       "area": "training",
       "kind": "rpr"
     },
     {
-      "path": "training/practice_journal_policy_tests.rpr",
+      "path": "training/practice_journal_policy.rpr",
       "area": "training",
       "kind": "rpr"
     },
@@ -4176,16 +4177,6 @@
       "path": "ui-implementation-profile.v1.json",
       "area": "ui-implementation-profile.v1.json",
       "kind": "json"
-    },
-    {
-      "path": "ui/2027/README.md",
-      "area": "ui",
-      "kind": "md"
-    },
-    {
-      "path": "ui/2027/REAPER_VIEW.md",
-      "area": "ui",
-      "kind": "md"
     },
     {
       "path": "ui/2027/frameworks/graphics_minimums.rpr",
@@ -4213,9 +4204,24 @@
       "kind": "rpr"
     },
     {
+      "path": "ui/2027/README.md",
+      "area": "ui",
+      "kind": "md"
+    },
+    {
+      "path": "ui/2027/REAPER_VIEW.md",
+      "area": "ui",
+      "kind": "md"
+    },
+    {
       "path": "verify_language_portfolio.py",
       "area": "verify_language_portfolio.py",
       "kind": "py"
+    },
+    {
+      "path": "VISUAL_HELP_ATLAS.md",
+      "area": "VISUAL_HELP_ATLAS.md",
+      "kind": "md"
     },
     {
       "path": "web-surfaces/checks.rpr",
