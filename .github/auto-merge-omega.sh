@@ -10,8 +10,10 @@ jq -e '
   .schema_version == 1 and
   .base_branch == "main" and
   .merge_method == "squash" and
-  (.require_human_approval | type == "boolean") and
-  (.require_copilot_approval | type == "boolean") and
+  .require_human_approval == true and
+  .require_copilot_approval == false and
+  .require_branch_protection == true and
+  .allow_branch_protection_bypass == false and
   .require_current_head_approval == true and
   .require_resolved_review_threads == true and
   ((.require_branch_protection // false) | type == "boolean") and
@@ -131,6 +133,19 @@ while IFS= read -r encoded_pr; do
     echo "::endgroup::"
     continue
   fi
+
+  branch_protected="$(gh api "repos/$REPOSITORY/branches/$BASE_BRANCH" --jq '.protected // false')" || {
+    block_pr "branch protection state could not be read; refusing automatic merge"
+    blocked_count=$((blocked_count + 1))
+    echo "::endgroup::"
+    continue
+  }
+  if [[ "$branch_protected" != "true" ]]; then
+    block_pr "base branch is not protected; automatic merge is disabled"
+    blocked_count=$((blocked_count + 1))
+    echo "::endgroup::"
+    continue
+  }
   if [[ "$mergeable" != "true" || "$mergeable_state" == "dirty" || "$mergeable_state" == "behind" || "$mergeable_state" == "unknown" || "$mergeable_state" == "blocked" ]]; then
     block_pr "GitHub has not confirmed a clean conflict-free merge state (mergeable=$mergeable, state=$mergeable_state)"
     blocked_count=$((blocked_count + 1))
@@ -247,6 +262,19 @@ while IFS= read -r encoded_pr; do
     echo "::endgroup::"
     continue
   fi
+
+  final_branch_protected="$(gh api "repos/$REPOSITORY/branches/$BASE_BRANCH" --jq '.protected // false')" || {
+    block_pr "final branch protection state could not be read; refusing automatic merge"
+    blocked_count=$((blocked_count + 1))
+    echo "::endgroup::"
+    continue
+  }
+  if [[ "$final_branch_protected" != "true" ]]; then
+    block_pr "base branch protection is not active at the final merge gate"
+    blocked_count=$((blocked_count + 1))
+    echo "::endgroup::"
+    continue
+  }
   final_reviews="$(gh api --paginate "repos/$REPOSITORY/pulls/$PR_NUMBER/reviews?per_page=100" --jq '.[]' | jq -s '.')"
   final_review_state="$(review_state "$final_reviews" "$PR_AUTHOR" "$HEAD_SHA")"
   if [[ "$final_review_state" != "approved" && "$final_review_state" != "policy-approved" ]]; then
