@@ -1,8 +1,9 @@
 from __future__ import annotations
 
+import json
 from pathlib import Path
 
-from kungen_app import DOCS_ROOT, ROOT, _inside_docs, all_markdown_pages, load_navigation
+from kungen_app import DOCS_ROOT, ROOT, _inside_docs, all_markdown_pages, load_navigation, load_reader_palette
 
 
 def _walk(nodes):
@@ -48,3 +49,30 @@ def test_native_reader_is_not_a_webview_or_html_runtime() -> None:
     assert "QWebEngine" not in source
     assert "WebView" not in source
     assert "http.server" not in source
+
+
+
+def test_native_reader_palette_comes_from_canonical_brand_tokens() -> None:
+    tokens = json.loads((ROOT / "data" / "brand-tokens.json").read_text(encoding="utf-8"))
+    source = tokens["palette"]
+    palette = load_reader_palette()
+
+    expected = {
+        "canvas": "CLR-CORE-03",
+        "panel": "CLR-CORE-03",
+        "panel_alt": "CLR-NEUTRAL-02",
+        "line": "CLR-CORE-02",
+        "text": "CLR-CORE-04",
+        "muted": "CLR-NEUTRAL-01",
+        "accent": "CLR-CORE-01",
+        "accent_ink": "CLR-CORE-03",
+        "hover": "CLR-CORE-02",
+        "selected": "CLR-NEUTRAL-02",
+    }
+    assert palette == {
+        role: source[token_id]["hex"].upper()
+        for role, token_id in expected.items()
+    }
+
+    app_source = (ROOT / "kungen_app.py").read_text(encoding="utf-8")
+    assert not __import__("re").search(r"#[0-9A-Fa-f]{6}\\b", app_source)
