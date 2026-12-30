@@ -1,5 +1,8 @@
 # Kungen: Karate School and Methodology Handbook
 
+> **Shared style canon:** [Ivan-VHS / Infernal Systems](IVAN_VHS_STYLE_MANIFESTO.md) · [AI context](SYSTEM_CONTEXT.prompt)
+
+
 > A structured handbook for the Kungen martial-arts school, documenting its training method, technical curriculum, school identity and governance.
 
 **English** · [Українська](README.uk.md) · [Русский](README.ru.md) · [简体中文](README.zh-CN.md)
