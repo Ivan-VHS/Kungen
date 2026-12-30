@@ -67,11 +67,14 @@
 
 Схемы показывают методические надстройки поверх существующих dachi, kamae и kihon. Shotokan остаётся техническим каркасом; схемы не заменяют и не переписывают традиционные формы.
 
-![Триада: Бык, Катана Zero и KAKU](../assets/techniques/16-stance-triad-overview.svg)
+![Методические режимы: BULL, Katana Zero и KAKU](../assets/techniques/16-stance-triad-overview.svg)
+
+![Каратист в существующей форме Shotokan: Kamae, линия опоры, стопа, колено и таз](../assets/techniques/20-shotokan-karateka-stance-study.svg)
 
 - [Бык: Бамбук, Канава, Речка и восемь фаз](../assets/techniques/17-bull-bamboo-ditch-river.svg)
 - [Катана Zero: геометрическая база, коробка и комната](../assets/techniques/18-katana-zero-geometry.svg)
 - [KAKU: коленная линия и 3×3×8×6](../assets/techniques/19-kaku-3x3x8x6.svg)
+- [Детальная фигура каратиста Shotokan](../assets/techniques/20-shotokan-karateka-stance-study.svg)
 - [Методическая глава триады](../method/stance-triad-bull-katana-kaku.md)
 - [Машиночитаемый реестр смысловых тегов](https://github.com/Ivan-VHS/Kungen/blob/main/data/stance-semantic-tags.v1.json)
 
