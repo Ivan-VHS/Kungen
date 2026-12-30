@@ -1,11 +1,13 @@
-# Kungen repository instructions
+# Repository working instructions
 
-Kungen is the authoritative home of KUNGEN karate-dō school doctrine, curriculum, technical vocabulary, THE QUIET FORM and school-specific governance. Follow `docs/REPOSITORY_BOUNDARIES_ADP_V1.md` and the [canonical ADP domain ownership policy](https://github.com/Ivan-VHS/Reaper/blob/adp/domain-boundaries-20261213/docs/ADAPTIVE_DISTILLATION_AND_DOMAIN_OWNERSHIP_V1.md).
+Read `IVAN_VHS_ENGINEERING_STANDARD.md` before substantial work in this repository.
 
-- Preserve the identity **Okinawan New-School Shotokan Kungen**: a modern authorial synthesis, not a claimed ancient lineage or official affiliation.
-- Keep historical evidence, pedagogical interpretation and original Kungen material visibly distinct.
-- THE QUIET FORM remains the impersonal method/design standard.
-- Keep curriculum, technical standards, assessment, competition and safety protocols coherent with the school's normative documents.
-- Do not turn Kungen into a generic martial-arts encyclopedia or a host for unrelated software/project material.
-- Do not import peer software modules or create runtime dependencies on software repositories.
-- Adapt external ideas only after attribution and compatibility review; the source system does not become an authoritative Kungen rule by being imported.
+Keep this repository's own language, architecture and contracts. Prefer direct, readable, idiomatic code, short functions, early validation, explicit resource boundaries and comments that explain intent.
+
+Work in bounded vertical slices. Record acceptance criteria, affected paths, dependencies, build/test commands and known limits. Keep active work to one verifiable stage; track later ideas separately as Now / Next / Later.
+
+Update tests, manifests, examples and documentation together when behavior changes. Documentation must match the source and distinguish implemented, verified, planned and unsupported behavior. Never claim completion without evidence.
+
+Give direct, reasoned feedback. State risks and failed checks plainly. Use Ivan-VHS as author/maintainer identity only for work actually owned or maintained by Ivan-VHS; preserve third-party credits, licenses and contribution history.
+
+Follow the full standard in `IVAN_VHS_ENGINEERING_STANDARD.md`.
