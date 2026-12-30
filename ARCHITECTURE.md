@@ -57,3 +57,40 @@ Kungen is one canonical karate handbook and curriculum with one coherent editori
 - Consolidate duplicate content only after link, source, translation, image-license, curriculum progression and safety checks demonstrate that no unique information or attribution is lost.
 
 A unification change is complete only when every published format derives from the same reviewed curriculum source and retains its provenance, safety guidance and editorial state.
+
+
+## Content, application and verification map
+
+**Document status:** canonical handbook/curriculum architecture. The learning corpus is the product source of truth; the reader and publication site present it but do not create a separate curriculum.
+
+| Concern | Canonical implementation or content | Verification source |
+|---|---|---|
+| Offline reader entry point | [kungen_app.py](kungen_app.py) | [tests/test_catalog_workspace.py](tests/test_catalog_workspace.py) |
+| Handbook navigation and publication | [mkdocs.yml](mkdocs.yml), [docs/README.md](docs/README.md) | MkDocs configuration and repository publication workflow |
+| Practice and curriculum conformance | [docs/reference/practitioner-standard.md](docs/reference/practitioner-standard.md) | [tests/reaper/practice_validation_conformance.rpr](tests/reaper/practice_validation_conformance.rpr), [reaper-ports/v1/tests/curriculum_test.rpr](reaper-ports/v1/tests/curriculum_test.rpr) |
+
+The linked files were confirmed in the repository tree on 2026-12-30. This editorial change did not run the reader, content validator or MkDocs build. A successful handbook build verifies publication structure, not the historical accuracy or training safety of every technique page.
+
+## Editorial and training-state boundaries
+
+- **Source provenance:** distinguish established karate terminology, cited historical description, authored KUNGEN material and an instructor-dependent interpretation.
+- **Curriculum placement:** state whether material is foundational, an authored extension, a study aid, research context or optional practice.
+- **Practice safety:** describe partner consent, contact intensity, required equipment, supervision and safe stopping conditions for techniques that involve contact or throws.
+- **Progression:** a page or visual example does not grant rank, certify readiness or replace an instructor's assessment.
+- **Historical claims:** do not infer an ancient lineage, official affiliation or direct succession from a modern curriculum design.
+- **Medical claims:** do not promise injury prevention, rehabilitation or health benefits without appropriate evidence and scope.
+
+The content lifecycle is:
+
+```mermaid
+flowchart TD
+    A[Draft technique or lesson] --> B[Check terminology and source]
+    B --> C[Review curriculum placement]
+    C --> D[Review safety and supervision]
+    D -->|accepted| E[Publish in handbook]
+    D -->|needs work| A
+    E --> F[Build reader and site views]
+    F --> G[Validate links, navigation and content integrity]
+```
+
+When editing a technique, preserve its observable quality criteria, common errors, safe practice mode and relevant progression prerequisites. Translations and summaries must not silently add techniques or change the level of risk.
