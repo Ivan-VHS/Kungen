@@ -13,12 +13,11 @@ Kungen is an authored, neo-modern Okinawan Shotokan school and teaching framewor
 
 ## What the handbook contains
 
-- School identity, principles and historical context.
-- A structured technical curriculum for kihon, combinations, kata and bunkai.
-- Kumite, movement, distance management and adaptive training methods.
-- Lesson design, class formats, assessment and instructor development.
-- Home-practice guidance, safety and safeguarding.
-- Governance, document control and a roadmap for external recognition.
+- The ten-law KUNGEN doctrine and five connected learning areas.
+- Kihon, kata/bunkai, movement and distance, selected Renkei, and controlled kumite.
+- Seven consolidated principles, seven integrated practices and one five-condition quality standard.
+- A 52-week curriculum arranged in six phases, plus a seven-week optional module.
+- Safety, safeguarding, source provenance and the documented recognition status.
 
 ## Native offline reader
 
