@@ -17,6 +17,17 @@ Kungen is an authored, neo-modern Okinawan Shotokan school and teaching framewor
 - Home-practice guidance, safety and safeguarding.
 - Governance, document control and a roadmap for external recognition.
 
+## Native offline reader
+
+Launch the native Tk/ttk reader from the repository root:
+
+~~~bash
+python -m pip install -r requirements.txt
+python kungen_app.py
+~~~
+
+The reader loads its section tree from `mkdocs.yml`, searches the local `docs/**/*.md` corpus, and stores bookmarks and recent-reading state in the user's local configuration directory. It is read-only: Markdown remains the canonical source and no browser/WebView runtime is used.
+
 ## Documentation site
 
 The handbook is built with MkDocs Material.
