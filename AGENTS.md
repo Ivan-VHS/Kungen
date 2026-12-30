@@ -1,9 +1,9 @@
-# Repository task rules
+# Repository guidance
 
-Method, curriculum, pedagogy, school governance and editorial repository; no standalone executable language is currently declared.
-
-## Reciprocal repository-language evolution v1 (mandatory)
-
-Apply [the local reciprocal-evolution profile](docs/RECIPROCAL_REPOSITORY_LANGUAGE_EVOLUTION_V1.md), the machine-readable policy at `.vhs/reciprocal-evolution.v1.json`, and the canonical [Reaper standard](https://github.com/Ivan-VHS/Reaper/blob/main/docs/RECIPROCAL_REPOSITORY_LANGUAGE_EVOLUTION_V1.md) for every non-trivial task.
-
-Assess both directions: repository capabilities that should enrich the owning language, and mature language capabilities that should enrich this repository. Distill by purpose, ownership, maturity, compatibility and evidence; never copy blindly or duplicate ownership. When a missing language capability blocks safe native implementation, evolve the owning language in the same task where feasible, add native positive/negative/boundary tests, then use it. Record concrete no-transfer reasons. Preserve local formats, provenance, resource bounds and safety boundaries. Do not invent an executable language for a content-only project. Never claim compilation, execution, parity or automated action without fresh evidence.
+- Follow [ARCHITECTURE.md](ARCHITECTURE.md) and the [Ivan-VHS local profile](docs/IVAN_VHS_SYSTEM_ARCHITECTURE_V1.md).
+- Apply the [Ivan-VHS Naming Standard v1](https://github.com/Ivan-VHS/Reaper/blob/main/docs/IVAN_VHS_NAMING_STANDARD_V1.md). Preserve precise karate-dō terminology and stable content identifiers; do not rename for decoration.
+- Keep the curriculum, technique catalogue, kata/bunkai relationships, lesson progression and assessment records canonical in this repository.
+- Distinguish established terminology, sourced historical claims and authored school material. Do not imply lineage, affiliation, rank recognition or evidence not documented in the source.
+- Preserve safety, consent, progressive training load and clear partner-practice boundaries.
+- Validate cross-references, assets and handbook builds after editorial changes.
+- Treat peer repositories as optional sources of reviewed educational patterns and assets, not runtime dependencies.
