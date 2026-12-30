@@ -90,7 +90,7 @@ FORBIDDEN_DATA_TERMS = (
 )
 EXPECTED_DOMAINS = {
     "KUN-ST", "KUN-TS", "KUN-UC", "KUN-UK", "KUN-GR",
-    "KUN-MV", "KUN-DT", "KUN-PT", "KUN-CR",
+    "KUN-MV", "KUN-DT", "KUN-PT", "KUN-SR",
 }
 EXPECTED_CURRICULUM = [
     "kihon", "kata", "bunkai", "renkei", "maai", "taisabaki", "kumite", "shinsa"
