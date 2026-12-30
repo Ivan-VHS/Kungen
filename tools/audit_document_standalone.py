@@ -182,6 +182,19 @@ def markdown_files(root: Path) -> list[Path]:
 
 def audit_tree(root: Path) -> dict[str, Any]:
     root = root.resolve()
+    if not root.is_dir():
+        return {
+            "schema": "kungen.documentation-standalone-audit.v1",
+            "summary": {
+                "documents": 0,
+                "unreadable": 1,
+                "average_score": 0.0,
+                "complete_core_context": 0,
+                "needs_editorial_review": 0,
+            },
+            "documents": [],
+            "unreadable": [{"path": ".", "error": f"Audit root is not a directory: {root}"}],
+        }
     documents: list[dict[str, Any]] = []
     unreadable: list[dict[str, str]] = []
     for path in markdown_files(root):
