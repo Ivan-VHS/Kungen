@@ -1,6 +1,6 @@
 # KUNGEN — Okinawan New-School Shotokan
 
-> **Project Atlas:** [Interactive module explorer](PROJECT_ATLAS.html) · [Architecture map](PROJECT_ATLAS.md) · [Control Center](control-center/index.html)
+**KUNGEN Karate-dō** — авторская школа **нео-модерн окинавского Shotokan** (*Kungen Okinawan New-School Shotokan*). Окинавское наследие — историко-культурный корень; Shotokan — техническое и учебное ядро; Neo-modern — метод современной адаптации. Goju-принципы, бокс/муай-тай и собственные модули KUNGEN расширяют систему, но не заменяют её ядро. Это не заявление о древней генеалогии, официальной принадлежности к JKA/Goju-ryu или прямой линии передачи. Полный порядок закреплён в [единой доктрине ядра](docs/method/okinawan-new-school-shotokan.md) и [методологии KUNGEN](docs/method/core-methodology.md).
 
 
 - **Окинавское наследие карате** — историческая и культурная почва.
