@@ -19,3 +19,8 @@ This is one of the five standard entry areas for **Kungen**: `docs/`, `src/`, `t
 - Start with the [repository overview](../README.md).
 - Follow existing module-level READMEs and contracts for component-specific guidance.
 - Keep this index current when the area gains a new major component.
+
+## Karate style contract
+
+- `validate_karate_scope.py` checks the style profile, active karate-only documentation, technical taxonomy, Renkei index, and archive boundary.
+- `../tests/test_karate_scope.py` covers the contribution boundary for active curriculum versus comparative archive material.
