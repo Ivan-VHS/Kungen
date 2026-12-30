@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-22",
-  "source_commit": "f644aaadb92ba14748eb1a03253d1ddf35e2cbdb855b78f9877a2a0a6892eebf",
+  "as_of": "2026-12-30",
+  "source_commit": "d10fd15b5e7bd794cf2db6ad3de7a66a4e5d45113a77b25a1d53e7e9287fc78a",
   "description": "Every tracked Markdown document in KUNGEN. The class identifies the document role; status describes its lifecycle. Active does not mean externally recognized or internally ratified.",
   "status_semantics": {
     "active": "Current working source or reference in the repository; does not imply ratification.",
@@ -68,6 +68,13 @@
       "owner": "docs/curriculum/learning-map.md"
     },
     {
+      "path": "docs/curriculum/storm-path.md",
+      "area": "docs/curriculum",
+      "classification": "supporting",
+      "status": "draft",
+      "owner": "docs/curriculum/annual-program.md"
+    },
+    {
       "path": "docs/design/brand-system-spec-v1.md",
       "area": "docs/design",
       "classification": "archive",
@@ -108,6 +115,13 @@
       "classification": "canonical",
       "status": "active",
       "owner": "docs/design/kungen-semiuzor-editorial-system.md"
+    },
+    {
+      "path": "docs/design/storm-visual-system.md",
+      "area": "docs/design",
+      "classification": "supporting",
+      "status": "draft",
+      "owner": "docs/design/kungen-quiet-prism.md"
     },
     {
       "path": "docs/design/visual-identity.md",
@@ -311,6 +325,13 @@
       "classification": "canonical",
       "status": "active",
       "owner": "docs/method/soft-power-contour.md"
+    },
+    {
+      "path": "docs/method/storm-doctrine.md",
+      "area": "docs/method",
+      "classification": "draft",
+      "status": "draft",
+      "owner": "docs/method/storm-doctrine.md"
     },
     {
       "path": "docs/method/technique-library.md",
