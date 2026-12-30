@@ -1,0 +1,36 @@
+{
+  "schema": "vhs.polyglot-fabric.v1",
+  "id": "Kungen",
+  "name": "Kungen · Knowledge and Curriculum Fabric",
+  "lanes": [
+    {
+      "id": "python-content-tests",
+      "language": "Python",
+      "argv": [
+        "{python}",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "optional": false,
+      "timeout_seconds": 1200
+    },
+    {
+      "id": "reaper-dsl-check",
+      "language": "Reaper",
+      "argv": [
+        "reaper",
+        "--check",
+        "tests/chatgpt_github_fabric.rpr"
+      ],
+      "requires": [
+        "reaper"
+      ],
+      "optional": true,
+      "timeout_seconds": 180
+    }
+  ]
+}

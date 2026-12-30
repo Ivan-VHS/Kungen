@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-27",
   "source_commit": "f644aaadb92ba14748eb1a03253d1ddf35e2cbdb855b78f9877a2a0a6892eebf",
   "description": "Current Git-tracked file inventory for KUNGEN. Update it in the same pull request whenever a file is added, removed, renamed or moved.",
   "baseline_summary": {
@@ -8,8 +8,8 @@
     "files_before_change": 125,
     "directories_before_change": 28,
     "markdown_before_change": 84,
-    "files_after_change": 131,
-    "markdown_after_change": 87
+    "files_after_change": 139,
+    "markdown_after_change": 93
   },
   "categories": {
     ".github": 6,
@@ -17,7 +17,7 @@
     "project": 4,
     "LICENSE": 1,
     "data": 7,
-    "governance": 7,
+    "governance": 8,
     "assets": 25,
     "audit": 1,
     "curriculum": 4,
@@ -35,19 +35,20 @@
     "mkdocs.yml": 1,
     "requirements.txt": 1,
     "templates": 3,
-    "tools": 3,
-    "operations": 5
+    "tools": 4,
+    "operations": 5,
+    ".vhs": 1
   },
   "kinds": {
-    "json": 8,
+    "json": 9,
     "sh": 1,
     "yml": 5,
-    "md": 92,
+    "md": 93,
     "extensionless": 1,
     "css": 1,
     "svg": 24,
     "txt": 1,
-    "py": 3
+    "py": 4
   },
   "files": [
     {
@@ -79,6 +80,11 @@
       "path": ".github/workflows/validate-docs.yml",
       "area": ".github",
       "kind": "yml"
+    },
+    {
+      "path": ".vhs/polyglot-fabric.json",
+      "area": ".vhs",
+      "kind": "json"
     },
     {
       "path": "ARCHITECTURE.md",
@@ -501,6 +507,11 @@
       "kind": "md"
     },
     {
+      "path": "docs/POLYGLOT_FABRIC.md",
+      "area": "governance",
+      "kind": "md"
+    },
+    {
       "path": "docs/practice/home-practice.md",
       "area": "practice",
       "kind": "md"
@@ -717,6 +728,11 @@
     },
     {
       "path": "tools/build_offline.py",
+      "area": "tools",
+      "kind": "py"
+    },
+    {
+      "path": "tools/polyglot_fabric.py",
       "area": "tools",
       "kind": "py"
     },
