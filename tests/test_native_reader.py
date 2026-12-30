@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
+import kungen_app
 from kungen_app import DOCS_ROOT, ROOT, _inside_docs, all_markdown_pages, load_navigation
 
 
@@ -48,3 +49,49 @@ def test_native_reader_is_not_a_webview_or_html_runtime() -> None:
     assert "QWebEngine" not in source
     assert "WebView" not in source
     assert "http.server" not in source
+
+
+
+def test_load_state_discards_invalid_and_non_corpus_paths(monkeypatch, tmp_path: Path) -> None:
+    docs = tmp_path / "docs"
+    docs.mkdir()
+    (docs / "index.md").write_text("# Handbook\\n", encoding="utf-8")
+    state_path = tmp_path / "config" / "reader-state.v1.json"
+    state_path.parent.mkdir()
+    state_path.write_text(
+        '{"bookmarks":["index.md","../private.md","index.md",7],'
+        '"recent":"index.md"}',
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(kungen_app, "DOCS_ROOT", docs.resolve())
+    monkeypatch.setattr(kungen_app, "STATE_PATH", state_path)
+
+    assert kungen_app.load_state() == {
+        "bookmarks": ["index.md"],
+        "recent": [],
+    }
+
+
+def test_save_state_persists_only_canonical_unique_pages(monkeypatch, tmp_path: Path) -> None:
+    docs = tmp_path / "docs"
+    docs.mkdir()
+    (docs / "index.md").write_text("# Handbook\\n", encoding="utf-8")
+    (docs / "lesson.md").write_text("# Lesson\\n", encoding="utf-8")
+    state_root = tmp_path / "config"
+    state_path = state_root / "reader-state.v1.json"
+    monkeypatch.setattr(kungen_app, "DOCS_ROOT", docs.resolve())
+    monkeypatch.setattr(kungen_app, "STATE_ROOT", state_root)
+    monkeypatch.setattr(kungen_app, "STATE_PATH", state_path)
+
+    kungen_app.save_state({
+        "bookmarks": ["lesson.md", "../outside.md", "lesson.md"],
+        "recent": ["index.md", "missing.md", "index.md"],
+        "unexpected": ["ignored"],
+    })
+
+    import json
+    assert json.loads(state_path.read_text(encoding="utf-8")) == {
+        "bookmarks": ["lesson.md"],
+        "recent": ["index.md"],
+    }
+    assert not state_path.with_suffix(".tmp").exists()

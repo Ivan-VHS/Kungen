@@ -34,12 +34,50 @@ ACCENT_INK = "#171610"
 
 
 def _inside_docs(relative_path: str) -> Path | None:
-    candidate = (DOCS_ROOT / relative_path).resolve()
+    """Resolve a handbook-relative Markdown path without leaving the corpus."""
+    if not isinstance(relative_path, str) or not relative_path:
+        return None
     try:
+        relative = Path(relative_path)
+        if relative.is_absolute():
+            return None
+        candidate = (DOCS_ROOT / relative).resolve()
         candidate.relative_to(DOCS_ROOT)
-    except ValueError:
+    except (OSError, RuntimeError, ValueError):
         return None
     return candidate if candidate.is_file() and candidate.suffix.lower() == ".md" else None
+
+
+def _clean_state_paths(value: Any, limit: int) -> list[str]:
+    """Keep only unique, existing handbook pages from persisted reader state."""
+    if not isinstance(value, list):
+        return []
+    cleaned: list[str] = []
+    seen: set[str] = set()
+    for item in value:
+        if not isinstance(item, str):
+            continue
+        path = _inside_docs(item)
+        if path is None:
+            continue
+        relative = path.relative_to(DOCS_ROOT).as_posix()
+        if relative in seen:
+            continue
+        seen.add(relative)
+        cleaned.append(relative)
+        if len(cleaned) >= limit:
+            break
+    return cleaned
+
+
+def normalize_reader_state(payload: Any) -> dict[str, list[str]]:
+    """Validate the version-1 reader state and discard stale or unsafe paths."""
+    if not isinstance(payload, dict):
+        payload = {}
+    return {
+        "bookmarks": _clean_state_paths(payload.get("bookmarks"), 200),
+        "recent": _clean_state_paths(payload.get("recent"), 30),
+    }
 
 
 class _MkDocsReaderLoader(yaml.SafeLoader):
@@ -96,20 +134,24 @@ def all_markdown_pages() -> list[Path]:
     return sorted(path for path in DOCS_ROOT.rglob("*.md") if _inside_docs(path.relative_to(DOCS_ROOT).as_posix()))
 
 
-def load_state() -> dict[str, Any]:
+def load_state() -> dict[str, list[str]]:
+    """Load only validated, corpus-local paths from the user's state file."""
     try:
         payload = json.loads(STATE_PATH.read_text(encoding="utf-8"))
-        if isinstance(payload, dict):
-            return payload
     except (OSError, UnicodeError, json.JSONDecodeError):
-        pass
-    return {"bookmarks": [], "recent": []}
+        return normalize_reader_state(None)
+    return normalize_reader_state(payload)
 
 
 def save_state(state: dict[str, Any]) -> None:
+    """Persist a sanitized snapshot so invalid paths never become durable state."""
     STATE_ROOT.mkdir(parents=True, exist_ok=True)
     temporary = STATE_PATH.with_suffix(".tmp")
-    temporary.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    safe_state = normalize_reader_state(state)
+    temporary.write_text(
+        json.dumps(safe_state, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
     temporary.replace(STATE_PATH)
 
 
