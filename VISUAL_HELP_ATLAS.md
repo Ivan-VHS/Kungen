@@ -35,3 +35,17 @@ flowchart TD
 ## Useful links
 
 [README](README.md) · [Learning map](docs/curriculum/learning-map.md) · [Core methodology](docs/method/core-methodology.md) · [Training safety](docs/safety/safeguarding.md) · [Documentation](docs/)
+
+## Триада базовых стоек KUNGEN
+
+Новая авторская триада Kihon:
+
+- **Бык / BULL** — тихое основание, проверка, дозированное усилие, три образа пространства и восьмисчётная фраза.
+- **Катана Zero** — геометрическая база, углы, дуги, коробка, комната и несколько проекций маршрута.
+- **KAKU** — согласование стопы, колена и таза; добровольный контролируемый диапазон и структура 3×3×8×6.
+
+![Триада стоек KUNGEN](docs/assets/techniques/16-stance-triad-overview.svg)
+
+Схемы: [Бык](docs/assets/techniques/17-bull-bamboo-ditch-river.svg) · [Катана Zero](docs/assets/techniques/18-katana-zero-geometry.svg) · [KAKU](docs/assets/techniques/19-kaku-3x3x8x6.svg).
+
+Каноническое описание: [Триада базовых стоек](docs/method/stance-triad-bull-katana-kaku.md). Авторские термины не объявляются традиционными японскими названиями. Реальная амплитуда и направление подбираются под человека; принудительное движение и обязательное завершение счёта исключены.
