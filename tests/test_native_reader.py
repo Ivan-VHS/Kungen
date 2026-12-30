@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 from kungen_app import DOCS_ROOT, ROOT, _inside_docs, all_markdown_pages, load_navigation, load_reader_palette
@@ -75,4 +76,4 @@ def test_native_reader_palette_comes_from_canonical_brand_tokens() -> None:
     }
 
     app_source = (ROOT / "kungen_app.py").read_text(encoding="utf-8")
-    assert not __import__("re").search(r"#[0-9A-Fa-f]{6}\\b", app_source)
+    assert not re.search(r"#[0-9A-Fa-f]{6}\b", app_source)
