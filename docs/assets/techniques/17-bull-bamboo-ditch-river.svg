@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 920" role="img" aria-labelledby="title desc">
-<title id="title">BULL — Бамбук, Канава, Речка и восьмисчётная фраза</title>
-<desc id="desc">Три метафоры показаны как безопасные напольные схемы: ось, промежуток между линиями и плавный путь. Внизу приведены восемь фаз внимания.</desc>
+<title id="title">BULL — подготовительный режим KUNGEN для Shotokan</title>
+<desc id="desc">BULL помогает проверить уже изученное kamae/uke, выбрать линию и вернуть контроль. Это не новая dachi и не автоматическая Renkei.</desc>
 <defs><pattern id="p" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#222" stroke-opacity=".06"/></pattern><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0L8 3L0 6" fill="#8f772a"/></marker></defs>
 <rect width="1500" height="920" fill="#f6f5f2"/><rect width="1500" height="920" fill="url(#p)"/>
-<text x="64" y="76" fill="#17151b" font-size="38" font-family="Arial,sans-serif" font-weight="700">BULL / ТРИПЛЕТ ПРОСТРАНСТВА</text>
-<text x="65" y="112" fill="#655e69" font-size="19" font-family="Arial,sans-serif">Тишина → Проверка → Дозированное усилие. Образы переводятся в безопасные метки на полу.</text>
+<text x="64" y="76" fill="#17151b" font-size="38" font-family="Arial,sans-serif" font-weight="700">BULL / ПОДГОТОВКА И ВЫХОД</text>
+<text x="65" y="112" fill="#655e69" font-size="19" font-family="Arial,sans-serif">Kamae → проверка линии → изученное действие → возврат. Триплет и восемь — подсказки внимания, не новые техники.</text>
 <g transform="translate(55 160)">
  <rect width="430" height="440" rx="20" fill="#fff" stroke="#ded9cf" stroke-width="2"/>
  <text x="28" y="55" font-size="28" fill="#211d27" font-family="Arial,sans-serif" font-weight="700">01 / БАМБУК</text>
