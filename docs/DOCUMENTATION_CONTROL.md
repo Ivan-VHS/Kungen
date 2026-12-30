@@ -17,8 +17,8 @@
 | Тема | Канонический владелец | Производные материалы |
 |---|---|---|
 | Иерархия школы | method/okinawan-new-school-shotokan.md | README, архитектура и карта обучения |
-| Принципы и качество движения | SHIN-GI-TAI и core-methodology.md | практические комплексы и комментарии |
-| Имплозивная собранность | method/implosive-organization.md | критерии SHIN-GI-TAI, Torikomu, maai, домашняя практика и безопасность |
+| Принципы и качество движения | THE QUIET FORM и core-methodology.md | практические комплексы и комментарии |
+| Имплозивная собранность | method/implosive-organization.md | критерии наблюдения, Torikomu, maai и режимы практики |
 | Техника | technique-library.md | ката, bunkai, «Перья», учебные карты |
 | Ката и bunkai | kata-and-bunkai.md | методические занятия и аттестация |
 | Комбинации | Renkei.md и combination-catalog.md | упражнения и учебные модули |
