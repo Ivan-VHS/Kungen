@@ -1,0 +1,45 @@
+name: Reaper learning privacy contracts
+
+on:
+  pull_request:
+    paths:
+      - "reaper/operations/learning_privacy.v1.rpr"
+      - "tests/learning_privacy.v1.rpr"
+      - ".github/workflows/reaper-learning-privacy.yml"
+  push:
+    branches: [main, "feat/**"]
+    paths:
+      - "reaper/operations/learning_privacy.v1.rpr"
+      - "tests/learning_privacy.v1.rpr"
+      - ".github/workflows/reaper-learning-privacy.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  learning-privacy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: Ivan-VHS/Reaper
+          ref: 18b8842ba64c38d5d6dc529ddf3ca9b9a297a76f
+          path: _deps/Reaper
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Check and execute learning privacy contracts on both Reaper engines
+        env:
+          PYTHONPATH: ${{ github.workspace }}/_deps/Reaper
+        run: |
+          set -euo pipefail
+          python -m reaper --check reaper/operations/learning_privacy.v1.rpr
+          python -m reaper --check tests/learning_privacy.v1.rpr
+          python -m reaper tests/learning_privacy.v1.rpr | tee learning-privacy-reference.txt
+          grep -qx "KUNGEN_LEARNING_PRIVACY_V1:PASS" learning-privacy-reference.txt
+          python -m reaper --engine vm tests/learning_privacy.v1.rpr | tee learning-privacy-vm.txt
+          grep -qx "KUNGEN_LEARNING_PRIVACY_V1:PASS" learning-privacy-vm.txt
