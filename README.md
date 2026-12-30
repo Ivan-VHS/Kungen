@@ -55,7 +55,7 @@ Kungen не заявляет древнюю генеалогию или офиц
 - [Единый стандарт Kihon / Renkei / Kata / Bunkai / Kumite](docs/method/technique-system.md)
 - [Визуальный атлас техники и связок](docs/method/visual-technique-atlas.md) — полнофигурные анатомические иллюстрации; палочные силуэты запрещены.
 - [Стандарт полнофигурной иллюстрации человека](docs/design/HUMAN_ILLUSTRATION_STANDARD_V1.md) — требования к анатомии, рисунку и проверке технических поз.
-- [KUNGEN Karate Figure Atlas](docs/assets/illustrations/kungen-karate-figure-atlas.svg) — шесть полнофигурных векторных поз одного практикующего карате.
+- [Лист полнофигурных персонажей KUNGEN](docs/assets/techniques/kungen-character-concept-sheet.svg) — шесть согласованных поз для учебных материалов.
 - [Ката и bunkai](docs/method/kata-and-bunkai.md)
 - [Архив: прежнее название Renkei](docs/method/feathers.md)
 - [Каталог 100 связок Renkei](docs/method/combination-catalog.md) — 50 коротких линейных и 50 расширенных форм; [машинный индекс](data/renkei-index.json).
