@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1120" role="img" aria-labelledby="title desc">
+<title id="title">KUNGEN — human study of an existing Okinawan Shotokan stance</title>
+<desc id="desc">A detailed original editorial drawing of a karateka in a conventional Shotokan training stance, with callouts for the already learned kamae, the floor support line, and foot-knee-pelvis coordination. BULL, Katana Zero and KAKU are explanatory overlays, not new stances.</desc>
+<defs>
+  <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fbfaf7"/><stop offset="1" stop-color="#e9e6df"/></linearGradient>
+  <linearGradient id="gi" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".42" stop-color="#eeeae3"/><stop offset=".72" stop-color="#d7d2ca"/><stop offset="1" stop-color="#faf9f5"/></linearGradient>
+  <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e1b995"/><stop offset=".5" stop-color="#bd8c6e"/><stop offset="1" stop-color="#8e6451"/></linearGradient>
+  <linearGradient id="belt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#31303a"/><stop offset=".5" stop-color="#111116"/><stop offset="1" stop-color="#4b4652"/></linearGradient>
+  <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#bcb6ad" stop-opacity=".08"/><stop offset="1" stop-color="#6e6872" stop-opacity=".24"/></linearGradient>
+  <pattern id="paperGrain" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="4" cy="5" r=".7" fill="#6b6470" opacity=".12"/><circle cx="19" cy="21" r=".65" fill="#8c8377" opacity=".13"/></pattern>
+  <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(25)"><path d="M0 0V9" stroke="#4a4350" stroke-opacity=".13" stroke-width="1.2"/></pattern>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="18"/></filter>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6" fill="#b99a42"/></marker>
+  <marker id="arrowViolet" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6" fill="#5a426d"/></marker>
+</defs>
+<rect width="1800" height="1120" fill="url(#paper)"/>
+<rect width="1800" height="1120" fill="url(#paperGrain)"/>
+<path d="M68 164H1732" stroke="#c9c2b8" stroke-width="2"/>
+<text x="78" y="82" fill="#211c27" font-family="Georgia,serif" font-size="43" letter-spacing="2">KUNGEN / SHOTOKAN FORM STUDY</text>
+<text x="82" y="125" fill="#6e6573" font-family="Arial,sans-serif" font-size="21" letter-spacing="2">ОКИНАВСКАЯ ОСНОВА · ТЕХНИЧЕСКИЙ КАРКАС · МЕТОДИЧЕСКИЕ РЕЖИМЫ</text>
+<g transform="translate(0 8)">
+  <path d="M94 910L1150 910L1668 1018L224 1018Z" fill="url(#floor)"/>
+  <path d="M135 932L1172 932M220 965L1317 965" stroke="#9d958a" stroke-opacity=".38" stroke-width="2"/>
+  <path d="M280 1002L1500 1002" stroke="#a69e93" stroke-opacity=".22" stroke-width="2"/>
+  <ellipse cx="776" cy="911" rx="520" ry="58" fill="#34303b" opacity=".18" filter="url(#shadow)"/>
+  <g id="rear-leg">
+    <path d="M735 594C695 622 658 653 616 690C571 730 524 764 478 801C464 813 455 830 445 846C439 858 443 869 458 870L524 868C541 864 562 851 580 836L704 747C749 712 793 672 821 628Z" fill="url(#gi)" stroke="#514957" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M715 640C680 679 640 716 600 752M686 687L727 706M626 738L660 762M570 787L608 804" fill="none" stroke="#a6a0a0" stroke-width="4" stroke-linecap="round"/>
+    <path d="M745 623C695 671 646 718 590 758" fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="7"/>
+    <path d="M502 808C481 820 467 834 459 850C468 858 491 858 518 853C544 848 568 834 586 818L567 801Z" fill="url(#skin)" stroke="#514957" stroke-width="5"/>
+    <path d="M453 850C480 852 509 849 537 838M469 862C498 864 527 858 550 847" fill="none" stroke="#775b4e" stroke-width="3"/>
+    <path d="M493 818L524 826M514 803L546 813" stroke="#fff" stroke-width="3" opacity=".7"/>
+  </g>
+  <g id="front-leg">
+    <path d="M886 586C939 594 1002 623 1058 664C1081 682 1094 704 1086 729C1075 764 1044 792 1018 815C994 837 1003 859 1027 868C1057 879 1101 886 1150 880C1188 875 1228 867 1250 852C1267 840 1260 826 1245 817C1215 800 1177 794 1140 784C1117 779 1106 759 1104 737C1103 703 1121 669 1112 638C1103 603 1025 576 958 561Z" fill="url(#gi)" stroke="#514957" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M978 616C1022 647 1059 680 1068 718C1069 739 1055 760 1032 785M1013 642C1041 669 1053 693 1044 719M1115 683C1130 714 1110 751 1090 773" fill="none" stroke="#aaa4a3" stroke-width="4"/>
+    <path d="M1002 622C1054 657 1090 687 1090 716" fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="7"/>
+    <path d="M1048 817C1089 832 1132 848 1179 848C1209 847 1237 840 1250 852C1262 864 1248 877 1220 885C1175 899 1099 903 1041 885C1012 877 1002 865 1007 848Z" fill="url(#skin)" stroke="#514957" stroke-width="6"/>
+    <path d="M1030 869C1084 885 1152 890 1215 879M1080 850L1093 871M1110 851L1124 875M1144 855L1156 878" fill="none" stroke="#806052" stroke-width="3"/>
+  </g>
+  <g id="torso">
+    <path d="M770 281C798 249 848 230 903 233C958 235 1013 269 1038 315L1063 424C1071 471 1048 535 1013 587C984 632 930 650 876 631C831 615 789 580 760 535C737 497 729 440 739 385Z" fill="url(#gi)" stroke="#514957" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M796 271C823 296 846 312 874 327L917 343L954 315C976 300 994 283 1010 277" fill="none" stroke="#a7a0a1" stroke-width="4"/>
+    <path d="M880 241C867 272 860 306 861 335C869 367 891 390 919 407L953 378C936 355 927 329 927 302C924 270 920 248 916 237" fill="url(#hatch)" stroke="#746c78" stroke-width="3"/>
+    <path d="M861 337C845 379 830 424 817 470C805 512 791 547 777 569" fill="none" stroke="#aaa4a6" stroke-width="4"/>
+    <path d="M951 380C979 408 1005 437 1032 468M946 407L980 449M931 434L967 477" fill="none" stroke="#b2aca9" stroke-width="3"/>
+    <path d="M766 373C790 394 812 420 827 450M757 419L794 465M786 496C815 530 844 548 866 562" fill="none" stroke="#fff" stroke-width="7" opacity=".72"/>
+    <path d="M1003 324C1028 366 1038 404 1044 449M1018 482L1040 519" fill="none" stroke="#a09a9c" stroke-width="4"/>
+    <path d="M844 568C866 582 890 589 911 590C943 585 971 567 989 548" fill="none" stroke="#c2bcb8" stroke-width="4"/>
+    <path d="M868 260L893 291L910 316L923 344L935 373" fill="none" stroke="#fff" stroke-width="5" opacity=".8"/>
+  </g>
+  <g id="neck-head">
+    <path d="M849 218C850 241 842 260 829 275C843 303 871 322 902 322C932 315 955 286 957 258C937 241 926 219 925 197Z" fill="url(#skin)" stroke="#584b4d" stroke-width="6"/>
+    <path d="M815 153C816 101 861 77 912 88C958 98 977 136 969 185C964 225 944 257 916 272C891 278 861 261 843 240C821 215 808 184 815 153Z" fill="url(#skin)" stroke="#514957" stroke-width="7"/>
+    <path d="M815 161C796 123 817 89 854 73C884 58 937 63 963 91C982 111 984 143 971 168C963 149 944 143 930 129C913 111 902 108 881 111C855 115 839 135 815 161Z" fill="#24212a" stroke="#19171f" stroke-width="6"/>
+    <path d="M823 146C846 119 862 108 891 104M850 87C879 76 912 79 939 91M930 101C954 113 963 131 965 146" fill="none" stroke="#514958" stroke-width="4" stroke-linecap="round"/>
+    <path d="M828 171C840 160 856 158 870 164M917 159C932 153 945 156 955 165" fill="none" stroke="#4c3941" stroke-width="5" stroke-linecap="round"/>
+    <path d="M841 180C850 176 860 177 867 182M927 178C936 173 946 175 951 181" stroke="#17151b" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="855" cy="183" rx="4" ry="5" fill="#211a20"/><ellipse cx="938" cy="181" rx="4" ry="5" fill="#211a20"/>
+    <path d="M896 176C891 197 883 213 878 223C885 230 896 232 905 228" fill="none" stroke="#8f6353" stroke-width="4" stroke-linecap="round"/>
+    <path d="M872 244C892 251 913 249 927 239" fill="none" stroke="#794f47" stroke-width="4" stroke-linecap="round"/>
+    <path d="M814 186C800 187 798 209 809 220C818 229 830 226 835 217M967 180C980 183 985 203 975 217C967 227 955 224 950 216" fill="url(#skin)" stroke="#584b4d" stroke-width="5"/>
+    <path d="M823 194C828 193 832 199 830 206M963 192C958 191 954 198 956 205" fill="none" stroke="#815b51" stroke-width="3"/>
+  </g>
+  <g id="rear-arm">
+    <path d="M775 298C744 305 719 330 702 359C686 386 687 411 709 426C730 442 750 433 772 411L825 359Z" fill="url(#gi)" stroke="#514957" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M705 355C727 365 747 382 756 401M719 338C742 348 758 363 773 383" fill="none" stroke="#a9a3a2" stroke-width="4"/>
+    <path d="M710 421C733 421 752 406 771 388L811 419C796 445 775 466 754 475C735 482 715 471 703 456C694 445 697 431 710 421Z" fill="url(#gi)" stroke="#514957" stroke-width="7"/>
+    <path d="M717 442L751 451M731 425L763 436M749 408L776 423" fill="none" stroke="#a39da0" stroke-width="3"/>
+    <path d="M757 467C768 449 782 434 799 419C816 403 835 398 850 407L869 431C865 444 847 455 829 463L794 489C775 492 758 486 757 467Z" fill="url(#skin)" stroke="#584b4d" stroke-width="6"/>
+    <path d="M838 405C854 397 871 401 881 413L885 427L869 440L846 431L833 421Z" fill="url(#skin)" stroke="#584b4d" stroke-width="5"/>
+    <path d="M856 411L874 416M849 424L868 432M837 431L854 439" stroke="#805a4f" stroke-width="3"/>
+  </g>
+  <g id="front-arm">
+    <path d="M1008 301C1044 298 1075 315 1096 342C1116 367 1114 391 1096 409C1076 427 1053 413 1038 393L992 348Z" fill="url(#gi)" stroke="#514957" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M1034 320C1061 335 1080 355 1087 380M1054 309C1080 324 1098 344 1104 367" fill="none" stroke="#aaa3a1" stroke-width="4"/>
+    <path d="M1090 399C1108 397 1129 382 1144 366C1160 348 1184 344 1198 359L1206 389C1188 410 1168 431 1146 449C1125 459 1101 446 1090 431C1083 420 1082 407 1090 399Z" fill="url(#gi)" stroke="#514957" stroke-width="7"/>
+    <path d="M1100 422L1133 431M1116 405L1145 415M1132 390L1156 401" fill="none" stroke="#9b9598" stroke-width="3"/>
+    <path d="M1185 351C1201 336 1219 335 1235 344C1251 353 1258 368 1252 383L1238 403C1225 414 1204 412 1189 402L1175 388C1169 375 1174 362 1185 351Z" fill="url(#skin)" stroke="#584b4d" stroke-width="6"/>
+    <path d="M1188 354C1203 359 1218 360 1232 355M1180 369C1200 377 1222 380 1248 371M1184 386C1203 396 1223 399 1241 392" fill="none" stroke="#815b50" stroke-width="3"/>
+    <path d="M1201 345L1210 332M1220 347L1230 335M1240 356L1253 349" stroke="#936d5a" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g id="obi">
+    <path d="M773 531C820 547 865 561 911 560C958 557 1001 533 1020 510L1041 551C1012 580 965 599 914 604C858 607 814 586 771 569Z" fill="url(#belt)" stroke="#19171f" stroke-width="6"/>
+    <path d="M796 549C850 570 902 579 951 565M800 561C856 584 909 591 966 574" fill="none" stroke="#78717e" stroke-width="3" opacity=".7"/>
+    <path d="M945 576C962 597 976 624 982 650C989 677 974 692 955 680C939 667 927 628 915 605Z" fill="#22202a" stroke="#19171f" stroke-width="5"/>
+    <path d="M942 591L962 665M955 596L974 651" stroke="#77717d" stroke-width="3" opacity=".7"/>
+    <path d="M815 580C808 605 800 623 786 638C774 647 759 636 765 623L781 568Z" fill="#282530" stroke="#19171f" stroke-width="5"/>
+    <path d="M780 597L769 624" stroke="#77717d" stroke-width="3"/>
+  </g>
+  <g id="gi-details" fill="none" stroke-linecap="round">
+    <path d="M788 311C801 329 816 344 835 351M807 324L826 339M792 355L817 373M788 390L814 409M805 449L828 474M830 502L854 522M849 544L878 555" stroke="#fff" stroke-width="6" opacity=".75"/>
+    <path d="M996 301L1017 330L1032 362M1009 374L1037 410M990 442L1018 471M971 487L997 510" stroke="#8e8792" stroke-width="3" opacity=".65"/>
+    <path d="M864 282L884 306L892 328M871 365L887 389M848 420L871 445M851 477L877 493" stroke="#8e8792" stroke-width="3" opacity=".7"/>
+    <path d="M763 335L781 343M750 366L772 375M767 409L789 420M1037 341L1056 355M1062 385L1081 394" stroke="#fff" stroke-width="4" opacity=".7"/>
+    <path d="M794 599L820 610M783 617L808 628M1020 640L1047 654M1032 668L1058 680M1088 761L1112 774M572 759L600 770" stroke="#a39ba0" stroke-width="3"/>
+    <path d="M889 288L904 301L918 313M903 323L918 338L936 348" stroke="#c2bcb8" stroke-width="3"/>
+  </g>
+  <g id="motion-markers">
+    <path d="M1110 913L1110 870L1110 823" fill="none" stroke="#b79a42" stroke-width="4" stroke-dasharray="10 9" marker-end="url(#arrow)"/>
+    <path d="M586 888L679 850L759 795" fill="none" stroke="#5a426d" stroke-width="4" stroke-dasharray="10 9" marker-end="url(#arrowViolet)"/>
+    <circle cx="1105" cy="728" r="14" fill="#b79a42" stroke="#fff" stroke-width="4"/>
+    <circle cx="910" cy="585" r="11" fill="#5a426d" stroke="#fff" stroke-width="4"/>
+    <circle cx="1112" cy="780" r="10" fill="#5a426d" stroke="#fff" stroke-width="4"/>
+  </g>
+</g>
+<g font-family="Arial,sans-serif">
+  <g transform="translate(1300 205)">
+    <rect width="415" height="208" rx="18" fill="#fff" stroke="#c9c2b8" stroke-width="2"/>
+    <text x="28" y="48" font-size="20" font-weight="700" fill="#2c2632">BULL / ПОДГОТОВКА</text>
+    <path d="M30 90H350" stroke="#c9c2b8" stroke-width="2"/>
+    <circle cx="62" cy="132" r="17" fill="#d4c08a"/><circle cx="205" cy="132" r="17" fill="#d4c08a"/><circle cx="348" cy="132" r="17" fill="#d4c08a"/>
+    <path d="M84 132H180M227 132H323" stroke="#5a426d" stroke-width="3" stroke-dasharray="5 7" marker-end="url(#arrowViolet)"/>
+    <text x="62" y="174" fill="#514957" font-size="15" text-anchor="middle">Kamae</text>
+    <text x="205" y="174" fill="#514957" font-size="15" text-anchor="middle">Проверка</text>
+    <text x="348" y="174" fill="#514957" font-size="15" text-anchor="middle">Возврат</text>
+  </g>
+  <g transform="translate(1300 438)">
+    <rect width="415" height="208" rx="18" fill="#fff" stroke="#c9c2b8" stroke-width="2"/>
+    <text x="28" y="48" font-size="20" font-weight="700" fill="#2c2632">KATANA ZERO / ГЕОМЕТРИЯ</text>
+    <rect x="44" y="80" width="126" height="92" fill="#f7f5f1" stroke="#65566f" stroke-width="2"/>
+    <path d="M107 80V172M44 126H170M107 126L155 91" stroke="#b49a49" stroke-width="3" fill="none"/>
+    <circle cx="107" cy="126" r="8" fill="#5a426d"/>
+    <path d="M203 126H357" stroke="#c9c2b8" stroke-width="2"/>
+    <path d="M203 126C245 83 293 83 342 126" stroke="#5a426d" stroke-width="3" fill="none"/>
+    <path d="M342 126L331 119M342 126L331 133" stroke="#5a426d" stroke-width="3"/>
+    <text x="235" y="165" fill="#514957" font-size="14">Линия · угол · дуга</text>
+  </g>
+  <g transform="translate(1300 671)">
+    <rect width="415" height="208" rx="18" fill="#fff" stroke="#c9c2b8" stroke-width="2"/>
+    <text x="28" y="48" font-size="20" font-weight="700" fill="#2c2632">KAKU / МЕХАНИКА DACHI</text>
+    <path d="M54 157L137 100L219 142" fill="none" stroke="#5a426d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="137" cy="100" r="10" fill="#b79a42"/><circle cx="219" cy="142" r="9" fill="#5a426d"/>
+    <path d="M137 100L137 165M137 165H238" stroke="#c9c2b8" stroke-width="2" stroke-dasharray="6 6"/>
+    <text x="255" y="109" fill="#514957" font-size="15">Стопа</text>
+    <text x="255" y="137" fill="#514957" font-size="15">Колено</text>
+    <text x="255" y="165" fill="#514957" font-size="15">Таз</text>
+  </g>
+</g>
+<g font-family="Arial,sans-serif">
+  <text x="84" y="1060" fill="#3e3745" font-size="20" font-weight="700">ФОРМА SHOTOKAN ПЕРВИЧНА.</text>
+  <text x="84" y="1090" fill="#6b6370" font-size="17">Иллюстрация — учебный образ, а не универсальный норматив dachi. Точную форму и допуск определяет преподаватель.</text>
+  <text x="1715" y="1067" text-anchor="end" fill="#807985" font-size="15" letter-spacing="2">KUNGEN / STUDY 01</text>
+</g>
+</svg>
