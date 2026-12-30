@@ -135,7 +135,7 @@ jobs:
                 return 0
               fi
               if grep -Fq 'without `workflows` permission' <<< "$update_output"; then
-                echo "::notice::PR #$number needs a maintainer rebase: GitHub does not grant this token permission to update workflow files."
+                echo "::notice::PR #$number remains behind main because this GitHub App lacks the Workflows permission; leaving the branch untouched for maintainer update."
                 return 0
               fi
               echo "::error::PR #$number branch update failed: $update_output" >&2
