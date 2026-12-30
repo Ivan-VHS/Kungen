@@ -98,6 +98,12 @@
           "note": {
             "type": "string",
             "minLength": 1
+          },
+          "entry_role": {
+            "enum": [
+              "traditional_technique",
+              "learning_overlay"
+            ]
           }
         },
         "additionalProperties": false
