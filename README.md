@@ -44,6 +44,7 @@
 
 - [История карате и Shotokan](docs/school/history.md) — исторический контекст с источниками и оговорками.
 - [Глоссарий](docs/reference/glossary.md) — термины и их рабочие значения.
+- [Стандарт анонимизации](docs/reference/anonymization-standard.md) — нейтральные роли и подписи без именованных персонажей.
 - [Источники](docs/reference/sources.md) — литература и внешние материалы.
 - [Сравнительное исследование](docs/research/comparative-martial-arts-150.md) — справочная подборка, а не доказательство превосходства KUNGEN.
 - [Безопасность и safeguarding](docs/safety/safeguarding.md) — принципы защиты участников.
