@@ -102,6 +102,18 @@ export craft kungen_validate_stance_semantics(
     each model in models {
         make model_id := get(model, "id")
         make model_key := get(model, "key")
+        when not kungen_stance_contains(KUNGEN_STANCE_EXPECTED_IDS, model_id) {
+            yield [false, "KUNGEN-STANCE-E022: model ID is outside the reserved stance range: " ++ model_id]
+        }
+        when model_key == "bull" and model_id != "KUN-ST-007" {
+            yield [false, "KUNGEN-STANCE-E023: BULL must retain KUN-ST-007"]
+        }
+        when model_key == "katana-zero" and model_id != "KUN-ST-008" {
+            yield [false, "KUNGEN-STANCE-E024: Katana Zero must retain KUN-ST-008"]
+        }
+        when model_key == "kaku" and model_id != "KUN-ST-009" {
+            yield [false, "KUNGEN-STANCE-E025: KAKU must retain KUN-ST-009"]
+        }
         make matching_technique := false
         each technique in techniques {
             when get(technique, "id") == model_id {
