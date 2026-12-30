@@ -421,6 +421,17 @@
         "kaku"
       ],
       "observable": "The learner can shorten their own stance footprint and still stop freely."
+    },
+    {
+      "id": "KNG-TAG-032",
+      "key": "path:free-sweep",
+      "group": "path",
+      "name_ru": "Свободная дуга",
+      "meaning": "A self-controlled, non-contact body arc with a clear end point and enough space around the learner.",
+      "models": [
+        "katana-zero"
+      ],
+      "observable": "The arc can be reduced, paused and returned without contacting a person or object."
     }
   ]
 }
