@@ -126,8 +126,7 @@
               "integer",
               "null"
             ],
-            "minimum": 4,
-            "maximum": 7
+            "minimum": 1
           },
           "teaching_modes": {
             "type": "array",
