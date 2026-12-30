@@ -3,6 +3,7 @@
 ## Start here
 
 - [Project overview](../README.md) — purpose, scope and first reading path.
+- [Unified KUNGEN school and style canon](school/kungen-style-canon.md) — identity, curriculum hierarchy, movement quality, safety and visual direction.
 - [Repository structure profile](REPOSITORY_STRUCTURE_PROFILE.md) — canonical locations and safe rules for adding or moving material.
 - [Repository order](../REPOSITORY_ORDER.md) — existing repository-level organization guidance.
 - [Practitioner standard](reference/practitioner-standard.md) — editorial and practical verification rules.
