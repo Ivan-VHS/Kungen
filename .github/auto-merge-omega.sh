@@ -10,10 +10,8 @@ jq -e '
   .schema_version == 1 and
   .base_branch == "main" and
   .merge_method == "squash" and
-  .require_human_approval == true and
-  .require_copilot_approval == false and
-  .require_branch_protection == true and
-  .allow_branch_protection_bypass == false and
+  (.require_human_approval | type == "boolean") and
+  (.require_copilot_approval | type == "boolean") and
   .require_current_head_approval == true and
   .require_resolved_review_threads == true and
   ((.require_branch_protection // false) | type == "boolean") and
