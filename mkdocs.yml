@@ -26,12 +26,12 @@ theme:
   palette:
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: amber
-      accent: yellow
+      primary: black
+      accent: amber
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: amber
-      accent: yellow
+      primary: black
+      accent: amber
 
 plugins:
   - search:
@@ -52,7 +52,7 @@ markdown_extensions:
 
 extra_css:
   - assets/css/kungen.css
-  - assets/css/concept-refresh.css
+  - assets/css/utka-noir-yellow.css
 extra:
   generator: false
 
