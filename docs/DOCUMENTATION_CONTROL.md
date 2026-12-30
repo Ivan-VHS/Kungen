@@ -45,9 +45,9 @@
 
 ## Реестр и автоматический контроль полноты
 
-- Полный перечень Markdown-документов и их владельцев: [data/document-register.json](../data/document-register.json).
-- Снимок отслеживаемых файлов: [data/repository-inventory.json](../data/repository-inventory.json).
-- Проверка реестров, существования файлов и локальных Markdown-ссылок: [tools/validate_documentation.py](../tools/validate_documentation.py).
-- Любое добавление, удаление или перемещение файла требует обновления реестра в том же pull request.
+- Все Markdown-документы, их классификация и канонические владельцы перечислены в [data/document-register.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/document-register.json).
+- Все отслеживаемые файлы зафиксированы в [data/repository-inventory.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/repository-inventory.json).
+- Скрипт [tools/validate_documentation.py](https://github.com/Ivan-VHS/Kungen/blob/main/tools/validate_documentation.py) проверяет полноту реестров, существование владельцев и внутренних ссылок.
+- Добавление, удаление или перенос файла требует обновить оба реестра в том же Pull Request.
 
-Статус active означает «текущий источник в репозитории», но не заменяет внутреннюю ратификацию, медицинскую экспертизу, юридическое утверждение или внешнее спортивное признание.
+Статус active означает «текущий источник в репозитории», но не заменяет ратификацию, медицинскую экспертизу, правовое утверждение или внешнее спортивное признание.

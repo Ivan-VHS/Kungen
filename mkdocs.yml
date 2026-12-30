@@ -161,8 +161,8 @@ nav:
       - Безопасность и safeguarding: safety/safeguarding.md
       - Компетенции инструкторов и судей: education/competency-framework.md
   - Справочник:
-      - Практический стандарт KUNGEN: reference/practitioner-standard.md
-      - Карта репозитория: reference/repository-map.md
+      - Операционная модель документации: DOCUMENTATION_OPERATING_MODEL.md
+      - Исходный аудит репозитория: audit/repository-baseline-2026-12-13.md
       - Стандарт авторской номенклатуры: reference/naming-standard.md
       - Стандарт анонимизации персонажей: reference/anonymization-standard.md
       - Глоссарий: reference/glossary.md
