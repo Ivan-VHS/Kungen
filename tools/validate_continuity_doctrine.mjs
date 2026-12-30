@@ -93,8 +93,12 @@ export function audit(root, expectedRepository = "") {
       if (!item.candidate_evidence?.length) errors.push(`${id} implemented without evidence`);
       if (typeof item.verified_revision !== "string" || item.verified_revision.length < 7) errors.push(`${id} implemented without verified_revision`);
     }
-    if (item.status === "partial" && item.verification_command.startsWith(UNASSIGNED)) errors.push(`${id} partial status needs an assigned check`);
-    if (item.status === "planned" && !item.verification_command.startsWith(UNASSIGNED)) warnings.push(`${id} is planned but has a check command; review status`);
+    if (item.status === "partial" && (!hasVerificationCommand || item.verification_command.startsWith(UNASSIGNED))) {
+      errors.push(`${id} partial status needs an assigned check`);
+    }
+    if (item.status === "planned" && hasVerificationCommand && !item.verification_command.startsWith(UNASSIGNED)) {
+      warnings.push(`${id} is planned but has a check command; review status`);
+    }
   }
   return { errors, warnings, counts, repository: ledger.repository };
 }
@@ -141,6 +145,14 @@ function selfTest() {
     fs.writeFileSync(path.join(root, LEDGER), JSON.stringify(partialClaim));
     const partialResult = audit(root, "test/project");
     if (!partialResult.errors.some(message => message.includes("partial without an assigned check"))) throw new Error("Unverified partial claim was not rejected");
+
+    const malformedCommand = JSON.parse(JSON.stringify(baseline));
+    malformedCommand.controls[0].status = "partial";
+    malformedCommand.controls[0].verification_command = null;
+    fs.writeFileSync(path.join(root, LEDGER), JSON.stringify(malformedCommand));
+    const malformedResult = audit(root, "test/project");
+    if (!malformedResult.errors.some(message => message.includes("needs a verification_command"))) throw new Error("Malformed verification command was not rejected");
+    if (!malformedResult.errors.some(message => message.includes("partial status needs an assigned check"))) throw new Error("Partial record without a command was not rejected safely");
 
     const unsafePath = JSON.parse(JSON.stringify(baseline));
     unsafePath.controls[0].candidate_evidence = [{ path: "../../outside", meaning: "malicious traversal test" }];
