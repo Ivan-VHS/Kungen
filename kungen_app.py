@@ -10,6 +10,7 @@ import json
 import re
 import tkinter as tk
 from datetime import date, datetime
+from uuid import uuid4
 from pathlib import Path
 from tkinter import filedialog, messagebox, ttk
 from typing import Any
@@ -632,6 +633,445 @@ class KungenReader(tk.Tk):
                 messagebox.showerror("Kungen Reader", "The selected source must stay inside docs/.", parent=self)
                 return
             self.open_page(candidate)
+
+
+    def _build_overview(self) -> None:
+        page = ttk.Frame(self.overview_tab, padding=28)
+        page.pack(fill="both", expand=True)
+        page.columnconfigure((0, 1), weight=1)
+
+        ttk.Label(page, text="KUNGEN", font=("Segoe UI Semibold", 30),
+                  foreground=ACCENT).grid(row=0, column=0, sticky="w")
+        ttk.Label(page, text="LEARNING STUDIO  /  KARATE HANDBOOK & PRACTICE",
+                  font=("Consolas", 10, "bold"), foreground=MUTED).grid(
+                      row=1, column=0, sticky="w", pady=(2, 20))
+        ttk.Label(
+            page,
+            text=("Единое офлайн-пространство для чтения канонического учебника, "
+                  "изучения каталога техник и ведения личного журнала занятий."),
+            wraplength=900, font=("Segoe UI", 12),
+        ).grid(row=2, column=0, columnspan=2, sticky="w", pady=(0, 22))
+
+        stats = (
+            ("СТРАНИЦЫ УЧЕБНИКА", str(len(self.pages))),
+            ("ЗАПИСИ КАТАЛОГА", str(len(self.technique_catalog))),
+            ("ЗАКЛАДКИ", str(len(self.state.get("bookmarks", [])))),
+            ("ЗАПИСИ ПРАКТИКИ", str(len(self.state.get("journal", [])))),
+        )
+        for index, (caption, value) in enumerate(stats):
+            card = ttk.Frame(page, style="Panel.TFrame", padding=18)
+            card.grid(row=3, column=index % 2, sticky="ew", padx=(0, 10) if index % 2 == 0 else (10, 0),
+                      pady=(0, 12))
+            ttk.Label(card, text=caption, foreground=MUTED,
+                      font=("Consolas", 9, "bold")).pack(anchor="w")
+            ttk.Label(card, text=value, foreground=ACCENT,
+                      font=("Segoe UI Semibold", 24)).pack(anchor="w", pady=(5, 0))
+
+        ttk.Separator(page).grid(row=5, column=0, columnspan=2, sticky="ew", pady=12)
+        ttk.Label(page, text="БЫСТРЫЙ ПЕРЕХОД", foreground=ACCENT,
+                  font=("Consolas", 9, "bold")).grid(row=6, column=0, sticky="w", pady=(4, 10))
+        actions = ttk.Frame(page)
+        actions.grid(row=7, column=0, columnspan=2, sticky="ew")
+        for column in range(2):
+            actions.columnconfigure(column, weight=1)
+        ttk.Button(actions, text="Открыть доктрину KUNGEN",
+                   command=lambda: self.open_page("method/okinawan-new-school-shotokan.md")).grid(
+                       row=0, column=0, sticky="ew", padx=(0, 8), pady=4)
+        ttk.Button(actions, text="Открыть учебную карту",
+                   command=lambda: self.open_page("curriculum/learning-map.md")).grid(
+                       row=0, column=1, sticky="ew", padx=(8, 0), pady=4)
+        ttk.Button(actions, text="Перейти к каталогу техник",
+                   command=lambda: self.workspace_tabs.select(self.technique_tab)).grid(
+                       row=1, column=0, sticky="ew", padx=(0, 8), pady=4)
+        ttk.Button(actions, text="Открыть журнал практики",
+                   command=lambda: self.workspace_tabs.select(self.journal_tab)).grid(
+                       row=1, column=1, sticky="ew", padx=(8, 0), pady=4)
+
+        safety = ttk.Frame(page, style="Panel.TFrame", padding=16)
+        safety.grid(row=8, column=0, columnspan=2, sticky="ew", pady=(18, 0))
+        ttk.Label(safety, text="БЕЗОПАСНОСТЬ И СТАТУС МАТЕРИАЛОВ",
+                  foreground=ACCENT, font=("Consolas", 9, "bold")).pack(anchor="w")
+        ttk.Label(
+            safety,
+            text=("Каталог техник — авторский рабочий перечень кандидатов, а не утверждённая программа. "
+                  "Условия каждой записи обязательны к прочтению. Партнёрская, бросковая и контактная "
+                  "практика требует согласия, допуска и непосредственного надзора квалифицированного "
+                  "преподавателя. Цифровой журнал не подтверждает ранг или сертификацию."),
+            wraplength=920, justify="left",
+        ).pack(anchor="w", pady=(7, 0))
+
+        ttk.Label(
+            page,
+            text="Локальные закладки, история и журнал хранятся на этом устройстве.",
+            foreground=MUTED,
+        ).grid(row=9, column=0, columnspan=2, sticky="w", pady=(18, 0))
+
+    def _build_technique_library(self) -> None:
+        page = ttk.Frame(self.technique_tab, padding=18)
+        page.pack(fill="both", expand=True)
+        page.columnconfigure(0, weight=3)
+        page.columnconfigure(1, weight=4)
+        page.rowconfigure(2, weight=1)
+
+        ttk.Label(page, text="TECHNIQUE REGISTRY", foreground=ACCENT,
+                  font=("Consolas", 10, "bold")).grid(row=0, column=0, columnspan=2, sticky="w")
+        ttk.Label(
+            page,
+            text=("Канонический машинный каталог Kungen. Все текущие записи сохраняют "
+                  "исходные статусы и ограничения практики."),
+            foreground=MUTED, wraplength=900,
+        ).grid(row=1, column=0, columnspan=2, sticky="w", pady=(5, 12))
+
+        filters = ttk.Frame(page)
+        filters.grid(row=2, column=0, columnspan=2, sticky="ew", pady=(0, 10))
+        filters.columnconfigure(0, weight=2)
+        filters.columnconfigure(1, weight=1)
+        filters.columnconfigure(2, weight=1)
+        self.technique_query = tk.StringVar()
+        self.technique_category = tk.StringVar(value="Все категории")
+        self.technique_practice = tk.StringVar(value="Любые условия")
+        search = ttk.Entry(filters, textvariable=self.technique_query)
+        search.grid(row=0, column=0, sticky="ew", padx=(0, 8))
+        search.bind("<Return>", lambda _event: self._refresh_techniques())
+        category_values = ["Все категории"] + sorted({
+            CATEGORY_LABELS.get(item["category"], item["category"])
+            for item in self.technique_catalog
+        })
+        practice_values = ["Любые условия"] + sorted({
+            PRACTICE_LABELS.get(item["practice"], item["practice"])
+            for item in self.technique_catalog
+        })
+        ttk.Combobox(filters, textvariable=self.technique_category, values=category_values,
+                     state="readonly").grid(row=0, column=1, sticky="ew", padx=(0, 8))
+        ttk.Combobox(filters, textvariable=self.technique_practice, values=practice_values,
+                     state="readonly").grid(row=0, column=2, sticky="ew")
+        self.technique_count = tk.StringVar(value=f"{len(self.technique_catalog)} записей")
+        ttk.Label(page, textvariable=self.technique_count, foreground=MUTED).grid(
+            row=3, column=0, columnspan=2, sticky="w", pady=(0, 6))
+
+        split = ttk.Panedwindow(page, orient="horizontal")
+        split.grid(row=4, column=0, columnspan=2, sticky="nsew")
+        registry = ttk.Frame(split, style="Panel.TFrame", padding=8)
+        detail = ttk.Frame(split, style="Panel.TFrame", padding=14)
+        split.add(registry, weight=3)
+        split.add(detail, weight=4)
+
+        self.technique_table = ttk.Treeview(
+            registry, columns=("category", "practice", "status"), show="tree headings",
+            selectmode="browse",
+        )
+        self.technique_table.heading("#0", text="ТЕХНИКА / ID")
+        self.technique_table.heading("category", text="КАТЕГОРИЯ")
+        self.technique_table.heading("practice", text="УСЛОВИЕ")
+        self.technique_table.heading("status", text="СТАТУС")
+        self.technique_table.column("#0", width=245, minwidth=170)
+        self.technique_table.column("category", width=140, minwidth=110)
+        self.technique_table.column("practice", width=180, minwidth=130)
+        self.technique_table.column("status", width=92, anchor="center", stretch=False)
+        self.technique_table.pack(fill="both", expand=True)
+        self.technique_table.bind("<<TreeviewSelect>>", self._show_technique_selection)
+        ttk.Label(detail, text="TECHNIQUE PASSPORT", foreground=ACCENT,
+                  font=("Consolas", 9, "bold")).pack(anchor="w")
+        self.technique_title = tk.StringVar(value="Выберите запись каталога")
+        ttk.Label(detail, textvariable=self.technique_title,
+                  font=("Segoe UI Semibold", 17), wraplength=520).pack(anchor="w", pady=(8, 10))
+        self.technique_detail = tk.Text(
+            detail, wrap="word", height=18, relief="flat", borderwidth=0,
+            background=PANEL, foreground=TEXT, padx=14, pady=12,
+            font=("Segoe UI", 10),
+        )
+        detail_scroll = ttk.Scrollbar(detail, orient="vertical", command=self.technique_detail.yview)
+        self.technique_detail.configure(yscrollcommand=detail_scroll.set)
+        self.technique_detail.pack(side="left", fill="both", expand=True)
+        detail_scroll.pack(side="right", fill="y")
+        self.technique_detail.configure(state="disabled")
+        ttk.Button(
+            detail, text="Открыть раздел учебника",
+            command=lambda: self.open_page("method/technique-library.md"),
+        ).pack(anchor="w", pady=(10, 0))
+        self._refresh_techniques()
+
+    def _refresh_techniques(self) -> None:
+        if not hasattr(self, "technique_table"):
+            return
+        query = self.technique_query.get().strip().casefold()
+        category = self.technique_category.get()
+        practice = self.technique_practice.get()
+        for row in self.technique_table.get_children():
+            self.technique_table.delete(row)
+        count = 0
+        for item in self.technique_catalog:
+            category_label = CATEGORY_LABELS.get(item["category"], item["category"])
+            practice_label = PRACTICE_LABELS.get(item["practice"], item["practice"])
+            if category != "Все категории" and category != category_label:
+                continue
+            if practice != "Любые условия" and practice != practice_label:
+                continue
+            searchable = " ".join(str(item.get(key) or "") for key in (
+                "id", "category", "name_ru", "term", "practice", "status",
+                "language_status", "note",
+            )).casefold()
+            if query and query not in searchable:
+                continue
+            display_name = item["name_ru"]
+            term = item.get("term")
+            if term:
+                display_name = f"{display_name} · {term}"
+            self.technique_table.insert(
+                "", "end", iid=item["id"], text=f"{display_name}\n{item['id']}",
+                values=(category_label, practice_label, item["status"]),
+            )
+            count += 1
+        self.technique_count.set(f"{count} из {len(self.technique_catalog)} записей · статус каталога сохраняется без изменений")
+
+    def _show_technique_selection(self, _event: object = None) -> None:
+        selection = self.technique_table.selection()
+        if not selection:
+            return
+        item = self.techniques_by_id.get(selection[0])
+        if item is None:
+            return
+        self.technique_title.set(item["name_ru"])
+        term = item.get("term") or "Не задано; не выводить японское название."
+        language = item.get("language_status", "Не указано")
+        category = CATEGORY_LABELS.get(item["category"], item["category"])
+        practice = PRACTICE_LABELS.get(item["practice"], item["practice"])
+        detail = "\n".join((
+            f"ID: {item['id']}",
+            f"ТЕРМИН: {term}",
+            f"КАТЕГОРИЯ: {category} ({item['category']})",
+            f"СТАТУС: {item['status']}",
+            f"ЯЗЫКОВАЯ ПРОВЕРКА: {language}",
+            "",
+            "УСЛОВИЯ ПРАКТИКИ",
+            practice,
+            "",
+            "ПРИМЕЧАНИЕ",
+            item["note"],
+            "",
+            "Важно: кандидат каталога не становится утверждённой техникой автоматически. "
+            "Сохраняйте указанный допуск и преподавательскую проверку.",
+        ))
+        self.technique_detail.configure(state="normal")
+        self.technique_detail.delete("1.0", "end")
+        self.technique_detail.insert("1.0", detail)
+        self.technique_detail.configure(state="disabled")
+
+    def _build_journal(self) -> None:
+        page = ttk.Frame(self.journal_tab, padding=18)
+        page.pack(fill="both", expand=True)
+        page.columnconfigure(0, weight=2)
+        page.columnconfigure(1, weight=4)
+        page.rowconfigure(1, weight=1)
+
+        ttk.Label(page, text="PERSONAL STUDY JOURNAL", foreground=ACCENT,
+                  font=("Consolas", 10, "bold")).grid(row=0, column=0, columnspan=2, sticky="w")
+        ttk.Label(
+            page,
+            text=("Локальные заметки о прочитанных материалах и учебных занятиях. "
+                  "Записи не являются оценкой квалификации, аттестацией или медицинской рекомендацией."),
+            foreground=MUTED, wraplength=900,
+        ).grid(row=0, column=0, columnspan=2, sticky="w", pady=(22, 12))
+
+        form = ttk.Frame(page, style="Panel.TFrame", padding=14)
+        form.grid(row=1, column=0, sticky="nsew", padx=(0, 10))
+        ttk.Label(form, text="НОВАЯ ЗАПИСЬ", foreground=ACCENT,
+                  font=("Consolas", 9, "bold")).pack(anchor="w")
+        self.journal_date = tk.StringVar(value=date.today().isoformat())
+        self.journal_topic = tk.StringVar()
+        self.journal_minutes = tk.StringVar()
+        self.journal_technique = tk.StringVar(value="— Без привязки —")
+        for caption, variable in (
+            ("Дата (ГГГГ-ММ-ДД)", self.journal_date),
+            ("Тема / изученный материал", self.journal_topic),
+            ("Длительность в минутах (необязательно)", self.journal_minutes),
+        ):
+            ttk.Label(form, text=caption, foreground=MUTED).pack(anchor="w", pady=(10, 3))
+            ttk.Entry(form, textvariable=variable).pack(fill="x")
+        ttk.Label(form, text="Связанная техника (необязательно)",
+                  foreground=MUTED).pack(anchor="w", pady=(10, 3))
+        technique_options = ["— Без привязки —"] + [
+            f"{item['id']} · {item['name_ru']}" for item in self.technique_catalog
+        ]
+        ttk.Combobox(form, textvariable=self.journal_technique, values=technique_options,
+                     state="readonly").pack(fill="x")
+        ttk.Label(form, text="Заметки / наблюдения", foreground=MUTED).pack(anchor="w", pady=(10, 3))
+        self.journal_note = tk.Text(form, height=8, wrap="word", relief="flat",
+                                    background=PANEL, foreground=TEXT, padx=9, pady=8)
+        self.journal_note.pack(fill="both", expand=True)
+        ttk.Button(form, text="Сохранить запись", style="Accent.TButton",
+                   command=self._add_journal_entry).pack(fill="x", pady=(12, 0))
+
+        records = ttk.Frame(page, style="Panel.TFrame", padding=12)
+        records.grid(row=1, column=1, sticky="nsew", padx=(10, 0))
+        records.columnconfigure(0, weight=1)
+        records.rowconfigure(1, weight=1)
+        self.journal_summary = tk.StringVar(value="0 записей")
+        ttk.Label(records, text="ИСТОРИЯ ЗАНЯТИЙ", foreground=ACCENT,
+                  font=("Consolas", 9, "bold")).grid(row=0, column=0, sticky="w")
+        ttk.Label(records, textvariable=self.journal_summary,
+                  foreground=MUTED).grid(row=0, column=1, sticky="e")
+        self.journal_table = ttk.Treeview(
+            records, columns=("date", "topic", "minutes", "technique"), show="headings",
+            selectmode="browse",
+        )
+        for key, caption in (("date", "ДАТА"), ("topic", "ТЕМА"),
+                             ("minutes", "МИН"), ("technique", "ТЕХНИКА")):
+            self.journal_table.heading(key, text=caption)
+        self.journal_table.column("date", width=105, stretch=False)
+        self.journal_table.column("topic", width=250)
+        self.journal_table.column("minutes", width=55, anchor="center", stretch=False)
+        self.journal_table.column("technique", width=135)
+        self.journal_table.grid(row=1, column=0, columnspan=2, sticky="nsew", pady=(8, 8))
+        self.journal_table.bind("<<TreeviewSelect>>", self._show_journal_selection)
+        self.journal_detail = tk.Text(
+            records, height=6, wrap="word", relief="flat", borderwidth=0,
+            background=PANEL, foreground=TEXT, padx=10, pady=8,
+        )
+        self.journal_detail.grid(row=2, column=0, columnspan=2, sticky="ew")
+        self.journal_detail.configure(state="disabled")
+        actions = ttk.Frame(records)
+        actions.grid(row=3, column=0, columnspan=2, sticky="ew", pady=(8, 0))
+        ttk.Button(actions, text="Удалить выбранную", command=self._delete_journal_entry).pack(side="left")
+        ttk.Button(actions, text="Экспорт CSV…", command=self._export_journal).pack(side="right")
+
+    def _add_journal_entry(self) -> None:
+        entry_date = self.journal_date.get().strip()
+        topic = self.journal_topic.get().strip()
+        duration_text = self.journal_minutes.get().strip()
+        if not topic:
+            messagebox.showerror("Журнал практики", "Укажите тему занятия или изученный материал.", parent=self)
+            return
+        try:
+            datetime.strptime(entry_date, "%Y-%m-%d")
+        except ValueError:
+            messagebox.showerror("Журнал практики", "Дата должна иметь формат ГГГГ-ММ-ДД.", parent=self)
+            return
+        minutes: int | None = None
+        if duration_text:
+            try:
+                minutes = int(duration_text)
+            except ValueError:
+                messagebox.showerror("Журнал практики", "Длительность должна быть целым числом минут.", parent=self)
+                return
+            if minutes < 1 or minutes > 1440:
+                messagebox.showerror("Журнал практики", "Длительность должна быть от 1 до 1440 минут.", parent=self)
+                return
+        technique_id = self.journal_technique.get().split(" · ", 1)[0]
+        if technique_id not in self.techniques_by_id:
+            technique_id = ""
+        entry = {
+            "id": str(uuid4()),
+            "date": entry_date,
+            "topic": topic,
+            "minutes": minutes,
+            "technique_id": technique_id,
+            "note": self.journal_note.get("1.0", "end").strip(),
+            "created_at": datetime.now().isoformat(timespec="seconds"),
+        }
+        self.state["journal"] = [entry, *self.state.get("journal", [])][:JOURNAL_LIMIT]
+        try:
+            save_state(self.state)
+        except OSError as exc:
+            messagebox.showerror("Журнал практики", f"Запись осталась только в текущем сеансе: {exc}", parent=self)
+        self.journal_topic.set("")
+        self.journal_minutes.set("")
+        self.journal_technique.set("— Без привязки —")
+        self.journal_note.delete("1.0", "end")
+        self._refresh_journal()
+        if hasattr(self, "journal_table") and self.journal_table.exists(entry["id"]):
+            self.journal_table.selection_set(entry["id"])
+            self.journal_table.focus(entry["id"])
+            self._show_journal_selection()
+
+    def _refresh_journal(self) -> None:
+        if not hasattr(self, "journal_table"):
+            return
+        for row in self.journal_table.get_children():
+            self.journal_table.delete(row)
+        self.journal_by_id: dict[str, dict[str, Any]] = {}
+        records = self.state.get("journal", [])
+        for entry in records:
+            self.journal_by_id[entry["id"]] = entry
+            technique = self.techniques_by_id.get(entry["technique_id"], {})
+            self.journal_table.insert(
+                "", "end", iid=entry["id"],
+                values=(
+                    entry["date"], entry["topic"],
+                    entry["minutes"] if entry["minutes"] is not None else "—",
+                    technique.get("term") or technique.get("name_ru") or "—",
+                ),
+            )
+        self.journal_summary.set(f"{len(records)} из {JOURNAL_LIMIT} записей")
+        self._set_journal_detail("Выберите запись, чтобы увидеть заметки.")
+
+    def _show_journal_selection(self, _event: object = None) -> None:
+        selection = self.journal_table.selection()
+        if not selection:
+            return
+        entry = getattr(self, "journal_by_id", {}).get(selection[0])
+        if entry is None:
+            return
+        technique = self.techniques_by_id.get(entry["technique_id"], {})
+        text = "\n".join((
+            f"Дата: {entry['date']}",
+            f"Тема: {entry['topic']}",
+            f"Длительность: {entry['minutes'] if entry['minutes'] is not None else 'не указана'}",
+            f"Техника: {technique.get('name_ru', 'не привязана')} ({entry['technique_id'] or '—'})",
+            "",
+            entry["note"] or "Заметки отсутствуют.",
+        ))
+        self._set_journal_detail(text)
+
+    def _set_journal_detail(self, value: str) -> None:
+        self.journal_detail.configure(state="normal")
+        self.journal_detail.delete("1.0", "end")
+        self.journal_detail.insert("1.0", value)
+        self.journal_detail.configure(state="disabled")
+
+    def _delete_journal_entry(self) -> None:
+        selection = self.journal_table.selection()
+        if not selection:
+            self.status.set("Выберите запись журнала.")
+            return
+        if not messagebox.askyesno("Журнал практики", "Удалить выбранную локальную запись?", parent=self):
+            return
+        selected_id = selection[0]
+        self.state["journal"] = [
+            entry for entry in self.state.get("journal", []) if entry.get("id") != selected_id
+        ]
+        try:
+            save_state(self.state)
+        except OSError as exc:
+            messagebox.showerror("Журнал практики", f"Изменение не удалось сохранить: {exc}", parent=self)
+        self._refresh_journal()
+
+    def _export_journal(self) -> None:
+        if not self.state.get("journal"):
+            self.status.set("Журнал пуст — экспортировать нечего.")
+            return
+        selected = filedialog.asksaveasfilename(
+            title="Экспорт журнала Kungen",
+            defaultextension=".csv",
+            filetypes=(("CSV", "*.csv"),),
+            initialfile="kungen-study-journal.csv",
+            parent=self,
+        )
+        if not selected:
+            return
+        try:
+            with Path(selected).open("w", encoding="utf-8-sig", newline="") as stream:
+                writer = csv.writer(stream)
+                writer.writerow(("date", "topic", "minutes", "technique_id", "note"))
+                for entry in self.state["journal"]:
+                    writer.writerow((
+                        entry["date"], entry["topic"], entry["minutes"] or "",
+                        entry["technique_id"], entry["note"],
+                    ))
+        except OSError as exc:
+            messagebox.showerror("Экспорт журнала", str(exc), parent=self)
+            return
+        self.status.set(f"Экспортировано записей: {len(self.state['journal'])}")
 
     def _show_welcome(self) -> None:
         welcome = (
