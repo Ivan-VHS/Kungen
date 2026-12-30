@@ -60,7 +60,8 @@ nav:
   - Об учебнике: index.md
   - Dojo Desk: dojo-desk.md
   - Школа:
-      - Ядро — нео-модерн окинавский Shotokan: method/okinawan-new-school-shotokan.md
+      - Официальный стандарт стиля карате KUNGEN: method/kungen-karate-style-standard.md
+      - Ядро и доктрина: method/okinawan-new-school-shotokan.md
       - Идентичность Kungen: school/identity.md
       - Додзё-кун: school/dojo-kun.md
       - Plague Flyte — единый стандарт качества KUNGEN: school/plague-flyte-standard.md
@@ -87,9 +88,7 @@ nav:
       - Каталог 100 связок Renkei: method/combination-catalog.md
       - Kuse: method/kuse.md
       - Maai, taisabaki и инициатива: method/maai-and-initiative.md
-      - Адаптивное тайдзюцу: method/adaptive-taijutsu.md
-      - Selective Combat Synthesis: method/selective-combat-synthesis.md
-      - Сравнительный анализ 150 боевых систем: research/comparative-martial-arts-150.md
+      - Карате: движение и короткая дистанция: method/karate-movement-and-maai.md
       - Девять функциональных профилей KUNGEN: method/nine-functional-profiles.md
       - KUNGEN-18 — принципы: method/kungen-18-principles.md
       - KUNGEN-18 — 36 учебных форм: method/kungen-18-forms.md
@@ -99,10 +98,8 @@ nav:
       - Контур мягкой силы KUNGEN: method/soft-power-contour.md
       - Plague Flyte — средняя дистанция и комментарии: method/plague-flyte-midrange.md
       - Torikomu: method/torikomu.md
-      - Motaseta: method/motaseta.md
       - Кумитэ: method/kumite.md
       - Kumite — ритм-контур и опорное давление: method/kumite-pressure-rhythm.md
-      - «Кромка океана» и хвойная тропа: method/shoreline-and-conifer.md
       - Контур решимости: method/resolve-control.md
   - Философия:
       - Mono no aware: philosophy/mono-no-aware.md
@@ -116,6 +113,7 @@ nav:
       - Оценка и качество обучения: operations/assessment-and-quality.md
       - Редакционный конвейер: operations/editorial-release-workflow.md
   - Учебная карта:
+      - Основная программа карате KUNGEN: curriculum/karate-core-syllabus.md
       - Порядок освоения: curriculum/learning-map.md
       - Годовая программа на 52 недели: curriculum/annual-program.md
       - KUNGEN-18 — цикл на 18 недель: curriculum/kungen-18-week-cycle.md
@@ -154,4 +152,5 @@ nav:
       - Контроль документации: DOCUMENTATION_CONTROL.md
       - Стандарт уплотнения документации: DOCUMENTATION_COMPRESSION_STANDARD.md
       - Источники: reference/sources.md
+      - Архив: сравнительный анализ 150 дисциплин: research/comparative-martial-arts-150.md
       - Интеграция материалов: reference/material-integration.md
