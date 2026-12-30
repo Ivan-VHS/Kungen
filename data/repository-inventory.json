@@ -1,39 +1,37 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-13",
-  "source_commit": "bf65a1295d4ac1c685ddbb874ae8c7e6422d19e9d5cb84b062363e29c4ca98ed",
-  "description": "Tracked-file inventory updated from the main-branch Git tree and this PR's added documentation/control files. New, moved or deleted files must update this manifest in the same pull request.",
+  "source_commit": "0964a2bb224e259a860390d9b3376975fbd68dc349e3fc35f21fef4a71d942f2",
+  "description": "Current Git-tracked file inventory for KUNGEN. Update in the same pull request whenever a file is added, removed, renamed or moved.",
   "baseline_summary": {
-    "git_tree_entries_before": 145,
-    "files_before_change": 117,
-    "directories_before_change": 28,
-    "markdown_before_change": 81,
-    "files_after_change": 124,
-    "markdown_after_change": 85
+    "git_tree_entries_before": 158,
+    "files_before_change": 129,
+    "directories_before_change": 29,
+    "markdown_before_change": 87,
+    "files_after_change": 135,
+    "markdown_after_change": 90
   },
   "categories": {
-    ".github": 2,
+    ".github": 6,
+    "architecture": 1,
     "project": 4,
     "LICENSE": 1,
     "data": 7,
-    "DOCUMENTATION_COMPRESSION_STANDARD.md": 1,
-    "DOCUMENTATION_CONTROL.md": 1,
-    "docs": 2,
-    "UNIFIED_DOCUMENTATION_STANDARD.md": 1,
-    "assets": 24,
+    "governance": 7,
+    "assets": 26,
+    "audit": 1,
     "curriculum": 4,
     "design": 7,
     "education": 1,
-    "governance": 2,
-    "index.md": 1,
-    "method": 25,
+    "method": 26,
     "philosophy": 1,
     "practice": 2,
     "recognition": 3,
     "reference": 5,
+    "research": 1,
     "rules": 1,
     "safety": 1,
-    "school": 5,
+    "school": 7,
     "sport": 15,
     "mkdocs.yml": 1,
     "requirements.txt": 1,
@@ -41,18 +39,39 @@
     "tools": 3
   },
   "kinds": {
-    "yml": 3,
-    "md": 85,
+    "json": 8,
+    "sh": 1,
+    "yml": 5,
+    "md": 90,
     "extensionless": 1,
-    "json": 7,
     "css": 1,
-    "svg": 23,
+    "svg": 25,
     "txt": 1,
     "py": 3
   },
   "files": [
     {
+      "path": ".github/auto-merge-omega-policy.v1.json",
+      "area": ".github",
+      "kind": "json"
+    },
+    {
+      "path": ".github/auto-merge-omega.sh",
+      "area": ".github",
+      "kind": "sh"
+    },
+    {
+      "path": ".github/workflows/merge-conveyor.yml",
+      "area": ".github",
+      "kind": "yml"
+    },
+    {
       "path": ".github/workflows/publish-handbook.yml",
+      "area": ".github",
+      "kind": "yml"
+    },
+    {
+      "path": ".github/workflows/update-behind-pr-branches.yml",
       "area": ".github",
       "kind": "yml"
     },
@@ -60,6 +79,11 @@
       "path": ".github/workflows/validate-docs.yml",
       "area": ".github",
       "kind": "yml"
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "area": "architecture",
+      "kind": "md"
     },
     {
       "path": "CHANGELOG.md",
@@ -123,22 +147,22 @@
     },
     {
       "path": "docs/DOCUMENTATION_COMPRESSION_STANDARD.md",
-      "area": "DOCUMENTATION_COMPRESSION_STANDARD.md",
+      "area": "governance",
       "kind": "md"
     },
     {
       "path": "docs/DOCUMENTATION_CONTROL.md",
-      "area": "DOCUMENTATION_CONTROL.md",
+      "area": "governance",
       "kind": "md"
     },
     {
       "path": "docs/DOCUMENTATION_OPERATING_MODEL.md",
-      "area": "docs",
+      "area": "governance",
       "kind": "md"
     },
     {
       "path": "docs/UNIFIED_DOCUMENTATION_STANDARD.md",
-      "area": "UNIFIED_DOCUMENTATION_STANDARD.md",
+      "area": "governance",
       "kind": "md"
     },
     {
@@ -242,7 +266,17 @@
       "kind": "svg"
     },
     {
+      "path": "docs/assets/identity/plague-flyte.svg",
+      "area": "assets",
+      "kind": "svg"
+    },
+    {
       "path": "docs/assets/identity/quiet-form.svg",
+      "area": "assets",
+      "kind": "svg"
+    },
+    {
+      "path": "docs/assets/identity/shin-gi-tai.svg",
       "area": "assets",
       "kind": "svg"
     },
@@ -263,7 +297,7 @@
     },
     {
       "path": "docs/audit/repository-baseline-2026-12-13.md",
-      "area": "docs",
+      "area": "audit",
       "kind": "md"
     },
     {
@@ -338,7 +372,7 @@
     },
     {
       "path": "docs/index.md",
-      "area": "index.md",
+      "area": "governance",
       "kind": "md"
     },
     {
@@ -373,11 +407,6 @@
     },
     {
       "path": "docs/method/five-boundary-conditions.md",
-      "area": "method",
-      "kind": "md"
-    },
-    {
-      "path": "docs/method/implosive-organization.md",
       "area": "method",
       "kind": "md"
     },
@@ -432,12 +461,22 @@
       "kind": "md"
     },
     {
+      "path": "docs/method/plague-flyte-midrange.md",
+      "area": "method",
+      "kind": "md"
+    },
+    {
       "path": "docs/method/quiet-form-midrange.md",
       "area": "method",
       "kind": "md"
     },
     {
       "path": "docs/method/resolve-control.md",
+      "area": "method",
+      "kind": "md"
+    },
+    {
+      "path": "docs/method/selective-combat-synthesis.md",
       "area": "method",
       "kind": "md"
     },
@@ -522,6 +561,11 @@
       "kind": "md"
     },
     {
+      "path": "docs/research/comparative-martial-arts-150.md",
+      "area": "research",
+      "kind": "md"
+    },
+    {
       "path": "docs/rules/competition-framework.md",
       "area": "rules",
       "kind": "md"
@@ -552,7 +596,17 @@
       "kind": "md"
     },
     {
+      "path": "docs/school/plague-flyte-standard.md",
+      "area": "school",
+      "kind": "md"
+    },
+    {
       "path": "docs/school/quiet-form-standard.md",
+      "area": "school",
+      "kind": "md"
+    },
+    {
+      "path": "docs/school/shin-gi-tai-standard.md",
       "area": "school",
       "kind": "md"
     },

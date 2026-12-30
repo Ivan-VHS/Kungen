@@ -27,7 +27,7 @@ OWNER_CLASSES = {
     "entrypoint", "project-status", "governance", "canonical",
     "reference", "change-log",
 }
-LINK_PATTERN = re.compile(r"!?[[^\]]*\]\(([^)]+)\)")
+LINK_PATTERN = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
 
 
 def read_json(path: Path) -> dict[str, Any]:
