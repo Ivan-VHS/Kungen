@@ -7,7 +7,7 @@ import json
 import re
 import subprocess
 import sys
-from pathlib import Path, PurePosixPath
+from pathlib import Path, PurePosixPath, PureWindowsPath
 from typing import Any
 from urllib.parse import unquote, urlsplit
 
@@ -33,17 +33,44 @@ LINK_PATTERN = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
 def read_json(path: Path) -> dict[str, Any]:
     try:
         value = json.loads(path.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError) as exc:
-        raise ValueError(f"Cannot read valid JSON from {path.relative_to(ROOT)}: {exc}") from exc
+    except (OSError, UnicodeError, json.JSONDecodeError) as exc:
+        raise ValueError(f"Cannot read valid UTF-8 JSON from {path.relative_to(ROOT)}: {exc}") from exc
     if not isinstance(value, dict):
         raise ValueError(f"{path.relative_to(ROOT)} must contain a JSON object")
     return value
 
 
 def safe_relative_path(value: str) -> str:
-    path = PurePosixPath(value)
-    if not value or path.is_absolute() or ".." in path.parts or chr(92) in value:
+    if not isinstance(value, str) or not value or value != value.strip():
         raise ValueError(f"Unsafe repository path: {value!r}")
+    path = PurePosixPath(value)
+    windows_path = PureWindowsPath(value)
+    components = value.split("/")
+    if (
+        path.is_absolute()
+        or windows_path.is_absolute()
+        or windows_path.drive
+        or chr(92) in value
+        or any(part in ("", ".", "..") for part in components)
+        or any(ord(character) < 32 for character in value)
+    ):
+        raise ValueError(f"Unsafe repository path: {value!r}")
+
+    for component in components:
+        if component.endswith((" ", ".")) or any(
+            character in '<>:"|?*' for character in component
+        ):
+            raise ValueError(f"Non-portable repository path component: {component!r}")
+        device = component.split(".", 1)[0].upper()
+        if device in {"CON", "PRN", "AUX", "NUL"} or (
+            len(device) == 4
+            and device[:3] in {"COM", "LPT"}
+            and device[3] in "123456789"
+        ):
+            raise ValueError(f"Reserved Windows device name in repository path: {component!r}")
+
+    if path.as_posix() != value:
+        raise ValueError(f"Non-canonical repository path: {value!r}")
     return path.as_posix()
 
 

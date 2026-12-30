@@ -41,6 +41,9 @@ jobs:
       - name: Test unified technique and curriculum catalog workspace
         run: python -m unittest tests.test_catalog_workspace -v
 
+      - name: Test offline handbook publication safety
+        run: python -m unittest tests.test_offline_build -v
+
       - name: Build handbook with strict navigation checks
         run: mkdocs build --strict
 
