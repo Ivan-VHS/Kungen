@@ -64,7 +64,7 @@ def visible_markdown(content: str) -> tuple[list[str], bool, bool]:
 def _headings(lines: list[str]) -> list[str]:
     result = []
     for line in lines:
-        match = re.match(r"^\\s{0,3}#{1,6}\\s+(.+?)\\s*#*\\s*$", line)
+        match = re.match(r"^\s{0,3}#{1,6}\s+(.+?)\s*#*\s*$", line)
         if match:
             result.append(match.group(1).strip().lower())
     return result
@@ -76,7 +76,7 @@ def _has_heading(headings: list[str], terms: tuple[str, ...]) -> bool:
 
 def _has_metadata(lines: list[str], terms: tuple[str, ...]) -> bool:
     for line in lines:
-        match = re.match(r"^\\s*(?:\\*\\*)?([^:*]{2,80})(?:\\*\\*)?\\s*:\\s*\\S", line)
+        match = re.match(r"^\s*(?:\*\*)?([^:*]{2,80})(?:\*\*)?\s*:\s*\S", line)
         if match and any(term in match.group(1).strip().lower() for term in terms):
             return True
     return False
@@ -87,10 +87,10 @@ def _summary(lines: list[str]) -> str:
     paragraph: list[str] = []
 
     def meaningful(value: str) -> bool:
-        value = re.sub(r"!?\\[[^\\]]*\\]\\([^)]*\\)", " ", value)
+        value = re.sub(r"!?\[[^\]]*\]\([^)]*\)", " ", value)
         value = re.sub(r"<[^>]+>", " ", value)
         value = re.sub(r"[>*_~]", "", value)
-        return len(re.sub(r"\\s+", " ", value).strip()) >= 40
+        return len(re.sub(r"\s+", " ", value).strip()) >= 40
 
     for line in lines:
         stripped = line.strip()
@@ -101,7 +101,7 @@ def _summary(lines: list[str]) -> str:
                     return value
                 paragraph = []
             continue
-        if re.match(r"^#{1,6}\\s+", stripped):
+        if re.match(r"^#{1,6}\s+", stripped):
             if not seen_title:
                 seen_title = True
                 continue
@@ -115,7 +115,7 @@ def _summary(lines: list[str]) -> str:
             continue
         if stripped.startswith((">", "-", "*", "|", "<")):
             continue
-        if re.match(r"^(?:\\*\\*)?(?:status|scope|version|reviewed|статус|область|версия)(?:\\*\\*)?\\s*:", stripped, re.I):
+        if re.match(r"^(?:\*\*)?(?:status|scope|version|reviewed|статус|область|версия)(?:\*\*)?\s*:", stripped, re.I):
             continue
         paragraph.append(stripped)
 
@@ -129,9 +129,9 @@ def _summary(lines: list[str]) -> str:
 def audit_document(path: str, content: str) -> dict[str, Any]:
     lines, has_code, has_table = visible_markdown(content)
     headings = _headings(lines)
-    early = "\\n".join(lines[:35]).lower()
-    all_text = "\\n".join(lines).lower()
-    title = any(re.match(r"^\\s{0,3}#\\s+\\S", line) for line in lines)
+    early = "\n".join(lines[:35]).lower()
+    all_text = "\n".join(lines).lower()
+    title = any(re.match(r"^\s{0,3}#\s+\S", line) for line in lines)
 
     signals = {
         "title": title,
