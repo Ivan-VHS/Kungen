@@ -1,26 +1,29 @@
-# Reaper conformance fixtures for the KUNGEN stance semantic registry.
+# Reaper conformance fixtures for KUNGEN Shotokan teaching overlays.
 import "stance_semantic_integrity.rpr" as stance
 
 vary models := [
     {
         "id": "KUN-ST-007",
         "key": "bull",
+        "doctrine_role": "learning_overlay",
         "canonical_document": stance.KUNGEN_STANCE_DOCUMENT,
-        "primary_tags": ["test:semantic-01", "test:semantic-02", "guard:prepared-frame", "sequence:guard-before-renkei"],
+        "primary_tags": ["doctrine:method-overlay-not-dachi", "quality:minimum-sufficient-full-form", "test:semantic-01", "guard:prepared-frame", "sequence:guard-before-renkei"],
         "illustrations": stance.KUNGEN_STANCE_REQUIRED_ASSETS
     },
     {
         "id": "KUN-ST-008",
         "key": "katana-zero",
+        "doctrine_role": "learning_overlay",
         "canonical_document": stance.KUNGEN_STANCE_DOCUMENT,
-        "primary_tags": ["test:semantic-08", "test:semantic-09", "sequence:elbow-straight-kick", "path:free-sweep"],
+        "primary_tags": ["doctrine:method-overlay-not-dachi", "quality:minimum-sufficient-full-form", "test:semantic-08", "sequence:elbow-straight-kick", "path:free-sweep"],
         "illustrations": stance.KUNGEN_STANCE_REQUIRED_ASSETS
     },
     {
         "id": "KUN-ST-009",
         "key": "kaku",
+        "doctrine_role": "learning_overlay",
         "canonical_document": stance.KUNGEN_STANCE_DOCUMENT,
-        "primary_tags": ["test:semantic-15", "rhythm:3x3x8x6", "posture:compact-hip-hinge", "space:short-distance-orientation"],
+        "primary_tags": ["doctrine:method-overlay-not-dachi", "quality:minimum-sufficient-full-form", "test:semantic-15", "rhythm:3x3x8x6", "posture:compact-hip-hinge", "space:short-distance-orientation"],
         "illustrations": stance.KUNGEN_STANCE_REQUIRED_ASSETS
     }
 ]
@@ -33,7 +36,7 @@ loop while index <= 20 {
     when index > 7 and index <= 14 { change model_key := "katana-zero" }
     when index > 14 { change model_key := "kaku" }
     make tag_key := "test:semantic-" ++ suffix
-    make tag := {
+    change tags := push(tags, {
         "id": "KNG-TAG-" ++ suffix,
         "key": tag_key,
         "group": "test",
@@ -41,8 +44,7 @@ loop while index <= 20 {
         "meaning": "A test-only learning cue.",
         "models": [model_key],
         "observable": "The test fixture is structurally complete."
-    }
-    change tags := push(tags, tag)
+    })
     change index := index + 1
 }
 change tags := push(tags, {
@@ -54,8 +56,6 @@ change tags := push(tags, {
     "models": ["kaku"],
     "observable": "No mandatory repetition total is inferred."
 })
-
-
 change tags := push(tags, {
     "id": "KNG-TAG-022",
     "key": "guard:prepared-frame",
@@ -101,8 +101,6 @@ change tags := push(tags, {
     "models": ["kaku"],
     "observable": "The participant can stop."
 })
-
-
 change tags := push(tags, {
     "id": "KNG-TAG-027",
     "key": "path:free-sweep",
@@ -112,12 +110,36 @@ change tags := push(tags, {
     "models": ["katana-zero"],
     "observable": "The arc can be paused and returned."
 })
+change tags := push(tags, {
+    "id": "KNG-TAG-028",
+    "key": "doctrine:method-overlay-not-dachi",
+    "group": "doctrine",
+    "name_ru": "Не новая dachi",
+    "meaning": "Test overlay doctrine tag.",
+    "models": ["bull", "katana-zero", "kaku"],
+    "observable": "The current Shotokan form remains the source."
+})
+change tags := push(tags, {
+    "id": "KNG-TAG-029",
+    "key": "quality:minimum-sufficient-full-form",
+    "group": "quality",
+    "name_ru": "Минимально достаточная полная форма",
+    "meaning": "Test THE QUIET FORM doctrine tag.",
+    "models": ["bull", "katana-zero", "kaku"],
+    "observable": "The movement remains technically complete."
+})
 
 make registry := {"models": models, "tags": tags}
 make techniques := {"items": [
-    {"id": "KUN-ST-007", "category": "stance", "language_status": "kungen_authored_term"},
-    {"id": "KUN-ST-008", "category": "stance", "language_status": "kungen_authored_term"},
-    {"id": "KUN-ST-009", "category": "stance", "language_status": "kungen_authored_term"}
+    {"id": "KUN-ST-001", "category": "stance", "language_status": "kungen_authored_term"},
+    {"id": "KUN-ST-002", "category": "stance", "language_status": "kungen_authored_term"},
+    {"id": "KUN-ST-003", "category": "stance", "language_status": "kungen_authored_term"},
+    {"id": "KUN-ST-004", "category": "stance", "language_status": "kungen_authored_term"},
+    {"id": "KUN-ST-005", "category": "stance", "language_status": "kungen_authored_term"},
+    {"id": "KUN-ST-006", "category": "stance", "language_status": "kungen_authored_term"},
+    {"id": "KUN-ST-007", "category": "stance", "language_status": "kungen_authored_term", "practice": "instructor_review", "status": "candidate"},
+    {"id": "KUN-ST-008", "category": "stance", "language_status": "kungen_authored_term", "practice": "instructor_review", "status": "candidate"},
+    {"id": "KUN-ST-009", "category": "stance", "language_status": "kungen_authored_term", "practice": "instructor_review", "status": "candidate"}
 ]}
 make sources := [stance.KUNGEN_STANCE_DOCUMENT]
 make assets := stance.KUNGEN_STANCE_REQUIRED_ASSETS
@@ -126,9 +148,10 @@ make schemas := {"stance_tags_draft202012": true}
 make valid := stance["kungen_validate_stance_semantics"](
     techniques, registry, sources, assets, schemas
 )
-assert(valid[0] == true, "complete stance semantic registry is accepted")
-assert(valid[1]["model_count"] == 3, "exactly three models are reported")
-assert(valid[1]["semantic_tag_count"] == 27, "semantic tag count is reported")
+assert(valid[0] == true, "complete Shotokan learning-overlay registry is accepted")
+assert(valid[1]["model_count"] == 3, "exactly three teaching overlays are reported")
+assert(valid[1]["technique_count"] == 9, "legacy Shotokan stance IDs remain present")
+assert(valid[1]["semantic_tag_count"] == 29, "semantic tag count is reported")
 
 make missing_asset := []
 each asset in assets {
@@ -151,7 +174,7 @@ assert(not stance["kungen_validate_stance_semantics"](
 make missing_model := rest(models)
 assert(not stance["kungen_validate_stance_semantics"](
     techniques, {"models": missing_model, "tags": tags}, sources, assets, schemas
-)[0], "missing stance model is rejected")
+)[0], "missing teaching overlay is rejected")
 
 make bad_rhythm_tags := []
 each tag in tags {
@@ -172,4 +195,13 @@ assert(not stance["kungen_validate_stance_semantics"](
     techniques, {"models": models, "tags": duplicate_tags}, sources, assets, schemas
 )[0], "duplicate semantic IDs and keys are rejected")
 
-emit "KUNGEN_STANCE_SEMANTIC_INTEGRITY_V1:PASS"
+make invalid_role := [
+    merge(models[0], {"doctrine_role": "new_dachi"}),
+    models[1],
+    models[2]
+]
+assert(not stance["kungen_validate_stance_semantics"](
+    techniques, {"models": invalid_role, "tags": tags}, sources, assets, schemas
+)[0], "a triad model cannot be relabelled as a new dachi")
+
+emit "KUNGEN_SHOTOKAN_OVERLAY_INTEGRITY_V1:PASS"
