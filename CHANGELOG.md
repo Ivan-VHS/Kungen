@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Добавлена авторская триада функциональных стоек KUNGEN: Бык, Катана Zero и KAKU; глава объёмом более 50 тысяч символов, 31 смысловой тег, JSON Schema, три записи Kihon и четыре SVG-схемы. Материал помечен как кандидат на очную проверку преподавателем.
+- Добавлена авторская триада функциональных стоек KUNGEN: Бык, Катана Zero и KAKU; глава объёмом более 50 тысяч символов, 32 смысловых тега, JSON Schema, три записи Kihon и четыре SVG-схемы. Материал помечен как кандидат на очную проверку преподавателем.
 
 - Added the local knowledge graph, project-specific learning paths, glossary and offline knowledge CLI; the repository-completeness workflow now validates these contracts.
 
