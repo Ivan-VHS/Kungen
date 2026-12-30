@@ -37,9 +37,7 @@ on:
       - "tools/validate_documentation.py"
       - "data/governance/**"
       - "data/schemas/**"
-      - "data/research/**"
-      - "tools/validate_governance.py"
-      - "tools/validate_research.py"
+      - "tools/contracts/validate_governance.py"
       - "mkdocs.yml"
       - "requirements.txt"
       - ".github/workflows/validate-docs.yml"
@@ -65,7 +63,10 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Validate governance metadata
-        run: python tools/validate_governance.py
+        run: python tools/contracts/validate_governance.py
+
+      - name: Test executable governance contract
+        run: python -m unittest discover -s tests -p test_governance_contract.py -v
 
       - name: Validate repository and documentation inventory
         run: python tools/validate_documentation.py
