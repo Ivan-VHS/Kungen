@@ -1,12 +1,8 @@
-# Kungen — Karate-dō Method Architecture
+# Kungen — System Core
 
 **KUNGEN Okinawan New-School Shotokan** is an authored modern curriculum and digital handbook. It makes no claim of ancient lineage, official JKA/Goju-ryu affiliation or direct succession from a named Okinawan school. Shotokan is the technical and educational backbone; Okinawan context and carefully bounded cross-training are described without false attribution.
 
-**KUNGEN Okinawan New-School Shotokan** is an authored modern synthesis. It does not claim ancient lineage, official JKA or Goju-ryu affiliation, or direct succession from a named Okinawan school. Okinawan culture informs the school's ethos; Shotokan provides the technical and educational backbone. Material from other disciplines may appear only as comparative context or when adapted to a clear karate learning objective; it does not create an independent non-karate programme.
-
-The unifying method emphasizes economical movement, clear structure, efficient effort, controlled distance and repeatable technical standards.
-
-## One coherent curriculum
+## One curriculum graph
 
 ```text
 Kihon → Kata → Bunkai → Kumite → Review
@@ -31,7 +27,7 @@ Kihon → Kata → Bunkai → Kumite → Review
 
 Each technique is one structured record containing accepted term/plain name, purpose, prerequisites, context, movement phases, mechanics, common errors, safety, partner intensity, assessment criteria and provenance. General Japanese terminology keeps its accepted meaning; Kungen-authored terms are labelled as original. Renkei entries reference existing technique records rather than duplicating them.
 
-Shotokan kihon, kata and body mechanics remain the base. The method preserves the established Kungen principles: low and stable movement where the exercise calls for it; economical amplitude; short diagonal steps for positional change; a clear side-line fist action; a direct lead-leg kick connected to controlled support-leg rotation; and combinations informed only by supplementary movement mechanics that have been adapted to a stated karate learning objective and reviewed within the KUNGEN curriculum.
+**Kungen Handbook** is the canonical publication and navigation surface, built from MkDocs content. The Technique Atlas, Kata/Bunkai Library, Renkei Catalogue, lesson sheets and optional practice tools are projections of the same curriculum data. A future desktop/mobile client must consume that data rather than create a second technique database. Practice logs do not alter official curriculum records; assessment sheets support but do not replace instructor judgment.
 
 ## Presentation, safety and review
 
@@ -40,11 +36,7 @@ Use clear diagrams that identify stance, direction, support leg, movement phase 
 ## Invariants
 
 - Shotokan remains the technical and educational backbone.
-- The Kungen method standards govern economy, control and clarity.
-- Safety, consent and progressive intensity govern partner work.
-- Original Kungen terminology is identified as original, not passed off as tradition.
-
-
-## Ivan-VHS portfolio architecture
-
-This repository follows the [Ivan-VHS System Architecture v1](https://github.com/Ivan-VHS/Reaper/blob/main/docs/IVAN_VHS_SYSTEM_ARCHITECTURE_V1.md). Its local layer and ownership map is recorded in [docs/IVAN_VHS_SYSTEM_ARCHITECTURE_V1.md](docs/IVAN_VHS_SYSTEM_ARCHITECTURE_V1.md), with the machine-readable profile at [.vhs/repository-architecture.v1.json](.vhs/repository-architecture.v1.json). These are architecture and path maps, not claims that every planned capability is already implemented.
+- No false lineage, affiliation or historical attribution.
+- Accepted Japanese terminology and original Kungen terms remain distinct.
+- Every authored technique has one canonical, revision-traceable record.
+- Progression is based on controlled, repeatable skill—not catalogue size.
