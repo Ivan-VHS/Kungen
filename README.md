@@ -20,16 +20,23 @@ Kungen is an authored, neo-modern Okinawan Shotokan school and teaching framewor
 - Home-practice guidance, safety and safeguarding.
 - Governance, document control and a roadmap for external recognition.
 
-## Native offline reader
+## Kungen Learning Studio
 
-Launch the native Tk/ttk reader from the repository root:
+Launch the native Tk/ttk application from the repository root:
 
 ~~~bash
 python -m pip install -r requirements.txt
 python kungen_app.py
 ~~~
 
-The reader loads its section tree from `mkdocs.yml`, searches the local `docs/**/*.md` corpus, and stores bookmarks and recent-reading state in the user's local configuration directory. It is read-only: Markdown remains the canonical source and no browser/WebView runtime is used.
+The application has four connected work areas:
+
+- **Overview:** local corpus and study-state summary with direct routes to the core doctrine, learning map, catalogue and journal.
+- **Handbook:** navigation from `mkdocs.yml`, offline full-corpus search, read-only Markdown rendering, bookmarks, recent pages and adjustable text size.
+- **Technique Library:** searchable/filterable projection of `data/technique-catalog.json`, showing each stable ID, terminology, editorial status, language review and practice restrictions.
+- **Study Journal:** local practice notes with date, optional duration and optional technique link; records can be removed or exported to CSV.
+
+Markdown and `data/technique-catalog.json` remain canonical read-only sources. The current technique catalogue contains candidate records; the application does not approve techniques or infer rank, certification, lineage or permission to practice. The journal is a personal study log, not an assessment record. Bookmarks, recent pages and journal entries are stored under the user's local configuration directory. No browser, WebView or network runtime is used.
 
 ## Documentation site
 
