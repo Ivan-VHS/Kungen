@@ -1,9 +1,11 @@
-# Kungen / technique_count
-# Compatibility facade over the shared declarative portfolio metric engine.
-import "../metric_engine.rpr" as metrics
-
+# Kungen / kihon / technique_count
+# Pure Reaper reference contract for karate practice planning, safe home practice and learning records.
+# Accepted integer range: 1..128. Host adapters must supply verified values.
 export craft validate_technique_count(value) {
-    yield metrics["evaluate"]("technique_count", value, 1, 128)
+    when kind(value) != "number" { yield "REJECT_TYPE" }
+    when value % 1 != 0 { yield "REJECT_INTEGER" }
+    when value < 1 or value > 128 { yield "REJECT_RANGE" }
+    yield "ACCEPT"
 }
 
 assert(validate_technique_count(1) == "ACCEPT", "lower boundary must be accepted")

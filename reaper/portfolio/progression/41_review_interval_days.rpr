@@ -1,9 +1,11 @@
-# Kungen / review_interval_days
-# Compatibility facade over the shared declarative portfolio metric engine.
-import "../metric_engine.rpr" as metrics
-
+# Kungen / progression / review_interval_days
+# Pure Reaper reference contract for karate practice planning, safe home practice and learning records.
+# Accepted integer range: 1..90. Host adapters must supply verified values.
 export craft validate_review_interval_days(value) {
-    yield metrics["evaluate"]("review_interval_days", value, 1, 90)
+    when kind(value) != "number" { yield "REJECT_TYPE" }
+    when value % 1 != 0 { yield "REJECT_INTEGER" }
+    when value < 1 or value > 90 { yield "REJECT_RANGE" }
+    yield "ACCEPT"
 }
 
 assert(validate_review_interval_days(1) == "ACCEPT", "lower boundary must be accepted")

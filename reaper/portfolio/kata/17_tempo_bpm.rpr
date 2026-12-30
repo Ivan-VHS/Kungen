@@ -1,9 +1,11 @@
-# Kungen / tempo_bpm
-# Compatibility facade over the shared declarative portfolio metric engine.
-import "../metric_engine.rpr" as metrics
-
+# Kungen / kata / tempo_bpm
+# Pure Reaper reference contract for karate practice planning, safe home practice and learning records.
+# Accepted integer range: 30..180. Host adapters must supply verified values.
 export craft validate_tempo_bpm(value) {
-    yield metrics["evaluate"]("tempo_bpm", value, 30, 180)
+    when kind(value) != "number" { yield "REJECT_TYPE" }
+    when value % 1 != 0 { yield "REJECT_INTEGER" }
+    when value < 30 or value > 180 { yield "REJECT_RANGE" }
+    yield "ACCEPT"
 }
 
 assert(validate_tempo_bpm(30) == "ACCEPT", "lower boundary must be accepted")

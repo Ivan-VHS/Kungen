@@ -1,9 +1,11 @@
-# Kungen / skill_step_count
-# Compatibility facade over the shared declarative portfolio metric engine.
-import "../metric_engine.rpr" as metrics
-
+# Kungen / progression / skill_step_count
+# Pure Reaper reference contract for karate practice planning, safe home practice and learning records.
+# Accepted integer range: 1..1000. Host adapters must supply verified values.
 export craft validate_skill_step_count(value) {
-    yield metrics["evaluate"]("skill_step_count", value, 1, 1000)
+    when kind(value) != "number" { yield "REJECT_TYPE" }
+    when value % 1 != 0 { yield "REJECT_INTEGER" }
+    when value < 1 or value > 1000 { yield "REJECT_RANGE" }
+    yield "ACCEPT"
 }
 
 assert(validate_skill_step_count(1) == "ACCEPT", "lower boundary must be accepted")

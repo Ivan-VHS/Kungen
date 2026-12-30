@@ -1,9 +1,11 @@
-# Kungen / round_seconds
-# Compatibility facade over the shared declarative portfolio metric engine.
-import "../metric_engine.rpr" as metrics
-
+# Kungen / kumite / round_seconds
+# Pure Reaper reference contract for karate practice planning, safe home practice and learning records.
+# Accepted integer range: 1..300. Host adapters must supply verified values.
 export craft validate_round_seconds(value) {
-    yield metrics["evaluate"]("round_seconds", value, 1, 300)
+    when kind(value) != "number" { yield "REJECT_TYPE" }
+    when value % 1 != 0 { yield "REJECT_INTEGER" }
+    when value < 1 or value > 300 { yield "REJECT_RANGE" }
+    yield "ACCEPT"
 }
 
 assert(validate_round_seconds(1) == "ACCEPT", "lower boundary must be accepted")

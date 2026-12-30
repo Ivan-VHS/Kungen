@@ -1,9 +1,11 @@
-# Kungen / practice_blocks
-# Compatibility facade over the shared declarative portfolio metric engine.
-import "../metric_engine.rpr" as metrics
-
+# Kungen / session / practice_blocks
+# Pure Reaper reference contract for karate practice planning, safe home practice and learning records.
+# Accepted integer range: 1..12. Host adapters must supply verified values.
 export craft validate_practice_blocks(value) {
-    yield metrics["evaluate"]("practice_blocks", value, 1, 12)
+    when kind(value) != "number" { yield "REJECT_TYPE" }
+    when value % 1 != 0 { yield "REJECT_INTEGER" }
+    when value < 1 or value > 12 { yield "REJECT_RANGE" }
+    yield "ACCEPT"
 }
 
 assert(validate_practice_blocks(1) == "ACCEPT", "lower boundary must be accepted")

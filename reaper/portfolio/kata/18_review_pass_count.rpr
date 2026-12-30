@@ -1,9 +1,11 @@
-# Kungen / review_pass_count
-# Compatibility facade over the shared declarative portfolio metric engine.
-import "../metric_engine.rpr" as metrics
-
+# Kungen / kata / review_pass_count
+# Pure Reaper reference contract for karate practice planning, safe home practice and learning records.
+# Accepted integer range: 0..100. Host adapters must supply verified values.
 export craft validate_review_pass_count(value) {
-    yield metrics["evaluate"]("review_pass_count", value, 0, 100)
+    when kind(value) != "number" { yield "REJECT_TYPE" }
+    when value % 1 != 0 { yield "REJECT_INTEGER" }
+    when value < 0 or value > 100 { yield "REJECT_RANGE" }
+    yield "ACCEPT"
 }
 
 assert(validate_review_pass_count(0) == "ACCEPT", "lower boundary must be accepted")

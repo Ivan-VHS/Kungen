@@ -1,9 +1,11 @@
-# Kungen / chokehold_home_requests
-# Compatibility facade over the shared declarative portfolio metric engine.
-import "../metric_engine.rpr" as metrics
-
+# Kungen / home_safety / chokehold_home_requests
+# Pure Reaper reference contract for karate practice planning, safe home practice and learning records.
+# Accepted integer range: 0..0. Host adapters must supply verified values.
 export craft validate_chokehold_home_requests(value) {
-    yield metrics["evaluate"]("chokehold_home_requests", value, 0, 0)
+    when kind(value) != "number" { yield "REJECT_TYPE" }
+    when value % 1 != 0 { yield "REJECT_INTEGER" }
+    when value < 0 or value > 0 { yield "REJECT_RANGE" }
+    yield "ACCEPT"
 }
 
 assert(validate_chokehold_home_requests(0) == "ACCEPT", "lower boundary must be accepted")

@@ -1,9 +1,11 @@
-# Kungen / repeat_quality_score
-# Compatibility facade over the shared declarative portfolio metric engine.
-import "../metric_engine.rpr" as metrics
-
+# Kungen / progression / repeat_quality_score
+# Pure Reaper reference contract for karate practice planning, safe home practice and learning records.
+# Accepted integer range: 0..100. Host adapters must supply verified values.
 export craft validate_repeat_quality_score(value) {
-    yield metrics["evaluate"]("repeat_quality_score", value, 0, 100)
+    when kind(value) != "number" { yield "REJECT_TYPE" }
+    when value % 1 != 0 { yield "REJECT_INTEGER" }
+    when value < 0 or value > 100 { yield "REJECT_RANGE" }
+    yield "ACCEPT"
 }
 
 assert(validate_repeat_quality_score(0) == "ACCEPT", "lower boundary must be accepted")

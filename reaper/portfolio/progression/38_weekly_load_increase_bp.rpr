@@ -1,9 +1,11 @@
-# Kungen / weekly_load_increase_bp
-# Compatibility facade over the shared declarative portfolio metric engine.
-import "../metric_engine.rpr" as metrics
-
+# Kungen / progression / weekly_load_increase_bp
+# Pure Reaper reference contract for karate practice planning, safe home practice and learning records.
+# Accepted integer range: 0..2000. Host adapters must supply verified values.
 export craft validate_weekly_load_increase_bp(value) {
-    yield metrics["evaluate"]("weekly_load_increase_bp", value, 0, 2000)
+    when kind(value) != "number" { yield "REJECT_TYPE" }
+    when value % 1 != 0 { yield "REJECT_INTEGER" }
+    when value < 0 or value > 2000 { yield "REJECT_RANGE" }
+    yield "ACCEPT"
 }
 
 assert(validate_weekly_load_increase_bp(0) == "ACCEPT", "lower boundary must be accepted")

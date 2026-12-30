@@ -1,9 +1,11 @@
-# Kungen / stance_hold_seconds
-# Compatibility facade over the shared declarative portfolio metric engine.
-import "../metric_engine.rpr" as metrics
-
+# Kungen / kihon / stance_hold_seconds
+# Pure Reaper reference contract for karate practice planning, safe home practice and learning records.
+# Accepted integer range: 1..120. Host adapters must supply verified values.
 export craft validate_stance_hold_seconds(value) {
-    yield metrics["evaluate"]("stance_hold_seconds", value, 1, 120)
+    when kind(value) != "number" { yield "REJECT_TYPE" }
+    when value % 1 != 0 { yield "REJECT_INTEGER" }
+    when value < 1 or value > 120 { yield "REJECT_RANGE" }
+    yield "ACCEPT"
 }
 
 assert(validate_stance_hold_seconds(1) == "ACCEPT", "lower boundary must be accepted")
