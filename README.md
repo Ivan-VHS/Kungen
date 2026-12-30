@@ -13,6 +13,7 @@ KUNGEN does not claim ancient lineage, uninterrupted succession, JKA affiliation
 ## Handbook
 
 - Official [KUNGEN Karate Style Standard](docs/method/kungen-karate-style-standard.md).
+- Machine-readable [style profile](data/karate/style-profile.v1.json) and [profile schema](data/schemas/karate-style-profile.schema.json).
 - [Karate core syllabus](docs/curriculum/karate-core-syllabus.md).
 - Technique catalogue, kata, bunkai and Renkei.
 - Maai, footwork, movement, kumite and assessment.
@@ -36,6 +37,8 @@ The read-only Tk/ttk reader loads its section tree from `mkdocs.yml` and searche
 python -m pip install -r requirements.txt
 mkdocs serve
 mkdocs build --strict
+python tools/validate_karate_scope.py
+python tools/validate_technique_catalogues.py
 ```
 
 ## Status
