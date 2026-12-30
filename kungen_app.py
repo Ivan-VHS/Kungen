@@ -479,10 +479,9 @@ class KungenReader(tk.Tk):
         self._render_markdown(welcome)
 
     def _focus_search(self) -> None:
-        for child in self.winfo_children():
-            pass
         self.query.set("")
-        self.focus_set()
+        self.search_entry.focus_set()
+        self.search_entry.selection_range(0, "end")
 
     def on_close(self) -> None:
         save_state(self.state)
