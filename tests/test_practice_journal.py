@@ -108,7 +108,7 @@ class PracticeJournalTests(unittest.TestCase):
             load_sessions(self.store)
 
     def test_invalid_utf8_is_reported_as_a_store_error(self):
-        self.store.write_bytes(b"\\xff\\xfe\\xfa")
+        self.store.write_bytes(b"\xff\xfe\xfa")
         with self.assertRaisesRegex(ValueError, "valid UTF-8"):
             load_sessions(self.store)
 
