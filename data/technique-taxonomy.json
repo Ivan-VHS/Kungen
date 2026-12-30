@@ -113,6 +113,29 @@
         "kuzushi"
       ],
       "access": "instructor_only_mats"
+    },
+    {
+      "id": "KUN-RC",
+      "key": "recovery_control",
+      "name_ru": "Восстановление и контроль завершения движения",
+      "includes": [
+        "controlled_stop",
+        "posture_recovery",
+        "breathing_reset",
+        "visual_reorientation",
+        "return_to_start"
+      ]
+    },
+    {
+      "id": "KUN-RH",
+      "key": "rhythm_study",
+      "name_ru": "Ритм, темп и управляемые паузы",
+      "includes": [
+        "tempo_control",
+        "pause",
+        "signal_response",
+        "phase_transition"
+      ]
     }
   ],
   "curriculum_layers": [

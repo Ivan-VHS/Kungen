@@ -48,7 +48,7 @@
         "properties": {
           "id": {
             "type": "string",
-            "pattern": "^KUN-(ST|TS|UC|UK|GR|MV|MO|RH)-[0-9]{3}$"
+            "pattern": "^KUN-(ST|TS|UC|UK|GR|MV|MO|RC|RH)-[0-9]{3}$"
           },
           "category": {
             "enum": [
@@ -62,6 +62,7 @@
               "grappling-principle",
               "falling",
               "throw-category",
+              "recovery-control",
               "rhythm-study"
             ]
           },
@@ -74,8 +75,7 @@
               "string",
               "null"
             ],
-            "minLength": 1,
-            "description": "Null is used when an authored study intentionally has no Japanese term."
+            "minLength": 1
           },
           "practice": {
             "enum": [
