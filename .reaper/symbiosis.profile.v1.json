@@ -6,7 +6,7 @@
     "full_name": "Ivan-VHS/Kungen",
     "project_name": "KUNGEN"
   },
-  "role": "Okinawan New-School Shotokan methodology, school and digital textbook",
+  "role": "Authorial karate school and karate-only technical handbook with Okinawan historical context and a Shotokan-derived curriculum",
   "language_surfaces": [
     {
       "name": "KUNGEN method records",
@@ -23,18 +23,20 @@
   ],
   "domain": {
     "id": "kungen-karate-methodology",
-    "summary": "Authorial curriculum with an explicit separation of historical sources and school-specific synthesis."
+    "summary": "Karate-only authorial curriculum with explicit separation of historical Okinawan and Shotokan context, established karate terminology and KUNGEN-authored teaching methods."
   },
   "language_to_repository": {
     "status": "implemented",
     "contracts": [
       {
         "id": "kungen.core-method.v1",
-        "summary": "Preserve the declared roles and hierarchy of Kihon, Kata, Kumite and Feathers in methodology records.",
+        "summary": "Preserve the karate-only hierarchy of Kihon, Kata, Bunkai, Renkei, Maai/Taisabaki, Kumite and Shinsa; external martial arts remain outside the active curriculum.",
         "binding": "methodology-records",
         "maturity": "implemented",
         "evidence": [
-          "README.md"
+          "README.md",
+          "docs/method/kungen-karate-style-standard.md",
+          "data/karate/style-profile.v1.json"
         ]
       }
     ]
