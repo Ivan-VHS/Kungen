@@ -27,11 +27,11 @@ theme:
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
       primary: black
-      accent: amber
+      accent: yellow
     - media: "(prefers-color-scheme: light)"
       scheme: default
       primary: black
-      accent: amber
+      accent: yellow
 
 plugins:
   - search:
@@ -52,7 +52,8 @@ markdown_extensions:
 
 extra_css:
   - assets/css/kungen.css
-  - assets/css/ivhs-visual-unification-2027.css
+  - assets/css/kungen-editorial-polish.css
+  - assets/css/portfolio-polish-2027.css
 extra:
   generator: false
 
