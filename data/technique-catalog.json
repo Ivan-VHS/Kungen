@@ -2,7 +2,7 @@
   "schema_version": 1,
   "system": "Kungen",
   "status": "draft-catalog",
-  "editorial_note": "Все записи — кандидаты номенклатуры. Новые 148 элементов Low Transition Study представляют авторские бесконтактные учебные вариации видимых мотивов эскиза, а не 148 подтверждённых исторических боевых техник. Требуется очная преподавательская проверка названий, формы и допуска.",
+  "editorial_note": "Все записи — кандидаты номенклатуры. Новые 148 элементов Low Transition Study представляют авторские бесконтактные учебные вариации видимых мотивов эскиза, а не 148 подтверждённых исторических боевых техник. Требуется очная преподавательская проверка названий, формы и допуска. Редакция 1.1.0 добавляет 21 кандидата базового словаря: новые положения стоп, варианты tsuki/uchi/uke и уточнённые семейства geri. Все добавления остаются кандидатами до терминологической и очной технической проверки.",
   "principles": [
     "individual_technique_before_combination",
     "broad_technique_catalogue",
@@ -1753,6 +1753,218 @@
       "status": "candidate",
       "language_status": "authorial_kungen_name_no_japanese_claim",
       "note": "Стопы ставятся мягко, без ударного шага."
+    },
+    {
+      "id": "KUN-ST-007",
+      "category": "stance",
+      "name_ru": "Открытая естественная стойка",
+      "term": "hachiji-dachi",
+      "practice": "instructor_review",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Удобная открытая постановка стоп; ширина и разворот индивидуальны."
+    },
+    {
+      "id": "KUN-ST-008",
+      "category": "stance",
+      "name_ru": "Параллельная стойка",
+      "term": "heiko-dachi",
+      "practice": "instructor_review",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Параллельная постановка стоп; не фиксировать ширину как универсальную."
+    },
+    {
+      "id": "KUN-ST-009",
+      "category": "ready-position",
+      "name_ru": "Естественное положение тела",
+      "term": "shizentai",
+      "practice": "solo_safe_low_amplitude",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Нейтральное естественное положение; не отдельный разряд и не глубокая стойка."
+    },
+    {
+      "id": "KUN-TS-004",
+      "category": "hand-technique",
+      "name_ru": "Прямой удар из исходного положения",
+      "term": "choku-zuki",
+      "practice": "solo_non_contact_after_instruction",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Кандидат базовой номенклатуры; траектория и положение кисти проверяются преподавателем."
+    },
+    {
+      "id": "KUN-TS-005",
+      "category": "hand-technique",
+      "name_ru": "Восходящая форма прямого удара",
+      "term": "age-zuki",
+      "practice": "instructor_review",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Дополнительная форма; не обязательный элемент начального курса."
+    },
+    {
+      "id": "KUN-TS-006",
+      "category": "hand-technique",
+      "name_ru": "Короткая обратная форма кулака",
+      "term": "ura-zuki",
+      "practice": "instructor_review",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Дополнительная форма; только бесконтактное знакомство после постановки."
+    },
+    {
+      "id": "KUN-TS-007",
+      "category": "hand-technique",
+      "name_ru": "Круговая форма удара кулаком",
+      "term": "mawashi-zuki",
+      "practice": "instructor_review",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Вариант зависит от школы; терминологию и фазу сверить очно."
+    },
+    {
+      "id": "KUN-UC-004",
+      "category": "striking-technique",
+      "name_ru": "Форма основания ладони",
+      "term": "teisho-uchi",
+      "practice": "instructor_review",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Кандидат номенклатуры; без контакта с человеком или твёрдой поверхностью."
+    },
+    {
+      "id": "KUN-UC-005",
+      "category": "striking-technique",
+      "name_ru": "Форма молота",
+      "term": "tettsui-uchi",
+      "practice": "instructor_review",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Кандидат номенклатуры; бесконтактный разбор и очная постановка."
+    },
+    {
+      "id": "KUN-UC-006",
+      "category": "striking-technique",
+      "name_ru": "Форма внутреннего ребра ладони",
+      "term": "haito-uchi",
+      "practice": "instructor_only",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Специализированная форма; только инструкторская проверка и бесконтактное изучение."
+    },
+    {
+      "id": "KUN-UC-007",
+      "category": "striking-technique",
+      "name_ru": "Специализированная форма вытянутых пальцев",
+      "term": "nukite",
+      "practice": "instructor_only",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Теоретическая запись; не практиковать на человеке, предметах или твёрдой поверхности."
+    },
+    {
+      "id": "KUN-UK-006",
+      "category": "defense",
+      "name_ru": "Защитная форма ребром ладони",
+      "term": "shuto-uke",
+      "practice": "instructor_review",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Контекст и геометрия зависят от принятой линии обучения."
+    },
+    {
+      "id": "KUN-UK-007",
+      "category": "defense",
+      "name_ru": "Усиленная двуручная защитная форма",
+      "term": "morote-uke",
+      "practice": "instructor_review",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Проверить положение плеч и смысл формы в конкретном kata."
+    },
+    {
+      "id": "KUN-UK-008",
+      "category": "defense",
+      "name_ru": "Перекрёстная защитная форма",
+      "term": "juji-uke",
+      "practice": "instructor_review",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Сначала медленное бесконтактное знакомство; не создавать болезненное давление."
+    },
+    {
+      "id": "KUN-UK-009",
+      "category": "defense",
+      "name_ru": "Мягкое перенаправляющее действие",
+      "term": "nagashi-uke",
+      "practice": "instructor_review",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Не обещает универсальной защиты; функция определяется контекстом."
+    },
+    {
+      "id": "KUN-UK-010",
+      "category": "defense",
+      "name_ru": "Крюкообразная защитная форма",
+      "term": "kake-uke",
+      "practice": "instructor_only",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Контактные варианты не входят в самостоятельную практику."
+    },
+    {
+      "id": "KUN-GR-006",
+      "category": "kick",
+      "name_ru": "Прямой хлёсткий вариант удара ногой",
+      "term": "mae-geri-keage",
+      "practice": "instructor_review",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Низкая удобная амплитуда; сборка и возврат важнее высоты."
+    },
+    {
+      "id": "KUN-GR-007",
+      "category": "kick",
+      "name_ru": "Прямой толчковый вариант удара ногой",
+      "term": "mae-geri-kekomi",
+      "practice": "instructor_only",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Только после индивидуальной очной постановки; без контактной нагрузки."
+    },
+    {
+      "id": "KUN-GR-008",
+      "category": "kick",
+      "name_ru": "Боковой хлёсткий вариант удара ногой",
+      "term": "yoko-geri-keage",
+      "practice": "instructor_only",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Требует проверки опоры, колена и свободного пространства."
+    },
+    {
+      "id": "KUN-GR-009",
+      "category": "kick",
+      "name_ru": "Боковой толчковый вариант удара ногой",
+      "term": "yoko-geri-kekomi",
+      "practice": "instructor_only",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Продвинутый инструкторский кандидат; не домашний элемент."
+    },
+    {
+      "id": "KUN-GR-010",
+      "category": "kick",
+      "name_ru": "Полумесяцовая траектория ноги",
+      "term": "mikazuki-geri",
+      "practice": "instructor_only",
+      "status": "candidate",
+      "language_status": "requires_lineage_review",
+      "note": "Специализированная координация; не форсировать амплитуду и вращение."
     }
-  ]
+  ],
+  "catalog_revision": "1.1.0",
+  "updated_at": "2026-12-30"
 }

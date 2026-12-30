@@ -80,6 +80,7 @@ nav:
       - Полная методология Kungen: method/core-methodology.md
       - Архитектура системы: method/architecture.md
       - Каталог одиночных техник: method/technique-library.md
+      - Полный атлас движений, стоек и ударной базы: method/kungen-movement-atlas.md
       - Единый стандарт Kihon и Renkei: method/technique-system.md
       - Визуальный атлас техники и связок: method/visual-technique-atlas.md
       - Ката и bunkai: method/kata-and-bunkai.md
@@ -128,6 +129,7 @@ nav:
       - Управление изменениями: governance/change-control.md
       - Каркас правил соревнований: rules/competition-framework.md
       - Безопасность и safeguarding: safety/safeguarding.md
+      - Конституция возможностей человека KUNGEN: safety/human-capability-constitution.md
       - Компетенции инструкторов и судей: education/competency-framework.md
   - Спортивный контур — проект внутренних пилотов:
       - Обзор и ограничения допуска: sport/index.md

@@ -1,0 +1,308 @@
+{
+  "schema": "kungen.foundation-curriculum.v1",
+  "version": "1.0.0",
+  "repository": "Ivan-VHS/Kungen",
+  "title": "KUNGEN Foundation Movement Map",
+  "status": "curriculum-candidate",
+  "source_of_truth": "data/technique-catalog.json",
+  "human_capability_policy": "docs/safety/human-capability-constitution.md",
+  "editorial_note": "This file maps the existing technique catalogue to three KUNGEN pedagogical profiles and staged learning. It is not a second technique database, a lineage claim, medical guidance or instructor certification.",
+  "profiles": [
+    {
+      "id": "BUFFALO",
+      "name": "Buffalo / Опора",
+      "focus": "stable base, balance, comfortable stance, controlled weight transfer and recovery",
+      "principle": "A stable position must remain breathable and easy to exit; width and depth are individual.",
+      "technique_ids": [
+        "KUN-ST-003",
+        "KUN-ST-004",
+        "KUN-ST-005",
+        "KUN-ST-006",
+        "KUN-ST-007",
+        "KUN-ST-008",
+        "KUN-MV-001",
+        "KUN-MV-002",
+        "KUN-FW-001",
+        "KUN-FW-002",
+        "KUN-FW-003",
+        "KUN-FW-004",
+        "KUN-RC-001",
+        "KUN-RC-003"
+      ],
+      "disallowed_interpretations": [
+        "maximal stance depth",
+        "forcing a painful stretch",
+        "using body mass to pressure a partner"
+      ]
+    },
+    {
+      "id": "ZERO-LINE",
+      "name": "Zero-Line / Точность",
+      "reference_note": "A user-requested shorthand inspired by the ideas of precision, timing and a clean line; no game characters, weapons, stunts or copied franchise imagery are part of KUNGEN.",
+      "focus": "economical trajectory, timing, clear stop and controlled return",
+      "principle": "One clear action is more useful than speed without control.",
+      "technique_ids": [
+        "KUN-TS-001",
+        "KUN-TS-002",
+        "KUN-TS-003",
+        "KUN-TS-004",
+        "KUN-UK-001",
+        "KUN-UK-002",
+        "KUN-UK-003",
+        "KUN-UK-004",
+        "KUN-MV-001",
+        "KUN-MV-002",
+        "KUN-MV-003",
+        "KUN-FW-005",
+        "KUN-FW-006",
+        "KUN-RH-002",
+        "KUN-RC-011"
+      ],
+      "disallowed_interpretations": [
+        "weapon imitation",
+        "maximum speed as a beginner target",
+        "contact testing on a person"
+      ]
+    },
+    {
+      "id": "EXECUTIVE-STEWARD",
+      "name": "Executive Steward / Дисциплина и служение",
+      "focus": "etiquette, clear readiness, consent, care for a partner and clean termination",
+      "principle": "The practitioner can follow an agreed protocol and can also say no or stop.",
+      "technique_ids": [
+        "KUN-ST-001",
+        "KUN-ST-002",
+        "KUN-ST-009",
+        "KUN-MV-003",
+        "KUN-RC-009",
+        "KUN-RC-013",
+        "KUN-RC-015"
+      ],
+      "disallowed_interpretations": [
+        "obedience without consent",
+        "rank or status claims",
+        "silencing discomfort or a stop request"
+      ]
+    }
+  ],
+  "foundation_groups": [
+    {
+      "id": "dachi-and-readiness",
+      "title": "Natural posture and basic stances",
+      "catalogue_categories": [
+        "stance",
+        "ready-position"
+      ],
+      "primary_ids": [
+        "KUN-ST-001",
+        "KUN-ST-002",
+        "KUN-ST-003",
+        "KUN-ST-004",
+        "KUN-ST-005",
+        "KUN-ST-006",
+        "KUN-ST-007",
+        "KUN-ST-008",
+        "KUN-ST-009"
+      ]
+    },
+    {
+      "id": "tsuki",
+      "title": "Straight and supplementary hand techniques",
+      "catalogue_categories": [
+        "hand-technique"
+      ]
+    },
+    {
+      "id": "uchi",
+      "title": "Other hand striking forms",
+      "catalogue_categories": [
+        "striking-technique"
+      ]
+    },
+    {
+      "id": "uke",
+      "title": "Receiving, redirecting and protective actions",
+      "catalogue_categories": [
+        "defense",
+        "guard-frame-study"
+      ]
+    },
+    {
+      "id": "geri",
+      "title": "Kicking families and knee chamber",
+      "catalogue_categories": [
+        "kick",
+        "knee-chamber"
+      ]
+    },
+    {
+      "id": "ashi-sabaki",
+      "title": "Footwork and body movement",
+      "catalogue_categories": [
+        "movement",
+        "movement-transition",
+        "footwork-transition",
+        "pivot-transition",
+        "level-transition",
+        "low-position-recovery",
+        "level-rhythm"
+      ]
+    },
+    {
+      "id": "coordination",
+      "title": "Coordination, rhythm and recovery",
+      "catalogue_categories": [
+        "coordination-study",
+        "recovery-control",
+        "rhythm-study"
+      ]
+    },
+    {
+      "id": "distance-and-attention",
+      "title": "Maai, timing and zanshin",
+      "catalogue_categories": [
+        "distance"
+      ]
+    },
+    {
+      "id": "partner-only",
+      "title": "Instructor-supervised partner foundations",
+      "catalogue_categories": [
+        "grappling-principle",
+        "falling",
+        "throw-category"
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "stage": 0,
+      "id": "human-safety",
+      "title": "Human capability and stop rights",
+      "required_reading": [
+        "docs/safety/human-capability-constitution.md",
+        "docs/safety/safeguarding.md"
+      ],
+      "gate": "Participant understands adaptation, consent and stop signals."
+    },
+    {
+      "stage": 1,
+      "id": "rei-and-ready",
+      "title": "Rei, shizentai and yoi",
+      "technique_ids": [
+        "KUN-ST-001",
+        "KUN-ST-002",
+        "KUN-ST-009"
+      ],
+      "gate": "Natural position and readiness without forced posture."
+    },
+    {
+      "stage": 2,
+      "id": "dachi",
+      "title": "Dachi foundation",
+      "technique_ids": [
+        "KUN-ST-003",
+        "KUN-ST-004",
+        "KUN-ST-005",
+        "KUN-ST-006",
+        "KUN-ST-007",
+        "KUN-ST-008"
+      ],
+      "gate": "Instructor-reviewed stance that can be exited comfortably."
+    },
+    {
+      "stage": 3,
+      "id": "kamae-and-uke",
+      "title": "Kamae and defensive forms",
+      "catalogue_categories": [
+        "defense",
+        "guard-frame-study"
+      ],
+      "gate": "Clear posture, free breathing, preserved visual awareness and controlled return."
+    },
+    {
+      "stage": 4,
+      "id": "tsuki-and-uchi",
+      "title": "Hand technique families",
+      "catalogue_categories": [
+        "hand-technique",
+        "striking-technique"
+      ],
+      "gate": "No impact testing; terms and movement reviewed in person."
+    },
+    {
+      "stage": 5,
+      "id": "geri",
+      "title": "Kicking and chamber",
+      "catalogue_categories": [
+        "kick",
+        "knee-chamber"
+      ],
+      "gate": "Low comfortable amplitude, stable support and controlled foot return."
+    },
+    {
+      "stage": 6,
+      "id": "movement",
+      "title": "Ashi-sabaki and tai-sabaki",
+      "catalogue_categories": [
+        "movement",
+        "footwork-transition",
+        "pivot-transition",
+        "level-transition"
+      ],
+      "gate": "No crossed-foot instability or forced rotation on a fixed foot."
+    },
+    {
+      "stage": 7,
+      "id": "timing",
+      "title": "Maai, rhythm and zanshin",
+      "catalogue_categories": [
+        "distance",
+        "rhythm-study",
+        "recovery-control"
+      ],
+      "gate": "Participant can pause and stop immediately."
+    },
+    {
+      "stage": 8,
+      "id": "kata-bunkai",
+      "title": "Kata and contextual study",
+      "required_reading": [
+        "docs/method/kata-and-bunkai.md"
+      ],
+      "gate": "Historical source, authored interpretation and variant are distinguished."
+    },
+    {
+      "stage": 9,
+      "id": "kumite",
+      "title": "Consensual partner study",
+      "required_reading": [
+        "docs/method/kumite.md",
+        "docs/safety/safeguarding.md"
+      ],
+      "gate": "Instructor supervision, suitable venue, clear rules and affirmative consent."
+    },
+    {
+      "stage": 10,
+      "id": "specialist",
+      "title": "Throws, falls and specialist topics",
+      "catalogue_categories": [
+        "grappling-principle",
+        "falling",
+        "throw-category"
+      ],
+      "gate": "Instructor-only; never home practice."
+    }
+  ],
+  "illustration_assets": [
+    "docs/assets/illustrations/kungen-dachi-foundation.svg",
+    "docs/assets/editorial/kungen-three-movement-profiles.svg",
+    "docs/assets/illustrations/karate-athlete-atlas.svg",
+    "docs/assets/illustrations/karateka-poses.svg"
+  ],
+  "completion_policy": {
+    "editorial": "The foundational vocabulary, movement families, profiles, references and illustrations are mapped.",
+    "technical": "All technique entries remain candidates until qualified instructor review; CI cannot certify a movement or lineage.",
+    "human": "No profile or progression step overrides the human capability constitution."
+  }
+}

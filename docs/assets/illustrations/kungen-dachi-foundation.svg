@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1080" role="img" aria-labelledby="title desc">
+<title id="title">KUNGEN — базовые стойки, схема положения стоп</title>
+<desc id="desc">Девять схем сверху: shizentai, heisoku-dachi, musubi-dachi, hachiji-dachi, heiko-dachi, zenkutsu-dachi, kokutsu-dachi, kiba-dachi and neko-ashi-dachi. The diagrams show foot placement only, not joint angles or fixed weight percentages.</desc>
+<defs>
+  <g id="foot">
+    <path d="M-28 8 C-31 -8 -28 -44 -23 -72 C-20 -91 -15 -110 -7 -116 Q0 -121 7 -116 C15 -110 20 -91 23 -72 C28 -44 31 -8 28 8 Q20 18 0 20 Q-20 18 -28 8Z" fill="#F6F5F2" stroke="#3A2454" stroke-width="4"/>
+    <path d="M-15 -82 Q0 -90 15 -82 M-18 -63 Q0 -70 18 -63" fill="none" stroke="#A6A5AE" stroke-width="2"/>
+    <circle cx="-9" cy="-101" r="2.5" fill="#66656F"/><circle cx="0" cy="-105" r="2.5" fill="#66656F"/><circle cx="9" cy="-101" r="2.5" fill="#66656F"/>
+  </g>
+  <g id="panel">
+    <rect x="0" y="0" width="420" height="300" rx="14" fill="#F6F5F2" stroke="#D8D7DE" stroke-width="2"/>
+    <path d="M22 58 H398" stroke="#D8D7DE" stroke-width="2"/>
+  </g>
+  <g id="frontArrow" fill="none" stroke="#66656F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 25 V-12 M-8 -3 L0 -12 L8 -3"/>
+  </g>
+</defs>
+<rect width="1440" height="1080" fill="#EEECEF"/>
+<text x="54" y="62" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="4" fill="#66656F">KUNGEN / KIHON FOUNDATION</text>
+<text x="54" y="118" font-family="Arial Black,Arial,sans-serif" font-size="46" fill="#111116">DACHI / BASIC STANCES</text>
+<text x="1385" y="115" text-anchor="end" font-family="monospace" font-size="13" fill="#66656F">TOP VIEW · FOOT PLACEMENT ONLY</text>
+<!-- Row 1 -->
+<g transform="translate(48 155)"><use href="#panel"/><text x="22" y="39" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#3A2454">01 / SHIZENTAI</text><text x="398" y="39" text-anchor="end" font-family="monospace" font-size="12" fill="#66656F">NATURAL</text><g transform="translate(210 205)"><use href="#foot" transform="translate(-34 0) scale(.82 1)"/><use href="#foot" transform="translate(34 0) scale(.82 1)"/><use href="#frontArrow" transform="translate(0 -52)"/></g><text x="22" y="275" font-family="Arial,sans-serif" font-size="13" fill="#66656F">Естественное положение; не фиксированный норматив.</text></g>
+<g transform="translate(510 155)"><use href="#panel"/><text x="22" y="39" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#3A2454">02 / HEISOKU-DACHI</text><g transform="translate(210 205)"><use href="#foot" transform="translate(-18 0) scale(.72 1)"/><use href="#foot" transform="translate(18 0) scale(.72 1)"/><use href="#frontArrow" transform="translate(0 -52)"/></g><text x="22" y="275" font-family="Arial,sans-serif" font-size="13" fill="#66656F">Стопы рядом; положение без сжатия суставов.</text></g>
+<g transform="translate(972 155)"><use href="#panel"/><text x="22" y="39" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#3A2454">03 / MUSUBI-DACHI</text><g transform="translate(210 205)"><use href="#foot" transform="translate(-18 0) rotate(-12) scale(.72 1)"/><use href="#foot" transform="translate(18 0) rotate(12) scale(.72 1)"/><use href="#frontArrow" transform="translate(0 -52)"/></g><text x="22" y="275" font-family="Arial,sans-serif" font-size="13" fill="#66656F">Пятки рядом; разворот носков мягкий.</text></g>
+<!-- Row 2 -->
+<g transform="translate(48 485)"><use href="#panel"/><text x="22" y="39" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#3A2454">04 / HACHIJI-DACHI</text><g transform="translate(210 205)"><use href="#foot" transform="translate(-78 0) rotate(-14)"/><use href="#foot" transform="translate(78 0) rotate(14)"/><use href="#frontArrow" transform="translate(0 -52)"/></g><text x="22" y="275" font-family="Arial,sans-serif" font-size="13" fill="#66656F">Удобная открытая база, без форсирования.</text></g>
+<g transform="translate(510 485)"><use href="#panel"/><text x="22" y="39" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#3A2454">05 / HEIKO-DACHI</text><g transform="translate(210 205)"><use href="#foot" transform="translate(-78 0)"/><use href="#foot" transform="translate(78 0)"/><use href="#frontArrow" transform="translate(0 -52)"/></g><text x="22" y="275" font-family="Arial,sans-serif" font-size="13" fill="#66656F">Параллельная постановка, естественная ширина.</text></g>
+<g transform="translate(972 485)"><use href="#panel"/><text x="22" y="39" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#3A2454">06 / ZENKUTSU-DACHI</text><g transform="translate(210 205)"><use href="#foot" transform="translate(-74 -40)"/><use href="#foot" transform="translate(64 55) rotate(8)"/><use href="#frontArrow" transform="translate(-74 -90)"/></g><text x="22" y="275" font-family="Arial,sans-serif" font-size="13" fill="#66656F">Передняя линия; длина стойки индивидуальна.</text></g>
+<!-- Row 3 -->
+<g transform="translate(48 815)"><use href="#panel"/><text x="22" y="39" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#3A2454">07 / KOKUTSU-DACHI</text><g transform="translate(210 205)"><use href="#foot" transform="translate(-64 -45) rotate(8)"/><use href="#foot" transform="translate(74 45) rotate(-7)"/><use href="#frontArrow" transform="translate(-64 -95)"/></g><text x="22" y="275" font-family="Arial,sans-serif" font-size="13" fill="#66656F">Задняя линия; распределение веса не задано схемой.</text></g>
+<g transform="translate(510 815)"><use href="#panel"/><text x="22" y="39" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#3A2454">08 / KIBA-DACHI</text><g transform="translate(210 205)"><use href="#foot" transform="translate(-122 0)"/><use href="#foot" transform="translate(122 0)"/><use href="#frontArrow" transform="translate(0 -52)"/></g><text x="22" y="275" font-family="Arial,sans-serif" font-size="13" fill="#66656F">Широкая боковая база; глубину не форсировать.</text></g>
+<g transform="translate(972 815)"><use href="#panel"/><text x="22" y="39" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#3A2454">09 / NEKO-ASHI-DACHI</text><g transform="translate(210 205)"><use href="#foot" transform="translate(-50 -35) scale(.72 1)"/><use href="#foot" transform="translate(55 48) rotate(8)"/><use href="#frontArrow" transform="translate(-50 -82)"/></g><text x="22" y="275" font-family="Arial,sans-serif" font-size="13" fill="#66656F">Схема стоп не показывает распределение массы.</text></g>
+<text x="54" y="1057" font-family="Arial,sans-serif" font-size="13" fill="#66656F">Схема справочная: углы, ширина, глубина и нагрузка адаптируются очно под человека и принятую линию обучения.</text>
+</svg>
