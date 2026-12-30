@@ -5,9 +5,11 @@ provides a native Tk/ttk reader; it does not render a website or start a server.
 """
 from __future__ import annotations
 
+import csv
 import json
 import re
 import tkinter as tk
+from datetime import date, datetime
 from pathlib import Path
 from tkinter import filedialog, messagebox, ttk
 from typing import Any
@@ -22,6 +24,40 @@ ROOT = Path(__file__).resolve().parent
 DOCS_ROOT = (ROOT / "docs").resolve()
 STATE_ROOT = Path.home() / ".config" / "kungen"
 STATE_PATH = STATE_ROOT / "reader-state.v1.json"
+TECHNIQUE_CATALOG_PATH = ROOT / "data" / "technique-catalog.json"
+JOURNAL_LIMIT = 500
+
+CATEGORY_LABELS = {
+    "stance": "Стойки",
+    "hand-technique": "Удары руками",
+    "striking-technique": "Ударные действия",
+    "defense": "Защита",
+    "kick": "Удары ногами",
+    "movement": "Перемещения",
+    "distance": "Дистанция",
+    "grappling-principle": "Принципы борьбы",
+    "falling": "Падения",
+    "throw-category": "Бросковые категории",
+    "movement-transition": "Переходы движения",
+    "guard-frame-study": "Этюды защитной рамки",
+    "knee-chamber": "Положение колена",
+    "pivot-transition": "Поворотные переходы",
+    "low-position-recovery": "Возврат из низкого положения",
+    "level-rhythm": "Ритм уровней",
+    "footwork-transition": "Переходы работы ног",
+    "level-transition": "Переходы уровня",
+    "coordination-study": "Координационные этюды",
+    "recovery-control": "Контроль восстановления",
+    "rhythm-study": "Ритмические этюды",
+}
+
+PRACTICE_LABELS = {
+    "instructor_review": "Очная проверка преподавателем",
+    "solo_non_contact_after_instruction": "Самостоятельно только бесконтактно и после обучения",
+    "instructor_only": "Только под руководством преподавателя",
+    "solo_safe_low_amplitude": "Самостоятельно, безопасная малая амплитуда",
+    "theory_and_instructor": "Теория и занятия с преподавателем",
+}
 
 def load_reader_palette() -> dict[str, str]:
     """Load the native reader palette from Kungen's canonical brand tokens."""
@@ -133,21 +169,75 @@ def all_markdown_pages() -> list[Path]:
     return sorted(path for path in DOCS_ROOT.rglob("*.md") if _inside_docs(path.relative_to(DOCS_ROOT).as_posix()))
 
 
+def load_technique_catalog(path: Path | None = None) -> list[dict[str, Any]]:
+    """Load the canonical technique catalogue without promoting candidate entries."""
+    catalog_path = path or TECHNIQUE_CATALOG_PATH
+    try:
+        payload = json.loads(catalog_path.read_text(encoding="utf-8"))
+    except (OSError, UnicodeError, json.JSONDecodeError) as exc:
+        raise RuntimeError(f"Kungen technique catalogue could not be loaded: {catalog_path}") from exc
+
+    if not isinstance(payload, dict) or payload.get("schema_version") != 1:
+        raise RuntimeError("Kungen technique catalogue has an unsupported schema version.")
+    if payload.get("system") != "Kungen" or not isinstance(payload.get("items"), list):
+        raise RuntimeError("Kungen technique catalogue has an invalid root contract.")
+
+    required = ("id", "category", "name_ru", "practice", "status", "language_status", "note")
+    seen: set[str] = set()
+    items: list[dict[str, Any]] = []
+    for index, raw in enumerate(payload["items"]):
+        if not isinstance(raw, dict) or any(key not in raw for key in required):
+            raise RuntimeError(f"Kungen technique catalogue item {index} is incomplete.")
+        item_id = raw.get("id")
+        if not isinstance(item_id, str) or re.fullmatch(r"KUN-[A-Z]{2}-[0-9]{3}", item_id) is None:
+            raise RuntimeError(f"Kungen technique catalogue item {index} has an invalid ID.")
+        if item_id in seen:
+            raise RuntimeError(f"Kungen technique catalogue contains duplicate ID {item_id}.")
+        seen.add(item_id)
+        if any(not isinstance(raw.get(key), str) or not raw[key].strip()
+               for key in ("category", "name_ru", "practice", "status", "language_status", "note")):
+            raise RuntimeError(f"Kungen technique catalogue item {item_id} has an empty required value.")
+        term = raw.get("term")
+        if term is not None and not isinstance(term, str):
+            raise RuntimeError(f"Kungen technique catalogue term for {item_id} must be text or null.")
+        items.append(dict(raw))
+    if not items:
+        raise RuntimeError("Kungen technique catalogue is empty.")
+    return items
+
+
 def load_state() -> dict[str, Any]:
+    defaults: dict[str, Any] = {"version": 1, "bookmarks": [], "recent": [], "journal": []}
     try:
         payload = json.loads(STATE_PATH.read_text(encoding="utf-8"))
-        if isinstance(payload, dict):
-            return payload
+        if not isinstance(payload, dict):
+            return defaults
+        for key in ("bookmarks", "recent", "journal"):
+            value = payload.get(key, [])
+            defaults[key] = value if isinstance(value, list) else []
+        defaults["bookmarks"] = [item for item in defaults["bookmarks"] if isinstance(item, str)]
+        defaults["recent"] = [item for item in defaults["recent"] if isinstance(item, str)]
+        defaults["journal"] = [
+            item for item in defaults["journal"]
+            if isinstance(item, dict)
+            and all(isinstance(item.get(key), str) for key in ("id", "date", "topic", "technique_id", "note"))
+            and (item.get("minutes") is None or (
+                isinstance(item.get("minutes"), int) and not isinstance(item.get("minutes"), bool)
+            ))
+        ][:JOURNAL_LIMIT]
+        return defaults
     except (OSError, UnicodeError, json.JSONDecodeError):
-        pass
-    return {"bookmarks": [], "recent": []}
+        return defaults
 
 
 def save_state(state: dict[str, Any]) -> None:
     STATE_ROOT.mkdir(parents=True, exist_ok=True)
     temporary = STATE_PATH.with_suffix(".tmp")
-    temporary.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    temporary.replace(STATE_PATH)
+    try:
+        temporary.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        temporary.replace(STATE_PATH)
+    finally:
+        temporary.unlink(missing_ok=True)
 
 
 class KungenReader(tk.Tk):
@@ -159,16 +249,35 @@ class KungenReader(tk.Tk):
         self.configure(bg=BG)
         self.navigation = load_navigation()
         self.pages = all_markdown_pages()
+        self.technique_catalog = load_technique_catalog()
+        self.techniques_by_id = {item["id"]: item for item in self.technique_catalog}
         self.page_by_id: dict[str, str] = {}
         self.state = load_state()
         self.current_path: str | None = None
         self.font_size = 11
+
+        self.workspace_tabs = ttk.Notebook(self)
+        self.workspace_tabs.pack(fill="both", expand=True, padx=12, pady=12)
+        self.overview_tab = ttk.Frame(self.workspace_tabs)
+        self.handbook_tab = ttk.Frame(self.workspace_tabs)
+        self.technique_tab = ttk.Frame(self.workspace_tabs)
+        self.journal_tab = ttk.Frame(self.workspace_tabs)
+        self.workspace_tabs.add(self.overview_tab, text="Обзор")
+        self.workspace_tabs.add(self.handbook_tab, text="Учебник")
+        self.workspace_tabs.add(self.technique_tab, text="Каталог техник")
+        self.workspace_tabs.add(self.journal_tab, text="Журнал практики")
+
         self._build_style()
         self._build_layout()
+        self._build_overview()
+        self._build_technique_library()
+        self._build_journal()
         self._populate_navigation()
         self._refresh_bookmarks()
         self._refresh_recent()
+        self._refresh_journal()
         self._show_welcome()
+        self.workspace_tabs.select(self.overview_tab)
 
     def _build_style(self) -> None:
         style = ttk.Style(self)
@@ -190,7 +299,7 @@ class KungenReader(tk.Tk):
         style.map("TNotebook.Tab", background=[("selected", PANEL)], foreground=[("selected", ACCENT)])
 
     def _build_layout(self) -> None:
-        shell = ttk.Frame(self, padding=16)
+        shell = ttk.Frame(self.handbook_tab, padding=16)
         shell.pack(fill="both", expand=True)
 
         header = ttk.Frame(shell)
@@ -206,6 +315,7 @@ class KungenReader(tk.Tk):
         ttk.Label(toolbar, text="SEARCH").pack(side="left", padx=(0, 8))
         self.query = tk.StringVar()
         entry = ttk.Entry(toolbar, textvariable=self.query)
+        self.search_entry = entry
         entry.pack(side="left", fill="x", expand=True, padx=(0, 8))
         entry.bind("<Return>", lambda _event: self.search_pages())
         ttk.Button(toolbar, text="Find", style="Accent.TButton", command=self.search_pages).pack(side="left", padx=(0, 8))
@@ -359,6 +469,8 @@ class KungenReader(tk.Tk):
             messagebox.showerror("Kungen Reader", f"Cannot read this page: {exc}", parent=self)
             return
         self.current_path = path.relative_to(DOCS_ROOT).as_posix()
+        if hasattr(self, "workspace_tabs"):
+            self.workspace_tabs.select(self.handbook_tab)
         self.page_title.set(self._title_from_markdown(markdown, path.stem))
         self.page_path.set(self.current_path)
         self._render_markdown(markdown)
@@ -472,7 +584,10 @@ class KungenReader(tk.Tk):
             bookmarks.insert(0, self.current_path)
             self.status.set("Bookmark saved.")
         self.state["bookmarks"] = bookmarks[:200]
-        save_state(self.state)
+        try:
+            save_state(self.state)
+        except OSError as exc:
+            messagebox.showerror("Kungen Reader", f"Bookmark could not be saved: {exc}", parent=self)
         self._refresh_bookmarks()
 
     def _refresh_bookmarks(self) -> None:
@@ -536,7 +651,11 @@ class KungenReader(tk.Tk):
         self.search_entry.selection_range(0, "end")
 
     def on_close(self) -> None:
-        save_state(self.state)
+        try:
+            save_state(self.state)
+        except OSError as exc:
+            messagebox.showerror("Kungen Learning Studio", f"Local study data could not be saved: {exc}", parent=self)
+            return
         self.destroy()
 
 
