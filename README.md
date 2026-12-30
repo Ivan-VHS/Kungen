@@ -61,3 +61,8 @@ The handbook's main navigation is defined in mkdocs.yml. Begin with the school o
 ## Contributing and license
 
 For editorial and technical contributions, see [CONTRIBUTING.md](CONTRIBUTING.md). Licensing terms are in [LICENSE](LICENSE).
+
+
+## Market, enterprise and growth strategy
+
+See the [2027 market positioning, enterprise packaging, SaaS fit, SEO and 90-day growth plan](docs/GROWTH_VISIBILITY_PLAYBOOK_2026.md). It distinguishes current capabilities from commercial roadmap items and defines measurable adoption goals.
