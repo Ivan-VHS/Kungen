@@ -48,3 +48,20 @@ def test_native_reader_is_not_a_webview_or_html_runtime() -> None:
     assert "QWebEngine" not in source
     assert "WebView" not in source
     assert "http.server" not in source
+
+
+def test_native_reader_uses_the_canonical_quiet_prism_brand_tokens() -> None:
+    import json
+    from kungen_app import ACCENT, ACCENT_INK, BG, LINE, MUTED, PANEL_ALT, TEXT
+
+    tokens = json.loads((ROOT / "data" / "brand-tokens.json").read_text(encoding="utf-8"))
+    palette = tokens["palette"]
+    assert tokens["brand"] == "KUNGEN"
+    assert tokens["direction"] == "KUNGEN Quiet Prism"
+    assert ACCENT == palette["CLR-CORE-01"]["hex"]
+    assert BG == palette["CLR-CORE-03"]["hex"]
+    assert TEXT == palette["CLR-CORE-04"]["hex"]
+    assert LINE == palette["CLR-CORE-02"]["hex"]
+    assert MUTED == palette["CLR-NEUTRAL-01"]["hex"]
+    assert PANEL_ALT == palette["CLR-NEUTRAL-02"]["hex"]
+    assert ACCENT_INK == palette["CLR-CORE-03"]["hex"]
