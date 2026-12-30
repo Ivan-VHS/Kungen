@@ -10,3 +10,11 @@ Run from the repository root:
 python -m reaper --check reaper-ops/handbook_integrity.rpr
 python -m reaper reaper-ops/test_handbook_integrity.rpr
 ```
+
+
+The authored stance-triad semantic contract is checked separately from handbook integrity:
+
+```sh
+python -m reaper --check reaper-ops/stance_semantic_integrity.rpr
+python -m reaper reaper-ops/test_stance_semantic_integrity.rpr
+```
