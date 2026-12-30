@@ -1,7 +1,7 @@
 # Визуальная идентичность KUNGEN
 
 **Действующий норматив:** [KUNGEN — SYSTEM SPECIFICATION v2.0](brand-system-spec-v2.md).  
-**Изобразительный атлас:** [KUNGEN QUIET PRISM](kungen-quiet-prism.md).  
+**Изобразительный атлас:** [KUNGEN PRISM FIELD](kungen-prism-field.md).  
 **Версия:** 2.1 (прикладное расширение; основные токены и знак — v2.0).  
 **Основной эталон:** Plague Flyte.  
 **Медиасистема:** [KUNGEN Visual OS — Семиузор](kungen-semiuzor-editorial-system.md).
@@ -51,7 +51,7 @@
 
 ## 7. Нормативные файлы
 
-Параметры палитры и компонентов находятся в [brand-tokens.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/brand-tokens.json). Правила рисунка, геометрическая грамматика и приёмка — в [KUNGEN QUIET PRISM](kungen-quiet-prism.md). Все прежние цветовые токены v1.0 считаются архивными.
+Параметры палитры и компонентов находятся в [brand-tokens.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/brand-tokens.json). Правила рисунка, геометрическая грамматика и приёмка — в [KUNGEN PRISM FIELD](kungen-prism-field.md). Все прежние цветовые токены v1.0 считаются архивными.
 
 
 ## 8. Прикладная редакционная система v2.1

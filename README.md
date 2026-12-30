@@ -51,9 +51,11 @@ Kihon, kata и kumite образуют взаимосвязанный учебн
 - [Hōrai Cover Template](docs/assets/editorial/horai-cover-template.svg) — образец редакционной обложки серии.
 - [Полная методология Kungen — Пустота и Бамбук](docs/method/core-methodology.md)
 - [Архитектура метода](docs/method/architecture.md)
-- [«Перья»](docs/method/feathers.md)
-- [Каталог 100 учебных связок](docs/method/combination-catalog.md) — 50 линейных «Перьев» и 50 расширенных учебных форм.
-- [Полная методология Kungen](docs/method/core-methodology.md) — Бамбук, минимально достаточное движение и свободное следующее решение.
+- [Каталог одиночных техник](docs/method/technique-library.md)
+- [Ката и bunkai](docs/method/kata-and-bunkai.md)
+- [Каталог 26 ката KUNGEN](docs/method/kata-catalog.md) — схемы стоек и маршрутов, точная запись переходов и индивидуальная программа каждой формы.
+- [Renkei](docs/method/renkei.md)
+- [Каталог 100 учебных связок](docs/method/combination-catalog.md) — 50 линейных Renkei-композиций и 50 расширенных учебных форм.
 - [Адаптивное тайдзюцу](docs/method/adaptive-taijutsu.md) — чтение движения, экономия усилия, maai и методика расширенных форм.
 - [Selective Combat Synthesis](docs/method/selective-combat-synthesis.md) — протокол отбора и адаптации принципов внешних систем.
 - [Сравнительный анализ 150 боевых систем](docs/research/comparative-martial-arts-150.md) — единая матрица и границы выводов.
