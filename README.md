@@ -23,8 +23,22 @@ Kihon, kata и kumite образуют взаимосвязанный учебн
 - **Tooling:** [.github/](.github/) · [scripts/](scripts/) · [tools/](tools/)
 - **Release and governance:** [integrations/](integrations/) · [distribution/](distribution/) · [audit/](audit/) · [.architecture/](.architecture/) · [.ecosystem/](.ecosystem/) · [.vhs/](.vhs/)
 
-- [Идентичность Kungen](docs/school/identity.md)
-- [Историческая основа](docs/school/history.md)
+- [Единый стандарт: Okinawan New-School Shotokan Kungen](docs/method/okinawan-new-school-shotokan.md) — главный норматив школы для методики, терминологии и допуска.
+
+### Спортивная стандартизация и готовность к внешней оценке
+
+- [Спортивный нормативный контур KUNGEN](docs/sport/index.md) — проектный пакет: правовая дорожная карта для Украины, управление версиями, матрица готовности, рамка правил соревнований, безопасность, подготовка тренеров и судей, пилотная проверка и программа развития. Все документы раздела пока имеют статус Draft и не означают государственного признания.
+
+- [Идентичность и основание школы](docs/school/identity.md)
+- [Додзё-кун Kungen](docs/school/dojo-kun.md)
+- [THE QUIET FORM — эталон тихой формы](docs/school/quiet-form-standard.md) — единый методический эталон Kungen и стандарт качества движения.
+- [Историческая основа Окинавы и Shotokan](docs/school/history.md)
+- [Визуальная система и эмблема](docs/design/visual-identity.md)
+- [KUNGEN — SYSTEM SPECIFICATION v2.0](docs/design/brand-system-spec-v2.md) — действующий брендбук: Violet / Grey / White / Raven Black, Point Field и Prism Facets.
+- [Hōrai Graphic Language](docs/design/horai-graphic-language.md) — атлас мотивов сказаний, иллюстрационные стили и графические компоненты.
+- [KUNGEN Visual Board v2.0](docs/assets/editorial/kungen-brandboard-v2.svg) — векторный обзор палитры, основного знака, точечной и призматической систем.
+- [Hōrai Cover Template](docs/assets/editorial/horai-cover-template.svg) — образец редакционной обложки серии.
+- [Полная методология Kungen — Пустота и Бамбук](docs/method/core-methodology.md)
 - [Архитектура метода](docs/method/architecture.md)
 - [«Перья»](docs/method/feathers.md)
 - [Каталог 100 учебных связок](docs/method/combination-catalog.md) — 50 линейных «Перьев» и 50 расширенных учебных форм.
@@ -91,7 +105,7 @@ Open the [Visual Help Atlas](VISUAL_HELP_ATLAS.md) for a compact project overvie
 
 ## Статус
 
-**Foundation / Draft methodology.** Репозиторий содержит базовую редакцию концепции, методическую структуру, учебную карту и цифровой учебник. Это не заявление о признанной федерацией линии передачи и не сертифицированная программа аттестации.
+**Foundation / Draft methodology + Sport-readiness framework 0.1 (Draft).** На 13.12.2026 репозиторий содержит авторскую концепцию, методическую структуру, учебную карту и цифровой учебник. Отдельный пакет спортивной стандартизации подготовлен для дальнейшей рецензии; правила соревнований, судейская и медицинская система ещё не прошли внутреннюю ратификацию, а государственное признание KUNGEN не заявляется. Это не заявление о признанной федерацией линии передачи и не сертифицированная программа аттестации.
 
 Исходная лицензия репозитория — Apache License 2.0. Название Kungen, эмблема и фирменная символика не становятся свободными для использования только в силу лицензии на тексты и код.
 
