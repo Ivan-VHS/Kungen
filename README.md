@@ -13,7 +13,12 @@
 
 **An author-developed karate school, method and digital handbook.**
 
-KUNGEN organizes practice, terminology and teaching material around Kihon, Kata, Bunkai, Kumite and the authored Renkei curriculum. It distinguishes established karate terminology from concepts authored specifically for KUNGEN, and records the current status and limits of the method rather than presenting it as an externally certified standard.
+
+## Repository handbook
+
+Навигация для сопровождения учебника: [старт](docs/handbook/index.md) · [учебный маршрут](docs/handbook/LEARNING_PATH.md) · [архитектура](docs/handbook/ARCHITECTURE_MAP.md) · [доказательства и управление редакциями](docs/handbook/QUALITY_AND_COMPLETION.md).
+
+## Устройство школы
 
 Kihon, kata и kumite образуют взаимосвязанный учебный цикл. Maai и taisabaki связывают работу на дистанции с перемещением и моментом действия. Kuse, Motaseta и Torikomu — **внутренние авторские термины Kungen**. Их значения не считаются автоматически нормативными японскими переводами. Кандзи, чтения и этимология публикуются только после отдельной языковой проверки.
 
