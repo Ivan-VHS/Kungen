@@ -18,7 +18,7 @@
   "repository": "Ivan-VHS/Kungen",
   "tree_ref": "feat/kungen-stance-triad-semantic-atlas",
   "counts": {
-    "tracked_files": 819,
+    "tracked_files": 820,
     "source_like_files": 179,
     "test_or_fixture_paths": 27,
     "source_files_by_extension": {
@@ -61,6 +61,7 @@
   ],
   "review_notes": [
     "Stance-triad delta: +10 tracked paths (one workflow, two JSON contracts, four SVGs, one Markdown chapter and two Reaper .rpr modules); two Reaper sources and one conformance fixture are included in source counts.",
-    "Stance-triad branch snapshot recomputed from the recursive main tree plus nine new tracked paths. Reaper source/test deltas are included; this remains a filename inventory, not a call-graph or dependency audit."
+    "Stance-triad branch snapshot recomputed from the recursive main tree plus nine new tracked paths. Reaper source/test deltas are included; this remains a filename inventory, not a call-graph or dependency audit.",
+    "One additional tracked original SVG human-figure study for the Okinawan Shotokan teaching overlays."
   ]
 }
