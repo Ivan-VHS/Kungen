@@ -153,6 +153,12 @@ assert(valid[1]["model_count"] == 3, "exactly three teaching overlays are report
 assert(valid[1]["technique_count"] == 9, "legacy Shotokan stance IDs remain present")
 assert(valid[1]["semantic_tag_count"] == 29, "semantic tag count is reported")
 
+
+assert(not stance["kungen_validate_stance_semantics"](
+    techniques, registry, sources,
+    assets[0:4], schemas
+)[0], "missing shared Shotokan karateka illustration is rejected")
+
 make missing_asset := []
 each asset in assets {
     when asset != "docs/assets/techniques/19-kaku-3x3x8x6.svg" {
