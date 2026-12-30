@@ -1,0 +1,48 @@
+name: Reaper migration fixtures
+
+on:
+  pull_request:
+    paths:
+      - '**/*.rpr'
+      - '.github/workflows/reaper-migration-fixtures.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reaper-reference-fixtures:
+    name: Reaper reference runtime fixtures (Python 3.12)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: Ivan-VHS/Reaper
+          ref: main
+          path: .reaper-runtime
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Install Reaper reference runtime
+        run: python -m pip install --editable ./.reaper-runtime
+      - name: Check and execute Reaper migration fixtures
+        shell: bash
+        run: |
+          set -euo pipefail
+          echo "Checking training/practice_journal_policy_tests.rpr"
+          python -m reaper --check "training/practice_journal_policy_tests.rpr"
+          python -m reaper "training/practice_journal_policy_tests.rpr" | tee "$RUNNER_TEMP/reaper-fixture-0.log"
+          grep -Fxq "KUNGEN_PRACTICE_JOURNAL_POLICY_V1:PASS" "$RUNNER_TEMP/reaper-fixture-0.log"
+          echo "Checking training/catalog_validation_policy_tests.rpr"
+          python -m reaper --check "training/catalog_validation_policy_tests.rpr"
+          python -m reaper "training/catalog_validation_policy_tests.rpr" | tee "$RUNNER_TEMP/reaper-fixture-1.log"
+          grep -Fxq "KUNGEN_REAPER_CATALOG_VALIDATION_V1:PASS" "$RUNNER_TEMP/reaper-fixture-1.log"
+          echo "Checking training/catalog_registry_policy_tests.rpr"
+          python -m reaper --check "training/catalog_registry_policy_tests.rpr"
+          python -m reaper "training/catalog_registry_policy_tests.rpr" | tee "$RUNNER_TEMP/reaper-fixture-2.log"
+          grep -Fxq "KUNGEN_REAPER_CATALOGUE_REGISTRY_V1:PASS" "$RUNNER_TEMP/reaper-fixture-2.log"
