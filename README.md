@@ -1,6 +1,8 @@
 # KUNGEN — моя рабочая тетрадь по карате
 
-![KUNGEN](docs/uiux/hero.svg)
+![KUNGEN](docs/visual-atlas/assets/kungen-hero.svg)
+
+[Открыть новый крупноформатный визуальный атлас](docs/visual-atlas/index.md) · [Фотоатлас реальной техники](docs/method/visual-atlas.md) · [Источники фотографий и лицензии](docs/reference/karate-photo-credits.md) · [Существующая система визуального стиля](docs/design/visual-atlas-expansion.md)
 
 Я веду этот репозиторий как личную рабочую систему: собираю здесь основу карате, свои методические идеи, тренировочные заметки, справочные материалы и то, что ещё предстоит проверить. Это не федерация, не заявление о древней линии передачи и не готовая официальная программа аттестации.
 
@@ -57,18 +59,13 @@
 - **Torikomu:** an authored system of steps, foot placement and weight transfer.
 - **Motaseta:** an authored field for throwing culture, falling and safe partner practice.
 
-Материалы написаны в Markdown. Чтобы собрать локальную версию, установи зависимости из `requirements.txt` и выполни:
+Материалы написаны в Markdown. Чтобы собрать локальную версию, установи зависимости из requirements.txt и выполни:
 
-## Japanese name and terminology
-
-The official brand spelling is **KUNGEN**. Its katakana form is **クンゲン**, a phonetic rendering of the authored name, not a Japanese word with a claimed dictionary meaning. The discipline itself uses the established term Karate-dō / 空手道. Unverified kanji are not used as an official logo or translation of the name.
-
-~~~
-python -m pip install -r requirements.txt
+~~~sh
 python tools/build_offline.py
-```
+~~~
 
-Результат появится в `dist/offline` и `dist/kungen-offline.zip`.
+Результат появится в dist/offline и dist/kungen-offline.zip.
 
 ## Статус и границы
 
