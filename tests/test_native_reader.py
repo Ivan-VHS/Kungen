@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 from pathlib import Path
 
 import kungen_app
@@ -89,7 +90,6 @@ def test_save_state_persists_only_canonical_unique_pages(monkeypatch, tmp_path: 
         "unexpected": ["ignored"],
     })
 
-    import json
     assert json.loads(state_path.read_text(encoding="utf-8")) == {
         "bookmarks": ["lesson.md"],
         "recent": ["index.md"],
