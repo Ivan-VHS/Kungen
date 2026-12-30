@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import copy
+import json
 import unittest
 from pathlib import Path
 
@@ -51,6 +52,26 @@ class CatalogWorkspaceTests(unittest.TestCase):
         source = load_catalog_inputs(PROJECT_ROOT)
         self.assertTrue(all(item["status"] == "candidate" for item in source["low_transition"]["items"]))
         self.assertIn("instructor", source["low_transition"]["rule"].lower())
+
+
+class ComponentIdentityTests(unittest.TestCase):
+    def setUp(self):
+        self.root = PROJECT_ROOT
+        self.passport = json.loads((self.root / ".ecosystem/component.json").read_text(encoding="utf-8"))
+        self.adapter = json.loads((self.root / ".ecosystem/adapter.json").read_text(encoding="utf-8"))
+
+    def test_machine_passport_identifies_kungen(self):
+        self.assertEqual(self.passport["component_id"], "kungen.handbook-governance")
+        self.assertEqual(self.passport["repository"], "Ivan-VHS/Kungen")
+        self.assertEqual(self.passport["contract"], "org.ivanvhs.curriculum-unit/1.0")
+
+    def test_handbook_has_no_reaper_runtime_dependency(self):
+        self.assertEqual(self.passport["requires"], [])
+        self.assertEqual(self.passport["runtime"]["mode"], "documentation_only")
+
+    def test_adapter_remains_pending_without_runtime_claim(self):
+        self.assertEqual(self.adapter["runtimeStatus"], "shared-contract-consumer-pending")
+        self.assertEqual(self.passport["contract_file"], ".ecosystem/adapter.json")
 
 
 if __name__ == "__main__":

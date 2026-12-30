@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Ivan-VHS/Kungen/blob/main/.ecosystem/component.schema.json",
+  "title": "Kungen Component Passport v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "component_id",
+    "repository",
+    "component_version",
+    "contract",
+    "compatibility_profile",
+    "runtime",
+    "requires",
+    "contract_file",
+    "test_file",
+    "workflow_file",
+    "release_channel",
+    "capabilities"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "ivan-vhs.ecosystem-component.v1"
+    },
+    "component_id": {
+      "const": "kungen.handbook-governance"
+    },
+    "repository": {
+      "const": "Ivan-VHS/Kungen"
+    },
+    "component_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "contract": {
+      "const": "org.ivanvhs.curriculum-unit/1.0"
+    },
+    "compatibility_profile": {
+      "const": "documentation-governance-only/v1"
+    },
+    "runtime": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "repository",
+        "ref",
+        "mode"
+      ],
+      "properties": {
+        "repository": {
+          "const": "Ivan-VHS/Kungen"
+        },
+        "ref": {
+          "const": "self"
+        },
+        "mode": {
+          "const": "documentation_only"
+        }
+      }
+    },
+    "requires": {
+      "type": "array",
+      "maxItems": 0
+    },
+    "contract_file": {
+      "const": ".ecosystem/adapter.json"
+    },
+    "test_file": {
+      "const": "tools/validate_governance.py"
+    },
+    "workflow_file": {
+      "const": ".github/workflows/validate-docs.yml"
+    },
+    "release_channel": {
+      "const": "documentation"
+    },
+    "capabilities": {
+      "type": "array",
+      "minItems": 3,
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

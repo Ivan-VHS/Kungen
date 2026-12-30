@@ -1,0 +1,24 @@
+{
+  "schema_version": "ivan-vhs.ecosystem-component.v1",
+  "component_id": "kungen.handbook-governance",
+  "repository": "Ivan-VHS/Kungen",
+  "component_version": "1.0.0",
+  "contract": "org.ivanvhs.curriculum-unit/1.0",
+  "compatibility_profile": "documentation-governance-only/v1",
+  "runtime": {
+    "repository": "Ivan-VHS/Kungen",
+    "ref": "self",
+    "mode": "documentation_only"
+  },
+  "requires": [],
+  "contract_file": ".ecosystem/adapter.json",
+  "test_file": "tools/validate_governance.py",
+  "workflow_file": ".github/workflows/validate-docs.yml",
+  "release_channel": "documentation",
+  "capabilities": [
+    "handbook-curriculum",
+    "source-provenance",
+    "documentation-validation",
+    "practice-safety-governance"
+  ]
+}
