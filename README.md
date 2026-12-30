@@ -37,65 +37,8 @@ The teaching priority is **a broad, high-quality vocabulary of individual techni
 
 The official brand spelling is **KUNGEN**. Its katakana form is **クンゲン**, a phonetic rendering of the authored name, not a Japanese word with a claimed dictionary meaning. The discipline itself uses the established term Karate-dō / 空手道. Unverified kanji are not used as an official logo or translation of the name.
 
-## Handbook and method documentation
-
-The Markdown handbook is the primary source of truth. It covers method identity, training principles, technical material, curriculum, visual standards, research notes and governance.
-
-### School identity and method standards
-
-- [Okinawan New-School Shotokan KUNGEN](docs/method/okinawan-new-school-shotokan.md) — governing method standard for terminology, practice and progression.
-- [School identity](docs/school/identity.md) · [KUNGEN Dōjō-kun](docs/school/dojo-kun.md)
-- [Plague Flyte quality standard](docs/school/plague-flyte-standard.md) — an authored, non-personalized movement and teaching-quality standard; SHIN–GI–TAI is a supporting pedagogical lens.
-- [Historical basis: Okinawa and Shotokan](docs/school/history.md)
-
-### Technique library and practice
-
-- [Core methodology — Emptiness and Bamboo](docs/method/core-methodology.md)
-- [Method architecture](docs/method/architecture.md) · [Technique library](docs/method/technique-library.md)
-- [Kihon / Renkei / Kata / Bunkai / Kumite system](docs/method/technique-system.md)
-- [Kata and Bunkai](docs/method/kata-and-bunkai.md) · [Kumite and bout conduct](docs/method/kumite.md)
-- [100-form Renkei catalogue](docs/method/combination-catalog.md) — 50 short linear forms and 50 extended forms; see the [machine-readable index](data/renkei-index.json).
-- [Earlier Renkei name archive](docs/method/feathers.md)
-- [Adaptive Taijutsu](docs/method/adaptive-taijutsu.md) — movement reading, effort economy, maai and extended-form methodology.
-- [Selective Combat Synthesis](docs/method/selective-combat-synthesis.md) — a protocol for selecting and adapting principles from external systems.
-- [Five KUNGEN boundary conditions](docs/method/five-boundary-conditions.md) — five authored, non-contact studies of boundary, signal checking, overview, autonomy and resources.
-- [KUNGEN-18 forms](docs/method/kungen-18-forms.md) — 18 authored principles, 36 study forms and 18 coordination exercises.
-- [Bamboo principle](docs/method/bamboo-principle.md) · [Soft-power contour](docs/method/soft-power-contour.md)
-- [Plague Flyte: mid-range and 50 extended forms](docs/method/plague-flyte-midrange.md) — commentary on X-01–X-50 and comparative mid-range methodology.
-- [Kuse](docs/method/kuse.md) · [Maai, taisabaki and initiative](docs/method/maai-and-initiative.md)
-- [Torikomu](docs/method/torikomu.md) · [Motaseta and grappling](docs/method/motaseta.md)
-- [Mono no aware](docs/philosophy/mono-no-aware.md)
-- [Practical exercise complex](docs/practice/practical-complex.md) · [Home practice](docs/practice/home-practice.md)
-
-### Curriculum and reference
-
-- [Learning map](docs/curriculum/learning-map.md)
-- [52-week annual KUNGEN curriculum](docs/curriculum/annual-program.md) — learning route, age-related tracks, weekly rhythm and competency checks.
-- [12-week introductory cycle](docs/curriculum/12-week-plan.md)
-- [KUNGEN-18 principles](docs/method/kungen-18-principles.md) — 18 authored principles integrated into the school's ethics and methodology.
-- [Ten KUNGEN quality axes](docs/method/ten-quality-axes.md) — ten non-personalized observation and correction criteria.
-- [18-week KUNGEN-18 learning cycle](docs/curriculum/kungen-18-week-cycle.md) — supplementary programme with adaptations for children, teens and adults.
-- [Glossary](docs/reference/glossary.md) · [Sources and editorial notes](docs/reference/sources.md)
-- [Material integration register](docs/reference/material-integration.md)
-
-### Visual identity and editorial system
-
-- [Visual identity and emblem](docs/design/visual-identity.md)
-- [KUNGEN System Specification v2.0](docs/design/brand-system-spec-v2.md) — the current brand book: Violet / Grey / White / Raven Black, Point Field and Prism Facets.
-- [KUNGEN Quiet Prism](docs/design/kungen-quiet-prism.md) — authored geometric visual language, illustration styles and graphic components.
-- [Editorial architecture and graphic applications v2.1](docs/design/editorial-and-graphic-applications.md) — templates for video, lesson cards, schedules, posters, certificates, dojo wayfinding and uniform.
-- [KUNGEN Visual OS — Structural Inversion v1.0](docs/design/kungen-semiuzor-editorial-system.md) — YouTube media language, KATA/BUNKAI/MOKUSO templates, editing, sound, editorial voice and release control.
-- [Full-figure human illustration standard](docs/design/HUMAN_ILLUSTRATION_STANDARD_V1.md) — anatomy, drawing and pose-review requirements.
-- [Full-figure character concept sheet](docs/assets/techniques/kungen-character-concept-sheet.svg) — six coordinated poses for teaching materials.
-- Identity assets: [horizontal wordmark](docs/assets/identity/kungen-wordmark-horizontal.svg) · [avatar](docs/assets/identity/kungen-avatar.svg) · [gi patch](docs/assets/identity/kungen-gi-patch.svg)
-- Editorial assets: [video cover](docs/assets/editorial/kungen-video-cover-template.svg) · [lesson card](docs/assets/editorial/lesson-card-template.svg) · [schedule board](docs/assets/editorial/schedule-board-template.svg) · [event poster](docs/assets/editorial/event-poster-template.svg) · [certificate](docs/assets/editorial/certificate-template.svg) · [dojo wayfinding](docs/assets/environment/dojo-wayfinding-template.svg)
-- Masters and thumbnails: [channel banner](docs/assets/editorial/kungen-channel-banner.svg) · [visual board v2](docs/assets/editorial/kungen-brandboard-v2.svg) · [KATA thumbnail](docs/assets/editorial/kungen-thumbnail-kata.svg) · [BUNKAI thumbnail](docs/assets/editorial/kungen-thumbnail-bunkai.svg) · [MOKUSO thumbnail](docs/assets/editorial/kungen-thumbnail-mokuso.svg) · [video lower third](docs/assets/editorial/kungen-video-lower-third.svg) · [Quiet Cover](docs/assets/editorial/kungen-quiet-cover-template.svg)
-
-## Online and offline handbook
-
-Markdown files are the source of truth. The repository builds a web handbook with local search. To create the offline edition, install dependencies from `requirements.txt` and run:
-
-```sh
+~~~
+python -m pip install -r requirements.txt
 python tools/build_offline.py
 ```
 
@@ -106,8 +49,7 @@ The result is written to `dist/offline` and packaged as `dist/kungen-offline.zip
 - [KUNGEN authored nomenclature standard](docs/reference/naming-standard.md)
 - [KUNGEN seven-field editorial pattern](docs/design/editorial-and-graphic-applications.md) — the authored seven-field model for presenting teaching materials.
 
-**Explore:** [Core methodology](docs/method/core-methodology.md) · [Learning map](docs/curriculum/learning-map.md) · [Training safety](docs/safety/safeguarding.md) · [Documentation](docs/) · [License](LICENSE)
-## Repository Atlas
+**Explore:** [Focused Learning Handbook Experience v1](docs/LEARNING_HANDBOOK_EXPERIENCE_V1.md) · [Core methodology](docs/method/core-methodology.md) · [Learning map](docs/curriculum/learning-map.md) · [Training safety](docs/safety/safeguarding.md) · [Documentation](docs/) · [License](LICENSE) · [Licensing & collaboration](LICENSING_AND_COLLABORATION.md)
 
 A generated map of the product surfaces, module roots, architecture registries, entry points, tests and CI delivery paths.
 
