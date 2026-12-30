@@ -1,0 +1,47 @@
+/* Kungen Dojo Desk — Duck Yellow Edition, adapted to the karate handbook. */
+:root{
+  --kungen-violet:#24231c;
+  --kungen-haze-grey:#aaa99e;
+  --kungen-porcelain-white:#f6f5ee;
+  --kungen-raven-black:#090a0b;
+  --kungen-graphite:#66675f;
+  --kungen-mist:#d8d9cf;
+  --kungen-deep-violet:#11130f;
+  --kungen-prism-lilac:#ffe500;
+  --kungen-prism-blue:#d9c322;
+  --kungen-prism-sea-glass:#9c9c87;
+  --kungen-prism-dusk-rose:#c2a84c;
+  --kungen-focus:#ffe500;
+  --kungen-control-bg:#171a17;
+  --kungen-control-edge:rgba(255,229,0,.24);
+  --md-primary-fg-color:#191b17;
+  --md-primary-fg-color--dark:#090a0b;
+  --md-accent-fg-color:#ffe500;
+  --md-typeset-a-color:#d9c322;
+}
+[data-md-color-scheme="slate"]{
+  --md-default-bg-color:#090a0b;
+  --md-default-fg-color:#f6f5ee;
+  --md-default-fg-color--light:#aaa99e;
+  --md-primary-fg-color:#191b17;
+  --md-primary-fg-color--dark:#090a0b;
+  --md-accent-fg-color:#ffe500;
+  --md-typeset-a-color:#ffe500;
+}
+[data-md-color-scheme="default"]{
+  --md-default-bg-color:#f6f5ee;
+  --md-default-fg-color:#090a0b;
+  --md-default-fg-color--light:#66675f;
+  --md-primary-fg-color:#25251c;
+  --md-primary-fg-color--dark:#090a0b;
+  --md-accent-fg-color:#9b7c00;
+  --md-typeset-a-color:#796000;
+}
+.md-header,.md-tabs,.md-footer{background:#10120f;border-color:rgba(255,229,0,.22)}
+.md-nav__link--active{box-shadow:inset 2px 0 #ffe500;color:var(--md-default-fg-color)!important}
+.md-button,.md-typeset .md-button{border-radius:9px}
+.md-typeset .md-button--primary,.md-button--primary{background:#ffe500;border-color:#ffe500;color:#10110c}
+.md-search__form,.md-search__input{border:1px solid rgba(255,229,0,.24);border-radius:10px}
+:where(a,button,input,select,textarea,summary):focus-visible{outline:2px solid #ffe500;outline-offset:3px}
+.kungen-display{letter-spacing:.04em}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
