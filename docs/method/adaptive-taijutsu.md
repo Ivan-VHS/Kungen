@@ -191,7 +191,7 @@ F-формы остаются «Перьями» по своей линейно�
 - [Каталог 100 учебных связок](combination-catalog.md)
 - [Kuse](kuse.md)
 - [Maai, taisabaki и инициатива](maai-and-initiative.md)
-- [Пять предельных условий Kungen](five-boundary-conditions.md) — бесконтактные этюды чтения границы, импульса, двух направлений, автономии и ресурса.
+- [Пять предельных условий Kungen](five-calamity-principles.md) — бесконтактные этюды чтения границы, импульса, двух направлений, автономии и ресурса.
 - [Девять функциональных профилей KUNGEN](nine-functional-profiles.md) — матрица чтения движения, ритма, опоры и дистанции.
 - [Motaseta](motaseta.md)
 - [Torikomu](torikomu.md)

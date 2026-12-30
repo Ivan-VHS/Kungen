@@ -70,9 +70,9 @@ nav:
   - Айдентика:
       - Визуальная система: design/visual-identity.md
       - System Specification v2.0: design/brand-system-spec-v2.md
-      - KUNGEN QUIET PRISM: design/kungen-quiet-prism.md
       - Редакционная архитектура: design/editorial-and-graphic-applications.md
-      - Семиузор KUNGEN: design/kungen-semiuzor-editorial-system.md
+      - KUNGEN QUIET PRISM: design/kungen-quiet-prism.md
+      - KUNGEN Visual OS: design/kungen-visual-os-inversion.md
       - Архив QUIET PRISM: design/kungen-quiet-prism-archive.md
       - Archive — System Specification v1.0: design/brand-system-spec-v1.md
   - Метод:
@@ -87,8 +87,13 @@ nav:
       - Kuse: method/kuse.md
       - Maai, taisabaki и инициатива: method/maai-and-initiative.md
       - Адаптивное тайдзюцу: method/adaptive-taijutsu.md
-      - Девять двигательных функций: method/movement-functions.md
-      - Контроль качества Kungen: method/quality-audit.md
+      - Девять функциональных профилей: method/nine-functional-profiles.md
+      - Пять предельных условий KUNGEN: method/five-calamity-principles.md
+      - KUNGEN-18 — принципы: method/kungen-18-principles.md
+      - KUNGEN-18 — учебные формы: method/kungen-18-forms.md
+      - Десять осей качества: method/ten-quality-axes.md
+      - Девять функциональных архетипов: method/functional-archetypes.md
+      - Девять боевых архетипов: method/nine-combat-archetypes.md
       - Метод бамбука: method/bamboo-principle.md
       - Годзю-рю «Скрытый»: method/hidden-goju-ryu.md
       - THE QUIET FORM — средняя дистанция и комментарии: method/quiet-form-midrange.md
