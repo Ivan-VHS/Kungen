@@ -256,7 +256,7 @@ def save_state(state: dict[str, Any]) -> None:
 class KungenReader(tk.Tk):
     def __init__(self) -> None:
         super().__init__()
-        self.title("Kungen Reader · Native Handbook")
+        self.title("Kungen Learning Studio · Offline Karate Handbook")
         self.geometry("1480x920")
         self.minsize(1040, 680)
         self.configure(bg=BG)
@@ -318,7 +318,7 @@ class KungenReader(tk.Tk):
         header = ttk.Frame(shell)
         header.pack(fill="x", pady=(0, 12))
         ttk.Label(header, text="KUNGEN", font=("Segoe UI Semibold", 22)).pack(side="left")
-        ttk.Label(header, text="NATIVE HANDBOOK / OFFLINE READER",
+        ttk.Label(header, text="LEARNING STUDIO / HANDBOOK · TECHNIQUE LIBRARY · STUDY JOURNAL",
                   foreground=ACCENT, font=("Consolas", 9, "bold")).pack(side="left", padx=(16, 0), pady=(8, 0))
         self.status = tk.StringVar(value=f"{len(self.pages)} Markdown pages · source corpus")
         ttk.Label(header, textvariable=self.status, style="Muted.TLabel").pack(side="right")
@@ -366,7 +366,7 @@ class KungenReader(tk.Tk):
 
         title_row = ttk.Frame(right, style="Panel.TFrame")
         title_row.pack(fill="x", pady=(0, 8))
-        self.page_title = tk.StringVar(value="Kungen Reader")
+        self.page_title = tk.StringVar(value="Kungen Learning Studio")
         ttk.Label(title_row, textvariable=self.page_title,
                   font=("Segoe UI Semibold", 18), foreground=ACCENT,
                   style="Panel.TLabel").pack(side="left")
@@ -479,7 +479,7 @@ class KungenReader(tk.Tk):
         try:
             markdown = path.read_text(encoding="utf-8")
         except (OSError, UnicodeError) as exc:
-            messagebox.showerror("Kungen Reader", f"Cannot read this page: {exc}", parent=self)
+            messagebox.showerror("Kungen Learning Studio", f"Cannot read this page: {exc}", parent=self)
             return
         self.current_path = path.relative_to(DOCS_ROOT).as_posix()
         if hasattr(self, "workspace_tabs"):
@@ -605,7 +605,7 @@ class KungenReader(tk.Tk):
         try:
             save_state(self.state)
         except OSError as exc:
-            messagebox.showerror("Kungen Reader", f"Bookmark could not be saved: {exc}", parent=self)
+            messagebox.showerror("Kungen Learning Studio", f"Bookmark could not be saved: {exc}", parent=self)
         self._refresh_bookmarks()
         self._refresh_overview_stats()
 
