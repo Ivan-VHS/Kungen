@@ -1,6 +1,8 @@
 # Kungen: Karate School and Methodology Handbook
 
-> A structured handbook for the Kungen martial-arts school, documenting its training method, technical curriculum, school identity and governance.
+> **Product experience:** [IVHS Modern Product System 2027](docs/IVHS_MODERN_PRODUCT_SYSTEM_2027.md)
+
+> Карта проектов: [единый каталог проектов Ivan-VHS](https://github.com/Ivan-VHS/Reaper/blob/main/docs/IVAN_VHS_PORTFOLIO_INDEX.md).
 
 **English** · [Українська](README.uk.md) · [Русский](README.ru.md) · [简体中文](README.zh-CN.md)
 
