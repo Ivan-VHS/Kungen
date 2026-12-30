@@ -1,0 +1,117 @@
+# Reaper conformance fixtures for the KUNGEN stance semantic registry.
+import "stance_semantic_integrity.rpr" as stance
+
+vary models := [
+    {
+        "id": "KUN-ST-007",
+        "key": "bull",
+        "canonical_document": stance.KUNGEN_STANCE_DOCUMENT,
+        "primary_tags": ["intent:prepared-entry", "axis:bamboo-axis"],
+        "illustrations": stance.KUNGEN_STANCE_REQUIRED_ASSETS
+    },
+    {
+        "id": "KUN-ST-008",
+        "key": "katana-zero",
+        "canonical_document": stance.KUNGEN_STANCE_DOCUMENT,
+        "primary_tags": ["intent:spatial-orientation", "path:angle"],
+        "illustrations": stance.KUNGEN_STANCE_REQUIRED_ASSETS
+    },
+    {
+        "id": "KUN-ST-009",
+        "key": "kaku",
+        "canonical_document": stance.KUNGEN_STANCE_DOCUMENT,
+        "primary_tags": ["intent:knee-coordination", "rhythm:3x3x8x6"],
+        "illustrations": stance.KUNGEN_STANCE_REQUIRED_ASSETS
+    }
+]
+vary tags := []
+vary index := 1
+loop while index <= 20 {
+    make suffix := text(index)
+    when index < 10 { change suffix := "0" ++ suffix }
+    make model_key := "bull"
+    when index > 7 and index <= 14 { change model_key := "katana-zero" }
+    when index > 14 { change model_key := "kaku" }
+    make tag_key := "test:semantic-" ++ suffix
+    make tag := {
+        "id": "KNG-TAG-" ++ suffix,
+        "key": tag_key,
+        "group": "test",
+        "name_ru": "Тестовая подсказка",
+        "meaning": "A test-only learning cue.",
+        "models": [model_key],
+        "observable": "The test fixture is structurally complete."
+    }
+    change tags := push(tags, tag)
+    change index := index + 1
+}
+change tags := push(tags, {
+    "id": "KNG-TAG-021",
+    "key": "rhythm:3x3x8x6",
+    "group": "rhythm",
+    "name_ru": "Структура 3×3×8×6",
+    "meaning": stance.KUNGEN_STANCE_KAKU_RHYTHM_MEANING,
+    "models": ["kaku"],
+    "observable": "No mandatory repetition total is inferred."
+})
+
+make registry := {"models": models, "tags": tags}
+make techniques := {"items": [
+    {"id": "KUN-ST-007", "category": "stance", "language_status": "kungen_authored_term"},
+    {"id": "KUN-ST-008", "category": "stance", "language_status": "kungen_authored_term"},
+    {"id": "KUN-ST-009", "category": "stance", "language_status": "kungen_authored_term"}
+]}
+make sources := [stance.KUNGEN_STANCE_DOCUMENT]
+make assets := stance.KUNGEN_STANCE_REQUIRED_ASSETS
+make schemas := {"stance_tags_draft202012": true}
+
+make valid := stance["kungen_validate_stance_semantics"](
+    techniques, registry, sources, assets, schemas
+)
+assert(valid[0] == true, "complete stance semantic registry is accepted")
+assert(valid[1]["model_count"] == 3, "exactly three models are reported")
+assert(valid[1]["semantic_tag_count"] == 21, "semantic tag count is reported")
+
+make missing_asset := []
+each asset in assets {
+    when asset != "docs/assets/techniques/19-kaku-3x3x8x6.svg" {
+        change missing_asset := push(missing_asset, asset)
+    }
+}
+assert(not stance["kungen_validate_stance_semantics"](
+    techniques, registry, sources, missing_asset, schemas
+)[0], "missing KAKU illustration is rejected")
+
+assert(not stance["kungen_validate_stance_semantics"](
+    techniques, registry, [], assets, schemas
+)[0], "missing canonical chapter is rejected")
+
+assert(not stance["kungen_validate_stance_semantics"](
+    techniques, registry, sources, assets, {"stance_tags_draft202012": false}
+)[0], "failed JSON Schema validation is rejected")
+
+make missing_model := rest(models)
+assert(not stance["kungen_validate_stance_semantics"](
+    techniques, {"models": missing_model, "tags": tags}, sources, assets, schemas
+)[0], "missing stance model is rejected")
+
+make bad_rhythm_tags := []
+each tag in tags {
+    when tag["key"] == "rhythm:3x3x8x6" {
+        change bad_rhythm_tags := push(bad_rhythm_tags, merge(tag, {
+            "meaning": "432 repetitions are required."
+        }))
+    } otherwise {
+        change bad_rhythm_tags := push(bad_rhythm_tags, tag)
+    }
+}
+assert(not stance["kungen_validate_stance_semantics"](
+    techniques, {"models": models, "tags": bad_rhythm_tags}, sources, assets, schemas
+)[0], "3x3x8x6 cannot be reinterpreted as 432 required repetitions")
+
+make duplicate_tags := push(tags, tags[0])
+assert(not stance["kungen_validate_stance_semantics"](
+    techniques, {"models": models, "tags": duplicate_tags}, sources, assets, schemas
+)[0], "duplicate semantic IDs and keys are rejected")
+
+emit "KUNGEN_STANCE_SEMANTIC_INTEGRITY_V1:PASS"
