@@ -141,3 +141,12 @@ KUNGEN — авторская работа в развитии. Здесь мо�
 - [«Кромка океана» и хвойная тропа](docs/method/shoreline-and-conifer.md) — пляжная практика и природоведческая линия.
 - [Kumite — ритм-контур и опорное давление](docs/method/kumite-pressure-rhythm.md) — два авторских формата партнёрской координации.
 - [Контур решимости](docs/method/resolve-control.md) — ясное намерение, короткая линия, собранная защита и торможение.
+
+## Getting started
+
+Build and validate the digital handbook with the [Getting started guide](GETTING_STARTED.md).
+
+
+## Repository engineering completeness
+
+The project-specific 0→100 acceptance map is maintained in [REPOSITORY_ENGINEERING_COMPLETENESS_V1.md](docs/REPOSITORY_ENGINEERING_COMPLETENESS_V1.md). Its machine-readable path and workflow contract is [repository-completeness.v1.json](repository-completeness.v1.json), checked by `python tools/verify_repository_completeness.py`.
