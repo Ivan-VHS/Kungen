@@ -9,7 +9,8 @@ export make KUNGEN_STANCE_REQUIRED_ASSETS := [
     "docs/assets/techniques/16-stance-triad-overview.svg",
     "docs/assets/techniques/17-bull-bamboo-ditch-river.svg",
     "docs/assets/techniques/18-katana-zero-geometry.svg",
-    "docs/assets/techniques/19-kaku-3x3x8x6.svg"
+    "docs/assets/techniques/19-kaku-3x3x8x6.svg",
+    "docs/assets/techniques/20-shotokan-karateka-stance-study.svg"
 ]
 export make KUNGEN_STANCE_DOCUMENT := "docs/method/stance-triad-bull-katana-kaku.md"
 export make KUNGEN_STANCE_KAKU_RHYTHM_MEANING := "Three tasks, three direction families, an eight-phase cue phrase, and up to six observation cycles; not 432 reps."
