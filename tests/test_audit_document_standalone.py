@@ -35,7 +35,7 @@ Run the focused tests.
 
 COMMAND = chr(96) * 3
 """
-        source = source.replace("COMMAND = chr(96) * 3", chr(96) * 3 + "sh\\nexample --check\\n" + chr(96) * 3)
+        source = source.replace("COMMAND = chr(96) * 3", chr(96) * 3 + "sh\nexample --check\n" + chr(96) * 3)
         report = audit_document("docs/example.md", source)
         self.assertEqual(report["score"], 5)
         self.assertEqual(report["missing"], [])
@@ -44,7 +44,7 @@ COMMAND = chr(96) * 3
         self.assertTrue(report["signals"]["examples"])
 
     def test_sparse_note_reports_missing_context_without_rewriting(self) -> None:
-        source = "# Short note\\n\\nA short technical note with no scope or status metadata.\\n"
+        source = "# Short note\n\nA short technical note with no scope or status metadata.\n"
         report = audit_document("docs/note.md", source)
         self.assertEqual(report["score"], 2)
         self.assertIn("purpose", report["missing"])
@@ -54,7 +54,7 @@ COMMAND = chr(96) * 3
 
     def test_fenced_code_does_not_create_false_headings(self) -> None:
         tick = chr(96) * 3
-        source = "# Parser reference\\n\\nA self-contained reference page explaining the valid parser input forms and output contract.\\n\\n" + tick + "text\\n## Scope\\n## Status\\n" + tick + "\\n"
+        source = "# Parser reference\n\nA self-contained reference page explaining the valid parser input forms and output contract.\n\n" + tick + "text\n## Scope\n## Status\n" + tick + "\n"
         report = audit_document("docs/parser.md", source)
         self.assertFalse(report["signals"]["scope"])
         self.assertFalse(report["signals"]["status"])
@@ -64,9 +64,9 @@ COMMAND = chr(96) * 3
             root = Path(directory)
             (root / "docs").mkdir()
             (root / "site").mkdir()
-            (root / "docs" / "b.md").write_text("# B\\n\\nA document explaining B in sufficient context for a reader.\\n", encoding="utf-8")
-            (root / "docs" / "a.md").write_text("# A\\n\\nA document explaining A in sufficient context for a reader.\\n", encoding="utf-8")
-            (root / "site" / "generated.md").write_text("# Generated\\n", encoding="utf-8")
+            (root / "docs" / "b.md").write_text("# B\n\nA document explaining B in sufficient context for a reader.\n", encoding="utf-8")
+            (root / "docs" / "a.md").write_text("# A\n\nA document explaining A in sufficient context for a reader.\n", encoding="utf-8")
+            (root / "site" / "generated.md").write_text("# Generated\n", encoding="utf-8")
 
             first = audit_tree(root)
             second = audit_tree(root)
