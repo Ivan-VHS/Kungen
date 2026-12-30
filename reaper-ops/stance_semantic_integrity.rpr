@@ -4,6 +4,7 @@
 
 export make KUNGEN_STANCE_EXPECTED_IDS := ["KUN-ST-007", "KUN-ST-008", "KUN-ST-009"]
 export make KUNGEN_STANCE_EXPECTED_KEYS := ["bull", "katana-zero", "kaku"]
+export make KUNGEN_STANCE_LEGACY_IDS := ["KUN-ST-001", "KUN-ST-002", "KUN-ST-003", "KUN-ST-004", "KUN-ST-005", "KUN-ST-006"]
 export make KUNGEN_STANCE_REQUIRED_ASSETS := [
     "docs/assets/techniques/16-stance-triad-overview.svg",
     "docs/assets/techniques/17-bull-bamboo-ditch-river.svg",
@@ -93,6 +94,16 @@ export craft kungen_validate_stance_semantics(
         yield [false, "KUNGEN-STANCE-E010: technique IDs must remain unique"]
     }
 
+    each legacy_id in KUNGEN_STANCE_LEGACY_IDS {
+        make legacy_found := false
+        each technique in techniques {
+            when get(technique, "id") == legacy_id { change legacy_found := true }
+        }
+        when not legacy_found {
+            yield [false, "KUNGEN-STANCE-E029: existing Shotokan stance ID was removed: " ++ legacy_id]
+        }
+    }
+
     each expected_key in KUNGEN_STANCE_EXPECTED_KEYS {
         when not kungen_stance_model_key_exists(models, expected_key) {
             yield [false, "KUNGEN-STANCE-E011: required stance model is missing: " ++ expected_key]
@@ -102,6 +113,13 @@ export craft kungen_validate_stance_semantics(
     each model in models {
         make model_id := get(model, "id")
         make model_key := get(model, "key")
+        when get(model, "doctrine_role") != "learning_overlay" {
+            yield [false, "KUNGEN-STANCE-E026: each triad item must remain a KUNGEN learning overlay"]
+        }
+        when not kungen_stance_contains(get(model, "primary_tags"), "doctrine:method-overlay-not-dachi") or
+             not kungen_stance_contains(get(model, "primary_tags"), "quality:minimum-sufficient-full-form") {
+            yield [false, "KUNGEN-STANCE-E027: every mode must declare Shotokan overlay and minimum-sufficient full-form doctrine"]
+        }
         when not kungen_stance_contains(KUNGEN_STANCE_EXPECTED_IDS, model_id) {
             yield [false, "KUNGEN-STANCE-E022: model ID is outside the reserved stance range: " ++ model_id]
         }
@@ -126,6 +144,13 @@ export craft kungen_validate_stance_semantics(
         }
         when not matching_technique {
             yield [false, "KUNGEN-STANCE-E013: model is not registered in the Kihon catalogue: " ++ model_id]
+        }
+        each technique in techniques {
+            when get(technique, "id") == model_id {
+                when get(technique, "practice") != "instructor_review" or get(technique, "status") != "candidate" {
+                    yield [false, "KUNGEN-STANCE-E028: triad overlays remain instructor-review candidates: " ++ model_id]
+                }
+            }
         }
         when get(model, "canonical_document") != KUNGEN_STANCE_DOCUMENT {
             yield [false, "KUNGEN-STANCE-E014: model must point to the canonical chapter"]
