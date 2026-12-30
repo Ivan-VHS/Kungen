@@ -23,7 +23,7 @@ Each document receives a score from 0 to 5 for these signals:
 
 The report also records optional signals for source authority, verification, examples and visuals. Optional signals do not affect the 0–5 core score.
 
-The scan ignores generated folders such as `.git`, `.venv`, `site`, `build`, `dist`, `node_modules` and Python cache directories. It sorts paths deterministically and returns unreadable UTF-8 files separately.
+The scan ignores generated folders such as `.git`, `.venv`, `site`, `build`, `dist`, `node_modules` and Python cache directories. It sorts paths deterministically and returns unreadable UTF-8 files separately. A missing or non-directory root is reported as an unreadable-root error rather than an empty successful audit.
 
 ## Commands
 
