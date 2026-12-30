@@ -11,9 +11,14 @@
     "short_diagonal_steps_change_position_without_twisting_a_fixed_knee",
     "boxing_and_muay_thai_are_supporting_sources_not_replacements_for_the_core",
     "every_action_has_a_controlled_return_and_zanshin",
-    "authorial_stance_models_are_separate_from_traditional_dachi",
     "range_is_individual_voluntary_and_controlled",
-    "known_kamae_or_uke_is_checked_before_optional_renkei"
+    "known_kamae_or_uke_is_checked_before_optional_renkei",
+    "bull_katana_zero_and_kaku_are_method_overlays_not_standalone_dachi",
+    "shotokan_technical_form_precedes_kungen_compactness",
+    "kata_sequence_and_instructor_line_are_preserved_under_geometric_analysis",
+    "minimum_sufficient_full_form_precedes_range_reduction",
+    "triad_is_reviewed_through_the_five_kungen_quality_conditions",
+    "kcs_uses_only_individually_learned_and_reviewed_elements"
   ],
   "domains": [
     {
@@ -30,7 +35,11 @@
         "kaku_knee_base",
         "authored_semantic_tags",
         "prepared_guard_before_renkei",
-        "foot_knee_hip_coordination"
+        "foot_knee_hip_coordination",
+        "method_overlays_for_existing_dachi_and_kamae",
+        "shotokan_kihon_analysis",
+        "knee_foot_pelvis_coordination",
+        "geometric_reading_of_existing_form"
       ]
     },
     {
