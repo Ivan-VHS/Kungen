@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-22",
-  "source_commit": "f644aaadb92ba14748eb1a03253d1ddf35e2cbdb855b78f9877a2a0a6892eebf",
-  "description": "Every tracked Markdown document in KUNGEN. The class identifies the document role; status describes its lifecycle. Active does not mean externally recognized or internally ratified.",
+  "as_of": "2026-12-30",
+  "source_commit": "a5889298c1713cd64aedf4e0a122d46cd83fefb126308083a8ab91c6b9c7557b",
+  "description": "Complete tracked Markdown-document register. Existing classifications and owners are preserved; previously omitted Markdown documents are explicitly recorded as reference sources or archive editions.",
   "status_semantics": {
     "active": "Current working source or reference in the repository; does not imply ratification.",
     "draft": "Proposal or normative project awaiting applicable review and approval.",
@@ -12,11 +12,123 @@
   },
   "documents": [
     {
+      "path": ".github/copilot-instructions.md",
+      "area": ".github",
+      "classification": "reference",
+      "status": "active",
+      "owner": ".github/copilot-instructions.md"
+    },
+    {
+      "path": ".github/ENGINEERING_STANDARD_2027_ADOPTION.md",
+      "area": ".github",
+      "classification": "reference",
+      "status": "active",
+      "owner": ".github/ENGINEERING_STANDARD_2027_ADOPTION.md"
+    },
+    {
+      "path": ".github/instructions/language-harness.instructions.md",
+      "area": ".github/instructions",
+      "classification": "reference",
+      "status": "active",
+      "owner": ".github/instructions/language-harness.instructions.md"
+    },
+    {
+      "path": ".github/instructions/polyglot-engineering.instructions.md",
+      "area": ".github/instructions",
+      "classification": "reference",
+      "status": "active",
+      "owner": ".github/instructions/polyglot-engineering.instructions.md"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+      "area": ".github/ISSUE_TEMPLATE",
+      "classification": "reference",
+      "status": "active",
+      "owner": ".github/ISSUE_TEMPLATE/bug_report.md"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+      "area": ".github/ISSUE_TEMPLATE",
+      "classification": "reference",
+      "status": "active",
+      "owner": ".github/ISSUE_TEMPLATE/feature_request.md"
+    },
+    {
+      "path": ".github/pull_request_template.md",
+      "area": ".github",
+      "classification": "reference",
+      "status": "active",
+      "owner": ".github/pull_request_template.md"
+    },
+    {
+      "path": ".ivhs-package-manager/README.md",
+      "area": ".ivhs-package-manager",
+      "classification": "reference",
+      "status": "active",
+      "owner": ".ivhs-package-manager/README.md"
+    },
+    {
+      "path": ".migration/receipts/kungen-catalog-validation-v1.md",
+      "area": ".migration/receipts",
+      "classification": "reference",
+      "status": "active",
+      "owner": ".migration/receipts/kungen-catalog-validation-v1.md"
+    },
+    {
+      "path": ".migration/receipts/kungen-catalogue-registry-v1.md",
+      "area": ".migration/receipts",
+      "classification": "reference",
+      "status": "active",
+      "owner": ".migration/receipts/kungen-catalogue-registry-v1.md"
+    },
+    {
+      "path": ".migration/receipts/kungen-practice-policy-v1.md",
+      "area": ".migration/receipts",
+      "classification": "reference",
+      "status": "active",
+      "owner": ".migration/receipts/kungen-practice-policy-v1.md"
+    },
+    {
+      "path": ".polyglot/README.md",
+      "area": ".polyglot",
+      "classification": "reference",
+      "status": "active",
+      "owner": ".polyglot/README.md"
+    },
+    {
+      "path": "AGENTS.md",
+      "area": "root",
+      "classification": "reference",
+      "status": "active",
+      "owner": "AGENTS.md"
+    },
+    {
+      "path": "APPLICATION_CORE_UI_MAP.md",
+      "area": "root",
+      "classification": "reference",
+      "status": "active",
+      "owner": "APPLICATION_CORE_UI_MAP.md"
+    },
+    {
       "path": "ARCHITECTURE.md",
       "area": "architecture",
       "classification": "draft",
       "status": "draft",
       "owner": "ARCHITECTURE.md"
+    },
+    {
+      "path": "audit/2026-12-13/BASELINE.md",
+      "area": "audit/2026-12-13",
+      "classification": "reference",
+      "status": "active",
+      "owner": "audit/2026-12-13/BASELINE.md"
+    },
+    {
+      "path": "audit/2026-12-13/DEBT_REGISTER.md",
+      "area": "audit/2026-12-13",
+      "classification": "reference",
+      "status": "active",
+      "owner": "audit/2026-12-13/DEBT_REGISTER.md"
     },
     {
       "path": "CHANGELOG.md",
@@ -26,11 +138,200 @@
       "owner": "CHANGELOG.md"
     },
     {
+      "path": "CODE_OF_CONDUCT.md",
+      "area": "root",
+      "classification": "reference",
+      "status": "active",
+      "owner": "CODE_OF_CONDUCT.md"
+    },
+    {
+      "path": "COMPETITIVE_READINESS.md",
+      "area": "root",
+      "classification": "reference",
+      "status": "active",
+      "owner": "COMPETITIVE_READINESS.md"
+    },
+    {
       "path": "CONFORMANCE.md",
       "area": "project",
       "classification": "project-status",
       "status": "active",
       "owner": "CONFORMANCE.md"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "area": "root",
+      "classification": "reference",
+      "status": "active",
+      "owner": "CONTRIBUTING.md"
+    },
+    {
+      "path": "CONTROL_CENTER.md",
+      "area": "root",
+      "classification": "reference",
+      "status": "active",
+      "owner": "CONTROL_CENTER.md"
+    },
+    {
+      "path": "DESIGN_REVIEW.md",
+      "area": "root",
+      "classification": "reference",
+      "status": "active",
+      "owner": "DESIGN_REVIEW.md"
+    },
+    {
+      "path": "design-system/COMMERCIAL_66_COLOR_SYSTEM_V1.md",
+      "area": "design-system",
+      "classification": "reference",
+      "status": "active",
+      "owner": "design-system/COMMERCIAL_66_COLOR_SYSTEM_V1.md"
+    },
+    {
+      "path": "design-system/COMPLETE_SURFACE_VISUAL_STANDARD_V1.md",
+      "area": "design-system",
+      "classification": "reference",
+      "status": "active",
+      "owner": "design-system/COMPLETE_SURFACE_VISUAL_STANDARD_V1.md"
+    },
+    {
+      "path": "design-system/FUTURE_LUMINOUS_FUNCTIONALISM_V1.md",
+      "area": "design-system",
+      "classification": "reference",
+      "status": "active",
+      "owner": "design-system/FUTURE_LUMINOUS_FUNCTIONALISM_V1.md"
+    },
+    {
+      "path": "design-system/IVHS_COLOR_SYSTEM_V1.md",
+      "area": "design-system",
+      "classification": "reference",
+      "status": "active",
+      "owner": "design-system/IVHS_COLOR_SYSTEM_V1.md"
+    },
+    {
+      "path": "design-system/IVHS_NEXTGEN_2027.md",
+      "area": "design-system",
+      "classification": "reference",
+      "status": "active",
+      "owner": "design-system/IVHS_NEXTGEN_2027.md"
+    },
+    {
+      "path": "design-system/native-views-2027/README.md",
+      "area": "design-system/native-views-2027",
+      "classification": "reference",
+      "status": "active",
+      "owner": "design-system/native-views-2027/README.md"
+    },
+    {
+      "path": "design-system/README.md",
+      "area": "design-system",
+      "classification": "reference",
+      "status": "active",
+      "owner": "design-system/README.md"
+    },
+    {
+      "path": "design-system/SCREEN_SURFACE_MASTER_STANDARD_V1.md",
+      "area": "design-system",
+      "classification": "reference",
+      "status": "active",
+      "owner": "design-system/SCREEN_SURFACE_MASTER_STANDARD_V1.md"
+    },
+    {
+      "path": "design-system/SOVEREIGN_APPEARANCE_STANDARD_V1.md",
+      "area": "design-system",
+      "classification": "reference",
+      "status": "active",
+      "owner": "design-system/SOVEREIGN_APPEARANCE_STANDARD_V1.md"
+    },
+    {
+      "path": "design-system/sovereign/README.md",
+      "area": "design-system/sovereign",
+      "classification": "reference",
+      "status": "active",
+      "owner": "design-system/sovereign/README.md"
+    },
+    {
+      "path": "design-system/TYPOGRAPHY_SYSTEM_V1.md",
+      "area": "design-system",
+      "classification": "reference",
+      "status": "active",
+      "owner": "design-system/TYPOGRAPHY_SYSTEM_V1.md"
+    },
+    {
+      "path": "design-system/VISUAL_QUALITY_STANDARD_V2.md",
+      "area": "design-system",
+      "classification": "reference",
+      "status": "active",
+      "owner": "design-system/VISUAL_QUALITY_STANDARD_V2.md"
+    },
+    {
+      "path": "design-system/window-visual-standard-2027.md",
+      "area": "design-system",
+      "classification": "reference",
+      "status": "active",
+      "owner": "design-system/window-visual-standard-2027.md"
+    },
+    {
+      "path": "desktop/README.md",
+      "area": "desktop",
+      "classification": "reference",
+      "status": "active",
+      "owner": "desktop/README.md"
+    },
+    {
+      "path": "docs/AI_UPGRADE_V2.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/AI_UPGRADE_V2.md"
+    },
+    {
+      "path": "docs/APP_CONSOLIDATION_V1.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/APP_CONSOLIDATION_V1.md"
+    },
+    {
+      "path": "docs/architecture/CORE_FUNCTION_ARCHITECTURE.md",
+      "area": "docs/architecture",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/architecture/CORE_FUNCTION_ARCHITECTURE.md"
+    },
+    {
+      "path": "docs/archive/index.md",
+      "area": "docs/archive",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/archive/index.md"
+    },
+    {
+      "path": "docs/archive/kungen-18-forms-v1.md",
+      "area": "docs/archive",
+      "classification": "archive",
+      "status": "archive",
+      "owner": "docs/method/kungen-18-forms.md"
+    },
+    {
+      "path": "docs/archive/kungen-18-week-cycle-v1.md",
+      "area": "docs/archive",
+      "classification": "archive",
+      "status": "archive",
+      "owner": "docs/curriculum/kungen-18-week-cycle.md"
+    },
+    {
+      "path": "docs/archive/training-studies-v1.md",
+      "area": "docs/archive",
+      "classification": "archive",
+      "status": "archive",
+      "owner": "docs/method/training-studies.md"
+    },
+    {
+      "path": "docs/assets/illustrations/README.md",
+      "area": "docs/assets/illustrations",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/assets/illustrations/README.md"
     },
     {
       "path": "docs/audit/repository-baseline-2026-12-13.md",
@@ -40,11 +341,39 @@
       "owner": "docs/DOCUMENTATION_OPERATING_MODEL.md"
     },
     {
+      "path": "docs/CONTINUITY_DOCTRINE_V1.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/CONTINUITY_DOCTRINE_V1.md"
+    },
+    {
+      "path": "docs/CONTROLLED_IMPLOSION_V1.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/CONTROLLED_IMPLOSION_V1.md"
+    },
+    {
+      "path": "docs/COPYRIGHT_AUDIT_2026-12-18.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/COPYRIGHT_AUDIT_2026-12-18.md"
+    },
+    {
       "path": "docs/curriculum/12-week-plan.md",
       "area": "docs/curriculum",
       "classification": "canonical",
       "status": "active",
       "owner": "docs/curriculum/12-week-plan.md"
+    },
+    {
+      "path": "docs/curriculum/18-week-foundation.md",
+      "area": "docs/curriculum",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/curriculum/18-week-foundation.md"
     },
     {
       "path": "docs/curriculum/annual-program.md",
@@ -82,11 +411,67 @@
       "owner": "docs/design/brand-system-spec-v2.md"
     },
     {
+      "path": "docs/design/brand-system-spec-v3.md",
+      "area": "docs/design",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/design/brand-system-spec-v3.md"
+    },
+    {
+      "path": "docs/design/concepts/nike-kungen-wear-system-v1.md",
+      "area": "docs/design/concepts",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/design/concepts/nike-kungen-wear-system-v1.md"
+    },
+    {
       "path": "docs/design/editorial-and-graphic-applications.md",
       "area": "docs/design",
       "classification": "supporting",
       "status": "active",
       "owner": "docs/design/kungen-semiuzor-editorial-system.md"
+    },
+    {
+      "path": "docs/design/horai-graphic-language.md",
+      "area": "docs/design",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/design/horai-graphic-language.md"
+    },
+    {
+      "path": "docs/design/HUMAN_ILLUSTRATION_STANDARD_V1.md",
+      "area": "docs/design",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/design/HUMAN_ILLUSTRATION_STANDARD_V1.md"
+    },
+    {
+      "path": "docs/design/IVHS_HANDBOOK_VISUAL_SYSTEM_2027.md",
+      "area": "docs/design",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/design/IVHS_HANDBOOK_VISUAL_SYSTEM_2027.md"
+    },
+    {
+      "path": "docs/design/karate-training-profile-and-equipment-v1.md",
+      "area": "docs/design",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/design/karate-training-profile-and-equipment-v1.md"
+    },
+    {
+      "path": "docs/design/kungen-prism-field-archive.md",
+      "area": "docs/design",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/design/kungen-prism-field-archive.md"
+    },
+    {
+      "path": "docs/design/kungen-prism-field.md",
+      "area": "docs/design",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/design/kungen-prism-field.md"
     },
     {
       "path": "docs/design/kungen-quiet-prism-archive.md",
@@ -108,6 +493,27 @@
       "classification": "canonical",
       "status": "active",
       "owner": "docs/design/kungen-semiuzor-editorial-system.md"
+    },
+    {
+      "path": "docs/design/kungen-visual-os-inversion.md",
+      "area": "docs/design",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/design/kungen-visual-os-inversion.md"
+    },
+    {
+      "path": "docs/design/quiet-prism-graphic-language.md",
+      "area": "docs/design",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/design/quiet-prism-graphic-language.md"
+    },
+    {
+      "path": "docs/design/visual-atlas-expansion.md",
+      "area": "docs/design",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/design/visual-atlas-expansion.md"
     },
     {
       "path": "docs/design/visual-identity.md",
@@ -138,11 +544,46 @@
       "owner": "docs/DOCUMENTATION_OPERATING_MODEL.md"
     },
     {
+      "path": "docs/DOCUMENTATION_PROFILE_V1.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/DOCUMENTATION_PROFILE_V1.md"
+    },
+    {
+      "path": "docs/dojo-desk.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/dojo-desk.md"
+    },
+    {
       "path": "docs/education/competency-framework.md",
       "area": "docs/education",
       "classification": "draft",
       "status": "draft",
       "owner": "docs/education/competency-framework.md"
+    },
+    {
+      "path": "docs/engineering/CHANGE_PLAN_IMPLEMENTATION_V1.md",
+      "area": "docs/engineering",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/engineering/CHANGE_PLAN_IMPLEMENTATION_V1.md"
+    },
+    {
+      "path": "docs/engineering/PLATFORM_BUILD_ADOPTION.md",
+      "area": "docs/engineering",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/engineering/PLATFORM_BUILD_ADOPTION.md"
+    },
+    {
+      "path": "docs/EVOLUTION_ATLAS_2026-12-13.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/EVOLUTION_ATLAS_2026-12-13.md"
     },
     {
       "path": "docs/governance/change-control.md",
@@ -159,11 +600,116 @@
       "owner": "docs/governance/governance-charter.md"
     },
     {
+      "path": "docs/governance/originality-standard.md",
+      "area": "docs/governance",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/governance/originality-standard.md"
+    },
+    {
+      "path": "docs/GROWTH_VISIBILITY_PLAYBOOK_2026.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/GROWTH_VISIBILITY_PLAYBOOK_2026.md"
+    },
+    {
+      "path": "docs/handbook/ARCHITECTURE_MAP.md",
+      "area": "docs/handbook",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/handbook/ARCHITECTURE_MAP.md"
+    },
+    {
+      "path": "docs/handbook/BRANCHES_AND_VERSIONING.md",
+      "area": "docs/handbook",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/handbook/BRANCHES_AND_VERSIONING.md"
+    },
+    {
+      "path": "docs/handbook/DESIGN_SYSTEM.md",
+      "area": "docs/handbook",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/handbook/DESIGN_SYSTEM.md"
+    },
+    {
+      "path": "docs/handbook/index.md",
+      "area": "docs/handbook",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/handbook/index.md"
+    },
+    {
+      "path": "docs/handbook/LEARNING_PATH.md",
+      "area": "docs/handbook",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/handbook/LEARNING_PATH.md"
+    },
+    {
+      "path": "docs/handbook/QUALITY_AND_COMPLETION.md",
+      "area": "docs/handbook",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/handbook/QUALITY_AND_COMPLETION.md"
+    },
+    {
+      "path": "docs/handbook/SUPPLEMENTARY_MATERIALS.md",
+      "area": "docs/handbook",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/handbook/SUPPLEMENTARY_MATERIALS.md"
+    },
+    {
       "path": "docs/index.md",
       "area": "docs/root",
       "classification": "entrypoint",
       "status": "active",
       "owner": "docs/index.md"
+    },
+    {
+      "path": "docs/IVAN_VHS_SYSTEM_ARCHITECTURE_V1.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/IVAN_VHS_SYSTEM_ARCHITECTURE_V1.md"
+    },
+    {
+      "path": "docs/IVHS_EXPERIENCE_PROFILE.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/IVHS_EXPERIENCE_PROFILE.md"
+    },
+    {
+      "path": "docs/IVHS_MODERN_PRODUCT_SYSTEM_2027.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/IVHS_MODERN_PRODUCT_SYSTEM_2027.md"
+    },
+    {
+      "path": "docs/KNOWLEDGE_MAP.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/KNOWLEDGE_MAP.md"
+    },
+    {
+      "path": "docs/LEARNING_HANDBOOK_EXPERIENCE_V1.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/LEARNING_HANDBOOK_EXPERIENCE_V1.md"
+    },
+    {
+      "path": "docs/method/adaptive-movement.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/adaptive-movement.md"
     },
     {
       "path": "docs/method/adaptive-taijutsu.md",
@@ -187,6 +733,13 @@
       "owner": "docs/method/bamboo-principle.md"
     },
     {
+      "path": "docs/method/close-range-principles.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/close-range-principles.md"
+    },
+    {
       "path": "docs/method/combination-catalog.md",
       "area": "docs/method",
       "classification": "canonical",
@@ -194,11 +747,25 @@
       "owner": "docs/method/combination-catalog.md"
     },
     {
+      "path": "docs/method/comparative-analysis-framework.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/comparative-analysis-framework.md"
+    },
+    {
       "path": "docs/method/core-methodology.md",
       "area": "docs/method",
       "classification": "canonical",
       "status": "active",
       "owner": "docs/method/core-methodology.md"
+    },
+    {
+      "path": "docs/method/cripple-commentary.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/cripple-commentary.md"
     },
     {
       "path": "docs/method/feathers.md",
@@ -215,11 +782,270 @@
       "owner": "docs/method/five-boundary-conditions.md"
     },
     {
+      "path": "docs/method/five-training-conditions.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/five-training-conditions.md"
+    },
+    {
+      "path": "docs/method/herai-character-council.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/herai-character-council.md"
+    },
+    {
+      "path": "docs/method/herai-kungen-integration.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/herai-kungen-integration.md"
+    },
+    {
+      "path": "docs/method/implosive-organization.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/implosive-organization.md"
+    },
+    {
+      "path": "docs/method/initiative-control.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/initiative-control.md"
+    },
+    {
+      "path": "docs/method/inoshishi-ha.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/inoshishi-ha.md"
+    },
+    {
       "path": "docs/method/kata-and-bunkai.md",
       "area": "docs/method",
       "classification": "canonical",
       "status": "active",
       "owner": "docs/method/kata-and-bunkai.md"
+    },
+    {
+      "path": "docs/method/kata-catalog.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata-catalog.md"
+    },
+    {
+      "path": "docs/method/kata-transition-standard.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata-transition-standard.md"
+    },
+    {
+      "path": "docs/method/kata/bassai-dai.md",
+      "area": "docs/method/kata",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata/bassai-dai.md"
+    },
+    {
+      "path": "docs/method/kata/bassai-sho.md",
+      "area": "docs/method/kata",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata/bassai-sho.md"
+    },
+    {
+      "path": "docs/method/kata/chinte.md",
+      "area": "docs/method/kata",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata/chinte.md"
+    },
+    {
+      "path": "docs/method/kata/empi.md",
+      "area": "docs/method/kata",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata/empi.md"
+    },
+    {
+      "path": "docs/method/kata/gankaku.md",
+      "area": "docs/method/kata",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata/gankaku.md"
+    },
+    {
+      "path": "docs/method/kata/gojushiho-dai.md",
+      "area": "docs/method/kata",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata/gojushiho-dai.md"
+    },
+    {
+      "path": "docs/method/kata/gojushiho-sho.md",
+      "area": "docs/method/kata",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata/gojushiho-sho.md"
+    },
+    {
+      "path": "docs/method/kata/hangetsu.md",
+      "area": "docs/method/kata",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata/hangetsu.md"
+    },
+    {
+      "path": "docs/method/kata/heian-godan.md",
+      "area": "docs/method/kata",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata/heian-godan.md"
+    },
+    {
+      "path": "docs/method/kata/heian-nidan.md",
+      "area": "docs/method/kata",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata/heian-nidan.md"
+    },
+    {
+      "path": "docs/method/kata/heian-sandan.md",
+      "area": "docs/method/kata",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata/heian-sandan.md"
+    },
+    {
+      "path": "docs/method/kata/heian-shodan.md",
+      "area": "docs/method/kata",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata/heian-shodan.md"
+    },
+    {
+      "path": "docs/method/kata/heian-yondan.md",
+      "area": "docs/method/kata",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata/heian-yondan.md"
+    },
+    {
+      "path": "docs/method/kata/jiin.md",
+      "area": "docs/method/kata",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata/jiin.md"
+    },
+    {
+      "path": "docs/method/kata/jion.md",
+      "area": "docs/method/kata",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata/jion.md"
+    },
+    {
+      "path": "docs/method/kata/jitte.md",
+      "area": "docs/method/kata",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata/jitte.md"
+    },
+    {
+      "path": "docs/method/kata/kanku-dai.md",
+      "area": "docs/method/kata",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata/kanku-dai.md"
+    },
+    {
+      "path": "docs/method/kata/kanku-sho.md",
+      "area": "docs/method/kata",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata/kanku-sho.md"
+    },
+    {
+      "path": "docs/method/kata/meikyo.md",
+      "area": "docs/method/kata",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata/meikyo.md"
+    },
+    {
+      "path": "docs/method/kata/nijushiho.md",
+      "area": "docs/method/kata",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata/nijushiho.md"
+    },
+    {
+      "path": "docs/method/kata/sochin.md",
+      "area": "docs/method/kata",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata/sochin.md"
+    },
+    {
+      "path": "docs/method/kata/tekki-nidan.md",
+      "area": "docs/method/kata",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata/tekki-nidan.md"
+    },
+    {
+      "path": "docs/method/kata/tekki-sandan.md",
+      "area": "docs/method/kata",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata/tekki-sandan.md"
+    },
+    {
+      "path": "docs/method/kata/tekki-shodan.md",
+      "area": "docs/method/kata",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata/tekki-shodan.md"
+    },
+    {
+      "path": "docs/method/kata/unsu.md",
+      "area": "docs/method/kata",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata/unsu.md"
+    },
+    {
+      "path": "docs/method/kata/wankan.md",
+      "area": "docs/method/kata",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kata/wankan.md"
+    },
+    {
+      "path": "docs/method/kcs.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kcs.md"
+    },
+    {
+      "path": "docs/method/kumite-bagram-pressure.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kumite-bagram-pressure.md"
+    },
+    {
+      "path": "docs/method/kumite-bagram-ushi.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/kumite-bagram-ushi.md"
     },
     {
       "path": "docs/method/kumite-pressure-rhythm.md",
@@ -257,6 +1083,20 @@
       "owner": "docs/method/kuse.md"
     },
     {
+      "path": "docs/method/level-transitions-photo-study.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/level-transitions-photo-study.md"
+    },
+    {
+      "path": "docs/method/low-transition-renkei-24-48.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/low-transition-renkei-24-48.md"
+    },
+    {
       "path": "docs/method/maai-and-initiative.md",
       "area": "docs/method",
       "classification": "canonical",
@@ -264,11 +1104,39 @@
       "owner": "docs/method/maai-and-initiative.md"
     },
     {
+      "path": "docs/method/master-rhythm.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/master-rhythm.md"
+    },
+    {
       "path": "docs/method/motaseta.md",
       "area": "docs/method",
       "classification": "canonical",
       "status": "active",
       "owner": "docs/method/motaseta.md"
+    },
+    {
+      "path": "docs/method/movement-functions.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/movement-functions.md"
+    },
+    {
+      "path": "docs/method/movement-quality-matrix.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/movement-quality-matrix.md"
+    },
+    {
+      "path": "docs/method/nine-combat-archetypes.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/nine-combat-archetypes.md"
     },
     {
       "path": "docs/method/nine-functional-profiles.md",
@@ -285,6 +1153,27 @@
       "owner": "docs/method/okinawan-new-school-shotokan.md"
     },
     {
+      "path": "docs/method/plague-flyte-midrange-archive.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/plague-flyte-midrange-archive.md"
+    },
+    {
+      "path": "docs/method/plague-flyte-midrange.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/plague-flyte-midrange.md"
+    },
+    {
+      "path": "docs/method/quality-audit.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/quality-audit.md"
+    },
+    {
       "path": "docs/method/quiet-form-midrange.md",
       "area": "docs/method",
       "classification": "supporting",
@@ -292,11 +1181,25 @@
       "owner": "docs/school/quiet-form-standard.md"
     },
     {
+      "path": "docs/method/renkei.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/renkei.md"
+    },
+    {
       "path": "docs/method/resolve-control.md",
       "area": "docs/method",
       "classification": "canonical",
       "status": "active",
       "owner": "docs/method/resolve-control.md"
+    },
+    {
+      "path": "docs/method/selective-combat-synthesis.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/selective-combat-synthesis.md"
     },
     {
       "path": "docs/method/shoreline-and-conifer.md",
@@ -320,6 +1223,13 @@
       "owner": "docs/method/technique-library.md"
     },
     {
+      "path": "docs/method/technique-system.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/technique-system.md"
+    },
+    {
       "path": "docs/method/ten-quality-axes.md",
       "area": "docs/method",
       "classification": "supporting",
@@ -327,11 +1237,53 @@
       "owner": "docs/school/five-functional-pillars.md"
     },
     {
+      "path": "docs/method/ten-review-criteria.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/ten-review-criteria.md"
+    },
+    {
       "path": "docs/method/torikomu.md",
       "area": "docs/method",
       "classification": "canonical",
       "status": "active",
       "owner": "docs/method/torikomu.md"
+    },
+    {
+      "path": "docs/method/training-studies.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/training-studies.md"
+    },
+    {
+      "path": "docs/method/visual-atlas.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/visual-atlas.md"
+    },
+    {
+      "path": "docs/method/visual-technique-atlas.md",
+      "area": "docs/method",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/method/visual-technique-atlas.md"
+    },
+    {
+      "path": "docs/MODULAR_MONOLITH.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/MODULAR_MONOLITH.md"
+    },
+    {
+      "path": "docs/NATIVE_UI_MIGRATION.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/NATIVE_UI_MIGRATION.md"
     },
     {
       "path": "docs/operations/assessment-and-quality.md",
@@ -376,6 +1328,13 @@
       "owner": "docs/philosophy/mono-no-aware.md"
     },
     {
+      "path": "docs/POLYGLOT_FABRIC.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/POLYGLOT_FABRIC.md"
+    },
+    {
       "path": "docs/practice/home-practice.md",
       "area": "docs/practice",
       "classification": "canonical",
@@ -388,6 +1347,55 @@
       "classification": "supporting",
       "status": "active",
       "owner": "docs/method/core-methodology.md"
+    },
+    {
+      "path": "docs/practice/training-notes.md",
+      "area": "docs/practice",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/practice/training-notes.md"
+    },
+    {
+      "path": "docs/product/APPLICATION_LAYERS_2026.md",
+      "area": "docs/product",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/product/APPLICATION_LAYERS_2026.md"
+    },
+    {
+      "path": "docs/README.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/README.md"
+    },
+    {
+      "path": "docs/REAPER_INTEGRATION_BOUNDARY_V1.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/REAPER_INTEGRATION_BOUNDARY_V1.md"
+    },
+    {
+      "path": "docs/REAPER_MIGRATION_BASELINE_V1.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/REAPER_MIGRATION_BASELINE_V1.md"
+    },
+    {
+      "path": "docs/REAPER_NATIVE_UI_CUTOVER_V1.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/REAPER_NATIVE_UI_CUTOVER_V1.md"
+    },
+    {
+      "path": "docs/RECIPROCAL_REPOSITORY_LANGUAGE_EVOLUTION_V1.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/RECIPROCAL_REPOSITORY_LANGUAGE_EVOLUTION_V1.md"
     },
     {
       "path": "docs/recognition/conformance-matrix.md",
@@ -411,6 +1419,20 @@
       "owner": "docs/recognition/recognition-roadmap.md"
     },
     {
+      "path": "docs/reference/anonymization-standard.md",
+      "area": "docs/reference",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/reference/anonymization-standard.md"
+    },
+    {
+      "path": "docs/reference/compact-structure-standard.md",
+      "area": "docs/reference",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/reference/compact-structure-standard.md"
+    },
+    {
       "path": "docs/reference/editorial-standard.md",
       "area": "docs/reference",
       "classification": "canonical",
@@ -423,6 +1445,13 @@
       "classification": "canonical",
       "status": "active",
       "owner": "docs/reference/glossary.md"
+    },
+    {
+      "path": "docs/reference/karate-photo-credits.md",
+      "area": "docs/reference",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/reference/karate-photo-credits.md"
     },
     {
       "path": "docs/reference/material-integration.md",
@@ -439,11 +1468,95 @@
       "owner": "docs/reference/naming-standard.md"
     },
     {
+      "path": "docs/reference/practitioner-standard.md",
+      "area": "docs/reference",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/reference/practitioner-standard.md"
+    },
+    {
+      "path": "docs/reference/project-scope-standard.md",
+      "area": "docs/reference",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/reference/project-scope-standard.md"
+    },
+    {
+      "path": "docs/reference/repository-map.md",
+      "area": "docs/reference",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/reference/repository-map.md"
+    },
+    {
+      "path": "docs/reference/rights-register.md",
+      "area": "docs/reference",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/reference/rights-register.md"
+    },
+    {
       "path": "docs/reference/sources.md",
       "area": "docs/reference",
       "classification": "canonical",
       "status": "active",
       "owner": "docs/reference/sources.md"
+    },
+    {
+      "path": "docs/REORG_PLAN.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/REORG_PLAN.md"
+    },
+    {
+      "path": "docs/REPOSITORY_BOUNDARIES_ADP_V1.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/REPOSITORY_BOUNDARIES_ADP_V1.md"
+    },
+    {
+      "path": "docs/REPOSITORY_ENGINEERING_COMPLETENESS_V1.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/REPOSITORY_ENGINEERING_COMPLETENESS_V1.md"
+    },
+    {
+      "path": "docs/REPOSITORY_REORGANIZATION_PLAN.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/REPOSITORY_REORGANIZATION_PLAN.md"
+    },
+    {
+      "path": "docs/REPOSITORY_STRUCTURE_PROFILE.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/REPOSITORY_STRUCTURE_PROFILE.md"
+    },
+    {
+      "path": "docs/REPOSITORY_TREE_IMPLEMENTATION_GUIDE_RU.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/REPOSITORY_TREE_IMPLEMENTATION_GUIDE_RU.md"
+    },
+    {
+      "path": "docs/research/comparative-analysis-framework.md",
+      "area": "docs/research",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/research/comparative-analysis-framework.md"
+    },
+    {
+      "path": "docs/research/comparative-martial-arts-150.md",
+      "area": "docs/research",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/research/comparative-martial-arts-150.md"
     },
     {
       "path": "docs/rules/competition-framework.md",
@@ -458,6 +1571,20 @@
       "classification": "draft",
       "status": "draft",
       "owner": "docs/safety/safeguarding.md"
+    },
+    {
+      "path": "docs/school/continuity-and-transmission.md",
+      "area": "docs/school",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/school/continuity-and-transmission.md"
+    },
+    {
+      "path": "docs/school/cripple.md",
+      "area": "docs/school",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/school/cripple.md"
     },
     {
       "path": "docs/school/dojo-kun.md",
@@ -488,11 +1615,25 @@
       "owner": "docs/school/identity.md"
     },
     {
+      "path": "docs/school/jinkaku-roku.md",
+      "area": "docs/school",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/school/jinkaku-roku.md"
+    },
+    {
       "path": "docs/school/plague-flyte-standard.md",
       "area": "school",
       "classification": "canonical",
       "status": "active",
       "owner": "docs/school/plague-flyte-standard.md"
+    },
+    {
+      "path": "docs/school/quality-register.md",
+      "area": "docs/school",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/school/quality-register.md"
     },
     {
       "path": "docs/school/quiet-form-standard.md",
@@ -614,11 +1755,256 @@
       "owner": "docs/sport/ukraine-recognition-roadmap.md"
     },
     {
+      "path": "docs/superpowers/plans/2026-12-13-kungen-comparative-analysis.md",
+      "area": "docs/superpowers/plans",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/superpowers/plans/2026-12-13-kungen-comparative-analysis.md"
+    },
+    {
+      "path": "docs/UI_NON_REGRESSION_POLICY_V1.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/UI_NON_REGRESSION_POLICY_V1.md"
+    },
+    {
+      "path": "docs/uiux/CONCEPT_REFRESH_2026.md",
+      "area": "docs/uiux",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/uiux/CONCEPT_REFRESH_2026.md"
+    },
+    {
       "path": "docs/UNIFIED_DOCUMENTATION_STANDARD.md",
       "area": "docs/root",
       "classification": "governance",
       "status": "active",
       "owner": "docs/UNIFIED_DOCUMENTATION_STANDARD.md"
+    },
+    {
+      "path": "docs/UTKA_UNIFIED_UI_UX_2026.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/UTKA_UNIFIED_UI_UX_2026.md"
+    },
+    {
+      "path": "docs/visual-atlas/index.md",
+      "area": "docs/visual-atlas",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/visual-atlas/index.md"
+    },
+    {
+      "path": "docs/WEB_SURFACE_REAPER_MIGRATION.md",
+      "area": "docs",
+      "classification": "reference",
+      "status": "active",
+      "owner": "docs/WEB_SURFACE_REAPER_MIGRATION.md"
+    },
+    {
+      "path": "ECOSYSTEM_BOUNDARIES.md",
+      "area": "root",
+      "classification": "reference",
+      "status": "active",
+      "owner": "ECOSYSTEM_BOUNDARIES.md"
+    },
+    {
+      "path": "ecosystem-foundation/FOUNDATION_CONTRACT.md",
+      "area": "ecosystem-foundation",
+      "classification": "reference",
+      "status": "active",
+      "owner": "ecosystem-foundation/FOUNDATION_CONTRACT.md"
+    },
+    {
+      "path": "ecosystem-foundation/README.md",
+      "area": "ecosystem-foundation",
+      "classification": "reference",
+      "status": "active",
+      "owner": "ecosystem-foundation/README.md"
+    },
+    {
+      "path": "examples/README.md",
+      "area": "examples",
+      "classification": "reference",
+      "status": "active",
+      "owner": "examples/README.md"
+    },
+    {
+      "path": "FUNCTIONAL_COMPRESSION.md",
+      "area": "root",
+      "classification": "reference",
+      "status": "active",
+      "owner": "FUNCTIONAL_COMPRESSION.md"
+    },
+    {
+      "path": "GETTING_STARTED.md",
+      "area": "root",
+      "classification": "reference",
+      "status": "active",
+      "owner": "GETTING_STARTED.md"
+    },
+    {
+      "path": "integrations/dind/README.md",
+      "area": "integrations/dind",
+      "classification": "reference",
+      "status": "active",
+      "owner": "integrations/dind/README.md"
+    },
+    {
+      "path": "integrations/frameforge/README.md",
+      "area": "integrations/frameforge",
+      "classification": "reference",
+      "status": "active",
+      "owner": "integrations/frameforge/README.md"
+    },
+    {
+      "path": "integrations/mora/README.md",
+      "area": "integrations/mora",
+      "classification": "reference",
+      "status": "active",
+      "owner": "integrations/mora/README.md"
+    },
+    {
+      "path": "IVAN_VHS_ENGINEERING_STANDARD.md",
+      "area": "root",
+      "classification": "reference",
+      "status": "active",
+      "owner": "IVAN_VHS_ENGINEERING_STANDARD.md"
+    },
+    {
+      "path": "IVAN_VHS_STYLE_MANIFESTO.md",
+      "area": "root",
+      "classification": "reference",
+      "status": "active",
+      "owner": "IVAN_VHS_STYLE_MANIFESTO.md"
+    },
+    {
+      "path": "LICENSING_AND_COLLABORATION.md",
+      "area": "root",
+      "classification": "reference",
+      "status": "active",
+      "owner": "LICENSING_AND_COLLABORATION.md"
+    },
+    {
+      "path": "mini-apps/README.md",
+      "area": "mini-apps",
+      "classification": "reference",
+      "status": "active",
+      "owner": "mini-apps/README.md"
+    },
+    {
+      "path": "MODULAR_MONOLITH_TARGET.md",
+      "area": "root",
+      "classification": "reference",
+      "status": "active",
+      "owner": "MODULAR_MONOLITH_TARGET.md"
+    },
+    {
+      "path": "MODULAR_MONOLITH.md",
+      "area": "root",
+      "classification": "reference",
+      "status": "active",
+      "owner": "MODULAR_MONOLITH.md"
+    },
+    {
+      "path": "modules/polyglot-native/README.md",
+      "area": "modules/polyglot-native",
+      "classification": "reference",
+      "status": "active",
+      "owner": "modules/polyglot-native/README.md"
+    },
+    {
+      "path": "nextgen-rollout-2026-12-19/nextgen/CROSS_REPOSITORY_CONTRACTS.md",
+      "area": "nextgen-rollout-2026-12-19/nextgen",
+      "classification": "reference",
+      "status": "active",
+      "owner": "nextgen-rollout-2026-12-19/nextgen/CROSS_REPOSITORY_CONTRACTS.md"
+    },
+    {
+      "path": "nextgen-rollout-2026-12-19/nextgen/ITERATIONS.md",
+      "area": "nextgen-rollout-2026-12-19/nextgen",
+      "classification": "reference",
+      "status": "active",
+      "owner": "nextgen-rollout-2026-12-19/nextgen/ITERATIONS.md"
+    },
+    {
+      "path": "nextgen-rollout-2026-12-19/nextgen/ROADMAP.md",
+      "area": "nextgen-rollout-2026-12-19/nextgen",
+      "classification": "reference",
+      "status": "active",
+      "owner": "nextgen-rollout-2026-12-19/nextgen/ROADMAP.md"
+    },
+    {
+      "path": "nextgen-rollout-2026-12-19/README.md",
+      "area": "nextgen-rollout-2026-12-19",
+      "classification": "reference",
+      "status": "active",
+      "owner": "nextgen-rollout-2026-12-19/README.md"
+    },
+    {
+      "path": "polyglot-fabric/README.md",
+      "area": "polyglot-fabric",
+      "classification": "reference",
+      "status": "active",
+      "owner": "polyglot-fabric/README.md"
+    },
+    {
+      "path": "polyglot-mesh/README.md",
+      "area": "polyglot-mesh",
+      "classification": "reference",
+      "status": "active",
+      "owner": "polyglot-mesh/README.md"
+    },
+    {
+      "path": "polyglot-nexus/README.md",
+      "area": "polyglot-nexus",
+      "classification": "reference",
+      "status": "active",
+      "owner": "polyglot-nexus/README.md"
+    },
+    {
+      "path": "polyglot/FABRIC.md",
+      "area": "polyglot",
+      "classification": "reference",
+      "status": "active",
+      "owner": "polyglot/FABRIC.md"
+    },
+    {
+      "path": "polyglot/LOOM.md",
+      "area": "polyglot",
+      "classification": "reference",
+      "status": "active",
+      "owner": "polyglot/LOOM.md"
+    },
+    {
+      "path": "polyglot/loom/FORMAT.md",
+      "area": "polyglot/loom",
+      "classification": "reference",
+      "status": "active",
+      "owner": "polyglot/loom/FORMAT.md"
+    },
+    {
+      "path": "polyweave/README.md",
+      "area": "polyweave",
+      "classification": "reference",
+      "status": "active",
+      "owner": "polyweave/README.md"
+    },
+    {
+      "path": "PRODUCT_SYSTEM.md",
+      "area": "root",
+      "classification": "reference",
+      "status": "active",
+      "owner": "PRODUCT_SYSTEM.md"
+    },
+    {
+      "path": "PROJECT_ATLAS.md",
+      "area": "root",
+      "classification": "reference",
+      "status": "active",
+      "owner": "PROJECT_ATLAS.md"
     },
     {
       "path": "README.md",
@@ -628,11 +2014,151 @@
       "owner": "README.md"
     },
     {
+      "path": "README.ru.md",
+      "area": "root",
+      "classification": "reference",
+      "status": "active",
+      "owner": "README.ru.md"
+    },
+    {
+      "path": "README.uk.md",
+      "area": "root",
+      "classification": "reference",
+      "status": "active",
+      "owner": "README.uk.md"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "area": "root",
+      "classification": "reference",
+      "status": "active",
+      "owner": "README.zh-CN.md"
+    },
+    {
+      "path": "reaper-ops/README.md",
+      "area": "reaper-ops",
+      "classification": "reference",
+      "status": "active",
+      "owner": "reaper-ops/README.md"
+    },
+    {
+      "path": "RELEASE_TRUST.md",
+      "area": "root",
+      "classification": "reference",
+      "status": "active",
+      "owner": "RELEASE_TRUST.md"
+    },
+    {
+      "path": "REPOSITORY_COMPRESSION_STANDARD.md",
+      "area": "root",
+      "classification": "reference",
+      "status": "active",
+      "owner": "REPOSITORY_COMPRESSION_STANDARD.md"
+    },
+    {
       "path": "REPOSITORY_ORDER.md",
       "area": "project",
       "classification": "governance",
       "status": "active",
       "owner": "REPOSITORY_ORDER.md"
+    },
+    {
+      "path": "research/slices/analysis/README.md",
+      "area": "research/slices/analysis",
+      "classification": "reference",
+      "status": "active",
+      "owner": "research/slices/analysis/README.md"
+    },
+    {
+      "path": "research/slices/archive/README.md",
+      "area": "research/slices/archive",
+      "classification": "reference",
+      "status": "active",
+      "owner": "research/slices/archive/README.md"
+    },
+    {
+      "path": "research/slices/proposals/README.md",
+      "area": "research/slices/proposals",
+      "classification": "reference",
+      "status": "active",
+      "owner": "research/slices/proposals/README.md"
+    },
+    {
+      "path": "research/slices/raw/README.md",
+      "area": "research/slices/raw",
+      "classification": "reference",
+      "status": "active",
+      "owner": "research/slices/raw/README.md"
+    },
+    {
+      "path": "research/slices/verified/README.md",
+      "area": "research/slices/verified",
+      "classification": "reference",
+      "status": "active",
+      "owner": "research/slices/verified/README.md"
+    },
+    {
+      "path": "SECURITY.md",
+      "area": "root",
+      "classification": "reference",
+      "status": "active",
+      "owner": "SECURITY.md"
+    },
+    {
+      "path": "SINGLE_APPLICATION.md",
+      "area": "root",
+      "classification": "reference",
+      "status": "active",
+      "owner": "SINGLE_APPLICATION.md"
+    },
+    {
+      "path": "slices/analysis/README.md",
+      "area": "slices/analysis",
+      "classification": "reference",
+      "status": "active",
+      "owner": "slices/analysis/README.md"
+    },
+    {
+      "path": "slices/archive/README.md",
+      "area": "slices/archive",
+      "classification": "reference",
+      "status": "active",
+      "owner": "slices/archive/README.md"
+    },
+    {
+      "path": "slices/proposals/README.md",
+      "area": "slices/proposals",
+      "classification": "reference",
+      "status": "active",
+      "owner": "slices/proposals/README.md"
+    },
+    {
+      "path": "slices/raw/README.md",
+      "area": "slices/raw",
+      "classification": "reference",
+      "status": "active",
+      "owner": "slices/raw/README.md"
+    },
+    {
+      "path": "slices/verified/README.md",
+      "area": "slices/verified",
+      "classification": "reference",
+      "status": "active",
+      "owner": "slices/verified/README.md"
+    },
+    {
+      "path": "src/README.md",
+      "area": "src",
+      "classification": "reference",
+      "status": "active",
+      "owner": "src/README.md"
+    },
+    {
+      "path": "SUPPORT.md",
+      "area": "root",
+      "classification": "reference",
+      "status": "active",
+      "owner": "SUPPORT.md"
     },
     {
       "path": "templates/canonical-document.md",
@@ -651,6 +2177,55 @@
       "area": "templates",
       "classification": "template",
       "status": "template"
+    },
+    {
+      "path": "templates/slice-analysis.md",
+      "area": "templates",
+      "classification": "reference",
+      "status": "active",
+      "owner": "templates/slice-analysis.md"
+    },
+    {
+      "path": "templates/slice-review-checklist.md",
+      "area": "templates",
+      "classification": "reference",
+      "status": "active",
+      "owner": "templates/slice-review-checklist.md"
+    },
+    {
+      "path": "tests/README.md",
+      "area": "tests",
+      "classification": "reference",
+      "status": "active",
+      "owner": "tests/README.md"
+    },
+    {
+      "path": "tools/README.md",
+      "area": "tools",
+      "classification": "reference",
+      "status": "active",
+      "owner": "tools/README.md"
+    },
+    {
+      "path": "ui/2027/README.md",
+      "area": "ui/2027",
+      "classification": "reference",
+      "status": "active",
+      "owner": "ui/2027/README.md"
+    },
+    {
+      "path": "ui/2027/REAPER_VIEW.md",
+      "area": "ui/2027",
+      "classification": "reference",
+      "status": "active",
+      "owner": "ui/2027/REAPER_VIEW.md"
+    },
+    {
+      "path": "VISUAL_HELP_ATLAS.md",
+      "area": "root",
+      "classification": "reference",
+      "status": "active",
+      "owner": "VISUAL_HELP_ATLAS.md"
     }
   ]
 }
