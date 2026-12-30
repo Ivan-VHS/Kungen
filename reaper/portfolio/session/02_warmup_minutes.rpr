@@ -1,11 +1,9 @@
-# Kungen / session / warmup_minutes
-# Pure Reaper reference contract for karate practice planning, safe home practice and learning records.
-# Accepted integer range: 5..30. Host adapters must supply verified values.
+# Kungen / warmup_minutes
+# Compatibility facade over the shared declarative portfolio metric engine.
+import "../metric_engine.rpr" as metrics
+
 export craft validate_warmup_minutes(value) {
-    when kind(value) != "number" { yield "REJECT_TYPE" }
-    when value % 1 != 0 { yield "REJECT_INTEGER" }
-    when value < 5 or value > 30 { yield "REJECT_RANGE" }
-    yield "ACCEPT"
+    yield metrics["evaluate"]("warmup_minutes", value, 5, 30)
 }
 
 assert(validate_warmup_minutes(5) == "ACCEPT", "lower boundary must be accepted")

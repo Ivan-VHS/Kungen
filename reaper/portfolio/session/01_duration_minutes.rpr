@@ -1,11 +1,9 @@
-# Kungen / session / duration_minutes
-# Pure Reaper reference contract for karate practice planning, safe home practice and learning records.
-# Accepted integer range: 5..180. Host adapters must supply verified values.
+# Kungen / duration_minutes
+# Backwards-compatible facade over the shared declarative metric engine.
+import "../metric_engine.rpr" as metrics
+
 export craft validate_duration_minutes(value) {
-    when kind(value) != "number" { yield "REJECT_TYPE" }
-    when value % 1 != 0 { yield "REJECT_INTEGER" }
-    when value < 5 or value > 180 { yield "REJECT_RANGE" }
-    yield "ACCEPT"
+    yield metrics["evaluate"]("duration_minutes", value, 5, 180)
 }
 
 assert(validate_duration_minutes(5) == "ACCEPT", "lower boundary must be accepted")

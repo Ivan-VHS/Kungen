@@ -1,11 +1,9 @@
-# Kungen / kihon / precision_review_items
-# Pure Reaper reference contract for karate practice planning, safe home practice and learning records.
-# Accepted integer range: 0..1000. Host adapters must supply verified values.
+# Kungen / precision_review_items
+# Compatibility facade over the shared declarative portfolio metric engine.
+import "../metric_engine.rpr" as metrics
+
 export craft validate_precision_review_items(value) {
-    when kind(value) != "number" { yield "REJECT_TYPE" }
-    when value % 1 != 0 { yield "REJECT_INTEGER" }
-    when value < 0 or value > 1000 { yield "REJECT_RANGE" }
-    yield "ACCEPT"
+    yield metrics["evaluate"]("precision_review_items", value, 0, 1000)
 }
 
 assert(validate_precision_review_items(0) == "ACCEPT", "lower boundary must be accepted")

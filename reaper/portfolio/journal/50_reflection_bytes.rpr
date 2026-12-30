@@ -1,11 +1,9 @@
-# Kungen / journal / reflection_bytes
-# Pure Reaper reference contract for karate practice planning, safe home practice and learning records.
-# Accepted integer range: 0..16384. Host adapters must supply verified values.
+# Kungen / reflection_bytes
+# Compatibility facade over the shared declarative portfolio metric engine.
+import "../metric_engine.rpr" as metrics
+
 export craft validate_reflection_bytes(value) {
-    when kind(value) != "number" { yield "REJECT_TYPE" }
-    when value % 1 != 0 { yield "REJECT_INTEGER" }
-    when value < 0 or value > 16384 { yield "REJECT_RANGE" }
-    yield "ACCEPT"
+    yield metrics["evaluate"]("reflection_bytes", value, 0, 16384)
 }
 
 assert(validate_reflection_bytes(0) == "ACCEPT", "lower boundary must be accepted")

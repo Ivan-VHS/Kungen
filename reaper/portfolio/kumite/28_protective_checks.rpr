@@ -1,11 +1,9 @@
-# Kungen / kumite / protective_checks
-# Pure Reaper reference contract for karate practice planning, safe home practice and learning records.
-# Accepted integer range: 1..100. Host adapters must supply verified values.
+# Kungen / protective_checks
+# Compatibility facade over the shared declarative portfolio metric engine.
+import "../metric_engine.rpr" as metrics
+
 export craft validate_protective_checks(value) {
-    when kind(value) != "number" { yield "REJECT_TYPE" }
-    when value % 1 != 0 { yield "REJECT_INTEGER" }
-    when value < 1 or value > 100 { yield "REJECT_RANGE" }
-    yield "ACCEPT"
+    yield metrics["evaluate"]("protective_checks", value, 1, 100)
 }
 
 assert(validate_protective_checks(1) == "ACCEPT", "lower boundary must be accepted")

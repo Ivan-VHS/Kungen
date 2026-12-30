@@ -1,11 +1,9 @@
-# Kungen / kumite / rounds
-# Pure Reaper reference contract for karate practice planning, safe home practice and learning records.
-# Accepted integer range: 0..100. Host adapters must supply verified values.
+# Kungen / rounds
+# Compatibility facade over the shared declarative portfolio metric engine.
+import "../metric_engine.rpr" as metrics
+
 export craft validate_rounds(value) {
-    when kind(value) != "number" { yield "REJECT_TYPE" }
-    when value % 1 != 0 { yield "REJECT_INTEGER" }
-    when value < 0 or value > 100 { yield "REJECT_RANGE" }
-    yield "ACCEPT"
+    yield metrics["evaluate"]("rounds", value, 0, 100)
 }
 
 assert(validate_rounds(0) == "ACCEPT", "lower boundary must be accepted")

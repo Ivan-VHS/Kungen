@@ -1,11 +1,9 @@
-# Kungen / recovery / session_gap_hours
-# Pure Reaper reference contract for karate practice planning, safe home practice and learning records.
-# Accepted integer range: 0..8760. Host adapters must supply verified values.
+# Kungen / session_gap_hours
+# Compatibility facade over the shared declarative portfolio metric engine.
+import "../metric_engine.rpr" as metrics
+
 export craft validate_session_gap_hours(value) {
-    when kind(value) != "number" { yield "REJECT_TYPE" }
-    when value % 1 != 0 { yield "REJECT_INTEGER" }
-    when value < 0 or value > 8760 { yield "REJECT_RANGE" }
-    yield "ACCEPT"
+    yield metrics["evaluate"]("session_gap_hours", value, 0, 8760)
 }
 
 assert(validate_session_gap_hours(0) == "ACCEPT", "lower boundary must be accepted")

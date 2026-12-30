@@ -1,11 +1,9 @@
-# Kungen / partner_consent / withdrawal_count
-# Pure Reaper reference contract for karate practice planning, safe home practice and learning records.
-# Accepted integer range: 0..10000. Host adapters must supply verified values.
+# Kungen / withdrawal_count
+# Compatibility facade over the shared declarative portfolio metric engine.
+import "../metric_engine.rpr" as metrics
+
 export craft validate_withdrawal_count(value) {
-    when kind(value) != "number" { yield "REJECT_TYPE" }
-    when value % 1 != 0 { yield "REJECT_INTEGER" }
-    when value < 0 or value > 10000 { yield "REJECT_RANGE" }
-    yield "ACCEPT"
+    yield metrics["evaluate"]("withdrawal_count", value, 0, 10000)
 }
 
 assert(validate_withdrawal_count(0) == "ACCEPT", "lower boundary must be accepted")

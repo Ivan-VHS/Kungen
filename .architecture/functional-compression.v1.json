@@ -1,0 +1,106 @@
+{
+  "schema": "ivhs.functional-compression.v1",
+  "version": 1,
+  "repository": "Ivan-VHS/Kungen",
+  "status": "source-refactor-implemented; 66-of-66-portfolio-metric-facades-updated; CI-pending; caller-audit-required",
+  "goal": "Expose exactly four orchestration mechanisms while preserving specialized leaf handlers and all current behavior.",
+  "api_contract": {
+    "resolve": "resolve(input, context) -> ResolvedInput | Diagnostic",
+    "plan": "plan(resolved, operation, budget) -> ExecutionPlan | Diagnostic",
+    "execute": "execute(plan, backend) -> ExecutionResult | Diagnostic",
+    "commit": "commit(result, target, telemetry) -> CommitReceipt | Diagnostic"
+  },
+  "mechanisms": [
+    {
+      "id": "resolve",
+      "api": "resolve(input, context)",
+      "responsibility": "Проверить входные session/technique/kata/renkei IDs и загрузить канонические описания, интервалы и provenance.",
+      "absorbs": [
+        "duration/load/count validation",
+        "technique/kata lookup",
+        "record normalization",
+        "provenance validation"
+      ],
+      "owner_paths": [
+        "data/",
+        "docs/method/",
+        "docs/school/",
+        "reaper/portfolio/"
+      ]
+    },
+    {
+      "id": "plan",
+      "api": "plan(input, context)",
+      "responsibility": "Сформировать безопасный план практики по уровню, prerequisites, supervision, partner consent, recovery и progression.",
+      "absorbs": [
+        "session planning",
+        "kata/renkei progression",
+        "supervision admission",
+        "partner-safety checks",
+        "recovery planning"
+      ],
+      "owner_paths": [
+        "reaper/portfolio/session/",
+        "kata/",
+        "kihon/",
+        "kumite/",
+        "progression/",
+        "recovery/",
+        "partner_consent/"
+      ]
+    },
+    {
+      "id": "execute",
+      "api": "execute(input, context)",
+      "responsibility": "Вычислить проверки и показатели из typed metric descriptors; не дублировать отдельный validator для каждого числового поля.",
+      "absorbs": [
+        "metric evaluation",
+        "bounds checking",
+        "deterministic load/tempo/rest calculations",
+        "learning readiness checks"
+      ],
+      "owner_paths": [
+        "reaper/portfolio/",
+        "tools/",
+        "data/"
+      ]
+    },
+    {
+      "id": "commit",
+      "api": "commit(input, context)",
+      "responsibility": "Записать журнал, progress, reflection, instructor review and curriculum evidence с привязкой к canonical IDs.",
+      "absorbs": [
+        "journal/progress write",
+        "review evidence",
+        "provenance receipt",
+        "publication projection"
+      ],
+      "owner_paths": [
+        "tools/practice_journal.py",
+        "data/governance/",
+        "docs/practice/",
+        "tests/"
+      ]
+    }
+  ],
+  "guards": [
+    "50+ числовых метрик становятся descriptor data, но не сливаются в функцию с десятками флагов.",
+    "Throws, falls, locks, chokes and free sparring require supervision/partner-safety boundaries.",
+    "Kata, bunkai and authored Renkei keep distinct provenance and uncertainty.",
+    "Self-reflection, instructor assessment and external qualification remain separate."
+  ],
+  "migration_sequence": [
+    "Inventory exported functions and actual callers; classify wrappers, configuration data and leaf algorithms.",
+    "Move repeated formats, presets, thresholds, units and profiles into typed declarative registries.",
+    "Route public operations through the four orchestration mechanisms; retain domain-specific handlers behind them.",
+    "Add old/new parity tests for success, boundary, failure, determinism and compatibility cases.",
+    "Remove duplicate public implementations only after zero-caller proof and passing CI."
+  ],
+  "acceptance": [
+    "There are four public orchestration entry points; internal leaf handlers may be numerous and specialized.",
+    "No mode-flag mega-function, 300-line branch or generic untyped argument bag is introduced.",
+    "Existing API/ABI, serialized forms, identifiers and user-visible behavior are preserved.",
+    "Planning is deterministic and side-effect-free unless the domain explicitly defines a later commit stage.",
+    "Tests and CI validate each stage independently."
+  ]
+}
