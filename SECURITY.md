@@ -1,17 +1,21 @@
 # Security Policy
 
-## Supported versions
+## Scope
 
-Security fixes are developed against the current default branch. Older releases are not guaranteed to receive patches unless a release is explicitly marked as supported.
+This repository publishes the Kungen handbook and related static documentation. This policy concerns repository integrity, GitHub Actions, documentation publishing, build dependencies and the generated public site. It does not replace the school's safeguarding, medical, participant-admission or sport-event procedures; those remain governed by the relevant documents under `docs/safety/` and `docs/sport/`.
 
 ## Reporting a vulnerability
 
-Please do not disclose suspected vulnerabilities in public issues, pull requests, discussions, or commit messages.
+Do not publish credentials, private personal or medical information, details that identify a child or student, private correspondence, or weaponizable proof-of-concept material in a public issue or pull request.
 
-Use GitHub's **Report a vulnerability** control for this repository when private vulnerability reporting is enabled. Include the affected revision, impact, prerequisites, and a minimal reproduction that does not expose real user data. If private reporting is unavailable, contact the repository owner through the private contact options on the GitHub profile and ask for a secure reporting channel.
+Use GitHub private vulnerability reporting for this repository when it is enabled. If it is unavailable, contact the repository maintainer through a private GitHub channel. Include the affected commit or published page, the workflow or dependency involved, concise reproduction steps, impact and sanitized evidence. Do not attach personal records, secrets or non-public training material.
 
-Do not attach live credentials, personal data, or production secrets to a report. Revoke and rotate any credential that may already have been exposed.
+## Handling and disclosure
 
-## Response expectations
+Reports are triaged for reproducibility, affected versions, publishing impact and exposure of private data. There is no guaranteed response time or long-term-support commitment. Coordinate public disclosure after a fix or mitigation is available.
 
-Reports are reviewed as capacity permits. No fixed response or remediation SLA is currently promised. Please allow maintainers to coordinate a fix and disclosure before publishing technical details.
+## Safe testing
+
+- Do not test access to accounts, student records or systems that you do not own.
+- Do not submit live credentials or personal data to validation tools.
+- Static-site and workflow fixes must preserve the distinction between public curriculum content and confidential participant information.
