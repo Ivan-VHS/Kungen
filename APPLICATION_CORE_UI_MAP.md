@@ -2,9 +2,9 @@
 
 ## Product boundary
 
-**One product:** Kungen Digital Handbook and Learning Workbench.  
+**One product:** Kungen Learning Studio — Digital Handbook, Technique Library and Personal Study Journal.  
 **Canonical source:** versioned curriculum, technique, terminology, provenance, safety and assessment records.  
-**Native application entry:** `kungen_app.py` (Tk/ttk offline reader).  
+**Native application entry:** `kungen_app.py` (Tk/ttk offline Learning Studio).  
 **Publication surface:** MkDocs/Material remains the deterministic static/offline publication target.
 
 ## Application kernel
@@ -28,6 +28,17 @@ The Kungen application kernel owns curriculum loading, stable-ID lookup, prerequ
 ## Native visual contract
 
 The Tk/ttk reader loads its semantic palette from `data/brand-tokens.json` through `load_reader_palette()`. Color roles (canvas, panel, text, muted text, accent, hover and selection) map to stable Kungen token IDs; the reader must not carry a parallel hard-coded palette. Brand-token changes are covered by `tests/test_native_reader.py`.
+
+## Main application surfaces
+
+| Surface | Canonical source | User outcome |
+|---|---|---|
+| Overview | Handbook inventory, technique catalog and local state | Entry point, quick routes and explicit safety/status boundaries |
+| Handbook | `mkdocs.yml` + `docs/**/*.md` | Offline navigation, search, reading, bookmarks and recent pages |
+| Technique Library | `data/technique-catalog.json` | Search/filter stable technique IDs and inspect terminology, editorial status and practice constraints |
+| Study Journal | Local `reader-state.v1.json` | Record dated personal study notes, optional duration and a linked catalogue item; export CSV |
+
+The technique library is a read-only projection. Candidate entries remain candidates; the application does not approve curriculum records or infer lineage. The personal journal does not imply assessment, rank or certification. Journal records remain local to the user's device and are not written into the canonical handbook.
 
 ## Native rules
 
