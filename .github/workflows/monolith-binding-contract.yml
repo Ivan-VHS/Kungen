@@ -25,6 +25,7 @@ jobs:
         with:
           repository: ${{ github.event.pull_request.head.repo.full_name || github.repository }}
           ref: ${{ github.event.pull_request.head.ref || github.ref_name }}
+          persist-credentials: false
 
       - name: Validate architecture ownership and migration gates
         run: |
