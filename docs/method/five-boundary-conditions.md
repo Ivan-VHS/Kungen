@@ -213,7 +213,7 @@
 
 ## Связанные материалы
 
-- [Plague Flyte — стандарт Plague Flyte](../school/plague-flyte-standard.md)
+- [Plague Flyte — единство сознания, техники и тела](../school/plague-flyte-standard.md)
 - [Полная методология Kungen — Пустота и Бамбук](core-methodology.md)
 - [Адаптивное тайдзюцу](adaptive-taijutsu.md)
 - [Каталог одиночных техник](technique-library.md)
