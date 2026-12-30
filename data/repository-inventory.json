@@ -1,29 +1,29 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-22",
-  "source_commit": "f644aaadb92ba14748eb1a03253d1ddf35e2cbdb855b78f9877a2a0a6892eebf",
+  "as_of": "2026-12-30",
+  "source_commit": "d10fd15b5e7bd794cf2db6ad3de7a66a4e5d45113a77b25a1d53e7e9287fc78a",
   "description": "Current Git-tracked file inventory for KUNGEN. Update it in the same pull request whenever a file is added, removed, renamed or moved.",
   "baseline_summary": {
     "git_tree_entries_before": 153,
     "files_before_change": 125,
     "directories_before_change": 28,
     "markdown_before_change": 84,
-    "files_after_change": 131,
-    "markdown_after_change": 87
+    "files_after_change": 146,
+    "markdown_after_change": 95
   },
   "categories": {
-    ".github": 6,
+    ".github": 7,
     "architecture": 1,
     "project": 4,
-    "LICENSE": 1,
-    "data": 7,
-    "governance": 7,
+    "data": 9,
     "assets": 25,
     "audit": 1,
-    "curriculum": 4,
-    "design": 7,
+    "curriculum": 5,
+    "design": 8,
+    "governance": 7,
     "education": 1,
-    "method": 24,
+    "method": 25,
+    "operations": 5,
     "philosophy": 1,
     "practice": 2,
     "recognition": 3,
@@ -32,22 +32,25 @@
     "safety": 1,
     "school": 7,
     "sport": 15,
+    "LICENSE": 1,
     "mkdocs.yml": 1,
+    "reaper": 1,
     "requirements.txt": 1,
     "templates": 3,
-    "tools": 3,
-    "operations": 5
+    "tests": 2,
+    "tools": 4
   },
   "kinds": {
-    "json": 8,
+    "json": 10,
     "sh": 1,
-    "yml": 5,
-    "md": 92,
-    "extensionless": 1,
+    "yml": 6,
+    "md": 95,
     "css": 1,
     "svg": 24,
+    "extensionless": 1,
+    "rpr": 2,
     "txt": 1,
-    "py": 3
+    "py": 5
   },
   "files": [
     {
@@ -67,6 +70,11 @@
     },
     {
       "path": ".github/workflows/publish-handbook.yml",
+      "area": ".github",
+      "kind": "yml"
+    },
+    {
+      "path": ".github/workflows/reaper-storm-doctrine.yml",
       "area": ".github",
       "kind": "yml"
     },
@@ -122,6 +130,16 @@
     },
     {
       "path": "data/schemas/readiness.schema.json",
+      "area": "data",
+      "kind": "json"
+    },
+    {
+      "path": "data/schemas/storm-doctrine.v1.schema.json",
+      "area": "data",
+      "kind": "json"
+    },
+    {
+      "path": "data/storm-doctrine.v1.json",
       "area": "data",
       "kind": "json"
     },
@@ -281,6 +299,11 @@
       "kind": "md"
     },
     {
+      "path": "docs/curriculum/storm-path.md",
+      "area": "curriculum",
+      "kind": "md"
+    },
+    {
       "path": "docs/design/brand-system-spec-v1.md",
       "area": "design",
       "kind": "md"
@@ -307,6 +330,11 @@
     },
     {
       "path": "docs/design/kungen-semiuzor-editorial-system.md",
+      "area": "design",
+      "kind": "md"
+    },
+    {
+      "path": "docs/design/storm-visual-system.md",
       "area": "design",
       "kind": "md"
     },
@@ -452,6 +480,11 @@
     },
     {
       "path": "docs/method/soft-power-contour.md",
+      "area": "method",
+      "kind": "md"
+    },
+    {
+      "path": "docs/method/storm-doctrine.md",
       "area": "method",
       "kind": "md"
     },
@@ -691,6 +724,11 @@
       "kind": "md"
     },
     {
+      "path": "reaper/operations/storm_doctrine_policy_v1.rpr",
+      "area": "reaper",
+      "kind": "rpr"
+    },
+    {
       "path": "REPOSITORY_ORDER.md",
       "area": "project",
       "kind": "md"
@@ -716,6 +754,16 @@
       "kind": "md"
     },
     {
+      "path": "tests/storm_doctrine_policy.v1.rpr",
+      "area": "tests",
+      "kind": "rpr"
+    },
+    {
+      "path": "tests/test_storm_doctrine_contract.py",
+      "area": "tests",
+      "kind": "py"
+    },
+    {
       "path": "tools/build_offline.py",
       "area": "tools",
       "kind": "py"
@@ -727,6 +775,11 @@
     },
     {
       "path": "tools/validate_governance.py",
+      "area": "tools",
+      "kind": "py"
+    },
+    {
+      "path": "tools/validate_storm_doctrine.py",
       "area": "tools",
       "kind": "py"
     }
