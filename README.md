@@ -16,6 +16,7 @@ Kungen is an authored, neo-modern Okinawan Shotokan school and teaching framewor
 - School identity, principles and historical context.
 - A structured technical curriculum for kihon, combinations, kata and bunkai.
 - Kumite, movement, distance management and adaptive training methods.
+- The authored stance triad — Bull, Katana Zero and KAKU — with semantic cues and original vector diagrams.
 - Lesson design, class formats, assessment and instructor development.
 - Home-practice guidance, safety and safeguarding.
 - Governance, document control and a roadmap for external recognition.
