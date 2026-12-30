@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-30",
   "source_commit": "f644aaadb92ba14748eb1a03253d1ddf35e2cbdb855b78f9877a2a0a6892eebf",
-  "description": "Every tracked Markdown document in KUNGEN. The class identifies the document role; status describes its lifecycle. Active does not mean externally recognized or internally ratified.",
+  "description": "Every tracked Markdown document in KUNGEN, including the stance-triad candidate chapter. Active means a current working source and does not imply internal ratification or external recognition.",
   "status_semantics": {
     "active": "Current working source or reference in the repository; does not imply ratification.",
     "draft": "Proposal or normative project awaiting applicable review and approval.",
@@ -311,6 +311,13 @@
       "classification": "canonical",
       "status": "active",
       "owner": "docs/method/soft-power-contour.md"
+    },
+    {
+      "path": "docs/method/stance-triad-bull-katana-kaku.md",
+      "area": "docs/method",
+      "classification": "supporting",
+      "status": "active",
+      "owner": "docs/method/stance-triad-bull-katana-kaku.md"
     },
     {
       "path": "docs/method/technique-library.md",
