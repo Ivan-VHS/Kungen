@@ -27,7 +27,8 @@
 | Ближний контакт и безопасные падения | method/motaseta.md |
 | Учебная последовательность и оценка | curriculum/learning-map.md, annual-program.md и материалы аттестации |
 | Термины и источники | reference/glossary.md и reference/sources.md |
-| Функциональные модели | school/five-functional-pillars.md, method/nine-functional-profiles.md, method/ten-quality-axes.md и method/implosive-organization.md |
+| Функциональные модели | school/five-functional-pillars.md, method/nine-functional-profiles.md и method/ten-quality-axes.md |
+| Сравнительный анализ и проверка инвариантов | method/comparative-analysis-framework.md; slices/; data/comparative/ |
 
 Сводный список не отменяет перекрёстных ссылок и не объявляет каждый документ одинаково нормативным.
 
@@ -45,7 +46,4 @@
 - [ ] Содержание не дублирует нормативную технику, программу или источник.
 - [ ] Изменения синхронизированы с каталогом, MkDocs и связанными главами.
 - [ ] Ни один риск, допуск, возрастное ограничение или источник не потерян при сокращении.
-
-## Исследования и сравнительная аналитика
-
-Качественные срезы ведутся по стандарту [KUNGEN Comparative Analysis Framework](research/comparative-analysis-framework.md). Один срез использует не более двух Anchors; гипотезы отделяются от подтверждённых инвариантов, а выводы сохраняют источники, ограничения и статус независимого рецензирования. Автоматическая проверка целостности не заменяет фактическую и методологическую экспертизу.
+- [ ] Сравнительные выводы ограничены условиями; гипотезы и подтверждённые выводы не смешаны.

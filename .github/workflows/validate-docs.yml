@@ -6,14 +6,11 @@ on:
       - main
     paths:
       - "docs/**"
-      - "README.md"
-      - "CHANGELOG.md"
-      - "CONFORMANCE.md"
-      - "REPOSITORY_ORDER.md"
-      - "templates/**"
-      - "data/document-register.json"
-      - "data/repository-inventory.json"
-      - "tools/validate_documentation.py"
+      - "slices/**"
+      - "data/comparative/**"
+      - "templates/slice-*"
+      - "templates/invariant-record.yml"
+      - "tools/validate_comparative_analysis.py"
       - "data/governance/**"
       - "data/schemas/**"
       - "tools/validate_governance.py"
@@ -25,14 +22,11 @@ on:
       - main
     paths:
       - "docs/**"
-      - "README.md"
-      - "CHANGELOG.md"
-      - "CONFORMANCE.md"
-      - "REPOSITORY_ORDER.md"
-      - "templates/**"
-      - "data/document-register.json"
-      - "data/repository-inventory.json"
-      - "tools/validate_documentation.py"
+      - "slices/**"
+      - "data/comparative/**"
+      - "templates/slice-*"
+      - "templates/invariant-record.yml"
+      - "tools/validate_comparative_analysis.py"
       - "data/governance/**"
       - "data/schemas/**"
       - "tools/validate_governance.py"
@@ -63,8 +57,8 @@ jobs:
       - name: Validate governance metadata
         run: python tools/validate_governance.py
 
-      - name: Validate repository and documentation inventory
-        run: python tools/validate_documentation.py
+      - name: Validate comparative analysis register
+        run: python tools/validate_comparative_analysis.py
 
       - name: Build handbook with strict navigation checks
         run: mkdocs build --strict
