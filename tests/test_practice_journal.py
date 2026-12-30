@@ -50,6 +50,35 @@ class PracticeJournalTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             append_session(self.store, duration_minutes=10, focus="kata", session_date="not-a-date")
 
+    def test_history_rejects_missing_date_and_timezone_free_timestamp(self):
+        valid = append_session(
+            self.store, duration_minutes=20, focus="kihon",
+            session_date="2026-12-20",
+        )
+        records = [valid.copy(), valid.copy()]
+        records[0]["date"] = ""
+        records[1]["recorded_at"] = "2026-12-20T10:30:00"
+        for record in records:
+            self.store.write_text(json.dumps(record) + "\n", encoding="utf-8")
+            with self.assertRaises(ValueError):
+                load_sessions(self.store)
+
+    def test_history_rejects_duplicate_identifiers_and_unknown_fields(self):
+        valid = append_session(self.store, duration_minutes=15, focus="kata")
+        duplicate = [valid, valid.copy()]
+        self.store.write_text(
+            "\n".join(json.dumps(item) for item in duplicate) + "\n",
+            encoding="utf-8",
+        )
+        with self.assertRaisesRegex(ValueError, "duplicate record id"):
+            load_sessions(self.store)
+
+        extra_field = valid.copy()
+        extra_field["rating"] = 10
+        self.store.write_text(json.dumps(extra_field) + "\n", encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "fields do not match"):
+            load_sessions(self.store)
+
     def test_symlink_store_is_rejected(self):
         target = Path(self.temp.name) / "real.jsonl"
         target.write_text("", encoding="utf-8")

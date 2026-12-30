@@ -119,6 +119,7 @@ def load_sessions(store: str | Path) -> list[dict[str, Any]]:
     if info.st_size > MAX_STORE_BYTES:
         raise ValueError("practice store exceeds the 16 MiB read limit")
     sessions: list[dict[str, Any]] = []
+    seen_ids: set[str] = set()
     for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), start=1):
         if not line.strip():
             continue
@@ -128,15 +129,43 @@ def load_sessions(store: str | Path) -> list[dict[str, Any]]:
             raise ValueError(f"invalid JSON in practice store line {number}: {error}") from error
         if not isinstance(item, dict) or item.get("schema") != "kungen.practice-session.v1":
             raise ValueError(f"unsupported practice record in line {number}")
+
+        expected_fields = {
+            "schema", "id", "date", "recorded_at", "duration_minutes",
+            "focus", "mode", "notes",
+        }
+        if set(item) != expected_fields:
+            raise ValueError(f"practice record fields do not match schema v1 in line {number}")
+
+        session_date = item.get("date")
+        if not isinstance(session_date, str) or not session_date:
+            raise ValueError(f"missing session date in practice store line {number}")
         _validate_session(
             duration_minutes=item.get("duration_minutes"),
             focus=item.get("focus"),
             notes=item.get("notes"),
-            session_date=item.get("date"),
+            session_date=session_date,
             mode=item.get("mode"),
         )
-        if not isinstance(item.get("id"), str) or not item["id"]:
-            raise ValueError(f"missing record id in practice store line {number}")
+
+        record_id = item.get("id")
+        try:
+            normalized_id = uuid.UUID(hex=record_id).hex if isinstance(record_id, str) else ""
+        except (ValueError, AttributeError):
+            normalized_id = ""
+        if not normalized_id or normalized_id != record_id:
+            raise ValueError(f"invalid record id in practice store line {number}")
+        if record_id in seen_ids:
+            raise ValueError(f"duplicate record id in practice store line {number}")
+        seen_ids.add(record_id)
+
+        recorded_at = item.get("recorded_at")
+        try:
+            timestamp = datetime.fromisoformat(recorded_at) if isinstance(recorded_at, str) else None
+        except ValueError as error:
+            raise ValueError(f"invalid recorded_at timestamp in practice store line {number}") from error
+        if timestamp is None or timestamp.tzinfo is None or timestamp.utcoffset() is None:
+            raise ValueError(f"recorded_at must include a timezone in practice store line {number}")
         sessions.append(item)
     return sessions
 
