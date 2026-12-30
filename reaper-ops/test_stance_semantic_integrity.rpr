@@ -6,21 +6,21 @@ vary models := [
         "id": "KUN-ST-007",
         "key": "bull",
         "canonical_document": stance.KUNGEN_STANCE_DOCUMENT,
-        "primary_tags": ["test:semantic-01", "test:semantic-02"],
+        "primary_tags": ["test:semantic-01", "test:semantic-02", "guard:prepared-frame"],
         "illustrations": stance.KUNGEN_STANCE_REQUIRED_ASSETS
     },
     {
         "id": "KUN-ST-008",
         "key": "katana-zero",
         "canonical_document": stance.KUNGEN_STANCE_DOCUMENT,
-        "primary_tags": ["test:semantic-08", "test:semantic-09"],
+        "primary_tags": ["test:semantic-08", "test:semantic-09", "sequence:elbow-straight-kick"],
         "illustrations": stance.KUNGEN_STANCE_REQUIRED_ASSETS
     },
     {
         "id": "KUN-ST-009",
         "key": "kaku",
         "canonical_document": stance.KUNGEN_STANCE_DOCUMENT,
-        "primary_tags": ["test:semantic-15", "rhythm:3x3x8x6"],
+        "primary_tags": ["test:semantic-15", "rhythm:3x3x8x6", "posture:compact-hip-hinge"],
         "illustrations": stance.KUNGEN_STANCE_REQUIRED_ASSETS
     }
 ]
@@ -55,6 +55,53 @@ change tags := push(tags, {
     "observable": "No mandatory repetition total is inferred."
 })
 
+
+change tags := push(tags, {
+    "id": "KNG-TAG-022",
+    "key": "guard:prepared-frame",
+    "group": "guard",
+    "name_ru": "Защитная рамка",
+    "meaning": "A test guard tag.",
+    "models": ["bull"],
+    "observable": "Can be set and released."
+})
+change tags := push(tags, {
+    "id": "KNG-TAG-023",
+    "key": "sequence:guard-before-renkei",
+    "group": "sequence",
+    "name_ru": "До Renkei",
+    "meaning": "A test ordering tag.",
+    "models": ["bull"],
+    "observable": "Base and guard are checked first."
+})
+change tags := push(tags, {
+    "id": "KNG-TAG-024",
+    "key": "sequence:elbow-straight-kick",
+    "group": "sequence",
+    "name_ru": "Локоть и нога",
+    "meaning": "A test non-contact coordination tag.",
+    "models": ["katana-zero"],
+    "observable": "Elements are separate and controlled."
+})
+change tags := push(tags, {
+    "id": "KNG-TAG-025",
+    "key": "posture:compact-hip-hinge",
+    "group": "posture",
+    "name_ru": "Компактный корпус",
+    "meaning": "A test posture tag.",
+    "models": ["kaku"],
+    "observable": "A comfortable hip hinge is reversible."
+})
+change tags := push(tags, {
+    "id": "KNG-TAG-026",
+    "key": "space:short-distance-orientation",
+    "group": "space",
+    "name_ru": "Короткая дистанция",
+    "meaning": "A test compact orientation tag.",
+    "models": ["kaku"],
+    "observable": "The participant can stop."
+})
+
 make registry := {"models": models, "tags": tags}
 make techniques := {"items": [
     {"id": "KUN-ST-007", "category": "stance", "language_status": "kungen_authored_term"},
@@ -70,7 +117,7 @@ make valid := stance["kungen_validate_stance_semantics"](
 )
 assert(valid[0] == true, "complete stance semantic registry is accepted")
 assert(valid[1]["model_count"] == 3, "exactly three models are reported")
-assert(valid[1]["semantic_tag_count"] == 21, "semantic tag count is reported")
+assert(valid[1]["semantic_tag_count"] == 26, "semantic tag count is reported")
 
 make missing_asset := []
 each asset in assets {
