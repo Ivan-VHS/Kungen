@@ -1,0 +1,24 @@
+# Kungen Digital Handbook application-core checks.
+import "application_core.rpr" as app
+
+assert(app["application_identity"]()["certification_authority"] == false,
+       "Kungen does not claim certification authority")
+assert(app["startup_decision"](true, true, true) == "allow-offline-reader",
+       "valid offline reader state is admitted")
+assert(app["drill_admission"](["kihon-basic", 3, 10, true, false, false, false, false]) ==
+       "admit-to-session-plan",
+       "basic solo practice may be planned")
+assert(app["drill_admission"](["partner-drill", 4, 10, true, true, false, true, true]) ==
+       "blocked-partner-consent-required",
+       "partner consent is mandatory")
+assert(app["drill_admission"](["throwing-drill", 6, 10, true, false, true, true, true]) ==
+       "blocked-supervision-required",
+       "contact work requires instructor supervision")
+assert(app["progress_record_decision"](true, true, true) ==
+       "deny-certification-or-rank-claim",
+       "learning records cannot assert official rank")
+assert(app["progress_record_decision"](false, true, false) ==
+       "store-as-unreviewed-learning-note",
+       "unreviewed progress remains an unreviewed note")
+
+emit "KUNGEN_APPLICATION_CORE: PASS"
