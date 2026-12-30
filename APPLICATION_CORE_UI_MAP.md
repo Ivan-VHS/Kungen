@@ -4,13 +4,14 @@
 
 **One product:** Kungen Digital Handbook and Learning Workbench.  
 **Canonical source:** versioned curriculum, technique, terminology, provenance, safety and assessment records.  
-**Current publication surface:** MkDocs/Material static output. This is a publication artifact, not the target runtime application shell.
+**Native application entry:** `kungen_app.py` (Tk/ttk offline reader).  
+**Publication surface:** MkDocs/Material remains the deterministic static/offline publication target.
 
 ## Application kernel
 
 The Kungen application kernel owns curriculum loading, stable-ID lookup, prerequisites, technique/terminology search, source/provenance display, learner bookmarks and notes, offline cache, accessibility preferences and deterministic publication/export. The native UI is a projection of the canonical content model.
 
-## Native Workbench UI map
+## Implemented native Reader surface\n\n- Canonical navigation is loaded from `mkdocs.yml`.\n- The Sections, Search, Bookmarks and Recent tabs are native Treeview projections.\n- Search reads the full local `docs/**/*.md` corpus without network access.\n- The read-only Text surface renders headings, emphasis, code, lists, quotes and tables.\n- Bookmark and recent-reading state is stored in the user's local configuration directory.\n\n## Native Workbench UI map
 
 | Module | Main UI destination | Required reachable actions |
 |---|---|---|
@@ -26,7 +27,7 @@ The Kungen application kernel owns curriculum loading, stable-ID lookup, prerequ
 
 ## Native rules
 
-- Implement a native application/reader shell using the repository's supported native stack; keep Markdown/MkDocs as source and publication tooling only.
+- Keep `kungen_app.py` as the native application shell; keep Markdown/MkDocs as source and publication tooling only.
 - Do not ship an HTML/CSS/JavaScript runtime UI or WebView as the application.
 - Preserve source provenance and distinguish sourced history, authored interpretation and personal observation.
 - Digital progress never implies rank, certification, lineage or permission to teach.
