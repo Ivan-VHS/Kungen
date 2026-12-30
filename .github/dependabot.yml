@@ -7,23 +7,10 @@ updates:
       day: wednesday
       time: "06:30"
       timezone: Europe/Kyiv
-    open-pull-requests-limit: 3
-    rebase-strategy: auto
+    open-pull-requests-limit: 5
     commit-message:
-      prefix: "ci(deps-actions)"
-    groups:
-      non-breaking:
-        applies-to: version-updates
-        patterns:
-          - "*"
-        update-types:
-          - minor
-          - patch
-    cooldown:
-      default-days: 7
-      semver-major-days: 30
-      semver-minor-days: 7
-      semver-patch-days: 3
+      prefix: ci(deps-actions)
+
   - package-ecosystem: pip
     directory: /
     schedule:
@@ -31,20 +18,6 @@ updates:
       day: wednesday
       time: "06:30"
       timezone: Europe/Kyiv
-    open-pull-requests-limit: 3
-    rebase-strategy: auto
+    open-pull-requests-limit: 5
     commit-message:
-      prefix: "build(deps-python)"
-    groups:
-      non-breaking:
-        applies-to: version-updates
-        patterns:
-          - "*"
-        update-types:
-          - minor
-          - patch
-    cooldown:
-      default-days: 7
-      semver-major-days: 30
-      semver-minor-days: 7
-      semver-patch-days: 3
+      prefix: build(deps-python)
