@@ -15,10 +15,10 @@
     "Native desktop shell"
   ],
   "visual_contract": {
-    "structure_dark": "#17151D",
-    "editorial_light": "#F7F4FA",
+    "structure_dark": "#171514",
+    "editorial_light": "#F5F1E8",
     "signal_yellow": "#FFE600",
-    "product_accent": "#8B78C7",
+    "product_accent": "#963A2D",
     "material": [
       "layered surfaces",
       "glass edge highlights",
@@ -50,7 +50,13 @@
         260,
         380
       ]
-    }
+    },
+    "default_appearance": "light",
+    "rules": [
+      "Preserve the product's existing palette and default appearance as the canonical visual identity.",
+      "Signal yellow is a shared Ivan-VHS semantic and must not replace the product accent.",
+      "Never recolor measured, diagnostic, waveform, proof or game-state data as brand chrome."
+    ]
   },
   "product_focus": [
     "Curriculum map and practice journal",
