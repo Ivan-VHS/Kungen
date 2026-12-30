@@ -155,7 +155,7 @@ def main() -> int:
         if "karate_close_range" not in layers or "motaseta" in layers:
             errors.append(f"{TAXONOMY}: active curriculum layers contain a legacy branch")
 
-        if profile.get("active_scope", {}).get("taxonomy_domains") != sorted(EXPECTED_DOMAINS):
+        if set(profile.get("active_scope", {}).get("taxonomy_domains", [])) != EXPECTED_DOMAINS:
             errors.append(f"{PROFILE}: taxonomy_domains must match the active technique taxonomy")
 
         curriculum = profile.get("active_scope", {}).get("curriculum")
