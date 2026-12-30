@@ -11,6 +11,8 @@
 
 Kungen is an authored, neo-modern Okinawan Shotokan school and teaching framework. Shotokan forms its technical and educational foundation; additional methods and training modules are documented as extensions rather than claims of an ancient lineage.
 
+The unified relationship between school identity, curriculum, movement quality, safety and visual direction is defined in the [KUNGEN school and style canon](docs/school/kungen-style-canon.md).
+
 ## What the handbook contains
 
 - School identity, principles and historical context.
