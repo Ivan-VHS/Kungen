@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 900" role="img" aria-labelledby="title desc">
-<title id="title">Катана Zero — геометрическая база KUNGEN</title>
-<desc id="desc">Квадратная сетка, комната, направления, дуги, точка возврата и четыре проекции одного маршрута. Ни один угол не задаёт обязательное положение тела.</desc>
+<title id="title">Катана Zero — геометрическая карта KUNGEN для Shotokan</title>
+<desc id="desc">Геометрическая схема для чтения существующих kihon, maai и направлений kata. Она не вводит оружие и не меняет каноническую линию kata.</desc>
 <defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#796f80" stroke-opacity=".18" stroke-width="1"/></pattern><marker id="y" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6" fill="#b0963f"/></marker></defs>
 <rect width="1500" height="900" fill="#f6f5f2"/>
-<text x="70" y="80" fill="#17151b" font-size="40" font-family="Arial,sans-serif" font-weight="700">KATANA ZERO / ГЕОМЕТРИЧЕСКАЯ БАЗА</text>
-<text x="72" y="120" fill="#655e69" font-size="20" font-family="Arial,sans-serif">Основа · База · Угол · Дуга · Коробка · Комната · Проекции</text>
+<text x="70" y="80" fill="#17151b" font-size="40" font-family="Arial,sans-serif" font-weight="700">KATANA ZERO / ГЕОМЕТРИЧЕСКОЕ ЧТЕНИЕ</text>
+<text x="72" y="120" fill="#655e69" font-size="20" font-family="Arial,sans-serif">Существующая форма · Линия · Угол · Дуга · Пространство · Возврат</text>
 <g transform="translate(60 170)">
  <rect width="640" height="600" rx="20" fill="#fff" stroke="#ded9cf" stroke-width="2"/>
  <text x="28" y="48" fill="#302738" font-size="24" font-family="Arial,sans-serif" font-weight="700">КОРОБКА / ЛОКАЛЬНАЯ СЕТКА</text>
@@ -34,7 +34,7 @@
  <text x="28" y="560" fill="#625b67" font-family="Arial,sans-serif" font-size="16">Реальное пространство важнее рисунка. Можно остановиться.</text>
 </g>
 <g transform="translate(68 820)" font-family="Arial,sans-serif" fill="#3c3444" font-size="18">
- <text x="0" y="0" font-weight="700">КУБИЗМ — 4 ПРОЕКЦИИ:</text><text x="280" y="0">сверху / сбоку / спереди / во времени</text>
- <text x="930" y="0" font-weight="700">ОТБРОС = СБРОС И ВОЗВРАТ</text>
+ <text x="0" y="0" font-weight="700">4 ПРОЕКЦИИ ДЛЯ АНАЛИЗА:</text><text x="280" y="0">сверху / сбоку / спереди / во времени</text>
+ <text x="930" y="0" font-weight="700">KATA НЕ ПЕРЕПИСЫВАЕТСЯ</text>
 </g>
 </svg>
