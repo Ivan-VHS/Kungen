@@ -43,6 +43,88 @@ jobs:
       - name: Install documentation tools
         run: pip install -r requirements.txt
 
+      - name: Validate stance semantic registry and illustration contracts
+        run: |
+          python - <<'PY'
+          import json
+          import sys
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+          from jsonschema import Draft202012Validator
+
+          root = Path(".")
+          data_path = root / "data/stance-semantic-tags.v1.json"
+          schema_path = root / "data/schemas/stance-semantic-tags.schema.json"
+          catalog_path = root / "data/technique-catalog.json"
+          register_path = root / "data/document-register.json"
+          chapter_path = root / "docs/method/stance-triad-bull-katana-kaku.md"
+
+          schema = json.loads(schema_path.read_text(encoding="utf-8"))
+          registry = json.loads(data_path.read_text(encoding="utf-8"))
+          catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+          document_register = json.loads(register_path.read_text(encoding="utf-8"))
+
+          Draft202012Validator.check_schema(schema)
+          errors = sorted(
+              Draft202012Validator(schema).iter_errors(registry),
+              key=lambda error: list(map(str, error.absolute_path)),
+          )
+          if errors:
+              for error in errors:
+                  print(f"SCHEMA ERROR at {list(error.absolute_path)}: {error.message}")
+              raise SystemExit(1)
+
+          models = registry["models"]
+          tags = registry["tags"]
+          model_keys = {model["key"] for model in models}
+          tag_keys = [tag["key"] for tag in tags]
+          tag_ids = [tag["id"] for tag in tags]
+          if len(model_keys) != 3 or model_keys != {"bull", "katana-zero", "kaku"}:
+              raise SystemExit("Expected exactly the BULL, Katana Zero and KAKU models.")
+          if len(tag_keys) != len(set(tag_keys)) or len(tag_ids) != len(set(tag_ids)):
+              raise SystemExit("Semantic tag IDs and keys must be unique.")
+
+          catalog_by_id = {item["id"]: item for item in catalog["items"]}
+          available_tags = set(tag_keys)
+          for model in models:
+              item = catalog_by_id.get(model["id"])
+              if item is None or item.get("category") != "stance":
+                  raise SystemExit(f"Missing Kihon stance catalogue record: {model['id']}")
+              if item.get("language_status") != "kungen_authored_term":
+                  raise SystemExit(f"Model must remain an explicitly authored term: {model['id']}")
+              if any(key not in available_tags for key in model["primary_tags"]):
+                  raise SystemExit(f"Unresolved primary semantic tag: {model['key']}")
+              for path in [model["canonical_document"], *model["illustrations"]]:
+                  if not (root / path).is_file():
+                      raise SystemExit(f"Missing stance source or illustration: {path}")
+          for tag in tags:
+              if any(model_key not in model_keys for model_key in tag["models"]):
+                  raise SystemExit(f"Unknown model reference in semantic tag: {tag['key']}")
+
+          rhythm = next((tag for tag in tags if tag["key"] == "rhythm:3x3x8x6"), None)
+          if rhythm is None or "not 432 reps" not in rhythm["meaning"]:
+              raise SystemExit("KAKU 3x3x8x6 must not be interpreted as 432 required repetitions.")
+
+          chapter = chapter_path.read_text(encoding="utf-8")
+          if len(chapter) < 50000:
+              raise SystemExit(f"Canonical chapter must be at least 50000 characters; got {len(chapter)}.")
+          required_doc = "docs/method/stance-triad-bull-katana-kaku.md"
+          if not any(item["path"] == required_doc for item in document_register["documents"]):
+              raise SystemExit("Canonical chapter is missing from data/document-register.json.")
+
+          for model in models:
+              for asset in model["illustrations"]:
+                  if asset.endswith(".svg"):
+                      svg = ET.parse(root / asset).getroot()
+                      if not svg.tag.endswith("svg"):
+                          raise SystemExit(f"Invalid SVG root element: {asset}")
+
+          print(
+              "KUNGEN_STANCE_SEMANTICS_AND_SVG_V1:PASS "
+              f"models={len(models)} tags={len(tags)} chapter_chars={len(chapter)}"
+          )
+          PY
+
       - name: Build online handbook
         run: mkdocs build --strict
 
