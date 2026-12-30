@@ -3,7 +3,7 @@
 **Действующий норматив:** [KUNGEN — SYSTEM SPECIFICATION v2.0](brand-system-spec-v2.md).  
 **Изобразительный атлас:** [KUNGEN QUIET PRISM](kungen-quiet-prism.md).  
 **Версия:** 2.1 (прикладное расширение; основные токены и знак — v2.0).  
-**Основной эталон:** THE QUIET FORM.  
+**Основной эталон:** Plague Flyte.  
 **Медиасистема:** [KUNGEN Visual OS — Семиузор](kungen-semiuzor-editorial-system.md).
 
 ## 1. Концепция
@@ -24,11 +24,10 @@
 
 ## 3. Графическая грамматика
 
-- **Ось:** основная вертикаль или маршрут композиции.
-- **Сдвиг:** короткая диагональ, показывающая изменение положения.
-- **Точка:** модульная сетка для ритма и повторяемости.
-- **Грань:** ограниченная плоская геометрическая поверхность.
-- **Пауза:** свободное поле вокруг главного знака и текста.
+- [Основной знак Kungen](../assets/identity/kungen-mark.svg) — геометрия v1 сохранена, цвет v2: Kungen Violet.
+- [Инверсный знак](../assets/identity/kungen-mark-reverse.svg) — Kungen White.
+- [Plague Flyte](../assets/identity/plague-flyte.svg) — вторичный методический стандарт.
+- [KUNGEN Series Mark](../assets/identity/kungen-series-mark.svg) — дополнительный знак редакционной серии KUNGEN, не заменяет Kungen Mark.
 
 Подробные правила построения и применения приведены в [Quiet Prism Graphic Language](quiet-prism-graphic-language.md).
 
