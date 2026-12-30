@@ -137,9 +137,9 @@ make techniques := {"items": [
     {"id": "KUN-ST-004", "category": "stance", "language_status": "kungen_authored_term"},
     {"id": "KUN-ST-005", "category": "stance", "language_status": "kungen_authored_term"},
     {"id": "KUN-ST-006", "category": "stance", "language_status": "kungen_authored_term"},
-    {"id": "KUN-ST-007", "category": "stance", "language_status": "kungen_authored_term", "practice": "instructor_review", "status": "candidate"},
-    {"id": "KUN-ST-008", "category": "stance", "language_status": "kungen_authored_term", "practice": "instructor_review", "status": "candidate"},
-    {"id": "KUN-ST-009", "category": "stance", "language_status": "kungen_authored_term", "practice": "instructor_review", "status": "candidate"}
+    {"id": "KUN-ST-007", "category": "stance", "entry_role": "learning_overlay", "language_status": "kungen_authored_term", "practice": "instructor_review", "status": "candidate"},
+    {"id": "KUN-ST-008", "category": "stance", "entry_role": "learning_overlay", "language_status": "kungen_authored_term", "practice": "instructor_review", "status": "candidate"},
+    {"id": "KUN-ST-009", "category": "stance", "entry_role": "learning_overlay", "language_status": "kungen_authored_term", "practice": "instructor_review", "status": "candidate"}
 ]}
 make sources := [stance.KUNGEN_STANCE_DOCUMENT]
 make assets := stance.KUNGEN_STANCE_REQUIRED_ASSETS
