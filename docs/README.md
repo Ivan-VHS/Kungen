@@ -9,6 +9,9 @@
 
 ## Main knowledge areas
 
+- [KUNGEN compact structure standard](reference/compact-structure-standard.md) — group lists over ten items into small functional families without deleting unique records.
+- [Archived editions](archive/index.md) — retained source editions that are not part of the active learning sequence.
+
 - [Method](method/) — kihon, kata, bunkai, renkei and technique references.
 - [Practice](practice/) — safe practice guidance and training notes.
 - [Research](research/) — comparative and source-based research.
