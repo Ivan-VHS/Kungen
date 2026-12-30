@@ -8,17 +8,17 @@
 - Инструктор: доктрина ядра → одиночная техника и ката → партнёрские разделы и безопасность → учебная программа.
 - Редактор/сопровождающий: стандарт документации → карта знаний → правила управления и контроля изменений.
 
-[Граф документов](../.knowledge/graph.json), [учебные маршруты](../.knowledge/curriculum.yaml) и [глоссарий](../.knowledge/glossary.toml) являются машиночитаемыми источниками навигации.
+[Граф документов](https://github.com/Ivan-VHS/Kungen/blob/main/.knowledge/graph.json), [учебные маршруты](https://github.com/Ivan-VHS/Kungen/blob/main/.knowledge/curriculum.yaml) и [глоссарий](https://github.com/Ivan-VHS/Kungen/blob/main/.knowledge/glossary.toml) являются машиночитаемыми источниками навигации.
 
 ## Канонические материалы
 
-- [README школы](../README.md)
-- [Getting started — сборка и проверка учебника](../GETTING_STARTED.md)
-- [Архитектура](../ARCHITECTURE.md)
+- [README школы](https://github.com/Ivan-VHS/Kungen/blob/main/README.md)
+- [Getting started — сборка и проверка учебника](https://github.com/Ivan-VHS/Kungen/blob/main/GETTING_STARTED.md)
+- [Архитектура](https://github.com/Ivan-VHS/Kungen/blob/main/ARCHITECTURE.md)
 - [Доктрина Okinawan New-School Shotokan](method/okinawan-new-school-shotokan.md)
 - [Единый стандарт документации](UNIFIED_DOCUMENTATION_STANDARD.md)
 - [Профиль инженерной полноты](REPOSITORY_ENGINEERING_COMPLETENESS_V1.md)
-- [История изменений](../CHANGELOG.md)
+- [История изменений](https://github.com/Ivan-VHS/Kungen/blob/main/CHANGELOG.md)
 
 ## Локальный knowledge CLI
 

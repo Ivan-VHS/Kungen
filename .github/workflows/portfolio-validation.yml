@@ -9,11 +9,11 @@ permissions:
 
 jobs:
   completeness:
-    name: Repository completeness
+    name: Repository completeness and knowledge graph
     uses: ./.github/workflows/repository-completeness.yml
   structure:
-    name: Repository structure
+    name: Documentation-first repository structure
     uses: ./.github/workflows/repository-structure.yml
   handbook:
-    name: Documentation and handbook
+    name: Technique and handbook conformance
     uses: ./.github/workflows/validate-docs.yml

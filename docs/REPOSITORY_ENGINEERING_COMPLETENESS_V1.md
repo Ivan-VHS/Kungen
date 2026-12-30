@@ -8,13 +8,13 @@ This profile turns the repository-wide 0→100 engineering standard into a local
 
 ## Canonical entry points
 
-- [Project overview](../README.md)
-- [Architecture](../ARCHITECTURE.md)
-- [Getting started and build instructions](../GETTING_STARTED.md)
-- [Version history](../CHANGELOG.md)
+- [Project overview](https://github.com/Ivan-VHS/Kungen/blob/main/README.md)
+- [Architecture](https://github.com/Ivan-VHS/Kungen/blob/main/ARCHITECTURE.md)
+- [Getting started and build instructions](https://github.com/Ivan-VHS/Kungen/blob/main/GETTING_STARTED.md)
+- [Version history](https://github.com/Ivan-VHS/Kungen/blob/main/CHANGELOG.md)
 - [Unified documentation standard](UNIFIED_DOCUMENTATION_STANDARD.md)
-- [Machine-readable completeness contract](../repository-completeness.v1.json)
-- [Executable profile validator](../tools/verify_repository_completeness.py)
+- [Machine-readable completeness contract](https://github.com/Ivan-VHS/Kungen/blob/main/repository-completeness.v1.json)
+- [Executable profile validator](https://github.com/Ivan-VHS/Kungen/blob/main/tools/verify_repository_completeness.py)
 
 Build and test commands remain owned by the project getting-started guide and native CI workflows. This profile deliberately does not invent replacement commands or claim that a command was run locally.
 
@@ -23,8 +23,8 @@ Build and test commands remain owned by the project getting-started guide and na
 Документация школы дополнена локальной картой знаний:
 
 - [Карта знаний](KNOWLEDGE_MAP.md) — маршруты по доктрине, методике, учебной программе и безопасности.
-- [Граф документов](../.knowledge/graph.json), [учебные маршруты](../.knowledge/curriculum.yaml) и [глоссарий](../.knowledge/glossary.toml).
-- [Knowledge CLI](../tools/repository_knowledge.py) — автономная проверка карты и поиск по учебнику.
+- [Граф документов](https://github.com/Ivan-VHS/Kungen/blob/main/.knowledge/graph.json), [учебные маршруты](https://github.com/Ivan-VHS/Kungen/blob/main/.knowledge/curriculum.yaml) и [глоссарий](https://github.com/Ivan-VHS/Kungen/blob/main/.knowledge/glossary.toml).
+- [Knowledge CLI](https://github.com/Ivan-VHS/Kungen/blob/main/tools/repository_knowledge.py) — автономная проверка карты и поиск по учебнику.
 
 Проверка: `python tools/repository_knowledge.py verify`. Учебная программа записана в формате YAML 1.2 (JSON-подмножество), поэтому отдельная YAML-библиотека не требуется. Интерактивные упражнения и прогресс обучения добавляются только там, где они поддерживают реальные образовательные и безопасностные требования школы.
 
@@ -88,13 +88,13 @@ Small tools belong in the existing `tools/` area (and `scripts/` where present).
 The following workflows are the current project-owned checks. Their presence is structurally verified; their latest run result must be checked in GitHub Actions for the branch or commit being accepted.
 
 ### Verification
-- [`.github/workflows/validate-docs.yml`](../.github/workflows/validate-docs.yml)
+- [`.github/workflows/validate-docs.yml`](https://github.com/Ivan-VHS/Kungen/blob/main/.github/workflows/validate-docs.yml)
 
 ### Publication and releases
-- [`.github/workflows/publish-handbook.yml`](../.github/workflows/publish-handbook.yml)
+- [`.github/workflows/publish-handbook.yml`](https://github.com/Ivan-VHS/Kungen/blob/main/.github/workflows/publish-handbook.yml)
 
 ### Governance and merge control
-- [`.github/workflows/merge-conveyor.yml`](../.github/workflows/merge-conveyor.yml)
+- [`.github/workflows/merge-conveyor.yml`](https://github.com/Ivan-VHS/Kungen/blob/main/.github/workflows/merge-conveyor.yml)
 
 ## Acceptance procedure
 
@@ -109,4 +109,4 @@ The following workflows are the current project-owned checks. Their presence is 
 
 A passing profile check proves only that the declared entry points, directories, workflows and handbook links exist. It does **not** prove that every subsystem is complete, that every test passes, that all publications are reproducible or that external repository settings are configured. Those claims require current, commit-specific evidence from the relevant gates.
 
-The machine-readable contract is [`repository-completeness.v1.json`](../repository-completeness.v1.json); the validator is [`verify_repository_completeness.py`](../tools/verify_repository_completeness.py). Update this profile and the manifest whenever a canonical path or workflow changes.
+The machine-readable contract is [`repository-completeness.v1.json`](https://github.com/Ivan-VHS/Kungen/blob/main/repository-completeness.v1.json); the validator is [`verify_repository_completeness.py`](https://github.com/Ivan-VHS/Kungen/blob/main/tools/verify_repository_completeness.py). Update this profile and the manifest whenever a canonical path or workflow changes.

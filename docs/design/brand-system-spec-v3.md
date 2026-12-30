@@ -3,7 +3,7 @@
 **Статус:** действующая редакция самостоятельной визуальной системы.  
 **Методический эталон:** THE QUIET FORM.  
 **Графическая грамматика:** Quiet Prism.  
-**Токены:** [brand-tokens.json](../../data/brand-tokens.json).  
+**Токены:** [brand-tokens.json](https://github.com/Ivan-VHS/Kungen/blob/main/data/brand-tokens.json).  
 **Основной знак:** [KUNGEN Mark](../assets/identity/kungen-mark.svg).
 
 ## 1. Принцип бренда
