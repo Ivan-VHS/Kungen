@@ -320,6 +320,13 @@
       "owner": "docs/method/resolve-control.md"
     },
     {
+      "path": "docs/method/selective-combat-synthesis.md",
+      "area": "docs/method",
+      "classification": "archive",
+      "status": "archive",
+      "owner": "docs/method/kungen-karate-style-standard.md"
+    },
+    {
       "path": "docs/method/shoreline-and-conifer.md",
       "area": "docs/method",
       "classification": "canonical",
