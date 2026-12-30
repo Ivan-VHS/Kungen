@@ -23,7 +23,7 @@ class KungenDojo(tk.Tk):
         self.title("Kungen / Dojo Desk")
         self.geometry("1320x820")
         self.minsize(1000, 650)
-        self.configure(bg="#EDE4D2")
+        self.configure(bg="#E3D8C4")
         self.documents: dict[str, Path] = {}
         self._build()
         self._load_documents()
@@ -35,17 +35,31 @@ class KungenDojo(tk.Tk):
         style.configure(".", font=("Segoe UI", 10), background="#F5EEDF", foreground="#211C1A")
         style.configure("TFrame", background="#F5EEDF")
         style.configure("Ink.TFrame", background="#211C1A")
-        style.configure("Panel.TFrame", background="#FBF7ED", relief="ridge", borderwidth=1)
+        style.configure("Panel.TFrame", background="#FBF7ED", relief="solid", borderwidth=1)
+        style.configure("Glass.TFrame", background="#FFFDF7", relief="solid", borderwidth=1)
+        style.configure("Inset.TFrame", background="#EFE4D0", relief="sunken", borderwidth=1)
         style.configure("TLabel", background="#F5EEDF", foreground="#211C1A")
         style.configure("Muted.TLabel", foreground="#796D61")
+        style.configure("Eyebrow.TLabel", background="#FBF7ED", foreground="#8A4B34",
+                        font=("Segoe UI", 8, "bold"))
+        style.configure("ReaderTitle.TLabel", background="#FBF7ED", foreground="#332722",
+                        font=("Georgia", 18, "bold"))
+        style.configure("Status.TLabel", background="#211C1A", foreground="#E8D7B9",
+                        font=("Consolas", 9))
         style.configure("Hero.TLabel", background="#211C1A", foreground="#FBF4E7", font=("Georgia", 25))
         style.configure("Section.TLabel", background="#FBF7ED", foreground="#332722", font=("Georgia", 15, "bold"))
-        style.configure("TButton", background="#E2D5BE", foreground="#2B211C", padding=(12, 8), bordercolor="#BFAF96")
-        style.map("TButton", background=[("active", "#D4C3A8"), ("pressed", "#C5B18F")])
+        style.configure("TButton", background="#E2D5BE", foreground="#2B211C",
+                        padding=(14, 10), bordercolor="#BFAF96", focusthickness=2,
+                        focuscolor="#9D3A31")
+        style.map("TButton", background=[("active", "#D4C3A8"), ("pressed", "#C5B18F")],
+                  bordercolor=[("focus", "#9D3A31")])
         style.configure("Seal.TButton", background="#9D3A31", foreground="#FFF7E9", padding=(14, 9), font=("Segoe UI Semibold", 10))
         style.map("Seal.TButton", background=[("active", "#B64A3F"), ("pressed", "#7C2A24")])
-        style.configure("Treeview", background="#FBF7ED", fieldbackground="#FBF7ED", foreground="#2D2520", rowheight=30, borderwidth=0)
-        style.configure("Treeview.Heading", background="#E5D8C3", foreground="#4F4035", padding=(8, 7), relief="flat")
+        style.configure("Treeview", background="#FBF7ED", fieldbackground="#FBF7ED",
+                        foreground="#2D2520", rowheight=36, borderwidth=0,
+                        font=("Segoe UI", 10))
+        style.configure("Treeview.Heading", background="#E5D8C3", foreground="#4F4035",
+                        padding=(10, 9), relief="flat", font=("Segoe UI Semibold", 9))
         style.map("Treeview", background=[("selected", "#DED2BD")], foreground=[("selected", "#241B17")])
 
         shell = ttk.Frame(self, padding=18)
