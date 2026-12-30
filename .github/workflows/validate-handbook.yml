@@ -92,11 +92,23 @@ jobs:
                   raise SystemExit(f"Missing Kihon stance catalogue record: {model['id']}")
               if item.get("language_status") != "kungen_authored_term":
                   raise SystemExit(f"Model must remain an explicitly authored term: {model['id']}")
+              if item.get("practice") != "instructor_review" or item.get("status") != "candidate":
+                  raise SystemExit(f"Overlay must remain an instructor-review candidate: {model['id']}")
+              if model.get("doctrine_role") != "learning_overlay":
+                  raise SystemExit(f"Triad item must remain a teaching overlay, not a new dachi: {model['id']}")
+              required_tags = {"doctrine:method-overlay-not-dachi", "doctrine:shotokan-backbone", "quality:minimum-sufficient-full-form"}
+              if not required_tags.issubset(set(model["primary_tags"])):
+                  raise SystemExit(f"Missing Shotokan doctrine tags: {model['key']}")
               if any(key not in available_tags for key in model["primary_tags"]):
                   raise SystemExit(f"Unresolved primary semantic tag: {model['key']}")
               for path in [model["canonical_document"], *model["illustrations"]]:
                   if not (root / path).is_file():
                       raise SystemExit(f"Missing stance source or illustration: {path}")
+          legacy_ids = {f"KUN-ST-00{i}" for i in range(1, 7)}
+          catalog_ids = set(catalog_by_id)
+          if not legacy_ids.issubset(catalog_ids):
+              raise SystemExit("Existing Shotokan dachi IDs KUN-ST-001..006 must remain intact.")
+
           for tag in tags:
               if any(model_key not in model_keys for model_key in tag["models"]):
                   raise SystemExit(f"Unknown model reference in semantic tag: {tag['key']}")
@@ -104,10 +116,16 @@ jobs:
           rhythm = next((tag for tag in tags if tag["key"] == "rhythm:3x3x8x6"), None)
           if rhythm is None or "not 432 reps" not in rhythm["meaning"]:
               raise SystemExit("KAKU 3x3x8x6 must not be interpreted as 432 required repetitions.")
+          overlay_tag = next((tag for tag in tags if tag["key"] == "doctrine:method-overlay-not-dachi"), None)
+          if overlay_tag is None:
+              raise SystemExit("The triad must be explicitly classified as teaching overlays, not new dachi.")
 
           chapter = chapter_path.read_text(encoding="utf-8")
           if len(chapter) < 50000:
               raise SystemExit(f"Canonical chapter must be at least 50000 characters; got {len(chapter)}.")
+          for phrase in ("Shotokan", "THE QUIET FORM", "минимально достаточную амплитуду", "kata сохраняет"):
+              if phrase not in chapter:
+                  raise SystemExit(f"Canonical chapter is missing doctrine clause: {phrase}")
           required_doc = "docs/method/stance-triad-bull-katana-kaku.md"
           if not any(item["path"] == required_doc for item in document_register["documents"]):
               raise SystemExit("Canonical chapter is missing from data/document-register.json.")
