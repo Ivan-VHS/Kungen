@@ -42,10 +42,25 @@ def _inside_docs(relative_path: str) -> Path | None:
     return candidate if candidate.is_file() and candidate.suffix.lower() == ".md" else None
 
 
+class _MkDocsReaderLoader(yaml.SafeLoader):
+    """Safe YAML loader that understands MkDocs' data-only !ENV tag."""
+
+
+def _load_mkdocs_environment(loader: _MkDocsReaderLoader, node: yaml.Node) -> Any:
+    if isinstance(node, yaml.SequenceNode):
+        return loader.construct_sequence(node)
+    if isinstance(node, yaml.ScalarNode):
+        return loader.construct_scalar(node)
+    return None
+
+
+_MkDocsReaderLoader.add_constructor("!ENV", _load_mkdocs_environment)
+
+
 def load_navigation() -> list[dict[str, Any]]:
     """Read the canonical MkDocs navigation and discard unsafe/out-of-corpus paths."""
     config_path = ROOT / "mkdocs.yml"
-    payload = yaml.safe_load(config_path.read_text(encoding="utf-8"))
+    payload = yaml.load(config_path.read_text(encoding="utf-8"), Loader=_MkDocsReaderLoader)
     nav = payload.get("nav", []) if isinstance(payload, dict) else []
     result: list[dict[str, Any]] = []
 
