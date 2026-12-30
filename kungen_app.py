@@ -23,14 +23,51 @@ DOCS_ROOT = (ROOT / "docs").resolve()
 STATE_ROOT = Path.home() / ".config" / "kungen"
 STATE_PATH = STATE_ROOT / "reader-state.v1.json"
 
-BG = "#0B0C0F"
-PANEL = "#14161A"
-PANEL_ALT = "#1B1E23"
-LINE = "#343840"
-TEXT = "#E9E6DF"
-MUTED = "#A7A39A"
-ACCENT = "#D7BD83"
-ACCENT_INK = "#171610"
+def load_reader_palette() -> dict[str, str]:
+    """Load the native reader palette from Kungen's canonical brand tokens."""
+    token_path = ROOT / "data" / "brand-tokens.json"
+    try:
+        payload = json.loads(token_path.read_text(encoding="utf-8"))
+    except (OSError, UnicodeError, json.JSONDecodeError) as exc:
+        raise RuntimeError(f"Kungen brand tokens could not be loaded: {token_path}") from exc
+
+    source = payload.get("palette") if isinstance(payload, dict) else None
+    if not isinstance(source, dict):
+        raise RuntimeError("Kungen brand tokens must contain a palette object.")
+
+    token_map = {
+        "canvas": "CLR-CORE-03",
+        "panel": "CLR-CORE-03",
+        "panel_alt": "CLR-NEUTRAL-02",
+        "line": "CLR-CORE-02",
+        "text": "CLR-CORE-04",
+        "muted": "CLR-NEUTRAL-01",
+        "accent": "CLR-CORE-01",
+        "accent_ink": "CLR-CORE-03",
+        "hover": "CLR-CORE-02",
+        "selected": "CLR-NEUTRAL-02",
+    }
+    colors: dict[str, str] = {}
+    for role, token_id in token_map.items():
+        token = source.get(token_id)
+        value = token.get("hex") if isinstance(token, dict) else None
+        if not isinstance(value, str) or re.fullmatch(r"#[0-9A-Fa-f]{6}", value) is None:
+            raise RuntimeError(f"Kungen brand token {token_id} has no valid six-digit hex color.")
+        colors[role] = value.upper()
+    return colors
+
+
+READER_PALETTE = load_reader_palette()
+BG = READER_PALETTE["canvas"]
+PANEL = READER_PALETTE["panel"]
+PANEL_ALT = READER_PALETTE["panel_alt"]
+LINE = READER_PALETTE["line"]
+TEXT = READER_PALETTE["text"]
+MUTED = READER_PALETTE["muted"]
+ACCENT = READER_PALETTE["accent"]
+ACCENT_INK = READER_PALETTE["accent_ink"]
+HOVER = READER_PALETTE["hover"]
+SELECTED = READER_PALETTE["selected"]
 
 
 def _inside_docs(relative_path: str) -> Path | None:
@@ -142,12 +179,12 @@ class KungenReader(tk.Tk):
         style.configure("TLabel", background=BG, foreground=TEXT)
         style.configure("Muted.TLabel", background=BG, foreground=MUTED)
         style.configure("TButton", background=PANEL_ALT, foreground=TEXT, padding=(10, 7), borderwidth=0)
-        style.map("TButton", background=[("active", "#292D34")])
+        style.map("TButton", background=[("active", HOVER)])
         style.configure("Accent.TButton", background=ACCENT, foreground=ACCENT_INK, padding=(12, 8), borderwidth=0)
         style.configure("Treeview", background=PANEL, fieldbackground=PANEL, foreground=TEXT,
                         rowheight=27, borderwidth=0)
         style.configure("Treeview.Heading", background=PANEL_ALT, foreground=ACCENT, relief="flat")
-        style.map("Treeview", background=[("selected", "#3A3323")], foreground=[("selected", TEXT)])
+        style.map("Treeview", background=[("selected", SELECTED)], foreground=[("selected", TEXT)])
         style.configure("TNotebook", background=BG, borderwidth=0)
         style.configure("TNotebook.Tab", background=PANEL_ALT, foreground=MUTED, padding=(10, 7))
         style.map("TNotebook.Tab", background=[("selected", PANEL)], foreground=[("selected", ACCENT)])
