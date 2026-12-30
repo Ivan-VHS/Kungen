@@ -13,7 +13,7 @@ Kungen 是一个原创的新现代冲绳 Shotokan 学校与教学框架。Shotok
 - 学校身份、原则和历史背景。
 - 涵盖 kihon、组合技术、kata 与 bunkai 的结构化技术课程。
 - Kumite、移动、距离控制和适应性训练方法。
-- 作者设计的三种功能站姿：公牛、Katana Zero 和 KAKU，附语义提示与原创矢量图。
+- 面向冲绳 Shotokan 的 KUNGEN 三种教学方法层：Bull、Katana Zero 和 KAKU；它们辅助现有 dachi 与 kihon，并非独立站姿体系。
 - 课程设计、课堂形式、评估和教练培养。
 - 家庭练习指导、安全与 safeguarding。
 - 治理、文档控制和外部认可路线图。
