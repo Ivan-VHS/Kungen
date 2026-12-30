@@ -59,6 +59,16 @@ COMMAND = chr(96) * 3
         self.assertFalse(report["signals"]["scope"])
         self.assertFalse(report["signals"]["status"])
 
+
+    def test_missing_audit_root_is_reported_as_unreadable(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            missing = Path(directory) / "not-a-repository"
+            report = audit_tree(missing)
+            self.assertEqual(report["summary"]["documents"], 0)
+            self.assertEqual(report["summary"]["unreadable"], 1)
+            self.assertEqual(report["unreadable"][0]["path"], ".")
+            self.assertIn("not a directory", report["unreadable"][0]["error"])
+
     def test_tree_report_is_deterministic_and_ignores_build_folders(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
