@@ -10,7 +10,10 @@
     "low_travel_is_contextual_not_a_forced_deep_stance",
     "short_diagonal_steps_change_position_without_twisting_a_fixed_knee",
     "boxing_and_muay_thai_are_supporting_sources_not_replacements_for_the_core",
-    "every_action_has_a_controlled_return_and_zanshin"
+    "every_action_has_a_controlled_return_and_zanshin",
+    "authorial_stance_models_are_separate_from_traditional_dachi",
+    "range_is_individual_voluntary_and_controlled",
+    "known_kamae_or_uke_is_checked_before_optional_renkei"
   ],
   "domains": [
     {
@@ -21,7 +24,13 @@
         "dachi",
         "kamae",
         "weight_distribution",
-        "ready_position"
+        "ready_position",
+        "bull_functional_stance",
+        "katana_zero_geometric_base",
+        "kaku_knee_base",
+        "authored_semantic_tags",
+        "prepared_guard_before_renkei",
+        "foot_knee_hip_coordination"
       ]
     },
     {
