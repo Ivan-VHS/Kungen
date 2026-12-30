@@ -4,7 +4,10 @@ import json
 import re
 from pathlib import Path
 
-from kungen_app import DOCS_ROOT, ROOT, _inside_docs, all_markdown_pages, load_navigation, load_reader_palette
+from kungen_app import (
+    DOCS_ROOT, ROOT, _inside_docs, all_markdown_pages, load_navigation,
+    load_reader_palette, load_technique_catalog,
+)
 
 
 def _walk(nodes):
@@ -52,12 +55,10 @@ def test_native_reader_is_not_a_webview_or_html_runtime() -> None:
     assert "http.server" not in source
 
 
-
 def test_native_reader_palette_comes_from_canonical_brand_tokens() -> None:
     tokens = json.loads((ROOT / "data" / "brand-tokens.json").read_text(encoding="utf-8"))
     source = tokens["palette"]
     palette = load_reader_palette()
-
     expected = {
         "canvas": "CLR-CORE-03",
         "panel": "CLR-CORE-03",
@@ -74,6 +75,27 @@ def test_native_reader_palette_comes_from_canonical_brand_tokens() -> None:
         role: source[token_id]["hex"].upper()
         for role, token_id in expected.items()
     }
-
     app_source = (ROOT / "kungen_app.py").read_text(encoding="utf-8")
     assert not re.search(r"#[0-9A-Fa-f]{6}\b", app_source)
+
+
+def test_technique_registry_loads_real_candidate_records_without_promotion() -> None:
+    items = load_technique_catalog()
+    assert len(items) >= 150
+    assert len({item["id"] for item in items}) == len(items)
+    assert all(item["status"] == "candidate" for item in items)
+    assert all(item["practice"] for item in items)
+    assert all(item["note"].strip() for item in items)
+
+
+def test_technique_registry_rejects_duplicate_record_ids(tmp_path: Path) -> None:
+    payload = json.loads((ROOT / "data" / "technique-catalog.json").read_text(encoding="utf-8"))
+    payload["items"].append(dict(payload["items"][0]))
+    invalid = tmp_path / "duplicate-techniques.json"
+    invalid.write_text(json.dumps(payload), encoding="utf-8")
+    try:
+        load_technique_catalog(invalid)
+    except RuntimeError as exc:
+        assert "duplicate ID" in str(exc)
+    else:
+        raise AssertionError("duplicate technique IDs must be rejected")
