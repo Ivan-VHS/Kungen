@@ -15,6 +15,8 @@ reviewed_on: 2026-12-13
 > **Полное имя:** **PLAGUE FLYTE / KUNGEN METHOD STANDARD**.  
 > **Роль:** рабочий список вопросов к движению и преподаванию. Визуальные и редакционные правила остаются вспомогательными и не определяют качество техники.  
 > **Иерархия:** Plague Flyte подчиняется доктрине Okinawan New-School Shotokan KUNGEN и не заменяет Shotokan, kihon, kata, bunkai, kumite или dōjō kun.
+>
+> Его место среди THE QUIET FORM, SHIN–GI–TAI, Renkei и трёх педагогических профилей зафиксировано в [едином каноне KUNGEN](kungen-style-canon.md): Plague Flyte — только критерии наблюдения и review, а не отдельное техническое ядро.
 
 ## 0. Положение в архитектуре KUNGEN
 
