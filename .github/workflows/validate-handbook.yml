@@ -123,7 +123,7 @@ jobs:
           chapter = chapter_path.read_text(encoding="utf-8")
           if len(chapter) < 50000:
               raise SystemExit(f"Canonical chapter must be at least 50000 characters; got {len(chapter)}.")
-          for phrase in ("Shotokan", "THE QUIET FORM", "минимально достаточную амплитуду", "kata сохраняет"):
+          for phrase in ("Shotokan", "THE QUIET FORM", "минимально достаточную амплитуду", "Kata сохраняет"):
               if phrase not in chapter:
                   raise SystemExit(f"Canonical chapter is missing doctrine clause: {phrase}")
           required_doc = "docs/method/stance-triad-bull-katana-kaku.md"
