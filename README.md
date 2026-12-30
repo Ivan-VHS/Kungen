@@ -52,6 +52,7 @@ Kihon, kata и kumite образуют взаимосвязанный учебн
 - [Полная методология Kungen — Пустота и Бамбук](docs/method/core-methodology.md)
 - [Архитектура метода](docs/method/architecture.md)
 - [Каталог одиночных техник](docs/method/technique-library.md)
+- [Визуальный атлас техники и Renkei](docs/method/visual-atlas.md) — оригинальные схемы Kihon, Torikomu и Renkei с проверкой физической возможности движения.
 - [Ката и bunkai](docs/method/kata-and-bunkai.md)
 - [Каталог 26 ката KUNGEN](docs/method/kata-catalog.md) — схемы стоек и маршрутов, точная запись переходов и индивидуальная программа каждой формы.
 - [Renkei](docs/method/renkei.md)
