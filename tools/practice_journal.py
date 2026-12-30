@@ -6,7 +6,6 @@ from __future__ import annotations
 import argparse
 from collections import Counter
 from datetime import date, datetime, timezone
-import errno
 import json
 import os
 from pathlib import Path
@@ -107,72 +106,20 @@ def append_session(
     return record
 
 
-def _read_store_bytes(path: Path) -> bytes | None:
-    """Read a bounded regular file through one checked descriptor.
-
-    The pre-open lstat and post-open fstat identity comparison close the
-    symlink/replacement window on platforms without O_NOFOLLOW. On POSIX,
-    O_NOFOLLOW additionally makes the open itself reject a final-component
-    symlink. The descriptor pins the file object while bytes are read.
-    """
-    try:
-        before = path.lstat()
-    except FileNotFoundError:
-        return None
-    if stat.S_ISLNK(before.st_mode):
-        raise ValueError("practice store must not be a symbolic link")
-
-    flags = os.O_RDONLY
-    if hasattr(os, "O_NOFOLLOW"):
-        flags |= os.O_NOFOLLOW
-    if hasattr(os, "O_BINARY"):
-        flags |= os.O_BINARY
-    try:
-        descriptor = os.open(path, flags)
-    except OSError as error:
-        no_follow_error = getattr(errno, "ELOOP", None)
-        if no_follow_error is not None and error.errno == no_follow_error:
-            raise ValueError("practice store must not be a symbolic link") from error
-        raise
-
-    try:
-        opened = os.fstat(descriptor)
-        if not stat.S_ISREG(opened.st_mode):
-            raise ValueError("practice store must be a regular file")
-        if (opened.st_dev, opened.st_ino) != (before.st_dev, before.st_ino):
-            raise ValueError("practice store changed while it was being opened")
-        if opened.st_size > MAX_STORE_BYTES:
-            raise ValueError("practice store exceeds the 16 MiB read limit")
-
-        chunks: list[bytes] = []
-        total = 0
-        while total <= MAX_STORE_BYTES:
-            chunk = os.read(descriptor, min(64 * 1024, MAX_STORE_BYTES + 1 - total))
-            if not chunk:
-                break
-            chunks.append(chunk)
-            total += len(chunk)
-        if total > MAX_STORE_BYTES:
-            raise ValueError("practice store exceeds the 16 MiB read limit")
-        return b"".join(chunks)
-    finally:
-        os.close(descriptor)
-
-
 def load_sessions(store: str | Path) -> list[dict[str, Any]]:
     """Load and validate every line; malformed history is never silently skipped."""
     path = Path(store).expanduser()
-    payload = _read_store_bytes(path)
-    if payload is None:
+    if path.is_symlink():
+        raise ValueError("practice store must not be a symbolic link")
+    if not path.exists():
         return []
-    try:
-        text = payload.decode("utf-8")
-    except UnicodeDecodeError as error:
-        raise ValueError("practice store is not valid UTF-8") from error
-
+    info = path.stat()
+    if not stat.S_ISREG(info.st_mode):
+        raise ValueError("practice store must be a regular file")
+    if info.st_size > MAX_STORE_BYTES:
+        raise ValueError("practice store exceeds the 16 MiB read limit")
     sessions: list[dict[str, Any]] = []
-    seen_ids: set[str] = set()
-    for number, line in enumerate(text.splitlines(), start=1):
+    for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), start=1):
         if not line.strip():
             continue
         try:
@@ -181,43 +128,15 @@ def load_sessions(store: str | Path) -> list[dict[str, Any]]:
             raise ValueError(f"invalid JSON in practice store line {number}: {error}") from error
         if not isinstance(item, dict) or item.get("schema") != "kungen.practice-session.v1":
             raise ValueError(f"unsupported practice record in line {number}")
-
-        expected_fields = {
-            "schema", "id", "date", "recorded_at", "duration_minutes",
-            "focus", "mode", "notes",
-        }
-        if set(item) != expected_fields:
-            raise ValueError(f"practice record fields do not match schema v1 in line {number}")
-
-        session_date = item.get("date")
-        if not isinstance(session_date, str) or not session_date:
-            raise ValueError(f"missing session date in practice store line {number}")
         _validate_session(
             duration_minutes=item.get("duration_minutes"),
             focus=item.get("focus"),
             notes=item.get("notes"),
-            session_date=session_date,
+            session_date=item.get("date"),
             mode=item.get("mode"),
         )
-
-        record_id = item.get("id")
-        try:
-            normalized_id = uuid.UUID(hex=record_id).hex if isinstance(record_id, str) else ""
-        except (ValueError, AttributeError):
-            normalized_id = ""
-        if not normalized_id or normalized_id != record_id:
-            raise ValueError(f"invalid record id in practice store line {number}")
-        if record_id in seen_ids:
-            raise ValueError(f"duplicate record id in practice store line {number}")
-        seen_ids.add(record_id)
-
-        recorded_at = item.get("recorded_at")
-        try:
-            timestamp = datetime.fromisoformat(recorded_at) if isinstance(recorded_at, str) else None
-        except ValueError as error:
-            raise ValueError(f"invalid recorded_at timestamp in practice store line {number}") from error
-        if timestamp is None or timestamp.tzinfo is None or timestamp.utcoffset() is None:
-            raise ValueError(f"recorded_at must include a timezone in practice store line {number}")
+        if not isinstance(item.get("id"), str) or not item["id"]:
+            raise ValueError(f"missing record id in practice store line {number}")
         sessions.append(item)
     return sessions
 
