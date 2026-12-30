@@ -18,12 +18,12 @@
   "repository": "Ivan-VHS/Kungen",
   "tree_ref": "feat/kungen-stance-triad-semantic-atlas",
   "counts": {
-    "tracked_files": 544,
-    "source_like_files": 101,
-    "test_or_fixture_paths": 6,
+    "tracked_files": 819,
+    "source_like_files": 179,
+    "test_or_fixture_paths": 27,
     "source_files_by_extension": {
-      "py": 25,
-      "rpr": 75,
+      "py": 66,
+      "rpr": 112,
       "js": 1
     }
   },
@@ -60,6 +60,7 @@
     "run repository CI, focused tests, ABI checks and clean release builds before declaring migration complete"
   ],
   "review_notes": [
-    "Stance-triad delta: +10 tracked paths (one workflow, two JSON contracts, four SVGs, one Markdown chapter and two Reaper .rpr modules); two Reaper sources and one conformance fixture are included in source counts."
+    "Stance-triad delta: +10 tracked paths (one workflow, two JSON contracts, four SVGs, one Markdown chapter and two Reaper .rpr modules); two Reaper sources and one conformance fixture are included in source counts.",
+    "Stance-triad branch snapshot recomputed from the recursive main tree plus nine new tracked paths. Reaper source/test deltas are included; this remains a filename inventory, not a call-graph or dependency audit."
   ]
 }
