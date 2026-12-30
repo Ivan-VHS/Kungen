@@ -1,0 +1,45 @@
+# Reaper-native semantic scene for the Kungen Karate-do handbook site.
+# Curriculum content remains authored in Kungen data; this is the presentation contract.
+import "../frameworks/native_ui_scene_v1.rpr" as ui
+
+export craft scene() {
+    yield [
+        "reaper.native-ui.scene.v1",
+        "web.kungen.product-site-index",
+        "KUNGEN — Quiet Prism · Karate-do Handbook",
+        "web", 360, 560, "imperial-noir", "document",
+        [
+            ["kungen.site.root", "", "window", "root", "KUNGEN Quiet Prism digital handbook", "", "visible", 0, "kungen.site.session"],
+            ["kungen.site.header", "kungen.site.root", "header", "topbar", "KUNGEN handbook navigation", "", "visible", 0, ""],
+            ["kungen.site.brand", "kungen.site.header", "brand", "topbar", "KUNGEN Quiet Prism", "", "visible", 0, "brand.kungen"],
+            ["kungen.site.nav", "kungen.site.header", "navigation", "navigation", "Karate-do handbook sections", "", "visible", 0, ""],
+            ["kungen.site.nav.method", "kungen.site.nav", "nav_item", "navigation", "Метод обучения", "kungen.site.method", "visible", 1, "route.method"],
+            ["kungen.site.nav.library", "kungen.site.nav", "nav_item", "navigation", "Библиотека техник", "kungen.site.library", "visible", 2, "route.library"],
+            ["kungen.site.nav.downloads", "kungen.site.nav", "nav_item", "navigation", "Учебник и загрузки", "kungen.site.downloads", "visible", 3, "route.downloads"],
+            ["kungen.site.main", "kungen.site.root", "workspace_grid", "content", "KUNGEN Karate-do handbook content", "", "visible", 0, ""],
+            ["kungen.site.hero", "kungen.site.main", "article", "primary", "Форма. Смысл. Практика. — авторская система изучения Karate-do", "", "visible", 0, "kungen.site.hero"],
+            ["kungen.site.cta", "kungen.site.main", "link", "toolbar", "Перейти к учебнику и загрузкам", "kungen.site.open_downloads", "visible", 4, "route.downloads"],
+            ["kungen.site.principles", "kungen.site.main", "article", "secondary", "Методика и границы материалов KUNGEN", "", "visible", 0, "kungen.site.method"],
+            ["kungen.site.kihon", "kungen.site.main", "stat_card", "primary", "Kihon — отдельные техники и основы движения", "", "visible", 0, "curriculum.kihon"],
+            ["kungen.site.kata", "kungen.site.main", "stat_card", "primary", "Kata and Bunkai — последовательности и прикладной разбор", "", "visible", 0, "curriculum.kata_bunkai"],
+            ["kungen.site.kumite", "kungen.site.main", "stat_card", "primary", "Kumite — партнёрская практика и контроль", "", "visible", 0, "curriculum.kumite"],
+            ["kungen.site.renkei", "kungen.site.main", "stat_card", "primary", "Renkei — авторская библиотека связок", "", "visible", 0, "curriculum.renkei"],
+            ["kungen.site.notice", "kungen.site.main", "article", "secondary", "Авторские материалы не являются официальной федеративной сертификацией", "", "visible", 0, "kungen.site.disclaimer"],
+            ["kungen.site.footer", "kungen.site.root", "status_bar", "status", "KUNGEN Quiet Prism project information", "", "visible", 0, "kungen.site.provenance"]
+        ],
+        [
+            ["kungen.site.method", "navigate", "ui.navigate", false, "", "route.method"],
+            ["kungen.site.library", "navigate", "ui.navigate", false, "", "route.library"],
+            ["kungen.site.downloads", "navigate", "ui.navigate", false, "", "route.downloads"],
+            ["kungen.site.open_downloads", "navigate", "ui.navigate", false, "Enter", "route.downloads"]
+        ]
+    ]
+}
+
+export craft provenance() {
+    yield ["reaper.web-source.v1", "Ivan-VHS/Kungen", "product-site/index.html", "627ff3d8c5fa4138389b2e8e397824639004a22bcb151404767278a559218cf5", "KUNGEN — Quiet Prism · Karate-do Handbook"]
+}
+
+export craft validate() { yield ui["ui_scene_valid"](scene()) }
+export craft component_count() { yield size(scene()[8]) }
+export craft action_count() { yield size(scene()[9]) }
