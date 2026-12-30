@@ -12,6 +12,8 @@
 
 ## Ядро школы: нео-модерн окинавский Shotokan
 
+{: .kungen-guide-lead}
+
 ## С чего начать
 
 1. [Домашняя практика и безопасность](practice/home-practice.md) — безопасные самостоятельные занятия и границы домашней работы.
@@ -21,6 +23,12 @@
 5. [Renkei](method/renkei.md) — авторские комбинации после освоения отдельных элементов.
 6. [Кумитэ](method/kumite.md) — только постепенная работа с партнёром по согласованным правилам.
 7. [Дневник практики](practice/training-notes.md) — запись того, что действительно происходило на занятии.
+
+{: .kungen-path-list}
+
+<div class="kungen-section-rail">
+  <span>KIHON</span><span>KATA</span><span>BUNKAI</span><span>KUMITE</span><span>REFLECTION</span>
+</div>
 
 ## Как устроен материал
 
