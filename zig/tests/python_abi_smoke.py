@@ -27,4 +27,13 @@ assert library.ivhs_kungen_validate_lesson_span(4, 6, 12, ctypes.byref(end)) == 
 assert end.value == 10
 assert library.ivhs_kungen_validate_lesson_span(9, 2, 10, ctypes.byref(end)) == 2
 assert library.ivhs_kungen_validate_lesson_span(0, 0, 10, ctypes.byref(end)) == 2
-print("Kungen Zig ctypes ABI: OK")
+import os
+os.environ["KUNGEN_USE_ZIG_CATALOG_ABI"] = "1"
+sys.path.insert(0, str(root.parent))
+import kungen_app
+
+pages = kungen_app.all_markdown_pages()
+assert pages
+assert kungen_app._zig_validate_catalog_span(0, 1, len(pages))
+assert not kungen_app._zig_validate_catalog_span(len(pages), 1, len(pages))
+print("Kungen Zig ctypes + offline reader catalog integration: OK")
