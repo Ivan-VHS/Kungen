@@ -131,6 +131,6 @@ Bunkai остаётся анализом возможных принципов �
 - [Ката и bunkai](kata-and-bunkai.md)
 - [«Перья»](feathers.md)
 - [Учебная карта](../curriculum/learning-map.md)
-- [18-недельный тематический цикл Хёрай](../curriculum/herai-18-week-cycle.md)
-- [Визуальное применение мотивов Хёрай](../design/herai-visual-language.md)
+- [18-недельный тематический цикл Хёрай](../curriculum/kungen-18-week-cycle.md)
+- [Визуальное применение мотивов Хёрай](../design/horai-graphic-language.md)
 - [Контроль качества Kungen](quality-audit.md) — безличная проверка учебных параметров; литературные мотивы остаются только контекстом для этического обсуждения.
