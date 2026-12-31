@@ -33,3 +33,5 @@ jobs:
       - name: Build static library
         working-directory: zig
         run: zig build --summary all
+      - name: Verify Python ctypes interoperability
+        run: python zig/tests/python_abi_smoke.py
