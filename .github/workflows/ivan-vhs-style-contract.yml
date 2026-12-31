@@ -12,8 +12,12 @@ jobs:
     name: Verify shared style contract deployment
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
+      - name: Check out repository source commit
         uses: actions/checkout@v4
+        with:
+          repository: ${{ github.event.pull_request.head.repo.full_name || github.repository }}
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
 
       - name: Validate shared contract files and references
         shell: bash
