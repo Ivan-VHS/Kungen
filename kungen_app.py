@@ -5,7 +5,10 @@ provides a native Tk/ttk reader; it does not render a website or start a server.
 """
 from __future__ import annotations
 
+import ctypes
 import json
+import os
+import sys
 import re
 import tkinter as tk
 from pathlib import Path
@@ -94,6 +97,42 @@ def load_navigation() -> list[dict[str, Any]]:
 
 def all_markdown_pages() -> list[Path]:
     return sorted(path for path in DOCS_ROOT.rglob("*.md") if _inside_docs(path.relative_to(DOCS_ROOT).as_posix()))
+
+
+
+_ZIG_CATALOG_LIBRARY: ctypes.CDLL | None = None
+
+
+def _zig_validate_catalog_span(first: int, count: int, total: int) -> bool:
+    """Validate a document-catalog slice using the optional Zig native ABI."""
+    if os.environ.get("KUNGEN_USE_ZIG_CATALOG_ABI") != "1":
+        return 0 <= first < total and 0 < count <= total - first
+
+    global _ZIG_CATALOG_LIBRARY
+    if _ZIG_CATALOG_LIBRARY is None:
+        libdir = ROOT / "zig" / "zig-out" / "lib"
+        if os.name == "nt":
+            library_path = libdir / "ivhs_kungen_zig.dll"
+        elif sys.platform == "darwin":
+            library_path = libdir / "libivhs_kungen_zig.dylib"
+        else:
+            library_path = libdir / "libivhs_kungen_zig.so"
+        if not library_path.is_file():
+            raise RuntimeError(f"Kungen Zig catalog library is missing: {library_path}")
+        _ZIG_CATALOG_LIBRARY = ctypes.CDLL(str(library_path))
+        _ZIG_CATALOG_LIBRARY.ivhs_kungen_zig_abi_version.argtypes = []
+        _ZIG_CATALOG_LIBRARY.ivhs_kungen_zig_abi_version.restype = ctypes.c_uint32
+        _ZIG_CATALOG_LIBRARY.ivhs_kungen_validate_lesson_span.argtypes = [
+            ctypes.c_uint64, ctypes.c_uint64, ctypes.c_uint64, ctypes.POINTER(ctypes.c_uint64)
+        ]
+        _ZIG_CATALOG_LIBRARY.ivhs_kungen_validate_lesson_span.restype = ctypes.c_uint8
+        if _ZIG_CATALOG_LIBRARY.ivhs_kungen_zig_abi_version() != 1:
+            raise RuntimeError("Unsupported Kungen Zig catalog ABI version")
+
+    end = ctypes.c_uint64()
+    return _ZIG_CATALOG_LIBRARY.ivhs_kungen_validate_lesson_span(
+        first, count, total, ctypes.byref(end)
+    ) == 0 and end.value == first + count
 
 
 def load_state() -> dict[str, Any]:
@@ -315,6 +354,13 @@ class KungenReader(tk.Tk):
         path = _inside_docs(relative_path)
         if path is None:
             self.status.set(f"Unavailable page: {relative_path}")
+            return
+        if path not in self.pages:
+            self.status.set(f"Unavailable page: {relative_path}")
+            return
+        page_index = self.pages.index(path)
+        if not _zig_validate_catalog_span(page_index, 1, len(self.pages)):
+            self.status.set(f"Invalid catalog range: {relative_path}")
             return
         try:
             markdown = path.read_text(encoding="utf-8")
