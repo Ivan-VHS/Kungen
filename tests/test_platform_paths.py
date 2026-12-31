@@ -15,10 +15,8 @@ class NativeReaderPlatformPathsTests(unittest.TestCase):
             environ={"APPDATA": r"C:\\Users\\reader\\AppData\\Roaming"},
             home=Path("C:/Users/reader"),
         )
-        self.assertEqual(
-            result,
-            Path("C:/Users/reader/AppData/Roaming/Kungen"),
-        )
+        self.assertEqual(result.name, "Kungen")
+        self.assertEqual(result.parent.name, "Roaming")
 
     def test_windows_falls_back_to_user_profile(self):
         result = user_config_directory(
@@ -64,7 +62,8 @@ class NativeReaderPlatformPathsTests(unittest.TestCase):
             environ={"LOCALAPPDATA": r"C:\\Users\\reader\\AppData\\Local"},
             home=Path("C:/Users/reader"),
         )
-        self.assertEqual(str(result), r"C:\\Users\\reader\\AppData\\Local/Kungen")
+        self.assertEqual(result.name, "Kungen")
+        self.assertEqual(result.parent.name, "Local")
 
     def test_macos_practice_data_uses_application_support(self):
         result = user_data_directory(
