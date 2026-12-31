@@ -36,3 +36,30 @@ def user_config_directory(
     if xdg_config and Path(xdg_config).is_absolute():
         return Path(xdg_config) / "kungen"
     return home_path / ".config" / "kungen"
+
+
+
+def user_data_directory(
+    *,
+    system: str | None = None,
+    environ: Mapping[str, str] | None = None,
+    home: str | Path | None = None,
+) -> Path:
+    """Return the native per-user data directory without creating it."""
+    operating_system = system or platform.system()
+    variables = os.environ if environ is None else environ
+    home_path = Path.home() if home is None else Path(home)
+
+    if operating_system == "Windows":
+        local = variables.get("LOCALAPPDATA", "")
+        if local:
+            return Path(local) / "Kungen"
+        return home_path / "AppData" / "Local" / "Kungen"
+
+    if operating_system == "Darwin":
+        return home_path / "Library" / "Application Support" / "Kungen"
+
+    xdg_data = variables.get("XDG_DATA_HOME", "")
+    if xdg_data and Path(xdg_data).is_absolute():
+        return Path(xdg_data) / "kungen"
+    return home_path / ".local" / "share" / "kungen"
