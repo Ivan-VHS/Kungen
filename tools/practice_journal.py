@@ -15,7 +15,11 @@ import sys
 import uuid
 from typing import Any
 
-from kungen_platform import user_data_directory
+try:
+    from .platform_paths import user_data_directory
+except ImportError:
+    # Support direct execution as `python tools/practice_journal.py`.
+    from platform_paths import user_data_directory
 
 FOCUS_AREAS = ("kihon", "kata", "bunkai", "kumite", "footwork", "mobility", "conditioning", "reflection", "other")
 MODES = ("solo", "supervised")
