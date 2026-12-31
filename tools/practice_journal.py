@@ -15,6 +15,8 @@ import sys
 import uuid
 from typing import Any
 
+from kungen_platform import user_data_directory
+
 FOCUS_AREAS = ("kihon", "kata", "bunkai", "kumite", "footwork", "mobility", "conditioning", "reflection", "other")
 MODES = ("solo", "supervised")
 MAX_SESSION_MINUTES = 360
@@ -23,11 +25,7 @@ MAX_STORE_BYTES = 16 * 1024 * 1024
 
 
 def default_store_path() -> Path:
-    if os.name == "nt":
-        root = Path(os.environ.get("LOCALAPPDATA", Path.home() / "AppData" / "Local"))
-    else:
-        root = Path(os.environ.get("XDG_DATA_HOME", Path.home() / ".local" / "share"))
-    return root / "kungen" / "practice.jsonl"
+    return user_data_directory() / "practice.jsonl"
 
 
 def _validate_session(*, duration_minutes: int, focus: str, notes: str,
