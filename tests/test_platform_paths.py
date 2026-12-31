@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from kungen_platform import user_config_directory, user_data_directory
+from tools.platform_paths import user_config_directory, user_data_directory
 from tools.practice_journal import default_store_path
 
 
