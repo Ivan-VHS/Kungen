@@ -159,7 +159,7 @@ Uke-waza изучается как осмысленная форма защит�
 | **Motaseta** | Уважение к контакту, безопасное прекращение упражнения и границы допуска |
 | **Dōjō kun** | Самоконтроль, искренность и уважение к партнёру |
 
-Его комментарии к расширенным формам собраны в [главе Cripple: средняя дистанция и 50 расширенных форм](../method/cripple-midrange.md).
+Его комментарии к расширенным формам собраны в [главе Cripple: средняя дистанция и 50 расширенных форм](../method/plague-flyte-midrange.md).
 
 ## 9. Что не следует приписывать Cripple
 
@@ -184,6 +184,6 @@ Cripple представляет в Kungen не культ силы, а куль
 - [Идентичность Kungen](identity.md)
 - [Dōjō kun Kungen](dojo-kun.md)
 - [Адаптивное тайдзюцу](../method/adaptive-taijutsu.md)
-- [Cripple: средняя дистанция и 50 расширенных форм](../method/cripple-midrange.md)
+- [Cripple: средняя дистанция и 50 расширенных форм](../method/plague-flyte-midrange.md)
 - [Каталог 100 учебных связок](../method/combination-catalog.md)
 - [Maai, taisabaki и инициатива](../method/maai-and-initiative.md)
