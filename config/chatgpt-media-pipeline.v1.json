@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "project": "Kungen",
+  "role": "Martial-arts curriculum and safe instructional animation pipeline",
+  "asset_domains": [
+    "Shotokan-based kihon, kata, bunkai and partner-drill curriculum",
+    "Lesson sequence, posture, distance, timing and movement demonstrations",
+    "Instructor, class-safety and progression explainers"
+  ],
+  "visual_identity": "disciplined dojo instructional visuals; calm camera; clear full-body framing",
+  "continuity_locks": [
+    "Show controlled, supervised practice rather than encouraging unsupervised dangerous contact.",
+    "Do not invent lineage, accreditation or historical claims.",
+    "Preserve the named technique, stance and movement order supplied by the curriculum."
+  ],
+  "quality_gates": [
+    "The movement remains anatomically plausible and technically coherent.",
+    "Safety context and appropriate supervision are visible where relevant.",
+    "Distinguish authored teaching material from external certification."
+  ],
+  "generation": {
+    "gif": {
+      "default_duration_seconds": 4,
+      "max_duration_seconds": 8,
+      "default_fps": 12,
+      "default_aspect_ratio": "1:1",
+      "aspect_ratios": [
+        "1:1",
+        "4:5",
+        "9:16",
+        "16:9"
+      ]
+    },
+    "video": {
+      "default_duration_seconds": 30,
+      "max_duration_seconds": 180,
+      "default_fps": 24,
+      "default_aspect_ratio": "16:9",
+      "aspect_ratios": [
+        "16:9",
+        "9:16",
+        "1:1",
+        "4:5",
+        "21:9"
+      ]
+    }
+  },
+  "limits": {
+    "max_frames": 2400,
+    "max_dimension": 4096,
+    "max_output_bytes": 1073741824
+  }
+}
