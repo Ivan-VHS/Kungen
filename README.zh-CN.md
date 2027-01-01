@@ -1,18 +1,10 @@
 <!-- Kungen README · 简体中文 · top-tier repository identity v1 -->
+<!-- Kungen / editorial README identity 2027 -->
 <div align="center">
-<img src="docs/visual-atlas/assets/kungen-hero.svg" alt="Kungen karate school visual identity" width="100%" />
-<img src="docs/assets/editorial/kungen-brandboard-v3.svg" alt="Kungen visual identity and editorial brand board" width="49%" />
-<img src="docs/assets/editorial/kungen-three-movement-profiles.svg" alt="Kungen three movement profiles" width="49%" />
-
-# Kungen — 空手道学校、课程与教学法手册
-
-**以 Shotokan 为基础、独立编写的训练、教学、安全与治理手册。**
-
-[English](README.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [简体中文](README.zh-CN.md)
-
-<img src="https://img.shields.io/badge/Discipline-Karate-171717?style=for-the-badge" alt="Karate handbook" />
-<img src="https://img.shields.io/badge/Foundation-Okinawan%20Shotokan-d4af37?style=for-the-badge" alt="Shotokan foundation" />
-<img src="https://img.shields.io/badge/Reader-Reaper%20%28.rpr%29-171717?style=for-the-badge" alt="Reaper offline reader" />
+<img src="docs/brand/readme-cover-2027.svg" alt="Kungen editorial identity cover" width="100%" />
+<h1>Kungen — 空手道学校、课程与教学法手册</h1>
+<p><strong>以 Shotokan 为基础、独立编写的训练、教学、安全与治理手册。</strong></p>
+<p><a href="README.md">English</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.zh-CN.md">简体中文</a></p>
 </div>
 
 ## 项目概览
@@ -68,3 +60,11 @@ Contributions should preserve provenance and distinguish documented material fro
 ---
 
 <sub>Maintained by [Ivan-VHS](https://github.com/Ivan-VHS). The handbook describes an independently authored methodology and does not imply unverified lineage or accreditation.</sub>
+
+## 视觉识别与证据
+
+封面属于品牌编辑视觉，并非课堂或训练现场照片。课程图表、动作档案和品牌板均为说明材料。任何训练照片或视频画面都必须记录授权、背景和日期；不得暗示本手册未能证明的认证、传承或组织隶属关系。安全规范和合格指导始终比视觉展示更重要。
+
+---
+
+> 以礼立身，以恒精进。
