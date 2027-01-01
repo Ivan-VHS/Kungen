@@ -39,3 +39,8 @@
 
 - [Repository documentation profile](DOCUMENTATION_PROFILE_V1.md) — this project's minimum context, technical details, evidence and useful-visual rules for independently readable pages.
 - [Shared documentation standard v1.3](https://github.com/Ivan-VHS/DAK/blob/docs/standalone-visual-documentation-v1/docs/UNIFIED_DOCUMENTATION_STANDARD.md) — common document roles, self-containment, technical preservation and visual-information acceptance.
+
+
+## Documentation quality tooling
+
+- [Standalone document audit tool v1](DOCUMENTATION_AUDIT_TOOL_V1.md) — advisory Markdown/MDX completeness report with a 0–5 core context score, optional verification/visual signals and JSON output.
