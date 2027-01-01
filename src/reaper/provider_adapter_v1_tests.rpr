@@ -1,0 +1,5 @@
+import "provider_adapter_v1.rpr" as adapter
+assert(adapter["provider_call"]("handbook.reader-admission", [true, true, true]) == "allow-offline-reader-workflow")
+assert(adapter["provider_call"]("learning.progress-record-decision", [true, false, false]) == "deny-learner-consent")
+assert(adapter["provider_call"]("unknown.operation", []) == ["ERR", "KUNGEN_PROVIDER_UNKNOWN_OPERATION"])
+emit "Kungen Reaper provider adapter tests: PASS"
