@@ -130,3 +130,11 @@
     outline:2px solid Highlight;
   }
 }
+/* Shared 2027 controls: exact minimum target and keyboard-state clarity. */
+:root{--kungen-target-min:44px;--kungen-grid-unit:8px;--kungen-focus-width:2px}
+:where(button,a,input,select,textarea,summary,[tabindex]):focus-visible{outline:2px solid var(--kungen-prism-lilac);outline-offset:3px}
+:where(button,input,select,textarea){font:inherit}
+button,.md-typeset .md-button{min-height:44px}
+.md-typeset table:not([class]) tr:nth-child(even){background:rgba(58,36,84,.025)}
+.md-typeset code{overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
