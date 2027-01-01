@@ -1,0 +1,105 @@
+{
+  "schema": "ivhs.sovereign-roadmap.binding.v1",
+  "roadmap_id": "ivhs.sovereign-roadmap",
+  "roadmap_version": "2027.1",
+  "canonical": {
+    "repository": "Ivan-VHS/Reaper",
+    "markdown": "SOVEREIGN-ROADMAP.md",
+    "machine_contract": "sovereign-roadmap.v1.json",
+    "url": "https://github.com/Ivan-VHS/Reaper/blob/main/sovereign-roadmap.v1.json"
+  },
+  "repository": {
+    "id": "kungen",
+    "name": "Kungen",
+    "full_name": "Ivan-VHS/Kungen",
+    "role": "Authored karate curriculum, handbook and safeguarding",
+    "focus": "Karate school identity, methodology, curriculum, teaching materials, practice safety and governance.",
+    "first_work": "KUNG-001"
+  },
+  "constraints": [
+    "Identify authored methodology accurately; do not invent historical lineage claims.",
+    "Keep safety, safeguarding, supervision and consent operational.",
+    "Keep curriculum and external-recognition efforts as separate evidence tracks.",
+    "Use accessible and reviewed multilingual material."
+  ],
+  "phase_order": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+  ],
+  "task_source": "canonical.tasks filtered by owner == repository.id",
+  "tasks": [
+    {
+      "id": "KUNG-001",
+      "owner": "kungen",
+      "phase": "S4",
+      "title": "Ratify authored methodology, terminology and source provenance",
+      "dependencies": [],
+      "acceptance": "clear distinction between authored material and historical claims",
+      "status": "planned",
+      "required_receipts": [
+        "source_commit",
+        "check_run",
+        "artifact_or_test_evidence"
+      ],
+      "risk": "medium"
+    },
+    {
+      "id": "KUNG-002",
+      "owner": "kungen",
+      "phase": "S4",
+      "title": "Build traceable curriculum, lesson and assessment progression",
+      "dependencies": [
+        "KUNG-001"
+      ],
+      "acceptance": "technique, objectives, prerequisites and instructor guidance linked",
+      "status": "planned",
+      "required_receipts": [
+        "source_commit",
+        "check_run",
+        "artifact_or_test_evidence"
+      ],
+      "risk": "medium"
+    },
+    {
+      "id": "KUNG-003",
+      "owner": "kungen",
+      "phase": "S4",
+      "title": "Enforce safeguarding, supervision and training safety procedures",
+      "dependencies": [
+        "KUNG-002"
+      ],
+      "acceptance": "risk review, consent, supervision and incident response checks",
+      "status": "planned",
+      "required_receipts": [
+        "source_commit",
+        "check_run",
+        "artifact_or_test_evidence"
+      ],
+      "risk": "medium"
+    },
+    {
+      "id": "KUNG-004",
+      "owner": "kungen",
+      "phase": "S6",
+      "title": "Publish multilingual, accessible handbook and review evidence",
+      "dependencies": [
+        "KUNG-001",
+        "KUNG-002",
+        "KUNG-003"
+      ],
+      "acceptance": "translation parity, link validation and versioned approvals",
+      "status": "planned",
+      "required_receipts": [
+        "source_commit",
+        "check_run",
+        "artifact_or_test_evidence"
+      ],
+      "risk": "medium"
+    }
+  ]
+}
