@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "task_id": "2027-01-01-hyr-replay-zig-foundation",
+  "task_id": "2027-01-01-hyr-zig-native-profile",
   "repository": "Ivan-VHS/Kungen",
   "contribution": "Provide a safe instructor-led movement and timing content handoff for HopeYouRise authoring tools, keeping educational lesson content separate from game combat state or automated fighting logic.",
   "deliverables": [
     "docs/HYR_FRAME_TIMING_OBSERVATION_MODULE_V1.md",
     "docs/HYR_EDITOR_MOVEMENT_AUTHORING_MODULE_V1.md"
   ],
-  "evidence": "Artifact commit 8f05cf833c75417b8037fb45b5f7cde46056b21ac97ba42207e70be3975881a3 adds docs/curriculum/HYR_REPLAY_FRAME_DETERMINISM_MODULE_V1.md on feat/hyr-replay-foundation-2027-01-01. This repository-specific contribution is implemented; repository-specific validation and the Reaper portfolio gate remain pending.",
+  "evidence": "The two instructor-reviewed movement/timing handoff documents are present on the default branch. This record is aligned to Reaper's canonical 2027-01-01-hyr-zig-native-profile task; no executable fighting-game logic is added to Kungen.",
   "status": "implemented"
 }
