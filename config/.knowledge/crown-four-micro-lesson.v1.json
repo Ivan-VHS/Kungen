@@ -1,0 +1,95 @@
+{
+  "schema": "kungen.crown-four-micro-lesson.v1",
+  "game_id": "crown-four",
+  "title": "CROWN//FOUR · Three Rules, Four Moves",
+  "duration_minutes": 3,
+  "learning_style": "observe-guided-practice-recall",
+  "audience": "first-time-player",
+  "objectives": [
+    "Recognize the only two piece types used in this mini-game.",
+    "Distinguish a legal move from a check and a checkmate.",
+    "Complete a guided four-move mating puzzle."
+  ],
+  "rules": [
+    {
+      "id": "king",
+      "name": "King",
+      "lesson": "Moves one square in any direction, as long as the destination is safe.",
+      "visual_hint": "single-square glow"
+    },
+    {
+      "id": "tower",
+      "name": "Tower",
+      "lesson": "Moves any number of empty squares in a straight line: along a row or a column. It cannot jump.",
+      "visual_hint": "straight-line highlight"
+    },
+    {
+      "id": "mate",
+      "name": "Checkmate",
+      "lesson": "The king is attacked and has no legal escape or safe capture.",
+      "visual_hint": "gold crown pulse"
+    }
+  ],
+  "stages": [
+    {
+      "id": "notice",
+      "duration_seconds": 35,
+      "mode": "observe",
+      "task": "Tap each piece once to see its movement highlights.",
+      "success": "The player has inspected the King and Tower movement rules.",
+      "feedback": "One square for the King; a clear straight path for the Tower."
+    },
+    {
+      "id": "guided",
+      "duration_seconds": 75,
+      "mode": "guided-practice",
+      "task": "Use HINT to reveal the next move; try the first two moves without help.",
+      "success": "Two correct moves are completed and the opponent's forced reply is shown.",
+      "feedback": "A check is an attack on the King. The opponent must answer it."
+    },
+    {
+      "id": "recall",
+      "duration_seconds": 70,
+      "mode": "independent-recall",
+      "task": "Complete the final two moves and deliver mate on move four.",
+      "success": "Kairo delivers checkmate in four player moves.",
+      "feedback": "A checkmate leaves no legal move. A check alone is not a win."
+    }
+  ],
+  "assessment": [
+    {
+      "question": "How does the King move?",
+      "answers": [
+        "One square in any direction",
+        "Any distance in a straight line"
+      ],
+      "correct_index": 0
+    },
+    {
+      "question": "Can the Tower jump over another piece?",
+      "answers": [
+        "Yes",
+        "No"
+      ],
+      "correct_index": 1
+    },
+    {
+      "question": "What makes checkmate?",
+      "answers": [
+        "Any attack on the King",
+        "The King is attacked and has no legal move"
+      ],
+      "correct_index": 1
+    }
+  ],
+  "completion": {
+    "minimum_correct_answers": 3,
+    "reward": "CROWN//FOUR arcade victory screen",
+    "retry": "Replay the same deterministic board; no score or personal profile is required."
+  },
+  "privacy": {
+    "learner_profile_required": false,
+    "network_required": false,
+    "telemetry_required": false
+  }
+}
