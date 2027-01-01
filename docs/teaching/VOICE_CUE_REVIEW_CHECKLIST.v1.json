@@ -1,0 +1,43 @@
+{
+  "schema": "ivhs.kungen.voice-cue-review.v1",
+  "review_dimensions": [
+    {
+      "id": "intelligibility",
+      "required": true
+    },
+    {
+      "id": "peak_clipping",
+      "required": true
+    },
+    {
+      "id": "long_session_fatigue",
+      "required": true
+    },
+    {
+      "id": "mute_control",
+      "required": true
+    },
+    {
+      "id": "subtitle_or_transcript_parity",
+      "required": true
+    },
+    {
+      "id": "localization_review",
+      "required": true
+    },
+    {
+      "id": "no_shaming_or_coercive_language",
+      "required": true
+    },
+    {
+      "id": "presentation_only_no_training_score_feedback",
+      "required": true
+    }
+  ],
+  "voice_profiles": {
+    "low": "production pitch preset",
+    "high": "production pitch preset",
+    "gender_inference": false
+  },
+  "acceptance": "all_required_dimensions_reviewed"
+}
