@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "project": "Kungen",
+  "creative_focus": "Create clear, safe and instructionally faithful visual references for a contemporary Shotokan-based karate curriculum, with correct stance, distance, timing, partner safety and explicit attribution to the authored methodology.",
+  "modalities": {
+    "image": {
+      "min_long_edge_px": 1600,
+      "preferred_formats": [
+        "png",
+        "webp"
+      ],
+      "preferred_quality": "high or max for instructional plates",
+      "alpha_policy": "preserve pose overlays and movement paths"
+    },
+    "gif": {
+      "min_frames": 8,
+      "max_frames": 16,
+      "min_short_edge_px": 600,
+      "frame_duration_ms": 120,
+      "loop_policy": "use loops to clarify a single movement phase"
+    },
+    "video": {
+      "min_width_px": 1920,
+      "min_height_px": 1080,
+      "min_fps": 30,
+      "preferred_video_codecs": [
+        "h264",
+        "prores"
+      ],
+      "require_audio": true,
+      "inspect_with": "ffprobe"
+    },
+    "audio": {
+      "min_sample_rate_hz": 48000,
+      "min_channels": 2,
+      "min_bit_depth": 24,
+      "preferred_format": "wav",
+      "peak_ceiling_dbfs": -1,
+      "scope": "instructional narration and low-distraction instrumental beds"
+    }
+  },
+  "provider_capabilities": {
+    "image": "GPT Image 2.6 for authored illustrations and educational plates; a qualified instructor must verify posture and technique.",
+    "gif": "GPT Image 2.6 can return GIF with up to 16 frames; use instructor-reviewed key poses and stable body proportions.",
+    "video": "Sora Web/App and API were discontinued in 2026; use real supervised capture or a configured renderer, never imply generated footage is proof of correct practice.",
+    "audio": "ChatGPT Work sound generation is interactive, not a public API; supports instrumental music, ambience, effects and speech."
+  },
+  "modality_directions": {
+    "image": "Show full-body stance, alignment, direction, distance and target clearly. Avoid hidden joints or ambiguous limb placement.",
+    "gif": "Separate preparation, execution and recovery; preserve balance, guard, stance and partner spacing in each frame.",
+    "video": "Use safe space, qualified demonstrators, clear camera angles and slow-motion only when it clarifies technique. Include supervision and control context.",
+    "audio": "Prioritize clear spoken instruction and timing cues. Music remains low in the mix and never masks instructor commands."
+  },
+  "project_guardrails": [
+    "Instructional media must be checked by a qualified instructor against this independently authored curriculum.",
+    "Do not describe generated or illustrative technique as a historically verified lineage or externally accredited standard.",
+    "Partner contact, speed and difficulty must be adapted to safe supervision and participant ability."
+  ],
+  "privacy": {
+    "default": "local-first",
+    "upload": "only with explicit participant consent",
+    "secrets": "do not commit provider credentials"
+  }
+}
