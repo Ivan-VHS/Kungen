@@ -1,0 +1,48 @@
+{
+  "schema": "ivan-vhs.reaper-participant.v1",
+  "version": 1,
+  "repository": "Ivan-VHS/Kungen",
+  "repository_id": "kungen",
+  "coordinator": "Ivan-VHS/Reaper",
+  "coordinator_entrypoint": "reaper/portfolio_gateway.rpr",
+  "portfolio_registry": "ecosystem/portfolio.v1.json",
+  "protocol": "ivan-vhs.reaper-peer.v1",
+  "adapter_entrypoint": "integrations/reaper/adapter.rpr",
+  "conformance_entrypoint": "integrations/reaper/tests/adapter_conformance.rpr",
+  "role": "Shotokan curriculum, handbook knowledge, practice planning and safeguarding",
+  "domain_authority": "This repository remains the authoritative owner of its domain implementation and data.",
+  "state": "contract-only",
+  "discovery_mode": "metadata-only",
+  "execution_enabled": false,
+  "default_effects": "deny",
+  "capabilities": [
+    {
+      "operation": "knowledge.curriculum.search",
+      "summary": "Search the versioned curriculum and handbook corpus.",
+      "provider": "rpr-handbook",
+      "required_effects": [
+        "filesystem.read"
+      ]
+    },
+    {
+      "operation": "knowledge.practice.plan",
+      "summary": "Prepare a structured lesson or practice plan.",
+      "provider": "rpr-handbook",
+      "required_effects": []
+    },
+    {
+      "operation": "knowledge.safety.evaluate",
+      "summary": "Validate consent, supervision and safeguarding preconditions.",
+      "provider": "rpr-handbook",
+      "required_effects": []
+    },
+    {
+      "operation": "knowledge.provenance.check",
+      "summary": "Check source attribution and editorial review state.",
+      "provider": "rpr-handbook",
+      "required_effects": [
+        "filesystem.read"
+      ]
+    }
+  ]
+}
