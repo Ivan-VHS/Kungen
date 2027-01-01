@@ -1,6 +1,6 @@
 # Reaper provider for Kungen's C11 Polyglot runtime. Explicit paths only.
-export craft provider_open() {
-    make library := ffi_open("kungen_reaper_provider")
+export craft provider_open(library_path) {
+    make library := ffi_open(library_path)
     make abi_check := ffi_bind(library, "kungen_reaper_provider_abi_compatible_v1", "u32", "u32")
     make context_create := ffi_bind(library, "kungen_reaper_context_create_v1", "u64", "")
     make module_load := ffi_bind(library, "kungen_reaper_module_load_v1", "i32", "u64,cstr")
