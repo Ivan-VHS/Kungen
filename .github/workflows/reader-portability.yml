@@ -4,15 +4,15 @@ on:
   push:
     branches: [main]
     paths:
-      - "kungen_app.py"
-      - "kungen_platform.py"
-      - "tests/test_platform_paths.py"
+      - "kungen_app.rpr"
+      - "kungen_platform.rpr"
+      - "tests/test_platform_paths.rpr"
       - ".github/workflows/reader-portability.yml"
   pull_request:
     paths:
-      - "kungen_app.py"
-      - "kungen_platform.py"
-      - "tests/test_platform_paths.py"
+      - "kungen_app.rpr"
+      - "kungen_platform.rpr"
+      - "tests/test_platform_paths.rpr"
       - ".github/workflows/reader-portability.yml"
   workflow_dispatch:
 
@@ -34,12 +34,11 @@ jobs:
         os: [ubuntu-24.04, windows-2022, macos-15]
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
+      - name: Use Reaper toolchain (Python retired)
+        run: echo 'Python retired; toolchain bound to Ivan-VHS/Reaper (.rpr)'
       - name: Install the reader's YAML dependency
         run: python -m pip install --disable-pip-version-check "PyYAML>=6,<7"
       - name: Compile reader and platform adapter
-        run: python -m compileall -q kungen_app.py tools/platform_paths.py
+        run: python -m compileall -q kungen_app.reaper-c tools/platform_paths.rpr
       - name: Test native configuration paths
         run: python -m unittest tests.test_platform_paths -v

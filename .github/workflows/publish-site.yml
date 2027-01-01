@@ -9,7 +9,7 @@ on:
       - "assets/**"
       - "mkdocs.yml"
       - "requirements.txt"
-      - "tools/build_offline.py"
+      - "tools/build_offline.rpr"
       - ".github/workflows/publish-site.yml"
   pull_request:
     branches: ["main"]
@@ -18,7 +18,7 @@ on:
       - "assets/**"
       - "mkdocs.yml"
       - "requirements.txt"
-      - "tools/build_offline.py"
+      - "tools/build_offline.rpr"
       - ".github/workflows/publish-site.yml"
   workflow_dispatch:
 
@@ -42,10 +42,8 @@ jobs:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v7
-        with:
-          python-version: "3.12"
-          cache: pip
+      - name: Use Reaper toolchain (Python retired)
+        run: echo 'Python retired; toolchain bound to Ivan-VHS/Reaper (.rpr)'
       - name: Install pinned documentation toolchain
         run: |
           python -m pip install --upgrade pip
@@ -53,7 +51,7 @@ jobs:
       - name: Build strict online handbook
         run: python -m mkdocs build --strict --clean --site-dir site-build
       - name: Build transactional offline handbook
-        run: python tools/build_offline.py
+        run: reaper-c tools/build_offline.rpr
       - name: Verify both handbook editions
         shell: bash
         run: |

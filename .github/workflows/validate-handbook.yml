@@ -43,26 +43,23 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v7
 
-      - name: Set up Python
-        uses: actions/setup-python@v7
-        with:
-          python-version: "3.12"
-          cache: pip
+      - name: Use Reaper toolchain (Python retired)
+        run: echo 'Python retired; toolchain bound to Ivan-VHS/Reaper (.rpr)'
 
       - name: Install documentation tools
         run: pip install -r requirements.txt
 
       - name: Validate karate-only style scope
-        run: python tools/validate_karate_scope.py
+        run: reaper-c tools/validate_karate_scope.rpr
 
       - name: Validate technique and Renkei catalogues
-        run: python tools/validate_technique_catalogues.py
+        run: reaper-c tools/validate_technique_catalogues.rpr
 
       - name: Run karate scope unit tests
-        run: python -m unittest discover -s tests -p "test_karate_scope.py"
+        run: python -m unittest discover -s tests -p "test_karate_scope.rpr"
 
       - name: Build online handbook
         run: mkdocs build --strict
 
       - name: Build offline handbook
-        run: python tools/build_offline.py
+        run: reaper-c tools/build_offline.rpr

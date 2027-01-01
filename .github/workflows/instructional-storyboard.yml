@@ -37,10 +37,8 @@ jobs:
           ref: 31f988b953bc26476ff14046a2ee24aee13dd3ea
           path: _deps/Reaper
           persist-credentials: false
-      - name: Set up Python
-        uses: actions/setup-python@v7
-        with:
-          python-version: "3.12"
+      - name: Use Reaper toolchain (Python retired)
+        run: echo 'Python retired; toolchain bound to Ivan-VHS/Reaper (.rpr)'
       - name: Check and execute storyboard contracts in tree-walk runtime
         env:
           PYTHONPATH: ${{ github.workspace }}/_deps/Reaper
