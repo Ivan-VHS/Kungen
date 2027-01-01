@@ -1,0 +1,34 @@
+# Reaper operation router over this repository's existing domain functions.
+# Source dispatch has no implicit host authority or OS/device side effects.
+import "curriculum.rpr" as curriculum
+
+export make PROVIDER_ID := "kungen.local"
+export make PROVIDER_RESULT_SCHEMA := "reaper.provider-result.v1"
+export make PROVIDER_ADAPTER_STATE := "partial"
+
+export craft provider_dispatch(operation, arguments) {
+    when kind(operation) != "text" or size(operation) == 0 or kind(arguments) != "list" {
+        yield [PROVIDER_RESULT_SCHEMA, PROVIDER_ID, "invalid", "error", "invalid-request"]
+    }
+    when operation == "learning.practice_record_valid" {
+        when size(arguments) != 4 { yield [PROVIDER_RESULT_SCHEMA, PROVIDER_ID, operation, "error", "invalid-arity"] }
+        yield [PROVIDER_RESULT_SCHEMA, PROVIDER_ID, operation, "ok", curriculum["practice_record_valid"](arguments[0], arguments[1], arguments[2], arguments[3])]
+    }
+    when operation == "learning.stage_unlock_allowed" {
+        when size(arguments) != 5 { yield [PROVIDER_RESULT_SCHEMA, PROVIDER_ID, operation, "error", "invalid-arity"] }
+        yield [PROVIDER_RESULT_SCHEMA, PROVIDER_ID, operation, "ok", curriculum["stage_unlock_allowed"](arguments[0], arguments[1], arguments[2], arguments[3], arguments[4])]
+    }
+    when operation == "learning.partner_practice_allowed" {
+        when size(arguments) != 4 { yield [PROVIDER_RESULT_SCHEMA, PROVIDER_ID, operation, "error", "invalid-arity"] }
+        yield [PROVIDER_RESULT_SCHEMA, PROVIDER_ID, operation, "ok", curriculum["partner_practice_allowed"](arguments[0], arguments[1], arguments[2], arguments[3])]
+    }
+    when operation == "learning.content_source_label" {
+        when size(arguments) != 1 { yield [PROVIDER_RESULT_SCHEMA, PROVIDER_ID, operation, "error", "invalid-arity"] }
+        yield [PROVIDER_RESULT_SCHEMA, PROVIDER_ID, operation, "ok", curriculum["content_source_label"](arguments[0])]
+    }
+    when operation == "learning.progress_valid" {
+        when size(arguments) != 3 { yield [PROVIDER_RESULT_SCHEMA, PROVIDER_ID, operation, "error", "invalid-arity"] }
+        yield [PROVIDER_RESULT_SCHEMA, PROVIDER_ID, operation, "ok", curriculum["curriculum_progress_valid"](arguments[0], arguments[1], arguments[2])]
+    }
+    yield [PROVIDER_RESULT_SCHEMA, PROVIDER_ID, operation, "error", "unknown-operation"]
+}
