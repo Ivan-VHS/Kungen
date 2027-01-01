@@ -22,6 +22,9 @@ ROOT = Path(__file__).resolve().parent
 DOCS_ROOT = (ROOT / "docs").resolve()
 STATE_ROOT = Path.home() / ".config" / "kungen"
 STATE_PATH = STATE_ROOT / "reader-state.v1.json"
+MAX_STATE_BYTES = 64 * 1024
+MAX_BOOKMARKS = 200
+MAX_RECENT = 30
 
 BG = "#0B0C0F"
 PANEL = "#14161A"
@@ -96,11 +99,36 @@ def all_markdown_pages() -> list[Path]:
     return sorted(path for path in DOCS_ROOT.rglob("*.md") if _inside_docs(path.relative_to(DOCS_ROOT).as_posix()))
 
 
+def _safe_state_paths(values: Any, limit: int) -> list[str]:
+    if not isinstance(values, list):
+        return []
+    result: list[str] = []
+    seen: set[str] = set()
+    for value in values:
+        if not isinstance(value, str) or value in seen:
+            continue
+        page = _inside_docs(value)
+        if page is None:
+            continue
+        relative = page.relative_to(DOCS_ROOT).as_posix()
+        if relative not in seen:
+            seen.add(relative)
+            result.append(relative)
+        if len(result) >= limit:
+            break
+    return result
+
+
 def load_state() -> dict[str, Any]:
     try:
+        if STATE_PATH.is_symlink() or STATE_PATH.stat().st_size > MAX_STATE_BYTES:
+            return {"bookmarks": [], "recent": []}
         payload = json.loads(STATE_PATH.read_text(encoding="utf-8"))
         if isinstance(payload, dict):
-            return payload
+            return {
+                "bookmarks": _safe_state_paths(payload.get("bookmarks"), MAX_BOOKMARKS),
+                "recent": _safe_state_paths(payload.get("recent"), MAX_RECENT),
+            }
     except (OSError, UnicodeError, json.JSONDecodeError):
         pass
     return {"bookmarks": [], "recent": []}
