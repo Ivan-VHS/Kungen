@@ -1,4 +1,4 @@
-# KUNGEN: читать, понимать, практиковать
+# KUNGEN — читать, понимать, практиковать
 
 KUNGEN — современная авторская школа карате. Действующий стиль и учебная программа имеют только карате-содержание: Kihon, Kata, Bunkai, Renkei/KCS, Maai/Taisabaki, Kumite и Shinsa. Окинавское наследие задаёт историко-культурный контекст; Shotokan — основной технический и педагогический каркас.
 
@@ -26,7 +26,10 @@ KUNGEN не заявляет древнюю генеалогию, непреры
 - [Кумитэ: ритм и контроль](method/kumite-pressure-rhythm.md)
 - [Shinsa и оценка качества](school/quality-register.md)
 
-## Учебные маршруты
+- [Учебная карта](curriculum/learning-map.md) — последовательность освоения.
+- [Годовая программа](curriculum/annual-program.md) — шесть фаз на 52 недели, с индивидуальным темпом.
+- [Вводный 12-недельный цикл](curriculum/12-week-plan.md) и [семинедельный факультатив](curriculum/kungen-18-week-cycle.md).
+- [Домашняя практика](practice/home-practice.md) и [семь бесконтактных практик](method/training-studies.md).
 
 - [Основная программа карате KUNGEN](curriculum/karate-core-syllabus.md)
 - [Учебная карта](curriculum/learning-map.md)
@@ -46,7 +49,7 @@ KUNGEN не заявляет древнюю генеалогию, непреры
 - [Оценка и качество обучения](operations/assessment-and-quality.md)
 - [Редакционный конвейер](operations/editorial-release-workflow.md)
 
-## Визуальная система
+Фирменная система описана в [Quiet Prism](design/quiet-prism-graphic-language.md) и [руководстве по визуальной идентичности](design/visual-identity.md). Исторические, традиционные и авторские утверждения разделяются; основные правила — в [стандарте самостоятельности](governance/originality-standard.md), [редакционном стандарте](reference/editorial-standard.md), [глоссарии](reference/glossary.md) и [реестре источников](reference/sources.md).
 
 Действующая графическая грамматика описана в [Quiet Prism](design/quiet-prism-graphic-language.md) и [руководстве по визуальной идентичности](design/visual-identity.md). Человеческие иллюстрации обязаны соответствовать [стандарту полнофигурной иллюстрации](design/HUMAN_ILLUSTRATION_STANDARD_V1.md): анатомическая целостность, полноценная форма карате, объём и читаемая фаза движения без палочных фигур и упрощённых манекенов.
 

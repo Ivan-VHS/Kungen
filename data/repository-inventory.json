@@ -605,12 +605,22 @@
     },
     {
       "path": "ARCHITECTURE.md",
-      "area": "architecture",
+      "area": "root",
       "kind": "md"
     },
     {
       "path": "CHANGELOG.md",
-      "area": "project",
+      "area": "root",
+      "kind": "md"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "area": "root",
+      "kind": "md"
+    },
+    {
+      "path": "COMPETITIVE_READINESS.md",
+      "area": "root",
       "kind": "md"
     },
     {
@@ -625,7 +635,7 @@
     },
     {
       "path": "CONFORMANCE.md",
-      "area": "project",
+      "area": "root",
       "kind": "md"
     },
     {
@@ -1544,14 +1554,14 @@
       "kind": "svg"
     },
     {
-      "path": "docs/assets/editorial/event-poster-template.svg",
-      "area": "assets",
-      "kind": "svg"
+      "path": "design-system/mini-apps-figma-native-v2.css",
+      "area": "design-system",
+      "kind": "css"
     },
     {
-      "path": "docs/assets/editorial/kungen-brandboard-v2.svg",
-      "area": "assets",
-      "kind": "svg"
+      "path": "design-system/native-application-2026.tokens.json",
+      "area": "design-system",
+      "kind": "json"
     },
     {
       "path": "docs/assets/editorial/kungen-brandboard-v3.svg",
@@ -1939,8 +1949,53 @@
       "kind": "md"
     },
     {
-      "path": "docs/curriculum/12-week-plan.md",
-      "area": "curriculum",
+      "path": "design-system/native-views-2027/kungen-application-atlas.svg",
+      "area": "design-system",
+      "kind": "svg"
+    },
+    {
+      "path": "design-system/native-views-2027/kungen-native-concept.svg",
+      "area": "design-system",
+      "kind": "svg"
+    },
+    {
+      "path": "design-system/native-views-2027/kungen-native-concept.tokens.json",
+      "area": "design-system",
+      "kind": "json"
+    },
+    {
+      "path": "design-system/product-palette.v2.css",
+      "area": "design-system",
+      "kind": "css"
+    },
+    {
+      "path": "design-system/product-palette.v2.json",
+      "area": "design-system",
+      "kind": "json"
+    },
+    {
+      "path": "design-system/sovereign-depth.v2.css",
+      "area": "design-system",
+      "kind": "css"
+    },
+    {
+      "path": "design-system/sovereign-depth.v2.json",
+      "area": "design-system",
+      "kind": "json"
+    },
+    {
+      "path": "design-system/sovereign-theme.css",
+      "area": "design-system",
+      "kind": "css"
+    },
+    {
+      "path": "design-system/sovereign.tokens.v1.json",
+      "area": "design-system",
+      "kind": "json"
+    },
+    {
+      "path": "design-system/sovereign/README.md",
+      "area": "design-system",
       "kind": "md"
     },
     {
@@ -1964,8 +2019,23 @@
       "kind": "md"
     },
     {
-      "path": "docs/curriculum/learning-map.md",
-      "area": "curriculum",
+      "path": "desktop/kungen_dojo.py",
+      "area": "desktop",
+      "kind": "py"
+    },
+    {
+      "path": "distribution/background-update-profile.v1.json",
+      "area": "distribution",
+      "kind": "json"
+    },
+    {
+      "path": "distribution/delivery-profile.v1.json",
+      "area": "distribution",
+      "kind": "json"
+    },
+    {
+      "path": "docs/AI_UPGRADE_V2.md",
+      "area": "docs",
       "kind": "md"
     },
     {
@@ -1984,8 +2054,8 @@
       "kind": "md"
     },
     {
-      "path": "docs/design/brand-system-spec-v2.md",
-      "area": "design",
+      "path": "docs/CONTINUITY_DOCTRINE_V1.md",
+      "area": "docs",
       "kind": "md"
     },
     {
@@ -2064,8 +2134,8 @@
       "kind": "md"
     },
     {
-      "path": "docs/education/competency-framework.md",
-      "area": "education",
+      "path": "docs/DOCUMENTATION_PROFILE_V1.md",
+      "area": "docs",
       "kind": "md"
     },
     {
@@ -2709,18 +2779,18 @@
       "kind": "md"
     },
     {
-      "path": "docs/school/five-functional-pillars.md",
-      "area": "school",
+      "path": "docs/GROWTH_VISIBILITY_PLAYBOOK_2026.md",
+      "area": "docs",
       "kind": "md"
     },
     {
-      "path": "docs/school/history.md",
-      "area": "school",
+      "path": "docs/IVAN_VHS_SYSTEM_ARCHITECTURE_V1.md",
+      "area": "docs",
       "kind": "md"
     },
     {
-      "path": "docs/school/identity.md",
-      "area": "school",
+      "path": "docs/IVHS_EXPERIENCE_PROFILE.md",
+      "area": "docs",
       "kind": "md"
     },
     {
@@ -2744,83 +2814,83 @@
       "kind": "md"
     },
     {
-      "path": "docs/school/shin-gi-tai-standard.md",
-      "area": "school",
+      "path": "docs/LEARNING_HANDBOOK_EXPERIENCE_V1.md",
+      "area": "docs",
       "kind": "md"
     },
     {
-      "path": "docs/sport/coach-and-judge-accreditation.md",
-      "area": "sport",
+      "path": "docs/MODULAR_MONOLITH.md",
+      "area": "docs",
       "kind": "md"
     },
     {
-      "path": "docs/sport/competition-forms.md",
-      "area": "sport",
+      "path": "docs/NATIVE_UI_MIGRATION.md",
+      "area": "docs",
       "kind": "md"
     },
     {
-      "path": "docs/sport/competition-regulations.md",
-      "area": "sport",
+      "path": "docs/POLYGLOT_FABRIC.md",
+      "area": "docs",
       "kind": "md"
     },
     {
-      "path": "docs/sport/competition-rules-framework.md",
-      "area": "sport",
+      "path": "docs/README.md",
+      "area": "docs",
       "kind": "md"
     },
     {
-      "path": "docs/sport/development-program.md",
-      "area": "sport",
+      "path": "docs/REAPER_INTEGRATION_BOUNDARY_V1.md",
+      "area": "docs",
       "kind": "md"
     },
     {
-      "path": "docs/sport/document-control.md",
-      "area": "sport",
+      "path": "docs/REAPER_MIGRATION_BASELINE_V1.md",
+      "area": "docs",
       "kind": "md"
     },
     {
-      "path": "docs/sport/event-validation.md",
-      "area": "sport",
+      "path": "docs/REAPER_NATIVE_UI_CUTOVER_V1.md",
+      "area": "docs",
       "kind": "md"
     },
     {
-      "path": "docs/sport/index.md",
-      "area": "sport",
+      "path": "docs/RECIPROCAL_REPOSITORY_LANGUAGE_EVOLUTION_V1.md",
+      "area": "docs",
       "kind": "md"
     },
     {
-      "path": "docs/sport/judging-protocols.md",
-      "area": "sport",
+      "path": "docs/REORG_PLAN.md",
+      "area": "docs",
       "kind": "md"
     },
     {
-      "path": "docs/sport/medical-independent-review.md",
-      "area": "sport",
+      "path": "docs/REPOSITORY_BOUNDARIES_ADP_V1.md",
+      "area": "docs",
       "kind": "md"
     },
     {
-      "path": "docs/sport/protests-and-appeals.md",
-      "area": "sport",
+      "path": "docs/REPOSITORY_ENGINEERING_COMPLETENESS_V1.md",
+      "area": "docs",
       "kind": "md"
     },
     {
-      "path": "docs/sport/readiness-matrix.md",
-      "area": "sport",
+      "path": "docs/REPOSITORY_REORGANIZATION_PLAN.md",
+      "area": "docs",
       "kind": "md"
     },
     {
-      "path": "docs/sport/references-and-basis.md",
-      "area": "sport",
+      "path": "docs/REPOSITORY_STRUCTURE_PROFILE.md",
+      "area": "docs",
       "kind": "md"
     },
     {
-      "path": "docs/sport/safety-and-safeguarding.md",
-      "area": "sport",
+      "path": "docs/REPOSITORY_TREE_IMPLEMENTATION_GUIDE_RU.md",
+      "area": "docs",
       "kind": "md"
     },
     {
-      "path": "docs/sport/ukraine-recognition-roadmap.md",
-      "area": "sport",
+      "path": "docs/UI_NON_REGRESSION_POLICY_V1.md",
+      "area": "docs",
       "kind": "md"
     },
     {
@@ -3085,7 +3155,7 @@
     },
     {
       "path": "mkdocs.yml",
-      "area": "mkdocs.yml",
+      "area": "root",
       "kind": "yml"
     },
     {
@@ -3750,7 +3820,7 @@
     },
     {
       "path": "requirements.txt",
-      "area": "requirements.txt",
+      "area": "root",
       "kind": "txt"
     },
     {

@@ -12,6 +12,7 @@ on:
       - "AGENTS.md"
       - "mkdocs.yml"
       - "requirements.txt"
+      - "data/**"
       - "tools/**"
       - ".github/workflows/**"
   push:
