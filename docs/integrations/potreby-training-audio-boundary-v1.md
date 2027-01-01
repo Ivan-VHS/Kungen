@@ -3,8 +3,9 @@
 This is an integration note, not a KUNGEN technique, training plan or
 prescribed cadence.
 
-Potreby Training mode may use the SAMBO soundtrack as optional background
-ambience. Music must never be used as a metronome for techniques, a substitute
+Only an active Potreby Training match may use the SAMBO soundtrack as optional
+background ambience. The Training menu, fighter selection, planning and results
+remain silent. Music must never be used as a metronome for techniques, a substitute
 for instructor feedback, a cue to increase intensity, or a measure of
 training progress.
 
