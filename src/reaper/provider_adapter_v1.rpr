@@ -1,0 +1,42 @@
+# Reaper local provider adapter v1: Kungen handbook and learning workflow adapter
+# This facade dispatches only to existing Kungen functions.
+import "handbook_workflow_core.rpr" as native
+
+export craft provider_descriptor() {
+    yield {
+        "schema": "vhs.local-provider.v1",
+        "provider_id": "kungen",
+        "repository": "Ivan-VHS/Kungen",
+        "adapter_abi": "reaper-polyglot-adapter.v1",
+        "transport": "reaper-provider-framed-json.v1",
+        "qualification_status": "pending_native_execution",
+        "operations": [{"id":"handbook.reader-admission","function_id":"reader_admission","argument_count":3,"effect":"handbook.reader.inspect","capability":"handbook.read"},{"id":"handbook.content-review-report","function_id":"content_review_report","argument_count":4,"effect":"handbook.content.inspect","capability":"handbook.read"},{"id":"learning.drill-admission","function_id":"drill_admission","argument_count":1,"effect":"learning.drill.inspect","capability":"learning.read"},{"id":"learning.session-plan","function_id":"session_plan","argument_count":1,"effect":"learning.session.plan","capability":"learning.read"},{"id":"learning.progress-record-decision","function_id":"progress_record_decision","argument_count":3,"effect":"learning.progress.validate","capability":"learning.read"}]
+    }
+}
+
+export craft provider_call(operation, args) {
+    when kind(operation) != "text" or kind(args) != "list" {
+        yield ["ERR", "KUNGEN_PROVIDER_INVALID_ARGUMENTS"]
+    }
+    when operation == "handbook.reader-admission" {
+        when size(args) != 3 { yield ["ERR", "KUNGEN_PROVIDER_ARGUMENT_COUNT"] }
+        yield native["reader_admission"](args[0], args[1], args[2])
+    }
+    when operation == "handbook.content-review-report" {
+        when size(args) != 4 { yield ["ERR", "KUNGEN_PROVIDER_ARGUMENT_COUNT"] }
+        yield native["content_review_report"](args[0], args[1], args[2], args[3])
+    }
+    when operation == "learning.drill-admission" {
+        when size(args) != 1 { yield ["ERR", "KUNGEN_PROVIDER_ARGUMENT_COUNT"] }
+        yield native["drill_admission"](args[0])
+    }
+    when operation == "learning.session-plan" {
+        when size(args) != 1 { yield ["ERR", "KUNGEN_PROVIDER_ARGUMENT_COUNT"] }
+        yield native["session_plan"](args[0])
+    }
+    when operation == "learning.progress-record-decision" {
+        when size(args) != 3 { yield ["ERR", "KUNGEN_PROVIDER_ARGUMENT_COUNT"] }
+        yield native["progress_record_decision"](args[0], args[1], args[2])
+    }
+    yield ["ERR", "KUNGEN_PROVIDER_UNKNOWN_OPERATION"]
+}
