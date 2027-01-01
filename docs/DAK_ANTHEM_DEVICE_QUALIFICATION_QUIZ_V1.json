@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "module": "DAK Anthem Device Qualification",
+  "questions": [
+    {
+      "id": "A1",
+      "prompt": "Does an ARM64 build prove support for every ARM64 phone?",
+      "answer": "No. Support is profile-specific and requires physical hardware qualification."
+    },
+    {
+      "id": "A2",
+      "prompt": "Can a tablet reuse a phone profile solely because both are ARM64?",
+      "answer": "No. Device class and exact board identity are independent profile fields."
+    },
+    {
+      "id": "A3",
+      "prompt": "What should an unknown touch-controller result mean?",
+      "answer": "Unknown or unsupported; never convert it to pass."
+    },
+    {
+      "id": "A4",
+      "prompt": "Does a valid image signature prove that the image targets this device?",
+      "answer": "No. The signed manifest must also match architecture and exact profile ID."
+    },
+    {
+      "id": "A5",
+      "prompt": "What is required before an image can be called a supported release?",
+      "answer": "Exact profile qualification, required driver/security/accessibility/power tests, signed image, update and recovery evidence."
+    },
+    {
+      "id": "A6",
+      "prompt": "May synthetic fixtures contain IMEI or personal location?",
+      "answer": "No. Use synthetic non-personal identifiers and keep private device data out of the repository."
+    }
+  ]
+}
