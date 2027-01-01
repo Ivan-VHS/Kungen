@@ -1,8 +1,9 @@
 from __future__ import annotations
 
+import json
 from pathlib import Path
 
-from kungen_app import DOCS_ROOT, ROOT, _inside_docs, all_markdown_pages, load_navigation
+from kungen_app import DOCS_ROOT, ROOT, _inside_docs, all_markdown_pages, load_navigation, load_state
 
 
 def _walk(nodes):
@@ -48,3 +49,27 @@ def test_native_reader_is_not_a_webview_or_html_runtime() -> None:
     assert "QWebEngine" not in source
     assert "WebView" not in source
     assert "http.server" not in source
+
+def test_reader_state_discards_unsafe_missing_and_duplicate_pages(monkeypatch, tmp_path) -> None:
+    state_path = tmp_path / "reader-state.v1.json"
+    state_path.write_text(json.dumps({
+        "bookmarks": ["index.md", "../README.md", "index.md", "missing.md", 42],
+        "recent": ["method/technique-library.md", "../../etc/passwd"],
+        "unexpected": {"remote_sync": True},
+    }), encoding="utf-8")
+    monkeypatch.setattr("kungen_app.STATE_PATH", state_path)
+
+    state = load_state()
+
+    assert state == {
+        "bookmarks": ["index.md"],
+        "recent": ["method/technique-library.md"],
+    }
+
+
+def test_reader_state_rejects_oversized_files(monkeypatch, tmp_path) -> None:
+    state_path = tmp_path / "reader-state.v1.json"
+    state_path.write_text(" " * (64 * 1024 + 1), encoding="utf-8")
+    monkeypatch.setattr("kungen_app.STATE_PATH", state_path)
+
+    assert load_state() == {"bookmarks": [], "recent": []}
