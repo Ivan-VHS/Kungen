@@ -1,0 +1,15 @@
+{
+  "schema": "kungen.dak-handbook-reader.v1",
+  "application": "offline-handbook-reader",
+  "payload_target": "wasm32-wasip1",
+  "network": false,
+  "filesystem": "read-only lesson bundle",
+  "content_contract": [
+    "curriculum_version",
+    "lesson_id",
+    "language",
+    "source_reference",
+    "content_hash"
+  ],
+  "execution_policy": "read-only offline rendering; no host system management"
+}
