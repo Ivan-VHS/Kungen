@@ -1,0 +1,24 @@
+name: Kungen Reaper Native Provider
+on:
+  pull_request:
+    paths: ["src/modules/polyglot-native/**", ".github/workflows/kungen-reaper-native-provider.yml"]
+  push:
+    branches: [main]
+    paths: ["src/modules/polyglot-native/**", ".github/workflows/kungen-reaper-native-provider.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  provider:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix: { os: [ubuntu-latest, windows-latest] }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -S src/modules/polyglot-native -B build/kungen-provider -DIVHS_POLYGLOT_BUILD_TESTS=ON -DCMAKE_BUILD_TYPE=Release
+      - name: Build
+        run: cmake --build build/kungen-provider --config Release --parallel 2
+      - name: Test
+        run: ctest --test-dir build/kungen-provider --build-config Release --output-on-failure -R "^kungen-reaper-provider-abi-v1$"
