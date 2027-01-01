@@ -50,9 +50,9 @@ Markdown 是手册内容的规范只读来源。Reaper 负责阅读器行为、�
 
 ## 文档
 
-- [Documentation configuration](mkdocs.yml)
+- [Documentation configuration](config/mkdocs.yml)
 - [Curriculum and school materials](docs/)
-- [Contributing](CONTRIBUTING.md)
+- [Contributing](docs/CONTRIBUTING.md)
 - [License](LICENSE)
 
 ## 发布与维护
@@ -63,7 +63,7 @@ Markdown is the canonical handbook source. The offline reader can be used withou
 
 ## 参与贡献与许可
 
-Contributions should preserve provenance and distinguish documented material from authored extensions. See [CONTRIBUTING.md](CONTRIBUTING.md) and [LICENSE](LICENSE).
+Contributions should preserve provenance and distinguish documented material from authored extensions. See [CONTRIBUTING.md](docs/CONTRIBUTING.md) and [LICENSE](LICENSE).
 
 ---
 
