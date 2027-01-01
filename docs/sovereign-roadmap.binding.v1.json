@@ -21,7 +21,8 @@
       "KUNG-003",
       "KUNG-004",
       "KUNG-005",
-      "KUNG-006"
+      "KUNG-006",
+      "KUNG-007"
     ]
   },
   "constraints": [
@@ -145,12 +146,29 @@
         "artifact_or_test_evidence"
       ],
       "risk": "high"
+    },
+    {
+      "id": "KUNG-007",
+      "owner": "kungen",
+      "phase": "S2",
+      "title": "Enforce and complete the portfolio SVG asset floor in Kungen",
+      "dependencies": [
+        "RPR-014"
+      ],
+      "acceptance": "Baseline audit: 112 SVG files, 112 below 209920 bytes as of 2027-01-01. all 112 baseline SVG templates and illustrations reach 209920 bytes through useful editable layers, print/export metadata and documented variants; visual and accessibility regressions are rejected. No meaningless padding, invalid XML or visual/functional regressions.",
+      "status": "planned",
+      "required_receipts": [
+        "source_commit",
+        "check_run",
+        "artifact_or_test_evidence"
+      ],
+      "risk": "high"
     }
   ],
   "generated_from": {
     "repository": "Ivan-VHS/Reaper",
     "path": "sovereign-roadmap.v1.json",
-    "blob_sha": "c34b5f187a8f27f731089bf490698934e52e8b80",
+    "blob_sha": "fd95fe6060b0b294b42e82d220b257b1d670580a",
     "branch": "governance/sovereign-roadmap-2027-01-01"
   },
   "portfolio_policies": {
@@ -160,7 +178,11 @@
       "all_repositories": true,
       "require_well_formed_xml": true,
       "preserve_rendering_and_accessibility": true,
-      "forbid_meaningless_padding": true
+      "forbid_meaningless_padding": true,
+      "baseline": {
+        "total_svg": 112,
+        "below_floor": 112
+      }
     }
   }
 }
