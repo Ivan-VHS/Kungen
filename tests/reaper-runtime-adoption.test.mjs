@@ -1,0 +1,3 @@
+import test from"node:test";import assert from"node:assert/strict";import{readFileSync}from"node:fs";const c=JSON.parse(readFileSync(new URL("../reaper-runtime.adoption.v1.json",import.meta.url),"utf8"));
+test("Reaper is mandatory for all five formats",()=>{assert.equal(c.runtime_authority.mandatory,true);assert.deepEqual(Object.keys(c.format_routes).sort(),[".gdr",".ka",".most",".opl",".ptl"]);});
+test("runtime automation cannot issue rank or certification",()=>{assert.equal(c.host_boundary.instructor_judgement_required,true);assert.equal(c.host_boundary.automated_rank_or_certification,false);});
