@@ -22,6 +22,7 @@ jobs:
       - name: Check out source
         uses: actions/checkout@v4
         with:
+          ref: ${{ github.event_name == 'pull_request' && format('refs/pull/{0}/merge', github.event.pull_request.number) || github.ref_name }}
           persist-credentials: false
       - name: Set up Python
         uses: actions/setup-python@v5
