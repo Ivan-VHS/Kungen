@@ -50,9 +50,9 @@ Markdown остаётся каноническим источником соде
 
 ## Документация
 
-- [Documentation configuration](mkdocs.yml)
+- [Documentation configuration](config/mkdocs.yml)
 - [Curriculum and school materials](docs/)
-- [Contributing](CONTRIBUTING.md)
+- [Contributing](docs/CONTRIBUTING.md)
 - [License](LICENSE)
 
 ## Публикация и сопровождение
@@ -63,7 +63,7 @@ Markdown is the canonical handbook source. The offline reader can be used withou
 
 ## Участие и лицензия
 
-Contributions should preserve provenance and distinguish documented material from authored extensions. See [CONTRIBUTING.md](CONTRIBUTING.md) and [LICENSE](LICENSE).
+Contributions should preserve provenance and distinguish documented material from authored extensions. See [CONTRIBUTING.md](docs/CONTRIBUTING.md) and [LICENSE](LICENSE).
 
 ---
 
