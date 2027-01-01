@@ -1,0 +1,45 @@
+name: Kungen Learning Studio
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "kungen_app.py"
+      - "data/technique-catalog.json"
+      - "data/brand-tokens.json"
+      - "tests/test_native_reader.py"
+      - ".github/workflows/kungen-learning-studio.yml"
+  pull_request:
+    paths:
+      - "kungen_app.py"
+      - "data/technique-catalog.json"
+      - "data/brand-tokens.json"
+      - "tests/test_native_reader.py"
+      - ".github/workflows/kungen-learning-studio.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: kungen-learning-studio-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  native-learning-studio:
+    name: Native application contracts
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install handbook and test dependencies
+        run: python -m pip install -r requirements.txt pytest
+      - name: Compile the native application
+        run: python -m py_compile kungen_app.py
+      - name: Verify handbook reader, technique registry and palette contracts
+        run: python -m pytest -q tests/test_native_reader.py
