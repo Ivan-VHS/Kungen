@@ -1,0 +1,144 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Ivan-VHS/Kungen/blob/main/data/schemas/storm-doctrine.v1.schema.json",
+  "title": "KUNGEN Storm Doctrine v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "id", "version", "status", "as_of", "identity",
+    "learning_cycle", "principles", "layers", "program", "practice_modes",
+    "assessment", "anonymization", "ownership"
+  ],
+  "properties": {
+    "schema_version": {"const": 1},
+    "id": {"const": "kungen.storm-doctrine.v1"},
+    "version": {"type": "string", "pattern": "^1\\.0\\.0$"},
+    "status": {"const": "authored_framework"},
+    "as_of": {"type": "string", "format": "date"},
+    "identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["system", "technical_backbone", "cultural_context", "inspiration", "inspiration_status", "personification", "claims_historical_lineage", "claims_federation_affiliation", "creates_new_sport", "notes"],
+      "properties": {
+        "system": {"const": "KUNGEN Okinawan New-School Shotokan"},
+        "technical_backbone": {"const": "Shotokan"},
+        "cultural_context": {"type": "string", "minLength": 1},
+        "inspiration": {"type": "string", "minLength": 1},
+        "inspiration_status": {"const": "metaphor_only"},
+        "personification": {"const": false},
+        "claims_historical_lineage": {"const": false},
+        "claims_federation_affiliation": {"const": false},
+        "creates_new_sport": {"const": false},
+        "notes": {"type": "string", "minLength": 20}
+      }
+    },
+    "learning_cycle": {"type": "array", "minItems": 6, "maxItems": 6, "items": {"type": "string"}},
+    "principles": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "label_ru", "image", "meaning", "existing_owner", "canonical_refs"],
+        "properties": {
+          "id": {"enum": ["ground", "wind", "thunder", "lightning", "stillness"]},
+          "label_ru": {"type": "string", "minLength": 3},
+          "image": {"type": "string", "minLength": 1},
+          "meaning": {"type": "string", "minLength": 10},
+          "existing_owner": {"type": "string", "minLength": 1},
+          "canonical_refs": {"type": "array", "minItems": 1, "items": {"type": "string"}}
+        }
+      }
+    },
+    "layers": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "responsibility", "canonical_refs", "must_not_own"],
+        "properties": {
+          "id": {"enum": ["L00", "L10", "L20", "L30", "L40", "L50", "L60", "L70"]},
+          "name": {"type": "string", "minLength": 2},
+          "responsibility": {"type": "string", "minLength": 20},
+          "canonical_refs": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "must_not_own": {"type": "array", "minItems": 1, "items": {"type": "string"}}
+        }
+      }
+    },
+    "program": {
+      "type": "array",
+      "minItems": 13,
+      "maxItems": 13,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "weeks", "theme", "principles", "annual_program_ref"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^P(0[1-9]|1[0-3])$"},
+          "weeks": {"type": "array", "prefixItems": [{"type": "integer", "minimum": 1, "maximum": 52}, {"type": "integer", "minimum": 1, "maximum": 52}], "minItems": 2, "maxItems": 2},
+          "theme": {"type": "string", "minLength": 3},
+          "principles": {"type": "array", "minItems": 1, "items": {"enum": ["ground", "wind", "thunder", "lightning", "stillness"]}},
+          "annual_program_ref": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "practice_modes": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "requires"],
+        "properties": {
+          "id": {"enum": ["S", "I", "P", "P_PLUS"]},
+          "name": {"type": "string", "minLength": 3},
+          "requires": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "forbids": {"type": "array", "items": {"type": "string"}},
+          "not_home_practice": {"type": "boolean"}
+        }
+      }
+    },
+    "assessment": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "question"],
+        "properties": {
+          "id": {"enum": ["balance", "line", "timing", "dose", "return", "responsibility"]},
+          "question": {"type": "string", "minLength": 10}
+        }
+      }
+    },
+    "anonymization": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["personification", "named_training_characters", "allowed_roles", "free_text_identity_mapping"],
+      "properties": {
+        "personification": {"const": false},
+        "named_training_characters": {"const": false},
+        "allowed_roles": {"type": "array", "minItems": 8, "uniqueItems": true, "items": {"type": "string"}},
+        "free_text_identity_mapping": {"const": false}
+      }
+    },
+    "ownership": {
+      "type": "array",
+      "minItems": 7,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["capability", "owner"],
+        "properties": {
+          "capability": {"type": "string", "minLength": 2},
+          "owner": {"type": "string", "minLength": 2}
+        }
+      }
+    }
+  }
+}

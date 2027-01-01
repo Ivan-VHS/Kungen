@@ -2119,6 +2119,11 @@
       "kind": "md"
     },
     {
+      "path": "docs/curriculum/storm-path.md",
+      "area": "curriculum",
+      "kind": "md"
+    },
+    {
       "path": "docs/design/brand-system-spec-v1.md",
       "area": "design",
       "kind": "md"

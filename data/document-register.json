@@ -404,6 +404,13 @@
       "owner": "docs/curriculum/learning-map.md"
     },
     {
+      "path": "docs/curriculum/storm-path.md",
+      "area": "docs/curriculum",
+      "classification": "supporting",
+      "status": "draft",
+      "owner": "docs/curriculum/annual-program.md"
+    },
+    {
       "path": "docs/design/brand-system-spec-v1.md",
       "area": "docs/design",
       "classification": "archive",

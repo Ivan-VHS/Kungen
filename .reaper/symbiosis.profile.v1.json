@@ -38,6 +38,17 @@
           "docs/method/kungen-karate-style-standard.md",
           "data/karate/style-profile.v1.json"
         ]
+      },
+      {
+        "id": "kungen.storm-practice-policy.v1",
+        "summary": "Validate anonymous training roles, practice admission boundaries, evidence labels and publication gates for the storm doctrine; Reaper does not own karate technique or curriculum records.",
+        "binding": "storm-doctrine-admission-policy",
+        "maturity": "implemented",
+        "evidence": [
+          "reaper/operations/storm_doctrine_policy_v1.rpr",
+          "tests/storm_doctrine_policy.v1.rpr",
+          ".github/workflows/reaper-storm-doctrine.yml"
+        ]
       }
     ]
   },

@@ -1,0 +1,45 @@
+name: Reaper storm doctrine policy
+
+on:
+  pull_request:
+    paths:
+      - "reaper/operations/storm_doctrine_policy_v1.rpr"
+      - "tests/storm_doctrine_policy.v1.rpr"
+      - ".github/workflows/reaper-storm-doctrine.yml"
+  push:
+    branches: [main, "feat/**"]
+    paths:
+      - "reaper/operations/storm_doctrine_policy_v1.rpr"
+      - "tests/storm_doctrine_policy.v1.rpr"
+      - ".github/workflows/reaper-storm-doctrine.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  storm-policy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: Ivan-VHS/Reaper
+          ref: 18b8842ba64c38d5d6dc529ddf3ca9b9a297a76f
+          path: _deps/Reaper
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Check and execute Reaper storm policy on both engines
+        env:
+          PYTHONPATH: ${{ github.workspace }}/_deps/Reaper
+        run: |
+          set -euo pipefail
+          python -m reaper --check reaper/operations/storm_doctrine_policy_v1.rpr
+          python -m reaper --check tests/storm_doctrine_policy.v1.rpr
+          python -m reaper tests/storm_doctrine_policy.v1.rpr | tee storm-policy-reference.txt
+          grep -qx "KUNGEN_STORM_DOCTRINE_V1:PASS" storm-policy-reference.txt
+          python -m reaper --engine vm tests/storm_doctrine_policy.v1.rpr | tee storm-policy-vm.txt
+          grep -qx "KUNGEN_STORM_DOCTRINE_V1:PASS" storm-policy-vm.txt

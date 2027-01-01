@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "id": "kungen.storm-doctrine.v1",
+  "version": "1.0.0",
+  "status": "authored_framework",
+  "as_of": "2026-12-30",
+  "identity": {
+    "system": "KUNGEN Okinawan New-School Shotokan",
+    "technical_backbone": "Shotokan",
+    "cultural_context": "Okinawan karate history and culture",
+    "inspiration": "Raijin / thunderstorm archetype",
+    "inspiration_status": "metaphor_only",
+    "personification": false,
+    "claims_historical_lineage": false,
+    "claims_federation_affiliation": false,
+    "creates_new_sport": false,
+    "notes": "The storm vocabulary is a contemporary KUNGEN-authored teaching and visual overlay. It does not establish a historical karate lineage or technical source."
+  },
+  "learning_cycle": [
+    "Kihon",
+    "Kata",
+    "Bunkai",
+    "Renkei / Ido",
+    "Kumite",
+    "Review / Shinsa"
+  ],
+  "principles": [
+    {
+      "id": "ground",
+      "label_ru": "Основание — земля",
+      "image": "grounded mass",
+      "meaning": "Balance, stance, breathing and a stable but mobile base.",
+      "existing_owner": "THE QUIET FORM and Kihon",
+      "canonical_refs": [
+        "docs/method/okinawan-new-school-shotokan.md",
+        "data/technique-catalog.json",
+        "docs/school/quiet-form-standard.md"
+      ]
+    },
+    {
+      "id": "wind",
+      "label_ru": "Ветер — изменение линии",
+      "image": "directed flow",
+      "meaning": "Footwork, angle, distance and controlled change of position.",
+      "existing_owner": "Ido / Maai / Torikomu",
+      "canonical_refs": [
+        "docs/method/maai-and-initiative.md",
+        "docs/method/torikomu.md",
+        "docs/method/technique-system.md"
+      ]
+    },
+    {
+      "id": "thunder",
+      "label_ru": "Гром — момент и ритм",
+      "image": "rhythmic pulse",
+      "meaning": "Timing, pauses, rhythm and a clear beginning and end of an action.",
+      "existing_owner": "KUNGEN Master Rhythm",
+      "canonical_refs": [
+        "docs/method/master-rhythm.md",
+        "docs/method/kata-and-bunkai.md"
+      ]
+    },
+    {
+      "id": "lightning",
+      "label_ru": "Молния — ясная линия",
+      "image": "single controlled path",
+      "meaning": "A technically clear, economical and controlled action.",
+      "existing_owner": "Kihon / Kata / Renkei canonical records",
+      "canonical_refs": [
+        "data/technique-catalog.json",
+        "data/kata-catalog.json",
+        "data/renkei-index.json",
+        "docs/method/technique-system.md"
+      ]
+    },
+    {
+      "id": "stillness",
+      "label_ru": "Тишина после грома — возврат и выбор",
+      "image": "open negative space",
+      "meaning": "Zanshin, recovery, stopping and retaining the ability to choose.",
+      "existing_owner": "THE QUIET FORM and KUNGEN safety policies",
+      "canonical_refs": [
+        "docs/method/okinawan-new-school-shotokan.md",
+        "docs/safety/safeguarding.md",
+        "docs/practice/home-practice.md"
+      ]
+    }
+  ],
+  "layers": [
+    {
+      "id": "L00",
+      "name": "Происхождение и доказательность",
+      "responsibility": "Separate historical context, sourced terminology, KUNGEN-authored interpretation and unverified hypotheses.",
+      "canonical_refs": [
+        "docs/school/history.md",
+        "docs/reference/sources.md",
+        "docs/reference/material-integration.md"
+      ],
+      "must_not_own": [
+        "technical execution",
+        "rank authority",
+        "federation affiliation"
+      ]
+    },
+    {
+      "id": "L10",
+      "name": "Этика и безопасность",
+      "responsibility": "Own consent, stop conditions, supervision boundaries, safeguarding and permitted practice modes.",
+      "canonical_refs": [
+        "docs/safety/safeguarding.md",
+        "docs/reference/anonymization-standard.md",
+        "docs/practice/home-practice.md"
+      ],
+      "must_not_own": [
+        "kata choreography",
+        "technical catalogue",
+        "medical diagnosis"
+      ]
+    },
+    {
+      "id": "L20",
+      "name": "Основание и тело",
+      "responsibility": "Connect stance, balance, breathing and controlled movement to the existing Kihon records.",
+      "canonical_refs": [
+        "data/technique-catalog.json",
+        "docs/method/okinawan-new-school-shotokan.md",
+        "docs/school/quiet-form-standard.md"
+      ],
+      "must_not_own": [
+        "duplicate technique identifiers",
+        "medical claims"
+      ]
+    },
+    {
+      "id": "L30",
+      "name": "Пространство и перемещение",
+      "responsibility": "Connect footwork, distance, angle, timing of movement and position recovery.",
+      "canonical_refs": [
+        "docs/method/maai-and-initiative.md",
+        "docs/method/torikomu.md",
+        "docs/method/movement-functions.md"
+      ],
+      "must_not_own": [
+        "new kata catalogue",
+        "partner-contact permission"
+      ]
+    },
+    {
+      "id": "L40",
+      "name": "Техническая форма",
+      "responsibility": "Use canonical Kihon, Kata, Bunkai and Renkei sources without cloning or renumbering them.",
+      "canonical_refs": [
+        "data/technique-catalog.json",
+        "data/kata-catalog.json",
+        "data/renkei-index.json",
+        "docs/method/kata-and-bunkai.md",
+        "docs/method/technique-system.md"
+      ],
+      "must_not_own": [
+        "duplicate technique records",
+        "invented historical kata",
+        "unreviewed combat claims"
+      ]
+    },
+    {
+      "id": "L50",
+      "name": "Согласованное взаимодействие",
+      "responsibility": "Bind Kumite and close-distance study to consent, individual admission and qualified supervision.",
+      "canonical_refs": [
+        "docs/method/kumite.md",
+        "docs/method/motaseta.md",
+        "docs/safety/safeguarding.md"
+      ],
+      "must_not_own": [
+        "unsupervised partner drills",
+        "automatic contact progression"
+      ]
+    },
+    {
+      "id": "L60",
+      "name": "Обучение и оценка",
+      "responsibility": "Map the framework onto the existing learning map and annual curriculum; provide review without automatic rank.",
+      "canonical_refs": [
+        "docs/curriculum/learning-map.md",
+        "docs/curriculum/annual-program.md",
+        "docs/operations/assessment-and-quality.md"
+      ],
+      "must_not_own": [
+        "federation certification",
+        "automatic promotion"
+      ]
+    },
+    {
+      "id": "L70",
+      "name": "Представление и публикация",
+      "responsibility": "Publish readable, anonymous, accessible projections from the same doctrine and canonical registries.",
+      "canonical_refs": [
+        "docs/design/visual-identity.md",
+        "docs/design/quiet-prism-graphic-language.md",
+        "mkdocs.yml",
+        "APPLICATION_CORE_UI_MAP.md"
+      ],
+      "must_not_own": [
+        "personal identities",
+        "independent technique content",
+        "unlicensed visual assets"
+      ]
+    }
+  ],
+  "program": [
+    {"id": "P01", "weeks": [1, 4], "theme": "Safety, etiquette and readiness", "principles": ["stillness", "ground"], "annual_program_ref": "docs/curriculum/annual-program.md"},
+    {"id": "P02", "weeks": [5, 8], "theme": "Stance, balance and short movement", "principles": ["ground", "wind"], "annual_program_ref": "docs/curriculum/annual-program.md"},
+    {"id": "P03", "weeks": [9, 12], "theme": "Hand Kihon and defensive form", "principles": ["ground", "lightning"], "annual_program_ref": "docs/curriculum/annual-program.md"},
+    {"id": "P04", "weeks": [13, 16], "theme": "Leg technique and balance recovery", "principles": ["ground", "lightning", "stillness"], "annual_program_ref": "docs/curriculum/annual-program.md"},
+    {"id": "P05", "weeks": [17, 20], "theme": "Maai, footwork and angle", "principles": ["wind", "stillness"], "annual_program_ref": "docs/curriculum/annual-program.md"},
+    {"id": "P06", "weeks": [21, 24], "theme": "Instructor-selected Kata", "principles": ["ground", "thunder", "stillness"], "annual_program_ref": "docs/curriculum/annual-program.md"},
+    {"id": "P07", "weeks": [25, 28], "theme": "Bunkai and interpretation discipline", "principles": ["lightning", "wind", "stillness"], "annual_program_ref": "docs/curriculum/annual-program.md"},
+    {"id": "P08", "weeks": [29, 32], "theme": "Master Rhythm and existing Renkei", "principles": ["thunder", "lightning"], "annual_program_ref": "docs/curriculum/annual-program.md"},
+    {"id": "P09", "weeks": [33, 36], "theme": "Consented distance work", "principles": ["wind", "stillness"], "annual_program_ref": "docs/curriculum/annual-program.md"},
+    {"id": "P10", "weeks": [37, 40], "theme": "Admitted Kumite formats", "principles": ["ground", "wind", "thunder", "lightning", "stillness"], "annual_program_ref": "docs/curriculum/annual-program.md"},
+    {"id": "P11", "weeks": [41, 44], "theme": "Close-distance boundaries and supervised progression", "principles": ["ground", "wind", "stillness"], "annual_program_ref": "docs/curriculum/annual-program.md"},
+    {"id": "P12", "weeks": [45, 48], "theme": "Integration of existing curriculum", "principles": ["ground", "wind", "thunder", "lightning", "stillness"], "annual_program_ref": "docs/curriculum/annual-program.md"},
+    {"id": "P13", "weeks": [49, 52], "theme": "Review and next learning plan", "principles": ["stillness", "ground"], "annual_program_ref": "docs/curriculum/annual-program.md"}
+  ],
+  "practice_modes": [
+    {"id": "S", "name": "Independent non-contact practice", "requires": ["safe_space", "familiar_movement", "stop_condition_awareness"], "forbids": ["free_sparring", "throws", "falls", "chokes", "joint_locks"]},
+    {"id": "I", "name": "Instructor-set equipment practice", "requires": ["instructor_review", "appropriate_equipment", "bounded_intensity"]},
+    {"id": "P", "name": "Supervised partner practice", "requires": ["explicit_consent", "instructor_present", "safe_space", "skill_match", "stop_signal", "bounded_intensity"]},
+    {"id": "P_PLUS", "name": "Separately admitted higher-risk practice", "requires": ["qualified_instructor", "mats", "safety_plan", "explicit_consent", "individual_admission"], "not_home_practice": true}
+  ],
+  "assessment": [
+    {"id": "balance", "question": "Does the learner retain a comfortable and controllable base?"},
+    {"id": "line", "question": "Are direction, distance and movement path clear?"},
+    {"id": "timing", "question": "Can the learner begin, pause and stop with control?"},
+    {"id": "dose", "question": "Does amplitude, speed and contact match the task?"},
+    {"id": "return", "question": "Can the learner complete the action and recover a manageable position?"},
+    {"id": "responsibility", "question": "Are consent, supervision, provenance and stop conditions respected?"}
+  ],
+  "anonymization": {
+    "personification": false,
+    "named_training_characters": false,
+    "allowed_roles": ["Участник A", "Участник B", "Партнёр A", "Партнёр B", "Инструктор", "Наблюдатель", "Судья", "Демонстратор"],
+    "free_text_identity_mapping": false
+  },
+  "ownership": [
+    {"capability": "kihon_techniques", "owner": "data/technique-catalog.json"},
+    {"capability": "kata_records", "owner": "data/kata-catalog.json"},
+    {"capability": "renkei_records", "owner": "data/renkei-index.json"},
+    {"capability": "master_rhythm", "owner": "docs/method/master-rhythm.md"},
+    {"capability": "safety_and_safeguarding", "owner": "docs/safety/safeguarding.md"},
+    {"capability": "learning_progression", "owner": "docs/curriculum/annual-program.md"},
+    {"capability": "storm_overlay", "owner": "data/storm-doctrine.v1.json"}
+  ]
+}
