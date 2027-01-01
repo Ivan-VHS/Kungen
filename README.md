@@ -1,63 +1,58 @@
-# Kungen: Karate School and Methodology Handbook
+# Kungen — Karate School, Curriculum & Methodology Handbook
 
-> **Shared style canon:** [Ivan-VHS / Infernal Systems](IVAN_VHS_STYLE_MANIFESTO.md) · [AI context](SYSTEM_CONTEXT.prompt)
+> A structured handbook for an independently authored Okinawan Shotokan-based school, covering its teaching method, technical curriculum, training practice, safety, and governance.
 
+[English (US)](README.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [简体中文](README.zh-CN.md)
 
-> A structured handbook for the Kungen martial-arts school, documenting its training method, technical curriculum, school identity and governance.
+Kungen brings the identity, methodology, curriculum, and operating guidance of the school into one version-controlled reference. Shotokan is the technical and educational foundation; additional methods are documented as authored extensions rather than claims of an ancient lineage.
 
-**English** · [Українська](README.uk.md) · [Русский](README.ru.md) · [简体中文](README.zh-CN.md)
+## What the handbook covers
 
-## About Kungen
+- **School identity:** principles, terminology, historical context, and the structure of the authored methodology.
+- **Technical curriculum:** kihon, combinations, kata, bunkai, and progression between training stages.
+- **Partner practice:** kumite, distance management, movement, timing, and adaptive drills.
+- **Teaching system:** lesson design, class formats, assessment, instructor development, and home practice.
+- **Safety and safeguarding:** training safety, supervision, conduct, and participant protection.
+- **Governance:** document control, internal standards, and a roadmap for possible external review.
 
-Kungen is an authored, neo-modern Okinawan Shotokan school and teaching framework. Shotokan forms its technical and educational foundation; additional methods and training modules are documented as extensions rather than claims of an ancient lineage.
+## Read offline
 
-## What the handbook contains
+Kungen includes a native Tk/ttk reader. From the repository root:
 
-- School identity, principles and historical context.
-- A structured technical curriculum for kihon, combinations, kata and bunkai.
-- Kumite, movement, distance management and adaptive training methods.
-- Lesson design, class formats, assessment and instructor development.
-- Home-practice guidance, safety and safeguarding.
-- Governance, document control and a roadmap for external recognition.
-
-## Native offline reader
-
-Launch the native Tk/ttk reader from the repository root:
-
-~~~bash
+```bash
 python -m pip install -r requirements.txt
 python kungen_app.py
-~~~
+```
 
-The reader loads its section tree from `mkdocs.yml`, searches the local `docs/**/*.md` corpus, and stores bookmarks and recent-reading state in the user's local configuration directory. It is read-only: Markdown remains the canonical source and no browser/WebView runtime is used.
+The reader builds its section tree from `mkdocs.yml`, searches the local `docs/**/*.md` corpus, and stores bookmarks and recent-reading state in the user's local configuration directory. It is read-only: Markdown remains the canonical source, with no browser or WebView runtime.
 
-## Documentation site
+## Build the documentation site
 
-The handbook is built with MkDocs Material.
+The handbook uses MkDocs Material. Python 3.11 or newer is recommended.
 
-Requirements: Python 3.11 or newer is recommended.
-
-~~~bash
+```bash
 python -m pip install -r requirements.txt
 mkdocs serve
-~~~
+```
 
-Build the static documentation site:
+Build a strict static site:
 
-~~~bash
+```bash
 mkdocs build --strict
-~~~
+```
 
-The generated site is written to the configured site directory.
+## Status and recognition
 
-## Recognition and status
-
-Kungen is documented as an independent authored school and methodology. This repository does not claim that Kungen is already recognized as a separate sport, belongs to a particular federation, or holds official instructor or competition authority. Draft policies and internal standards are not state regulations or external accreditation.
+Kungen is an independently authored school and methodology. This repository does not claim official recognition as a separate sport, affiliation with a particular federation, government approval, or external instructor/competition authority. Internal policies and draft standards are not state regulations or external accreditation.
 
 ## Start reading
 
-The handbook's main navigation is defined in mkdocs.yml. Begin with the school overview and continue through the methodology, practice, curriculum, governance and safety sections.
+The main navigation is defined in [mkdocs.yml](mkdocs.yml). Begin with the school overview, then follow the methodology, practice, curriculum, governance, and safety sections.
 
 ## Contributing and license
 
 For editorial and technical contributions, see [CONTRIBUTING.md](CONTRIBUTING.md). Licensing terms are in [LICENSE](LICENSE).
+
+## Search terms
+
+Shotokan karate curriculum · Okinawan karate methodology · kihon kata bunkai · kumite training · karate lesson planning · martial arts instructor handbook · karate safety and safeguarding
