@@ -63,6 +63,7 @@ nav:
       - Официальный стандарт стиля карате KUNGEN: method/kungen-karate-style-standard.md
       - Ядро и доктрина: method/okinawan-new-school-shotokan.md
       - Идентичность Kungen: school/identity.md
+      - Единый канон школы, метода и визуального стиля: school/kungen-style-canon.md
       - Додзё-кун: school/dojo-kun.md
       - Plague Flyte — единый стандарт качества KUNGEN: school/plague-flyte-standard.md
       - "Архив: THE QUIET FORM": school/quiet-form-standard.md
@@ -83,6 +84,7 @@ nav:
       - Полная методология Kungen: method/core-methodology.md
       - Архитектура системы: method/architecture.md
       - Каталог одиночных техник: method/technique-library.md
+      - Полный атлас движений, стоек и ударной базы: method/kungen-movement-atlas.md
       - Единый стандарт Kihon и Renkei: method/technique-system.md
       - Методические режимы Shotokan: Бык, Катана Zero и KAKU: method/stance-triad-bull-katana-kaku.md
       - Визуальный атлас техники и связок: method/visual-technique-atlas.md
@@ -129,6 +131,7 @@ nav:
       - Управление изменениями: governance/change-control.md
       - Каркас правил соревнований: rules/competition-framework.md
       - Безопасность и safeguarding: safety/safeguarding.md
+      - Конституция возможностей человека KUNGEN: safety/human-capability-constitution.md
       - Компетенции инструкторов и судей: education/competency-framework.md
   - Спортивный контур — внутренний пилот:
       - Обзор и ограничения допуска: sport/index.md

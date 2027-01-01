@@ -1510,6 +1510,13 @@
       "owner": "docs/rules/competition-framework.md"
     },
     {
+      "path": "docs/safety/human-capability-constitution.md",
+      "area": "docs/safety",
+      "classification": "draft",
+      "status": "draft",
+      "owner": "docs/safety/human-capability-constitution.md"
+    },
+    {
       "path": "docs/safety/safeguarding.md",
       "area": "docs/safety",
       "classification": "draft",
@@ -1567,9 +1574,9 @@
     },
     {
       "path": "docs/school/plague-flyte-standard.md",
-      "area": "school",
+      "area": "docs/school",
       "classification": "canonical",
-      "status": "active",
+      "status": "draft",
       "owner": "docs/school/plague-flyte-standard.md"
     },
     {
@@ -1582,16 +1589,16 @@
     {
       "path": "docs/school/quiet-form-standard.md",
       "area": "docs/school",
-      "classification": "canonical",
-      "status": "active",
-      "owner": "docs/school/quiet-form-standard.md"
+      "classification": "archive",
+      "status": "archive",
+      "owner": "docs/school/plague-flyte-standard.md"
     },
     {
       "path": "docs/school/shin-gi-tai-standard.md",
-      "area": "school",
-      "classification": "draft",
-      "status": "draft",
-      "owner": "docs/school/shin-gi-tai-standard.md"
+      "area": "docs/school",
+      "classification": "archive",
+      "status": "archive",
+      "owner": "docs/school/plague-flyte-standard.md"
     },
     {
       "path": "docs/sport/coach-and-judge-accreditation.md",

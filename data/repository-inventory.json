@@ -1634,6 +1634,11 @@
       "kind": "svg"
     },
     {
+      "path": "docs/assets/editorial/kungen-three-movement-profiles.svg",
+      "area": "assets",
+      "kind": "svg"
+    },
+    {
       "path": "docs/assets/editorial/kungen-thumbnail-bunkai.svg",
       "area": "assets",
       "kind": "svg"
@@ -2879,6 +2884,11 @@
       "kind": "md"
     },
     {
+      "path": "docs/safety/human-capability-constitution.md",
+      "area": "safety",
+      "kind": "md"
+    },
+    {
       "path": "docs/safety/safeguarding.md",
       "area": "safety",
       "kind": "md"
@@ -2920,6 +2930,11 @@
     },
     {
       "path": "docs/school/jinkaku-roku.md",
+      "area": "school",
+      "kind": "md"
+    },
+    {
+      "path": "docs/school/kungen-style-canon.md",
       "area": "school",
       "kind": "md"
     },

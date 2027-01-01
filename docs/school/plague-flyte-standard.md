@@ -15,6 +15,8 @@ reviewed_on: 2026-12-13
 > **Полное имя:** **PLAGUE FLYTE / KUNGEN METHOD STANDARD**.  
 > **Роль:** рабочий список вопросов к движению и преподаванию. Визуальные и редакционные правила остаются вспомогательными и не определяют качество техники.  
 > **Иерархия:** Plague Flyte подчиняется доктрине Okinawan New-School Shotokan KUNGEN и не заменяет Shotokan, kihon, kata, bunkai, kumite или dōjō kun.
+>
+> Его место среди THE QUIET FORM, SHIN–GI–TAI, Renkei и трёх педагогических профилей зафиксировано в [едином каноне KUNGEN](kungen-style-canon.md): Plague Flyte — только критерии наблюдения и review, а не отдельное техническое ядро.
 
 ## 0. Положение в архитектуре KUNGEN
 
@@ -181,7 +183,7 @@ Plague Flyte не добавляет новый технический ката�
 
 ## 8. Визуальный стандарт
 
-Plague Flyte оформляется в действующей палитре KUNGEN v2.0: Kungen Violet, Haze Grey, Kungen White и Raven Black. Отдельная самостоятельная палитра не вводится.
+Plague Flyte оформляется в действующей системе KUNGEN Quiet Prism. Единственный машинно-читаемый источник цветовых токенов — `data/brand-tokens.json` (v2.1.0): Kungen Violet, Haze Grey, Porcelain White, Raven Black и предусмотренные нейтрали. Отдельная палитра Plague Flyte не вводится.
 
 Вторичный знак Plague Flyte строится из:
 - открытого контура как рамки пространства;
