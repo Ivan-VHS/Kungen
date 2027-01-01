@@ -1,0 +1,18 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"https://kungen.dev/schemas/potreby-martial-content-boundary.v1.schema.json",
+  "title":"Potreby martial-content provenance v1",
+  "type":"object",
+  "additionalProperties":false,
+  "required":["schema","content_id","domain","authoring_owner","instructional","provenance","review_status"],
+  "properties":{
+    "schema":{"const":"potreby.martial-content-provenance.v1"},
+    "content_id":{"type":"string","minLength":1,"maxLength":128},
+    "domain":{"enum":["fictional-game-move","game-animation","training-reference","instructional-technique"]},
+    "authoring_owner":{"enum":["Potreby","Kungen","third-party-licensed"]},
+    "instructional":{"type":"boolean"},
+    "provenance":{"type":"object","additionalProperties":false,"required":["author","source","licence"],"properties":{"author":{"type":"string","maxLength":160},"source":{"type":["string","null"],"maxLength":512},"licence":{"type":"string","maxLength":128}}},
+    "review_status":{"enum":["draft","provenance-reviewed","human-instructional-review","blocked"]}
+  },
+  "allOf":[{"if":{"properties":{"domain":{"const":"instructional-technique"}}},"then":{"properties":{"instructional":{"const":true},"review_status":{"const":"human-instructional-review"}}}}]
+}
