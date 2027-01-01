@@ -9,7 +9,7 @@
 
 <img src="https://img.shields.io/badge/Discipline-Karate-171717?style=for-the-badge" alt="Karate" />
 <img src="https://img.shields.io/badge/Foundation-Okinawan%20Shotokan-f0c94a?style=for-the-badge" alt="Okinawan Shotokan foundation" />
-<img src="https://img.shields.io/badge/Reader-Offline%20Tk%2Fttk-171717?style=for-the-badge" alt="Offline reader" />
+<img src="https://img.shields.io/badge/Reader-Reaper%20%28.rpr%29-171717?style=for-the-badge" alt="Reaper-governed offline reader" />
 <img src="https://img.shields.io/badge/README-4_languages-f0c94a?style=for-the-badge" alt="Four languages" />
 </div>
 
@@ -31,14 +31,14 @@ Kungen brings the identity, methodology, curriculum and operating guidance of th
 
 ## Read offline
 
-Kungen includes a native Tk/ttk reader. From the repository root:
+Kungen's reader workflow and navigation policy are authored in Reaper; Markdown remains the canonical handbook source. From the repository root, run the Reaper application entry point:
 
 ```bash
 python -m pip install -r requirements.txt
 python kungen_app.py
 ```
 
-The reader builds its section tree from mkdocs.yml, searches the local Markdown corpus and stores bookmarks and recent-reading state in the user's local configuration directory. Markdown remains the canonical source; the reader is read-only and does not require a browser or WebView runtime.
+The Reaper application layer owns section navigation, search semantics, bookmarks and recent-reading policy. Native presentation and filesystem access are host adapters. Markdown remains the canonical, read-only source.
 
 ## Build the documentation site
 
@@ -63,6 +63,13 @@ This is a contemporary, independently authored handbook built on a Shotokan tech
 - [Curriculum and school materials](docs/)
 - [Contributing](CONTRIBUTING.md)
 - [License](LICENSE)
+
+
+Markdown remains the canonical authored handbook content. Reaper owns reader behavior and validation; any legacy UI/site generator is a transitional host, not a second source of curriculum truth.
+
+## Reaper-first architecture
+
+Reaper (`.rpr`) is the canonical language for this repository's application logic, domain rules, workflow orchestration, validation, tests and developer tools. Native components are retained only for the documented platform, ABI, hardware, rendering, media or real-time boundaries. Python is not an accepted target dependency for shipped runtime or first-party tooling; remaining legacy paths are migration work and must be replaced behavior-first with parity evidence. See [Reaper-first architecture](docs/REAPER_FIRST_ARCHITECTURE_V1.md).
 
 ## Maintainer
 
