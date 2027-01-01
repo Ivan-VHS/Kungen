@@ -3,14 +3,18 @@
   "project": {
     "name": "Kungen",
     "model": "polyglot",
-    "description": "Language-neutral integration layer; the repository's original compilers, interpreters and build systems remain authoritative."
+    "description": "Kungen handbook content and curriculum are governed by instructor-authored policy; Reaper is the mandatory runtime for language and workflow sources."
   },
   "discovery": {
     "exclude_dirs": [],
     "extensions": {
       ".rpr": "reaper",
       ".opl": "opl",
-      ".oplag": "oplag"
+      ".oplag": "oplag",
+      ".ptl": "pytyliki",
+      ".ka": "reaper",
+      ".gdr": "godra",
+      ".most": "reaper"
     }
   },
   "interoperability": {
@@ -22,7 +26,41 @@
     ],
     "artifact_root": "build/polyglot"
   },
-  "runtimes": {},
+  "runtimes": {
+    "reaper": {
+      "command": [
+        "reaper",
+        "--check",
+        "{file}"
+      ],
+      "timeout": 120
+    },
+    "pytyliki": {
+      "command": [
+        "pytyliki-source-check",
+        "check",
+        "{file}"
+      ],
+      "timeout": 120
+    },
+    "opl": {
+      "command": [
+        "python",
+        "-m",
+        "oplague.lang",
+        "check",
+        "{file}"
+      ],
+      "timeout": 120
+    },
+    "godra": {
+      "command": [
+        "reaper-godra",
+        "{file}"
+      ],
+      "timeout": 120
+    }
+  },
   "build": {
     "targets": {
       "default": {
@@ -62,10 +100,26 @@
               "-v"
             ],
             "timeout": 900
+          },
+          {
+            "id": "reaper-runtime-adoption",
+            "command": [
+              "node",
+              "tools/validate_reaper_runtime_adoption.mjs"
+            ],
+            "timeout": 120
           }
         ]
       }
     }
   },
-  "services": []
+  "services": [],
+  "runtime_authority": {
+    "schema": "ivhs.reaper.required-runtime-authority.v1",
+    "authority": "Reaper",
+    "mandatory": true,
+    "contract": "reaper-runtime.adoption.v1.json",
+    "unknown_extension": "reject",
+    "fallback": "none"
+  }
 }

@@ -1,0 +1,64 @@
+{
+  "schema": "ivhs.reaper.runtime-consumer.v1",
+  "version": "1.0.0",
+  "repository": "Ivan-VHS/Kungen",
+  "runtime_authority": {
+    "name": "Reaper",
+    "mandatory": true,
+    "entrypoint": "Reaper Polyglot Fabric",
+    "source_of_truth": "https://github.com/Ivan-VHS/Reaper/blob/main/language/reaper-required-runtime-formats.v1.json",
+    "fallback": "forbidden"
+  },
+  "project_role": {
+    "id": "karate-curriculum-and-handbook-authority",
+    "responsibility": "Owns Kungen's authored Shotokan-based school handbook, curriculum, practice guidance, safety policy and governance records. Reaper supplies mandatory source-language execution and content/workflow policy; it does not replace instructor judgement or present automated output as certification."
+  },
+  "format_routes": {
+    ".ptl": {
+      "adapter": "pytyliki",
+      "profile": "pytyliki-c11",
+      "purpose": "Bounded structured calculations for curriculum indexing, progression metadata and offline handbook analytics.",
+      "execution_boundary": "No assessment or rank assignment authority; outputs remain advisory and require instructor review."
+    },
+    ".opl": {
+      "adapter": "opl",
+      "profile": "opl-v1-readonly",
+      "purpose": "Read-only inspection of handbook assets, curriculum manifests and evidence metadata.",
+      "execution_boundary": "No edits to authored policy or learner records; inspection only."
+    },
+    ".ka": {
+      "adapter": "reaper",
+      "profile": "ka",
+      "purpose": "Ukrainian Reaper source surface for curriculum policy, content validation and release workflows.",
+      "execution_boundary": "Reaper interprets the workflow; teaching decisions remain with qualified instructors."
+    },
+    ".gdr": {
+      "adapter": "godra",
+      "profile": "godra-0.1",
+      "purpose": "Mathematical models and explicit obligations for schedule/progression consistency.",
+      "execution_boundary": "Syntax validation only until semantic lowering and proof checking; no automatic certification or rank proof."
+    },
+    ".most": {
+      "adapter": "reaper",
+      "profile": "most-ru",
+      "purpose": "Russian Reaper surface for localized handbook policy and content automation.",
+      "execution_boundary": "Same canonical Reaper runtime as KA."
+    }
+  },
+  "host_boundary": {
+    "native_provider_is_not_semantic_authority": true,
+    "explicit_capability_grants": true,
+    "source_digest_binding_required": true,
+    "unsupported_constructs": "stable-diagnostic",
+    "unknown_formats": "reject",
+    "runtime_fallback": "none",
+    "instructor_judgement_required": true,
+    "automated_rank_or_certification": false
+  },
+  "release_gates": [
+    "Reaper validates curriculum metadata and localized source without claiming instructor authority.",
+    "No automation may issue rank, grading or certification decisions.",
+    "Read-only evidence and handbook assets are source-digest bound.",
+    "All five formats pass the shared Reaper conformance corpus."
+  ]
+}
