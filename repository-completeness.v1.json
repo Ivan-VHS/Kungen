@@ -26,15 +26,12 @@
   ],
   "workflow_contracts": {
     "verification": [
-      ".github/workflows/validate-docs.yml",
+      ".github/workflows/continuity-doctrine.yml",
+      ".github/workflows/ivan-vhs-style-contract.yml",
       ".github/workflows/repository-completeness.yml"
     ],
     "documentation": [],
-    "publication": [
-      ".github/workflows/publish-handbook.yml"
-    ],
-    "governance": [
-      ".github/workflows/merge-conveyor.yml"
-    ]
+    "publication": [],
+    "governance": []
   }
 }

@@ -83,18 +83,15 @@ Keep schemas, fixtures, research records, ADRs, reference data, diagrams and tem
 
 Small tools belong in the existing `tools/` area (and `scripts/` where present). Each tool must have a bounded responsibility, deterministic output where practical, explicit read/write behavior, useful exit codes and a documented invocation. Avoid adding a dependency-heavy tool for a check that can be done with the standard library or an existing project tool.
 
-## Existing automated gates
+## Verified automated gates
 
-The following workflows are the current project-owned checks. Their presence is structurally verified; their latest run result must be checked in GitHub Actions for the branch or commit being accepted.
+The following repository-local gates are part of this profile:
 
-### Verification
-- [`.github/workflows/validate-docs.yml`](https://github.com/Ivan-VHS/Kungen/blob/main/.github/workflows/validate-docs.yml)
+- [Continuity Doctrine audit](../.github/workflows/continuity-doctrine.yml) — checks the 100-control ledger structure and safe evidence references.
+- [Repository completeness audit](../.github/workflows/repository-completeness.yml) — checks this profile's declared files, directories, workflows and local handbook links.
+- [Shared style contract](../.github/workflows/ivan-vhs-style-contract.yml) — checks deployment of the portfolio-wide style contract.
 
-### Publication and releases
-- [`.github/workflows/publish-handbook.yml`](https://github.com/Ivan-VHS/Kungen/blob/main/.github/workflows/publish-handbook.yml)
-
-### Governance and merge control
-- [`.github/workflows/merge-conveyor.yml`](https://github.com/Ivan-VHS/Kungen/blob/main/.github/workflows/merge-conveyor.yml)
+These structural checks complement, but do not replace, the project's domain-native build, unit, integration, security, performance and release qualification. Their latest run result must be checked for the exact PR head or commit before it is treated as evidence.
 
 ## Acceptance procedure
 
