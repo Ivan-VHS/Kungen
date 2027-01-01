@@ -34,8 +34,7 @@ Kungen поєднує ідентичність школи, методику, н�
 У Kungen є нативна програма читання на Tk/ttk. З кореня репозиторію:
 
 ```bash
-python -m pip install -r requirements.txt
-python kungen_app.py
+reaper kungen_app.rpr
 ```
 
 Програма будує дерево розділів із mkdocs.yml, шукає в локальній колекції Markdown і зберігає закладки та історію читання в локальному каталозі налаштувань користувача. Markdown залишається канонічним джерелом; читач працює лише для читання й не потребує браузера або WebView.
@@ -43,14 +42,13 @@ python kungen_app.py
 ## Збирання сайту документації
 
 ```bash
-python -m pip install -r requirements.txt
-mkdocs serve
+Публікацію документації переносимо під керування Reaper; Markdown залишається канонічним джерелом вмісту.
 ```
 
 Строга production-збірка:
 
 ```bash
-mkdocs build --strict
+reaper reaper/operations/publish_handbook.rpr
 ```
 
 ## Методика та походження
