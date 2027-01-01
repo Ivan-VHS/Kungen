@@ -1,3 +1,5 @@
+> **Authority:** This is a subordinate legal/organizational reference, not an implementation roadmap. Portfolio priority is controlled by KUNG-005 and KUNG-006 in the sovereign roadmap. The selected path is an authored school and methodology within recognized karate; this document does not establish state or federation recognition.
+
 ---
 id: KNGN-REC-001
 title: "Дорожная карта спортивного признания Kungen"
@@ -9,7 +11,7 @@ authority: "Исследовательская дорожная карта; не
 reviewed_on: 2026-12-13
 ---
 
-# Дорожная карта спортивного признания Kungen
+# Kungen Recognition Pathway Specification
 
 > **Статус:** аналитический проект. Даты и этапы становятся обязательным планом только после назначения организации, ответственных и бюджета.
 

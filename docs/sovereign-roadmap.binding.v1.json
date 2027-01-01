@@ -1,0 +1,188 @@
+{
+  "schema": "ivhs.sovereign-roadmap.binding.v1",
+  "roadmap_id": "ivhs.sovereign-roadmap",
+  "roadmap_version": "2027.1",
+  "canonical": {
+    "repository": "Ivan-VHS/Reaper",
+    "markdown": "SOVEREIGN-ROADMAP.md",
+    "machine_contract": "sovereign-roadmap.v1.json",
+    "url": "https://github.com/Ivan-VHS/Reaper/blob/main/sovereign-roadmap.v1.json"
+  },
+  "repository": {
+    "id": "kungen",
+    "name": "Kungen",
+    "full_name": "Ivan-VHS/Kungen",
+    "role": "Authored karate curriculum, handbook and safeguarding",
+    "focus": "Karate school identity, methodology, curriculum, teaching materials, practice safety and governance.",
+    "first_work": "KUNG-001",
+    "task_ids": [
+      "KUNG-001",
+      "KUNG-002",
+      "KUNG-003",
+      "KUNG-004",
+      "KUNG-005",
+      "KUNG-006",
+      "KUNG-007"
+    ]
+  },
+  "constraints": [
+    "Identify authored methodology accurately; do not invent historical lineage claims.",
+    "Keep safety, safeguarding, supervision and consent operational.",
+    "Keep curriculum and external-recognition efforts as separate evidence tracks.",
+    "Use accessible and reviewed multilingual material."
+  ],
+  "phase_order": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+  ],
+  "task_source": "canonical.tasks filtered by owner == repository.id",
+  "tasks": [
+    {
+      "id": "KUNG-001",
+      "owner": "kungen",
+      "phase": "S4",
+      "title": "Ratify authored methodology, terminology and source provenance",
+      "dependencies": [],
+      "acceptance": "clear distinction between authored material and historical claims",
+      "status": "planned",
+      "required_receipts": [
+        "source_commit",
+        "check_run",
+        "artifact_or_test_evidence"
+      ],
+      "risk": "medium"
+    },
+    {
+      "id": "KUNG-002",
+      "owner": "kungen",
+      "phase": "S4",
+      "title": "Build traceable curriculum, lesson and assessment progression",
+      "dependencies": [
+        "KUNG-001"
+      ],
+      "acceptance": "technique, objectives, prerequisites and instructor guidance linked",
+      "status": "planned",
+      "required_receipts": [
+        "source_commit",
+        "check_run",
+        "artifact_or_test_evidence"
+      ],
+      "risk": "medium"
+    },
+    {
+      "id": "KUNG-003",
+      "owner": "kungen",
+      "phase": "S4",
+      "title": "Enforce safeguarding, supervision and training safety procedures",
+      "dependencies": [
+        "KUNG-002"
+      ],
+      "acceptance": "risk review, consent, supervision and incident response checks",
+      "status": "planned",
+      "required_receipts": [
+        "source_commit",
+        "check_run",
+        "artifact_or_test_evidence"
+      ],
+      "risk": "medium"
+    },
+    {
+      "id": "KUNG-004",
+      "owner": "kungen",
+      "phase": "S6",
+      "title": "Publish multilingual, accessible handbook and review evidence",
+      "dependencies": [
+        "KUNG-001",
+        "KUNG-002",
+        "KUNG-003"
+      ],
+      "acceptance": "translation parity, link validation and versioned approvals",
+      "status": "planned",
+      "required_receipts": [
+        "source_commit",
+        "check_run",
+        "artifact_or_test_evidence"
+      ],
+      "risk": "medium"
+    },
+    {
+      "id": "KUNG-005",
+      "owner": "kungen",
+      "phase": "S4",
+      "title": "Formalize the legal and federation boundary for Kungen as an authored karate school",
+      "dependencies": [
+        "KUNG-001",
+        "KUNG-002",
+        "KUNG-003"
+      ],
+      "acceptance": "the selected route A is documented; internal belts/certificates/instructor qualifications are distinguished from state ranks, official judging categories and federation authority; written Ukrainian sports-law review and actual federation relationship evidence are recorded before official competition claims",
+      "status": "planned",
+      "required_receipts": [
+        "source_commit",
+        "check_run",
+        "artifact_or_test_evidence"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "KUNG-006",
+      "owner": "kungen",
+      "phase": "S6",
+      "title": "Maintain a contingency dossier for independent sports recognition without claiming recognition",
+      "dependencies": [
+        "KUNG-005",
+        "KUNG-004"
+      ],
+      "acceptance": "route B remains reserve-only; if re-evaluated, a fresh independent legal and sports review, documented separate competition discipline, safety assessment, organizational evidence and explicit strategic approval are required; no state recognition claim appears without an actual government registry record",
+      "status": "planned",
+      "required_receipts": [
+        "source_commit",
+        "check_run",
+        "artifact_or_test_evidence"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "KUNG-007",
+      "owner": "kungen",
+      "phase": "S2",
+      "title": "Enforce and complete the portfolio SVG asset floor in Kungen",
+      "dependencies": [
+        "RPR-014"
+      ],
+      "acceptance": "Baseline audit: 112 SVG files, 112 below 209920 bytes as of 2027-01-01. all 112 baseline SVG templates and illustrations reach 209920 bytes through useful editable layers, print/export metadata and documented variants; visual and accessibility regressions are rejected. No meaningless padding, invalid XML or visual/functional regressions.",
+      "status": "planned",
+      "required_receipts": [
+        "source_commit",
+        "check_run",
+        "artifact_or_test_evidence"
+      ],
+      "risk": "high"
+    }
+  ],
+  "generated_from": {
+    "repository": "Ivan-VHS/Reaper",
+    "path": "sovereign-roadmap.v1.json",
+    "blob_sha": "fd95fe6060b0b294b42e82d220b257b1d670580a",
+    "branch": "governance/sovereign-roadmap-2027-01-01"
+  },
+  "portfolio_policies": {
+    "svg": {
+      "minimum_bytes": 209920,
+      "minimum_kib": 205,
+      "all_repositories": true,
+      "require_well_formed_xml": true,
+      "preserve_rendering_and_accessibility": true,
+      "forbid_meaningless_padding": true,
+      "baseline": {
+        "total_svg": 112,
+        "below_floor": 112
+      }
+    }
+  }
+}

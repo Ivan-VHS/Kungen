@@ -1,4 +1,6 @@
-# Правовые варианты и резервная дорожная карта KUNGEN в Украине
+> **Authority:** This is a subordinate legal reference and contingency analysis, not a portfolio roadmap. The current Kungen direction is an authored school/methodology inside recognized karate; independent sport recognition is a reserve-only option requiring fresh legal review.
+
+# Ukraine Sports Recognition Legal Reference
 
 > **Текущий выбор KUNGEN:** маршрут A — авторская школа и методика внутри признанного вида спорта «карате». Этот документ сохраняется как справочная оценка законодательства и резервный анализ; отдельная регистрация нового вида спорта не является текущей целью. Для официальных соревнований применяются признанные правила и полномочия соответствующей федерации после фактического оформления отношений.
 
