@@ -1,4 +1,5 @@
 # Kungen — Reaper-owned handbook reader and curriculum index.
+import "../reaper/stdlib/text.rpr" as text_tools
 export make HANDBOOK_SCHEMA := "kungen.handbook-entry.v1"
 export make READER_STATE_SCHEMA := "kungen.reader-state.v1"
 export make MAX_SEARCH_RESULTS := 40
@@ -12,7 +13,7 @@ export craft handbook_entry(entry_id, title, category, section_path, summary, st
          kind(summary) != "text" or kind(stage) != "text" {
         yield [false, [], "handbook-entry-fields"]
     }
-    when starts_with(section_path, "/") or contains(section_path, "..") or contains(section_path, "\\") {
+    when text_tools["starts_with_text"](section_path, "/") or text_tools["contains_text"](section_path, "..") or text_tools["contains_text"](section_path, "\\\\") {
         yield [false, [], "handbook-path-must-be-local-relative"]
     }
     yield [true, [HANDBOOK_SCHEMA, entry_id, title, category, section_path, summary, stage], "ok"]
@@ -22,15 +23,15 @@ export craft search_handbook(entries, query, category) {
     when kind(entries) != "list" or size(entries) > 10000 or kind(query) != "text" or size(query) > 160 {
         yield [false, [], "search-input-invalid"]
     }
-    make normalized := lower(trim(query))
+    make normalized := text_tools["lowercase"](text_tools["trim_text"](query))
     vary results := []
     each entry in entries {
         when kind(entry) != "list" or size(entry) != 7 or entry[0] != HANDBOOK_SCHEMA {
             yield [false, [], "handbook-entry-invalid"]
         }
         make category_match := category == "all" or entry[3] == category
-        make haystack := lower(entry[2] ++ " " ++ entry[3] ++ " " ++ entry[5] ++ " " ++ entry[6])
-        when category_match and (size(normalized) == 0 or contains(haystack, normalized)) and size(results) < MAX_SEARCH_RESULTS {
+        make haystack := text_tools["lowercase"](entry[2] ++ " " ++ entry[3] ++ " " ++ entry[5] ++ " " ++ entry[6])
+        when category_match and (size(normalized) == 0 or text_tools["contains_text"](haystack, normalized)) and size(results) < MAX_SEARCH_RESULTS {
             change results := push(results, entry)
         }
     }
@@ -39,7 +40,7 @@ export craft search_handbook(entries, query, category) {
 
 export craft reader_state(entry_id, section_path, scroll_percent, bookmarked) {
     when kind(entry_id) != "text" or size(trim(entry_id)) == 0 { yield [false, [], "entry-required"] }
-    when kind(section_path) != "text" or starts_with(section_path, "/") or contains(section_path, "..") {
+    when kind(section_path) != "text" or text_tools["starts_with_text"](section_path, "/") or text_tools["contains_text"](section_path, "..") {
         yield [false, [], "local-section-required"]
     }
     when kind(scroll_percent) != "number" or scroll_percent < 0 or scroll_percent > 100 {
