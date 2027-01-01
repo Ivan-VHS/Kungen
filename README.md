@@ -289,4 +289,9 @@ List supported platforms, toolchains and versions. Define compatibility, migrati
 
 ---
 
-> 以礼立身，以恒精进。
+## Repository motto
+
+- **Русский:** «Мастерство растёт там, где уважение к правилам сочетается с постоянной практикой.»
+- **Українська:** «Майстерність зростає там, де повага до правил поєднується з постійною практикою.»
+- **English:** “Skill grows where respect for the rules meets consistent practice.”
+- **中文：**「尊重规则并持续练习，技艺才能不断精进。」
