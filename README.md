@@ -34,8 +34,7 @@ Kungen brings the identity, methodology, curriculum and operating guidance of th
 Kungen's reader workflow and navigation policy are authored in Reaper; Markdown remains the canonical handbook source. From the repository root, run the Reaper application entry point:
 
 ```bash
-python -m pip install -r requirements.txt
-python kungen_app.py
+reaper kungen_app.rpr
 ```
 
 The Reaper application layer owns section navigation, search semantics, bookmarks and recent-reading policy. Native presentation and filesystem access are host adapters. Markdown remains the canonical, read-only source.
@@ -43,15 +42,10 @@ The Reaper application layer owns section navigation, search semantics, bookmark
 ## Build the documentation site
 
 ```bash
-python -m pip install -r requirements.txt
-mkdocs serve
+The legacy MkDocs publishing adapter is being retired in favor of a Reaper-owned documentation publishing workflow; the offline reader does not depend on site generation.
 ```
 
-Create a strict production build:
-
-```bash
-mkdocs build --strict
-```
+The Markdown corpus remains the canonical source; do not install a Python site generator as a runtime requirement.
 
 ## Methodology and provenance
 
