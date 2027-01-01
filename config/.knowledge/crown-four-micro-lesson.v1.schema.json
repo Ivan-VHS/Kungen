@@ -15,7 +15,8 @@
     "stages",
     "assessment",
     "completion",
-    "privacy"
+    "privacy",
+    "audience"
   ],
   "properties": {
     "schema": {
@@ -141,6 +142,10 @@
     },
     "privacy": {
       "type": "object"
+    },
+    "audience": {
+      "type": "string",
+      "minLength": 1
     }
   }
 }
