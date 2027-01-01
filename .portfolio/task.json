@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "task_id": "2027-01-01-dak-anthem-mobile-os-platform",
+  "repository": "Ivan-VHS/Kungen",
+  "contribution": "Create structured learning material that teaches reviewers to distinguish DAK Anthem product goals from exact hardware qualification, architecture/device class, security, update and recovery evidence.",
+  "deliverables": [
+    "docs/DAK_ANTHEM_DEVICE_QUALIFICATION_V1.md",
+    "docs/DAK_ANTHEM_DEVICE_QUALIFICATION_QUIZ_V1.json",
+    ".portfolio/task.json"
+  ],
+  "evidence": "Device qualification learning module and quiz committed to main: module b95b86f019ef6024981573ffbc90642e3926c0d133d8b48bd5317458780a4862 and quiz 19cd8fcc4a6d41c2e6554a45bc7ed11d9ed8f67713b7f87281eb7839448a07ef. No learner assessment was run.",
+  "status": "implemented"
+}
