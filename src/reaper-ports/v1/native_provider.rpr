@@ -1,0 +1,33 @@
+# Reaper provider for Kungen's C11 Polyglot runtime. Explicit paths only.
+export craft provider_open() {
+    make library := ffi_open("kungen_reaper_provider")
+    make abi_check := ffi_bind(library, "kungen_reaper_provider_abi_compatible_v1", "u32", "u32")
+    make context_create := ffi_bind(library, "kungen_reaper_context_create_v1", "u64", "")
+    make module_load := ffi_bind(library, "kungen_reaper_module_load_v1", "i32", "u64,cstr")
+    make call_i64 := ffi_bind(library, "kungen_reaper_call_i64_2_v1", "i32", "u64,cstr,cstr,i64,i64")
+    make last_i64 := ffi_bind(library, "kungen_reaper_last_i64_v1", "i64", "u64")
+    make context_destroy := ffi_bind(library, "kungen_reaper_context_destroy_v1", "void", "u64")
+    when abi_check(1) != 1 { ffi_close(library); yield ["ERR", "KUNGEN-REAPER-ABI-0001", "provider ABI v1 unavailable"] }
+    make context := context_create()
+    when context == 0 { ffi_close(library); yield ["ERR", "KUNGEN-REAPER-ABI-0002", "polyglot context creation failed"] }
+    yield ["OK", library, context, module_load, call_i64, last_i64, context_destroy]
+}
+export craft provider_call(provider, operation, arguments) {
+    when kind(arguments) != "list" { yield ["ERR", "KUNGEN-REAPER-ABI-0003", "arguments must be a list"] }
+    when operation == "polyglot.module_load" {
+        when size(arguments) != 1 { yield ["ERR", "KUNGEN-REAPER-ABI-0004", "module_load expects path"] }
+        yield ["OK", provider[3](provider[2], arguments[0])]
+    }
+    when operation == "polyglot.call_i64_2" {
+        when size(arguments) != 4 { yield ["ERR", "KUNGEN-REAPER-ABI-0005", "call_i64_2 expects module, function and two i64 values"] }
+        make status := provider[4](provider[2], arguments[0], arguments[1], arguments[2], arguments[3])
+        when status != 0 { yield ["ERR", "KUNGEN-REAPER-ABI-0006", status] }
+        yield ["OK", provider[5](provider[2])]
+    }
+    yield ["ERR", "KUNGEN-REAPER-ABI-0007", "unknown Kungen provider operation"]
+}
+export craft provider_close(provider) {
+    provider[6](provider[2])
+    ffi_close(provider[1])
+    yield ["OK"]
+}
