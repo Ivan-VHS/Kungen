@@ -1,14 +1,11 @@
 {
   "schema_version": 1,
-  "task_id": "2027-01-01-all-repositories-zero-na-rollout",
+  "task_id": "2027-01-01-hyr-engine-consolidation",
   "repository": "Ivan-VHS/Kungen",
-  "contribution": "Translate each portfolio task into a structured learning artifact, terminology rule, curriculum/assessment update, governance record or safeguarding-aware verification that preserves the handbook's educational scope.",
+  "contribution": "Add an instructor-led frame and timing literacy lesson using safe movement observation, integer-frame measurement and reflection without importing game characters or fictional combat techniques into the school curriculum.",
   "deliverables": [
-    "ALL_REPOSITORIES_EXECUTION_STANDARD.md",
-    "SYSTEM_CONTEXT.prompt",
-    ".portfolio/task.json",
-    ".github/workflows/portfolio-task.yml"
+    "docs/curriculum/hyr-frame-and-timing-literacy-module.md"
   ],
-  "evidence": "GitHub Contents API write/read verification; the local GitHub Action validates the task record, role-fit contribution and referenced deliverable paths on every pull request and push.",
+  "evidence": "GitHub artifact commit a4ec2753a10b225ee5cb5eb262e2912d656ed48df5a0c2c56003eeb7ec5ef4c4 created docs/curriculum/hyr-frame-and-timing-literacy-module.md on the repository default branch; task manifest is updated separately. Local task CI and the global portfolio gate have not yet been observed.",
   "status": "implemented"
 }
