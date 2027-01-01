@@ -20,3 +20,9 @@ Use integer frame counts and explicit frame-rate metadata so the lesson is repro
 ## Safeguards
 
 Do not use timing data to pressure students, rank participants or infer health conditions. Participation is optional and the instructor may stop the exercise. The lesson can be delivered without software; it does not require Python or require students to install a programming toolchain.
+
+## Software timing concepts
+
+A separate optional digital-observation exercise may demonstrate how a game runtime represents discrete input and animation timing: fixed tick, frame index, startup/active/recovery labels and deterministic event order. Keep this as a computer-science observation of a synthetic timeline; do not turn the lesson into combat instruction, participant ranking or pressure to reproduce game speeds.
+
+Raw frame counters must always be presented with their declared tick rate. Render refresh and simulation tick are different measurements.
