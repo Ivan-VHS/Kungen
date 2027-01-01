@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 900" role="img" aria-labelledby="title desc">
+<title id="title">Катана Zero — геометрическая карта KUNGEN для Shotokan</title>
+<desc id="desc">Геометрическая схема для чтения существующих kihon, maai и направлений kata. Она не вводит оружие и не меняет каноническую линию kata.</desc>
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#796f80" stroke-opacity=".18" stroke-width="1"/></pattern><marker id="y" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6" fill="#b0963f"/></marker></defs>
+<rect width="1500" height="900" fill="#f6f5f2"/>
+<text x="70" y="80" fill="#17151b" font-size="40" font-family="Arial,sans-serif" font-weight="700">KATANA ZERO / ГЕОМЕТРИЧЕСКОЕ ЧТЕНИЕ</text>
+<text x="72" y="120" fill="#655e69" font-size="20" font-family="Arial,sans-serif">Существующая форма · Линия · Угол · Дуга · Пространство · Возврат</text>
+<g transform="translate(60 170)">
+ <rect width="640" height="600" rx="20" fill="#fff" stroke="#ded9cf" stroke-width="2"/>
+ <text x="28" y="48" fill="#302738" font-size="24" font-family="Arial,sans-serif" font-weight="700">КОРОБКА / ЛОКАЛЬНАЯ СЕТКА</text>
+ <rect x="110" y="105" width="420" height="420" fill="url(#g)" stroke="#4e435b" stroke-width="5"/>
+ <path d="M320 105V525M110 315H530" stroke="#b7acba" stroke-width="2" stroke-dasharray="8 8"/>
+ <path d="M320 315L455 185L500 315" fill="none" stroke="#b0963f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#y)"/>
+ <path d="M320 315C430 260 475 385 375 420" fill="none" stroke="#8d78a5" stroke-width="7" stroke-linecap="round" marker-end="url(#y)"/>
+ <circle cx="320" cy="315" r="13" fill="#302738"/>
+ <text x="320" y="90" fill="#62596a" text-anchor="middle" font-size="16" font-family="Arial,sans-serif">ПЕРЕДНЯЯ ГРАНИЦА</text>
+ <text x="320" y="565" fill="#62596a" text-anchor="middle" font-size="16" font-family="Arial,sans-serif">ВОЗВРАТ / НЕЙТРАЛЬНАЯ БАЗА</text>
+</g>
+<g transform="translate(750 170)">
+ <rect width="690" height="600" rx="20" fill="#fff" stroke="#ded9cf" stroke-width="2"/>
+ <text x="28" y="48" fill="#302738" font-size="24" font-family="Arial,sans-serif" font-weight="700">КОМНАТА / ПОЛЕ ОРИЕНТАЦИИ</text>
+ <rect x="70" y="95" width="550" height="390" rx="10" fill="#eeeaf0" stroke="#65576e" stroke-width="4"/>
+ <rect x="95" y="120" width="500" height="340" fill="url(#g)"/>
+ <path d="M70 305H620M345 95V485" stroke="#b8aeba" stroke-dasharray="8 8" stroke-width="2"/>
+ <path d="M345 305L505 180" stroke="#b0963f" stroke-width="6" marker-end="url(#y)"/>
+ <path d="M505 180Q575 285 465 390" fill="none" stroke="#8d78a5" stroke-width="6" marker-end="url(#y)"/>
+ <path d="M345 305L220 405" stroke="#b0963f" stroke-width="4" stroke-dasharray="8 7"/>
+ <circle cx="345" cy="305" r="11" fill="#302738"/>
+ <g fill="#645b69" font-family="Arial,sans-serif" font-size="16">
+  <text x="345" y="84" text-anchor="middle">СТЕНА</text><text x="345" y="520" text-anchor="middle">СВОБОДНЫЙ ВЫХОД</text>
+  <text x="28" y="300" transform="rotate(-90 28 300)" text-anchor="middle">ЛЕВАЯ ГРАНИЦА</text>
+  <text x="660" y="300" transform="rotate(90 660 300)" text-anchor="middle">ПРАВАЯ ГРАНИЦА</text>
+ </g>
+ <text x="28" y="560" fill="#625b67" font-family="Arial,sans-serif" font-size="16">Реальное пространство важнее рисунка. Можно остановиться.</text>
+</g>
+<g transform="translate(68 820)" font-family="Arial,sans-serif" fill="#3c3444" font-size="18">
+ <text x="0" y="0" font-weight="700">4 ПРОЕКЦИИ ДЛЯ АНАЛИЗА:</text><text x="280" y="0">сверху / сбоку / спереди / во времени</text>
+ <text x="930" y="0" font-weight="700">KATA НЕ ПЕРЕПИСЫВАЕТСЯ</text>
+</g>
+</svg>

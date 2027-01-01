@@ -609,6 +609,36 @@
       "kind": "md"
     },
     {
+      "path": "assets/identity/tokens.css",
+      "area": "assets",
+      "kind": "css"
+    },
+    {
+      "path": "audit/2026-12-13/BASELINE.md",
+      "area": "audit",
+      "kind": "md"
+    },
+    {
+      "path": "audit/2026-12-13/DEBT_REGISTER.md",
+      "area": "audit",
+      "kind": "md"
+    },
+    {
+      "path": "audit/2026-12-13/FILE_INVENTORY.csv",
+      "area": "audit",
+      "kind": "csv"
+    },
+    {
+      "path": "audit/monolith/repository-file-inventory.v1.json",
+      "area": "audit",
+      "kind": "json"
+    },
+    {
+      "path": "builder-upt.json",
+      "area": "builder-upt.json",
+      "kind": "json"
+    },
+    {
       "path": "CHANGELOG.md",
       "area": "root",
       "kind": "md"
@@ -631,6 +661,16 @@
     {
       "path": "COMPETITIVE_READINESS.md",
       "area": "project",
+      "kind": "md"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "area": "CODE_OF_CONDUCT.md",
+      "kind": "md"
+    },
+    {
+      "path": "COMPETITIVE_READINESS.md",
+      "area": "COMPETITIVE_READINESS.md",
       "kind": "md"
     },
     {
@@ -1569,6 +1609,11 @@
       "kind": "svg"
     },
     {
+      "path": "docs/assets/editorial/kungen-brandboard-v3.svg",
+      "area": "assets",
+      "kind": "svg"
+    },
+    {
       "path": "docs/assets/editorial/kungen-channel-banner.svg",
       "area": "assets",
       "kind": "svg"
@@ -1945,7 +1990,27 @@
     },
     {
       "path": "docs/audit/repository-baseline-2026-12-13.md",
-      "area": "audit",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/CONTINUITY_DOCTRINE_V1.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/CONTINUITY_EVIDENCE_LEDGER_V1.json",
+      "area": "docs",
+      "kind": "json"
+    },
+    {
+      "path": "docs/CONTROLLED_IMPLOSION_V1.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/COPYRIGHT_AUDIT_2026-12-18.md",
+      "area": "docs",
       "kind": "md"
     },
     {
@@ -1996,6 +2061,11 @@
     {
       "path": "design-system/sovereign/README.md",
       "area": "design-system",
+      "kind": "md"
+    },
+    {
+      "path": "docs/curriculum/18-week-foundation.md",
+      "area": "curriculum",
       "kind": "md"
     },
     {
@@ -2056,6 +2126,16 @@
     {
       "path": "docs/CONTINUITY_DOCTRINE_V1.md",
       "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/design/brand-system-spec-v3.md",
+      "area": "design",
+      "kind": "md"
+    },
+    {
+      "path": "docs/design/concepts/nike-kungen-wear-system-v1.md",
+      "area": "design",
       "kind": "md"
     },
     {
@@ -2147,6 +2227,31 @@
       "path": "docs/engineering/PLATFORM_BUILD_ADOPTION.md",
       "area": "engineering",
       "kind": "md"
+    },
+    {
+      "path": "docs/engineering/CHANGE_PLAN_IMPLEMENTATION_V1.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/engineering/PLATFORM_BUILD_ADOPTION.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/EVOLUTION_ATLAS_2026-12-13.md",
+      "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/EVOLUTION_ATLAS_2026-12-13.svg",
+      "area": "docs",
+      "kind": "svg"
+    },
+    {
+      "path": "docs/FREE_SDK_ADOPTION_V1.json",
+      "area": "docs",
+      "kind": "json"
     },
     {
       "path": "docs/governance/change-control.md",
@@ -2584,6 +2689,11 @@
       "kind": "md"
     },
     {
+      "path": "docs/method/stance-triad-bull-katana-kaku.md",
+      "area": "method",
+      "kind": "md"
+    },
+    {
       "path": "docs/method/technique-library.md",
       "area": "method",
       "kind": "md"
@@ -2651,6 +2761,11 @@
     {
       "path": "docs/philosophy/mono-no-aware.md",
       "area": "philosophy",
+      "kind": "md"
+    },
+    {
+      "path": "docs/POLYGLOT_FABRIC.md",
+      "area": "docs",
       "kind": "md"
     },
     {
@@ -2791,6 +2906,11 @@
     {
       "path": "docs/IVHS_EXPERIENCE_PROFILE.md",
       "area": "docs",
+      "kind": "md"
+    },
+    {
+      "path": "docs/school/jinkaku-roku.md",
+      "area": "school",
       "kind": "md"
     },
     {
@@ -3152,6 +3272,26 @@
       "path": "mini-apps/manifest.v1.json",
       "area": "mini-apps",
       "kind": "json"
+    },
+    {
+      "path": "LICENSING_AND_COLLABORATION.md",
+      "area": "LICENSING_AND_COLLABORATION.md",
+      "kind": "md"
+    },
+    {
+      "path": "mini-apps/index.html",
+      "area": "mini-apps",
+      "kind": "html"
+    },
+    {
+      "path": "mini-apps/manifest.v1.json",
+      "area": "mini-apps",
+      "kind": "json"
+    },
+    {
+      "path": "mini-apps/README.md",
+      "area": "mini-apps",
+      "kind": "md"
     },
     {
       "path": "mkdocs.yml",

@@ -1,0 +1,571 @@
+{
+  "schema_version": 1,
+  "system": "KUNGEN",
+  "status": "authored_candidate_for_instructor_review",
+  "editorial_note": "KUNGEN authorial teaching overlays for Okinawan New-School Shotokan. Bull, Katana Zero and KAKU do not define new dachi or replace Shotokan kihon, kata, bunkai or kumite. Tags identify teaching focus, not traditional Japanese terminology, medical labels or performance guarantees.",
+  "models": [
+    {
+      "id": "KUN-ST-007",
+      "key": "bull",
+      "name_ru": "Бык / BULL — подготовка и переход к изученному действию",
+      "intent": "method_overlay_for_kamae_guard_maai_and_return",
+      "primary_tags": [
+        "intent:prepared-entry",
+        "state:son",
+        "attention:somn-check",
+        "quality:calibrated-strength",
+        "axis:bamboo-axis",
+        "space:ditch-gap",
+        "space:river-flow",
+        "rhythm:triplet",
+        "rhythm:eight-count",
+        "guard:prepared-frame",
+        "sequence:guard-before-renkei",
+        "doctrine:method-overlay-not-dachi",
+        "doctrine:shotokan-backbone",
+        "quality:minimum-sufficient-full-form",
+        "doctrine:five-quality-conditions",
+        "curriculum:kihon-before-kcs",
+        "doctrine:method-overlay-not-dachi",
+        "doctrine:shotokan-backbone",
+        "quality:minimum-sufficient-full-form",
+        "doctrine:five-quality-conditions",
+        "curriculum:kihon-before-kcs"
+      ],
+      "canonical_document": "docs/method/stance-triad-bull-katana-kaku.md",
+      "illustrations": [
+        "docs/assets/techniques/16-stance-triad-overview.svg",
+        "docs/assets/techniques/17-bull-bamboo-ditch-river.svg",
+        "docs/assets/techniques/20-shotokan-karateka-stance-study.svg"
+      ],
+      "doctrine_role": "learning_overlay"
+    },
+    {
+      "id": "KUN-ST-008",
+      "key": "katana-zero",
+      "name_ru": "Катана Zero — геометрическая карта существующего движения",
+      "intent": "method_overlay_for_spatial_reading_of_kihon_and_kata",
+      "primary_tags": [
+        "intent:spatial-orientation",
+        "base:reference-base",
+        "path:angle",
+        "path:arc",
+        "space:box-boundary",
+        "space:room-map",
+        "view:multi-projection",
+        "action:release-reset",
+        "tempo:short-accent",
+        "path:free-sweep",
+        "sequence:elbow-straight-kick",
+        "doctrine:method-overlay-not-dachi",
+        "doctrine:shotokan-backbone",
+        "quality:minimum-sufficient-full-form",
+        "doctrine:five-quality-conditions",
+        "kata:preserve-canonical-line",
+        "bunkai:interpretation-not-lineage",
+        "doctrine:method-overlay-not-dachi",
+        "doctrine:shotokan-backbone",
+        "quality:minimum-sufficient-full-form",
+        "doctrine:five-quality-conditions",
+        "kata:preserve-canonical-line",
+        "bunkai:interpretation-not-lineage"
+      ],
+      "canonical_document": "docs/method/stance-triad-bull-katana-kaku.md",
+      "illustrations": [
+        "docs/assets/techniques/16-stance-triad-overview.svg",
+        "docs/assets/techniques/18-katana-zero-geometry.svg",
+        "docs/assets/techniques/20-shotokan-karateka-stance-study.svg"
+      ],
+      "doctrine_role": "learning_overlay"
+    },
+    {
+      "id": "KUN-ST-009",
+      "key": "kaku",
+      "name_ru": "KAKU — аналитика механики существующей dachi",
+      "intent": "method_overlay_for_existing_dachi_and_joint_coordination",
+      "primary_tags": [
+        "intent:knee-coordination",
+        "axis:foot-knee-line",
+        "range:self-selected",
+        "range:available-today",
+        "rhythm:3x3x8x6",
+        "quality:controlled-return",
+        "safety:no-forced-range",
+        "posture:compact-hip-hinge",
+        "space:short-distance-orientation",
+        "doctrine:method-overlay-not-dachi",
+        "doctrine:shotokan-backbone",
+        "quality:minimum-sufficient-full-form",
+        "doctrine:five-quality-conditions",
+        "dachi:existing-shotokan-form-only",
+        "doctrine:method-overlay-not-dachi",
+        "doctrine:shotokan-backbone",
+        "quality:minimum-sufficient-full-form",
+        "doctrine:five-quality-conditions",
+        "dachi:existing-shotokan-form-only"
+      ],
+      "canonical_document": "docs/method/stance-triad-bull-katana-kaku.md",
+      "illustrations": [
+        "docs/assets/techniques/16-stance-triad-overview.svg",
+        "docs/assets/techniques/19-kaku-3x3x8x6.svg",
+        "docs/assets/techniques/20-shotokan-karateka-stance-study.svg"
+      ],
+      "doctrine_role": "learning_overlay"
+    }
+  ],
+  "tags": [
+    {
+      "id": "KNG-TAG-001",
+      "key": "intent:prepared-entry",
+      "group": "intent",
+      "name_ru": "Подготовленное прохождение",
+      "meaning": "Organize the base and verify a clear route before moving.",
+      "models": [
+        "bull"
+      ],
+      "observable": "The participant can pause, choose a route, and return."
+    },
+    {
+      "id": "KNG-TAG-002",
+      "key": "state:son",
+      "group": "state",
+      "name_ru": "СОН — тихое основание",
+      "meaning": "Quiet attention without unnecessary pre-movement or loss of awareness.",
+      "models": [
+        "bull"
+      ],
+      "observable": "Breathing remains free and the body can move or stop."
+    },
+    {
+      "id": "KNG-TAG-003",
+      "key": "attention:somn-check",
+      "group": "attention",
+      "name_ru": "СОМН. — проверка",
+      "meaning": "Re-check the chosen route and task; do not guess or react automatically.",
+      "models": [
+        "bull"
+      ],
+      "observable": "The learner can identify one relevant boundary or constraint."
+    },
+    {
+      "id": "KNG-TAG-004",
+      "key": "quality:calibrated-strength",
+      "group": "quality",
+      "name_ru": "СИЛА — дозированное усилие",
+      "meaning": "Keep a repeatable structure with moderate effort; strength is not maximal tension.",
+      "models": [
+        "bull"
+      ],
+      "observable": "The learner can stop and repeat without quality collapse."
+    },
+    {
+      "id": "KNG-TAG-005",
+      "key": "axis:bamboo-axis",
+      "group": "axis",
+      "name_ru": "Бамбуковая ось",
+      "meaning": "Base, functional axis, coordinated transition, and return.",
+      "models": [
+        "bull"
+      ],
+      "observable": "The step is reversible and the knee is not twisted on a fixed foot."
+    },
+    {
+      "id": "KNG-TAG-006",
+      "key": "space:ditch-gap",
+      "group": "space",
+      "name_ru": "Канава — промежуток",
+      "meaning": "A marked gap on a flat floor, not a real obstacle or jump.",
+      "models": [
+        "bull"
+      ],
+      "observable": "A comfortable step between wide floor marks."
+    },
+    {
+      "id": "KNG-TAG-007",
+      "key": "space:river-flow",
+      "group": "space",
+      "name_ru": "Речка — поток",
+      "meaning": "A smooth route with gentle direction changes on a non-slip surface.",
+      "models": [
+        "bull"
+      ],
+      "observable": "The learner can pause anywhere and avoid pivoting on a fixed knee."
+    },
+    {
+      "id": "KNG-TAG-008",
+      "key": "rhythm:triplet",
+      "group": "rhythm",
+      "name_ru": "Триплет",
+      "meaning": "Three linked spatial tasks: base, boundary, flow.",
+      "models": [
+        "bull"
+      ],
+      "observable": "Each task remains distinguishable and may include a pause."
+    },
+    {
+      "id": "KNG-TAG-009",
+      "key": "rhythm:eight-count",
+      "group": "rhythm",
+      "name_ru": "Восьмисчётная фраза",
+      "meaning": "Eight attention phases; not eight strikes or compulsory repetitions.",
+      "models": [
+        "bull",
+        "kaku"
+      ],
+      "observable": "The count supports awareness without forcing tempo."
+    },
+    {
+      "id": "KNG-TAG-010",
+      "key": "intent:spatial-orientation",
+      "group": "intent",
+      "name_ru": "Геометрическая ориентация",
+      "meaning": "Read the base, route, available room, pause, and return.",
+      "models": [
+        "katana-zero"
+      ],
+      "observable": "The learner can describe the start point and a safe route."
+    },
+    {
+      "id": "KNG-TAG-011",
+      "key": "base:reference-base",
+      "group": "base",
+      "name_ru": "Базирующая основа",
+      "meaning": "A clear reference position from which one geometric variable changes at a time.",
+      "models": [
+        "katana-zero"
+      ],
+      "observable": "The start, direction, pause and return are identifiable."
+    },
+    {
+      "id": "KNG-TAG-012",
+      "key": "path:angle",
+      "group": "path",
+      "name_ru": "Угол маршрута",
+      "meaning": "A floor-plan direction, not a required joint rotation in degrees.",
+      "models": [
+        "katana-zero"
+      ],
+      "observable": "The participant can change direction without twisting a fixed knee."
+    },
+    {
+      "id": "KNG-TAG-013",
+      "key": "path:arc",
+      "group": "path",
+      "name_ru": "Дуга",
+      "meaning": "A smooth path that can be reduced, paused or split into straight segments.",
+      "models": [
+        "katana-zero"
+      ],
+      "observable": "The route remains reversible and controlled."
+    },
+    {
+      "id": "KNG-TAG-014",
+      "key": "space:box-boundary",
+      "group": "space",
+      "name_ru": "Коробка",
+      "meaning": "A local floor grid with visible boundaries and a neutral center.",
+      "models": [
+        "katana-zero"
+      ],
+      "observable": "One transition is performed at a time; the learner may leave the grid."
+    },
+    {
+      "id": "KNG-TAG-015",
+      "key": "space:room-map",
+      "group": "space",
+      "name_ru": "Комната",
+      "meaning": "Actual space, obstacles, people, walls, exits and usable free area.",
+      "models": [
+        "katana-zero"
+      ],
+      "observable": "The planned route fits the real space."
+    },
+    {
+      "id": "KNG-TAG-016",
+      "key": "view:multi-projection",
+      "group": "view",
+      "name_ru": "Кубистические проекции",
+      "meaning": "Read one movement from top, side, front and time views; do not force a segmented body pose.",
+      "models": [
+        "katana-zero"
+      ],
+      "observable": "The same path can be explained in more than one view."
+    },
+    {
+      "id": "KNG-TAG-017",
+      "key": "action:release-reset",
+      "group": "action",
+      "name_ru": "Отброс — сброс и возврат",
+      "meaning": "Release the previous trajectory and return to neutral; not a throw or push.",
+      "models": [
+        "katana-zero"
+      ],
+      "observable": "The learner can end the motion without continuation."
+    },
+    {
+      "id": "KNG-TAG-018",
+      "key": "tempo:short-accent",
+      "group": "tempo",
+      "name_ru": "Рывок — короткий акцент",
+      "meaning": "A small, pre-bounded tempo change after the slow form is controlled.",
+      "models": [
+        "katana-zero"
+      ],
+      "observable": "The learner can stop at the end of the accent."
+    },
+    {
+      "id": "KNG-TAG-019",
+      "key": "intent:knee-coordination",
+      "group": "intent",
+      "name_ru": "Координация колена",
+      "meaning": "Observe the knee together with foot, pelvis, balance and breath.",
+      "models": [
+        "kaku"
+      ],
+      "observable": "A small bend or weight shift stays comfortable and reversible."
+    },
+    {
+      "id": "KNG-TAG-020",
+      "key": "range:self-selected",
+      "group": "range",
+      "name_ru": "Самостоятельно выбранная амплитуда",
+      "meaning": "The participant controls the selected range without coercion.",
+      "models": [
+        "kaku"
+      ],
+      "observable": "The range can be reduced or stopped at any point."
+    },
+    {
+      "id": "KNG-TAG-021",
+      "key": "range:available-today",
+      "group": "range",
+      "name_ru": "Доступный диапазон сегодня",
+      "meaning": "Use the largest comfortable, controlled range available today, not an anatomical maximum.",
+      "models": [
+        "kaku"
+      ],
+      "observable": "No pain, forced end range, imbalance or loss of control."
+    },
+    {
+      "id": "KNG-TAG-022",
+      "key": "axis:foot-knee-line",
+      "group": "axis",
+      "name_ru": "Линия стопа — колено",
+      "meaning": "Observe coordination without forcing every person's anatomy into one visual template.",
+      "models": [
+        "kaku"
+      ],
+      "observable": "The foot and knee move in a comfortable, adaptable line."
+    },
+    {
+      "id": "KNG-TAG-023",
+      "key": "rhythm:3x3x8x6",
+      "group": "rhythm",
+      "name_ru": "Структура 3×3×8×6",
+      "meaning": "Three tasks, three direction families, an eight-phase cue phrase, and up to six observation cycles; not 432 reps.",
+      "models": [
+        "kaku"
+      ],
+      "observable": "Any cycle may be skipped or stopped without penalty."
+    },
+    {
+      "id": "KNG-TAG-024",
+      "key": "quality:controlled-return",
+      "group": "quality",
+      "name_ru": "Контролируемый возврат",
+      "meaning": "Finish each movement with a comfortable return or a deliberate stop.",
+      "models": [
+        "bull",
+        "katana-zero",
+        "kaku"
+      ],
+      "observable": "The participant can end the action and regain a neutral base."
+    },
+    {
+      "id": "KNG-TAG-025",
+      "key": "safety:no-forced-range",
+      "group": "safety",
+      "name_ru": "Без принудительной амплитуды",
+      "meaning": "No pushing, bouncing or holding in pain to enlarge a range.",
+      "models": [
+        "kaku"
+      ],
+      "observable": "Range is voluntary and can be shortened immediately."
+    },
+    {
+      "id": "KNG-TAG-026",
+      "key": "safety:voluntary-stop",
+      "group": "safety",
+      "name_ru": "Добровольная остановка",
+      "meaning": "A stop request immediately ends the activity.",
+      "models": [
+        "bull",
+        "katana-zero",
+        "kaku"
+      ],
+      "observable": "No requirement to finish a count, cycle or demonstration."
+    },
+    {
+      "id": "KNG-TAG-027",
+      "key": "guard:prepared-frame",
+      "group": "guard",
+      "name_ru": "Подготовленная защитная рамка",
+      "meaning": "Choose an already learned comfortable Kamae or Uke form before a Renkei study; it is not universal protection.",
+      "models": [
+        "bull"
+      ],
+      "observable": "The learner can establish and relax the chosen frame without locking the shoulders."
+    },
+    {
+      "id": "KNG-TAG-028",
+      "key": "sequence:guard-before-renkei",
+      "group": "sequence",
+      "name_ru": "Защитное положение до Renkei",
+      "meaning": "The learning order is base, known guard, position check, then an optional Renkei made from already learned elements.",
+      "models": [
+        "bull"
+      ],
+      "observable": "A sequence is not started until the base and guard are understood."
+    },
+    {
+      "id": "KNG-TAG-029",
+      "key": "sequence:elbow-straight-kick",
+      "group": "sequence",
+      "name_ru": "Локтевая форма и прямая линия ноги",
+      "meaning": "An instructor-reviewed non-contact coordination note linking a separately learned Empi form and a separately learned Mae-geri line; not a mandatory combo.",
+      "models": [
+        "katana-zero"
+      ],
+      "observable": "Each element is controlled separately, with a pause and a complete foot return."
+    },
+    {
+      "id": "KNG-TAG-030",
+      "key": "posture:compact-hip-hinge",
+      "group": "posture",
+      "name_ru": "Компактный корпус от тазобедренных суставов",
+      "meaning": "A slight optional hip hinge with a comfortable spine and softly bent arms; never forced spinal rounding.",
+      "models": [
+        "kaku"
+      ],
+      "observable": "The participant can breathe, balance and return without compressing or straining."
+    },
+    {
+      "id": "KNG-TAG-031",
+      "key": "space:short-distance-orientation",
+      "group": "space",
+      "name_ru": "Компактная пространственная ориентация",
+      "meaning": "Use small self-controlled steps to organize one's own space; it does not require approaching or leaning into another person.",
+      "models": [
+        "kaku"
+      ],
+      "observable": "The learner can shorten their own stance footprint and still stop freely."
+    },
+    {
+      "id": "KNG-TAG-032",
+      "key": "path:free-sweep",
+      "group": "path",
+      "name_ru": "Свободная дуга",
+      "meaning": "A self-controlled, non-contact body arc with a clear end point and enough space around the learner.",
+      "models": [
+        "katana-zero"
+      ],
+      "observable": "The arc can be reduced, paused and returned without contacting a person or object."
+    },
+    {
+      "id": "KNG-TAG-033",
+      "key": "doctrine:method-overlay-not-dachi",
+      "group": "doctrine",
+      "name_ru": "Методическая надстройка, не новая dachi",
+      "meaning": "BULL, Katana Zero and KAKU are teaching overlays; they do not create a new traditional stance category.",
+      "models": [
+        "bull",
+        "katana-zero",
+        "kaku"
+      ],
+      "observable": "The learner can name the existing Shotokan stance or technique being studied."
+    },
+    {
+      "id": "KNG-TAG-034",
+      "key": "doctrine:shotokan-backbone",
+      "group": "doctrine",
+      "name_ru": "Shotokan остаётся техническим каркасом",
+      "meaning": "The traditional Shotokan technical form remains the source form; KUNGEN supplies teaching organization and review.",
+      "models": [
+        "bull",
+        "katana-zero",
+        "kaku"
+      ],
+      "observable": "The overlay is applied to an identified existing dachi, kamae or kihon element."
+    },
+    {
+      "id": "KNG-TAG-035",
+      "key": "quality:minimum-sufficient-full-form",
+      "group": "quality",
+      "name_ru": "Минимально достаточная, но полная форма",
+      "meaning": "Use the smallest amplitude that still completes the technical requirements of the selected form; available range is a boundary, not a target.",
+      "models": [
+        "bull",
+        "katana-zero",
+        "kaku"
+      ],
+      "observable": "The technique remains complete and recognizable without forced range."
+    },
+    {
+      "id": "KNG-TAG-036",
+      "key": "doctrine:five-quality-conditions",
+      "group": "doctrine",
+      "name_ru": "Пять условий KUNGEN",
+      "meaning": "Check support, line, timing, dose and return; the triad adds no sixth criterion.",
+      "models": [
+        "bull",
+        "katana-zero",
+        "kaku"
+      ],
+      "observable": "The instructor can locate the current observation in one of the five conditions."
+    },
+    {
+      "id": "KNG-TAG-037",
+      "key": "curriculum:kihon-before-kcs",
+      "group": "curriculum",
+      "name_ru": "Сначала Kihon, затем KCS",
+      "meaning": "A short sequence uses only elements already learned individually and reviewed by the instructor.",
+      "models": [
+        "bull"
+      ],
+      "observable": "Every KCS phase resolves to an existing technique or an explicit reviewed transition."
+    },
+    {
+      "id": "KNG-TAG-038",
+      "key": "kata:preserve-canonical-line",
+      "group": "kata",
+      "name_ru": "Сохранение принятой линии Kata",
+      "meaning": "A geometric diagram may explain directions but must not add, remove or reorder canonical kata actions.",
+      "models": [
+        "katana-zero"
+      ],
+      "observable": "The source kata version and instructor line remain unchanged."
+    },
+    {
+      "id": "KNG-TAG-039",
+      "key": "bunkai:interpretation-not-lineage",
+      "group": "bunkai",
+      "name_ru": "Bunkai как интерпретация, не генеалогия",
+      "meaning": "Modern teaching analysis is labeled as interpretation and does not claim a single historical meaning.",
+      "models": [
+        "katana-zero"
+      ],
+      "observable": "The interpretation is explicitly marked as a working teaching hypothesis."
+    },
+    {
+      "id": "KNG-TAG-040",
+      "key": "dachi:existing-shotokan-form-only",
+      "group": "dachi",
+      "name_ru": "Работа только с существующей dachi Shotokan",
+      "meaning": "KAKU observes foot, knee, pelvis and torso inside an existing instructor-selected stance.",
+      "models": [
+        "kaku"
+      ],
+      "observable": "The selected dachi name and its prescribed form remain unchanged."
+    }
+  ]
+}

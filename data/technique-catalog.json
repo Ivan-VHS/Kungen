@@ -1753,6 +1753,39 @@
       "status": "candidate",
       "language_status": "authorial_kungen_name_no_japanese_claim",
       "note": "Стопы ставятся мягко, без ударного шага."
+    },
+    {
+      "id": "KUN-ST-007",
+      "category": "stance",
+      "name_ru": "Методический режим Бык / BULL — подготовка и переход",
+      "term": "bull-learning-overlay",
+      "practice": "instructor_review",
+      "status": "candidate",
+      "language_status": "kungen_authored_term",
+      "note": "Авторская функциональная модель BULL: тихое основание, проверка маршрута и заранее выбранное изученное положение Kamae/Uke до Renkei; не традиционное dachi и не силовое давление. Это методическая надстройка для анализа существующих форм Shotokan, а не самостоятельное традиционное dachi; применять после очной постановки.",
+      "entry_role": "learning_overlay"
+    },
+    {
+      "id": "KUN-ST-008",
+      "category": "stance",
+      "name_ru": "Катана Zero — геометрический режим анализа Shotokan",
+      "term": "katana-zero-learning-overlay",
+      "practice": "instructor_review",
+      "status": "candidate",
+      "language_status": "kungen_authored_term",
+      "note": "Авторская мнемоника геометрической ориентации: база, углы, дуги, коробка и комната; координация Empi и Mae-geri рассматривается только отдельно и бесконтактно после очной проверки; не подразумевает оружие. Это методическая надстройка для анализа существующих форм Shotokan, а не самостоятельное традиционное dachi; применять после очной постановки.",
+      "entry_role": "learning_overlay"
+    },
+    {
+      "id": "KUN-ST-009",
+      "category": "stance",
+      "name_ru": "KAKU — аналитика механики существующей dachi",
+      "term": "kaku-dachi-analysis-overlay",
+      "practice": "instructor_review",
+      "status": "candidate",
+      "language_status": "kungen_authored_term",
+      "note": "Авторская модель координации стопы, колена и таза; допускает компактную посадку с мягким наклоном от таза и слегка согнутыми руками; амплитуда добровольная и контролируемая; не копирует обязательную глубину kiba-dachi. Это методическая надстройка для анализа существующих форм Shotokan, а не самостоятельное традиционное dachi; применять после очной постановки.",
+      "entry_role": "learning_overlay"
     }
   ]
 }
