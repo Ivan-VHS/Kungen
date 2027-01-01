@@ -1,0 +1,127 @@
+name: Kungen Handbook Site and Release
+
+on:
+  push:
+    branches: ["main"]
+    tags: ["v*"]
+    paths:
+      - "docs/**"
+      - "assets/**"
+      - "mkdocs.yml"
+      - "requirements.txt"
+      - "tools/build_offline.py"
+      - ".github/workflows/publish-site.yml"
+  pull_request:
+    branches: ["main"]
+    paths:
+      - "docs/**"
+      - "assets/**"
+      - "mkdocs.yml"
+      - "requirements.txt"
+      - "tools/build_offline.py"
+      - ".github/workflows/publish-site.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: kungen-handbook-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build online and offline Kungen handbook
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install pinned documentation toolchain
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+      - name: Build strict online handbook
+        run: python -m mkdocs build --strict --clean --site-dir site-build
+      - name: Build transactional offline handbook
+        run: python tools/build_offline.py
+      - name: Verify both handbook editions
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s site-build/index.html
+          test -s dist/offline/index.html
+          test -s dist/kungen-offline.zip
+          python - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+
+          archive = Path("dist/kungen-offline.zip")
+          with ZipFile(archive) as bundle:
+              names = set(bundle.namelist())
+              corrupt = bundle.testzip()
+          assert corrupt is None, f"Corrupt archive member: {corrupt}"
+          assert "index.html" in names
+          assert any(name.endswith("search/search_index.json") for name in names)
+          assert len(names) >= 25, f"Unexpectedly small handbook: {len(names)} files"
+          print(f"Verified {len(names)} offline handbook files ({archive.stat().st_size} bytes).")
+          PY
+      - name: Configure GitHub Pages
+        if: github.event_name != 'pull_request'
+        uses: actions/configure-pages@v6
+      - name: Upload online handbook for GitHub Pages
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site-build
+      - name: Upload verified offline handbook release candidate
+        uses: actions/upload-artifact@v7
+        with:
+          name: Kungen-handbook-release
+          path: |
+            dist/kungen-offline.zip
+            dist/offline/index.html
+          if-no-files-found: error
+          retention-days: 90
+
+  deploy:
+    name: Deploy online Kungen handbook
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-24.04
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - name: Deploy the validated handbook
+        id: deployment
+        uses: actions/deploy-pages@v5
+
+  publish-release:
+    name: Publish verified offline handbook release
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    uses: Ivan-VHS/Reaper/.github/workflows/reusable-release-bundle.yml@release/reusable-bundle-v1
+    with:
+      artifact_pattern: "Kungen-handbook-release"
+      release_title: "Kungen Handbook"
+      draft: true
+      prerelease: false
+      platform: "offline-html-handbook"
+    permissions:
+      actions: read
+      contents: write
+      id-token: write
+      attestations: write

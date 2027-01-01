@@ -26,11 +26,11 @@
 
 ## Канонические источники репозитория
 
-- [README.md](../../README.md)
-- [ARCHITECTURE.md](../../ARCHITECTURE.md)
-- [CHANGELOG.md](../../CHANGELOG.md)
-- [CONFORMANCE.md](../../CONFORMANCE.md)
-- [REPOSITORY_ORDER.md](../../REPOSITORY_ORDER.md)
+- [README.md](https://github.com/Ivan-VHS/Kungen/blob/main/README.md)
+- [ARCHITECTURE.md](https://github.com/Ivan-VHS/Kungen/blob/main/ARCHITECTURE.md)
+- [CHANGELOG.md](https://github.com/Ivan-VHS/Kungen/blob/main/CHANGELOG.md)
+- [CONFORMANCE.md](https://github.com/Ivan-VHS/Kungen/blob/main/CONFORMANCE.md)
+- [REPOSITORY_ORDER.md](https://github.com/Ivan-VHS/Kungen/blob/main/REPOSITORY_ORDER.md)
 
 ## Принцип достоверности
 Исторические сведения, общеупотребительная терминология и авторские разработки школы должны быть явно разделены. Документ, методическая идея, учебный план, демонстрация и фактически проверенный навык имеют разные статусы. Наличие описания не доказывает освоение техники или готовность школы к официальному признанию.

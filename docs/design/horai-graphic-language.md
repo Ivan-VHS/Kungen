@@ -63,13 +63,13 @@
 
 ### 3.3. Hōrai Horizonless Field
 
-Файл: [horai-horizon.svg](../assets/illustrations/horai-horizon.svg).
+Файл: [horai-horizon.svg](../assets/illustrations/kungen-horizon-field.svg).
 
 Это главный редакционный пейзаж бренда: небо и вода визуально сближаются и не разделяются прямой линией. Внутри допускается едва заметный дальний архитектурный силуэт, серебристые точки и один преломлённый световой сегмент.
 
 ### 3.4. Hōrai Series Mark
 
-Файл: [horai-series-mark.svg](../assets/identity/horai-series-mark.svg).
+Файл: [horai-series-mark.svg](../assets/identity/kungen-series-mark.svg).
 
 Вторичный знак серии. Он не заменяет главный Kungen Mark и не используется для идентификации ранга или отдельной школы.
 
