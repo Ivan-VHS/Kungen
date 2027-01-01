@@ -1,11 +1,12 @@
 {
   "schema_version": 1,
-  "task_id": "2027-01-01-hyr-reaper-runtime-expansion-v2",
+  "task_id": "2027-01-01-potreby-voicebank-workstream",
   "repository": "Ivan-VHS/Kungen",
-  "contribution": "Create a safeguarded instructor-led learning module about fixed simulation ticks, animation timing and frame observation, separate from game combat state, automated ranking and student pressure.",
+  "contribution": "Add a safeguarded voice-cue clarity and accessibility review guide for fighting-game training contexts, including non-shaming language, intelligibility, fatigue, localization and mute-control review.",
   "deliverables": [
-    "docs/HYR_RUNTIME_V2_FRAME_TIMING_LESSON.md"
+    "docs/teaching/VOICE_CUE_CLARITY_AND_ACCESSIBILITY.md",
+    "docs/teaching/VOICE_CUE_REVIEW_CHECKLIST.v1.json"
   ],
-  "evidence": "GitHub commit dc81abb202e4e99b7ae876a79cf4269134417a4b55f6d3c5b870c37fbbd284bb adds the timing lesson. It requires no software installation and does not alter the school curriculum's safeguarding boundary.",
+  "evidence": "Branch feature/potreby-voicebank-support-2027-01-01 adds the instructor-facing cue review guide and checklist rubric. It does not alter the karate curriculum or represent game cues as real-world instruction.",
   "status": "implemented"
 }
