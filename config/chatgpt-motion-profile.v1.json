@@ -1,0 +1,53 @@
+{
+  "schema": "ivhs.chatgpt-motion-profile.v1",
+  "profile_version": "1.0.0",
+  "repository": "Ivan-VHS/Kungen",
+  "product_role": "karate_curriculum_instructional_motion",
+  "purpose": "Create careful educational motion graphics for Kungen's Shotokan-based curriculum, lesson plans, kata references and safe practice principles.",
+  "handoff": {
+    "generation_surface": "ChatGPT user interface",
+    "invocation": "manual_copy_paste_and_manual_download",
+    "direct_chatgpt_api_assumed": false,
+    "credentials": "none stored in repository"
+  },
+  "motion_outputs": {
+    "gif": "single stance, footwork or lesson-step loops (4–8 seconds)",
+    "video": "curriculum and supervised drill explainers (15–60 seconds)"
+  },
+  "visual_direction": {
+    "style": "clean instructional silhouettes, restrained dojo visuals, clear footwork paths, controlled movement phases",
+    "palette": [
+      "ink black",
+      "warm white",
+      "muted red",
+      "wood tones"
+    ],
+    "continuity_invariants": [
+      "Use only techniques, terminology and curriculum progressions documented in the handbook.",
+      "Keep movement controlled, age-appropriate and suitable for supervised instruction.",
+      "Show warm-up, spacing, safe flooring, instructor supervision and protective practice context where relevant.",
+      "Do not present the independently authored handbook as an ancient lineage or claim unverified accreditation."
+    ],
+    "exclusions": [
+      "unverified kata details",
+      "unsafe sparring",
+      "graphic impact",
+      "weapon instruction",
+      "glorified violence",
+      "unsupported lineage/accreditation claims",
+      "misleading rank claims"
+    ]
+  },
+  "quality_gates": [
+    "current_source_reference",
+    "truthful_product_or_instructional_state",
+    "consistent_identity_and_layout",
+    "temporal_coherence",
+    "legible_labels_and_action",
+    "safety_and_provenance_review"
+  ],
+  "integration": {
+    "prompt_pack": "prompts/CHATGPT_GIF_VIDEO_PROMPTS.md",
+    "workflow": "docs/CHATGPT_GIF_VIDEO_WORKFLOW.md"
+  }
+}
