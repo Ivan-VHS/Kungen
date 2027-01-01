@@ -281,3 +281,22 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* KUNGEN / Quiet Prism — restrained violet navigation and flat facets. */
+:root {
+ --page:#111116;--page-raised:#191820;--surface:#1D1B24;--surface-raised:#282430;
+ --surface-active:#332D40;--ink:#F6F5F2;--ink-soft:#D8D7DE;--muted:#C0BEC8;--dim:#A6A5AE;
+ --line:#51485D;--line-strong:#70627F;--yellow:#8D74B8;--yellow-hover:#A993D7;
+ --yellow-soft:rgba(141,116,184,.12);--success:#79AEB2;--warning:#B78A4A;--danger:#BA6F78;
+ --ui:"Inter Tight",Inter,"Segoe UI",Arial,sans-serif;
+ --mono:"Cascadia Mono","JetBrains Mono",Consolas,monospace;
+}
+body{background:radial-gradient(ellipse at 80% 0%,rgba(141,116,184,.09),transparent 34rem),#111116}
+.bar{background:rgba(17,17,22,.94);border-bottom-color:var(--line);backdrop-filter:blur(10px)}
+.hero::before{background:radial-gradient(ellipse at 72% 10%,rgba(141,116,184,.08),transparent 56%)}
+.buttons a,.button{min-height:44px;border-radius:4px}
+.primary{background:#3A2454;color:#F6F5F2}
+.primary:hover{background:#4B3268}
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:2px solid #A993D7;outline-offset:3px}
+.card,.snapshot,aside{border-color:var(--line);box-shadow:0 8px 24px rgba(17,17,22,.24)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
