@@ -1,0 +1,53 @@
+{
+  "schema": "reaper.ecosystem.integration.v1",
+  "version": "1.0.0",
+  "updated_at": "2026-12-30",
+  "toolchain": {
+    "repository": "Ivan-VHS/Reaper",
+    "pinned_commit": "feb5293fcedcd3c987ce2ec32b7ffb8259902f6e",
+    "source_extension": ".rpr",
+    "flow_operator": "::",
+    "minimum_python": "3.10",
+    "install": "cd ecosystem/Reaper && python -m pip install --no-deps -e .",
+    "check": "cd ecosystem/Reaper && python -m reaper --check tests/repository_fabric_v1.rpr",
+    "conformance": "cd ecosystem/Reaper && python -m reaper tests/repository_fabric_v1.rpr",
+    "checkout_mode": "separate-pinned-checkout",
+    "path": "ecosystem/Reaper"
+  },
+  "integration_model": "canonical-reaper-source-with-versioned-domain-adapters",
+  "project": {
+    "id": "kungen",
+    "role": "Okinawan New-School Shotokan methodology, curriculum and digital handbook",
+    "namespaces": [
+      "std.knowledge",
+      "std.learning",
+      "std.reference"
+    ],
+    "adapter_state": "contract-only",
+    "native_boundaries": [
+      "Markdown curriculum and source-attributed editorial records",
+      "native offline Tk/ttk reader and documentation site"
+    ],
+    "reaper_targets": [
+      "typed curriculum, lesson, technique and knowledge records",
+      "curriculum navigation and search-index generation",
+      "assessment and editorial validation plans"
+    ],
+    "constraints": [
+      "preserve source citations, provenance and school-specific attribution",
+      "distinguish historical sources from authorial synthesis",
+      "do not imply external federation recognition or formal accreditation",
+      "preserve Markdown and proofs as content; do not invent executable combat runtime"
+    ]
+  },
+  "migration": {
+    "target": "repository-owned executable reader/workflow, validators, index generators and automation authored in Reaper .rpr",
+    "method": "vertical slices with golden curriculum records, attribution checks, navigation parity and safe local-reader tests",
+    "legacy_retirement": "blocked until all evidence gates pass",
+    "third_party": "retain third-party code and licenses; do not copy or rewrite it"
+  },
+  "effects": {
+    "default": "pure",
+    "filesystem": "explicit local filesystem capability for reader/search operations"
+  }
+}
