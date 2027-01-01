@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "task_id": "2027-01-01-hyr-zig-native-profile",
+  "task_id": "2027-01-01-hyr-replay-zig-foundation",
   "repository": "Ivan-VHS/Kungen",
-  "contribution": "Add an instructor-led timing-literacy module based on integer frame observations, uncertainty and safeguarding; no software toolchain is imposed on students.",
+  "contribution": "Add an instructor-led learning module on numbered frame timelines, replay reconstruction, checkpoints and the difference between accidental-corruption checks and trusted identity.",
   "deliverables": [
-    "docs/HYR_FRAME_TIMING_OBSERVATION_MODULE_V1.md"
+    "docs/curriculum/HYR_REPLAY_FRAME_DETERMINISM_MODULE_V1.md"
   ],
-  "evidence": "GitHub commit 516a604e9b2b5b4d78976e283651dc5c230aeda3edbc1cdc00e39623149e05d5 adds docs/HYR_FRAME_TIMING_OBSERVATION_MODULE_V1.md on the repository default branch. The local portfolio contribution is recorded; cross-repository Zig CI and final package verification remain pending.",
+  "evidence": "Artifact commit 8f05cf833c75417b8037fb45b5f7cde46056b21ac97ba42207e70be3975881a3 adds docs/curriculum/HYR_REPLAY_FRAME_DETERMINISM_MODULE_V1.md on feat/hyr-replay-foundation-2027-01-01. This repository-specific contribution is implemented; repository-specific validation and the Reaper portfolio gate remain pending.",
   "status": "implemented"
 }
