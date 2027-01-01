@@ -1,59 +1,57 @@
 # Kungen — Sovereign Roadmap 2027.1
 
-**Срез единого портфельного плана.** Самостоятельной дорожной картой этот файл не является.  
-**Канонический источник:** [Ivan-VHS/Reaper / SOVEREIGN-ROADMAP.md](https://github.com/Ivan-VHS/Reaper/blob/main/SOVEREIGN-ROADMAP.md)  
-**Машинный реестр:** [sovereign-roadmap.v1.json](https://github.com/Ivan-VHS/Reaper/blob/main/sovereign-roadmap.v1.json)  
-**Локальная привязка:** sovereign-roadmap.binding.v1.json  
-**Версия:** 2027.1 · **Репозиторий:** Ivan-VHS/Kungen
+**Локальный срез единого портфельного плана, не самостоятельная дорожная карта.**  
+Канонический источник: [Reaper / SOVEREIGN-ROADMAP.md](https://github.com/Ivan-VHS/Reaper/blob/main/SOVEREIGN-ROADMAP.md)  
+Машинный реестр: [sovereign-roadmap.v1.json](https://github.com/Ivan-VHS/Reaper/blob/main/sovereign-roadmap.v1.json)  
+Локальная привязка: [sovereign-roadmap.binding.v1.json](sovereign-roadmap.binding.v1.json)  
+Репозиторий: Ivan-VHS/Kungen · SHA источника `cb5c60fa3ab946dc2e64e5469577fb77295b810a`
 
-## Назначение и границы
+## Роль и ограничения
 
-**Роль:** Authored karate curriculum, handbook and safeguarding.  
-**Фокус:** Karate school identity, methodology, curriculum, teaching materials, practice safety and governance.
+**Authored karate curriculum, handbook and safeguarding**  
+Karate school identity, methodology, curriculum, teaching materials, practice safety and governance.
 
 - Identify authored methodology accurately; do not invent historical lineage claims.
 - Keep safety, safeguarding, supervision and consent operational.
 - Keep curriculum and external-recognition efforts as separate evidence tracks.
 - Use accessible and reviewed multilingual material.
 
-## Порядок портфеля
+## Общая очередность
 
-- **S0:** единая инвентаризация, владение, binding и консолидация документов.
-- **S1:** семантика и toolchain Reaper.
-- **S2:** типизированные межрепозиторные контракты и безопасная автоматизация.
-- **S3:** нативная система, hardware и evidence.
-- **S4:** исследовательские и производственные workbenches.
-- **S5:** игровой движок и игра-клиент.
-- **S6:** релизы, совместимость и независимая проверка.
+S0 инвентаризация → S1 Reaper semantics/toolchain → S2 безопасная автоматизация → S3 OS/hardware → S4 research/workbenches → S5 engine/game → S6 release/independent verification.
 
-Локальный список ниже показывает только задачи-владельцы этого репозитория. Зависимости и статусы синхронизируются с каноническим JSON. Нельзя переупорядочивать задачи локально или считать зависимость выполненной без receipt.
-
-## Задачи репозитория
+## Задачи владельца
 
 ### KUNG-001 — Ratify authored methodology, terminology and source provenance
-**Фаза:** S4 · **Статус:** planned  
+**Фаза:** S4 · **Статус:** planned · **Риск:** medium  
 **Зависимости:** нет  
 **Приёмка:** clear distinction between authored material and historical claims
 
 ### KUNG-002 — Build traceable curriculum, lesson and assessment progression
-**Фаза:** S4 · **Статус:** planned  
+**Фаза:** S4 · **Статус:** planned · **Риск:** medium  
 **Зависимости:** KUNG-001  
 **Приёмка:** technique, objectives, prerequisites and instructor guidance linked
 
 ### KUNG-003 — Enforce safeguarding, supervision and training safety procedures
-**Фаза:** S4 · **Статус:** planned  
+**Фаза:** S4 · **Статус:** planned · **Риск:** medium  
 **Зависимости:** KUNG-002  
 **Приёмка:** risk review, consent, supervision and incident response checks
 
 ### KUNG-004 — Publish multilingual, accessible handbook and review evidence
-**Фаза:** S6 · **Статус:** planned  
+**Фаза:** S6 · **Статус:** planned · **Риск:** medium  
 **Зависимости:** KUNG-001, KUNG-002, KUNG-003  
 **Приёмка:** translation parity, link validation and versioned approvals
 
-## Критерий завершения
+### KUNG-005 — Formalize the legal and federation boundary for Kungen as an authored karate school
+**Фаза:** S4 · **Статус:** planned · **Риск:** high  
+**Зависимости:** KUNG-001, KUNG-002, KUNG-003  
+**Приёмка:** the selected route A is documented; internal belts/certificates/instructor qualifications are distinguished from state ranks, official judging categories and federation authority; written Ukrainian sports-law review and actual federation relationship evidence are recorded before official competition claims
 
-Статус **verified** допустим только при наличии результата реализации на точном commit, свежих успешных обязательных checks и artifact/test evidence с SHA-256. Отсутствующие или устаревшие данные не являются PASS.
+### KUNG-006 — Maintain a contingency dossier for independent sports recognition without claiming recognition
+**Фаза:** S6 · **Статус:** planned · **Риск:** high  
+**Зависимости:** KUNG-005, KUNG-004  
+**Приёмка:** route B remains reserve-only; if re-evaluated, a fresh independent legal and sports review, documented separate competition discipline, safety assessment, organizational evidence and explicit strategic approval are required; no state recognition claim appears without an actual government registry record
 
-## Исполнение
+## Правило завершения
 
-Reaper формирует порядок и проверяет условия. Реализация производится в этом репозитории его нативными инструментами и языками. До прохождения S2 удалённое автономное изменение репозитория запрещено; локальные изменения — только на чистой topic branch с явным подтверждением, ограниченными путями и восстановлением.
+Статус verified требует реализации на точном commit, свежих успешных обязательных checks и artifact/test evidence с SHA-256. Пропуск, неизвестность или устаревшее подтверждение блокируют продвижение. Менять приоритеты, зависимости и объём можно только в каноническом реестре Reaper.
