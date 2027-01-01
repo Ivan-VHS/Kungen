@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "task_id": "2027-01-01-hyr-reaper-runtime-expansion-v2",
+  "repository": "Ivan-VHS/Kungen",
+  "contribution": "Create a safeguarded instructor-led learning module about fixed simulation ticks, animation timing and frame observation, separate from game combat state, automated ranking and student pressure.",
+  "deliverables": [
+    "docs/HYR_RUNTIME_V2_FRAME_TIMING_LESSON.md"
+  ],
+  "evidence": "GitHub commit dc81abb202e4e99b7ae876a79cf4269134417a4b55f6d3c5b870c37fbbd284bb adds the timing lesson. It requires no software installation and does not alter the school curriculum's safeguarding boundary.",
+  "status": "implemented"
+}

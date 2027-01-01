@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "schema_uri": "https://raw.githubusercontent.com/Ivan-VHS/Reaper/main/schemas/application-modules.v1.schema.json",
+  "product": {
+    "id": "kungen",
+    "name": "Kungen",
+    "kind": "handbook",
+    "user_visible_surfaces": [
+      "Kungen karate school, curriculum and methodology handbook"
+    ],
+    "canonical_entry_points": [
+      "Offline reader application",
+      "Canonical Markdown handbook"
+    ],
+    "non_goals": [
+      "Splitting one coherent product into separately installed micro-apps.",
+      "Dropping supported capabilities or changing domain authority during internal consolidation."
+    ]
+  },
+  "modules": [
+    {
+      "id": "school-charter",
+      "name": "School Charter & Governance",
+      "responsibility": "Own authored school identity, principles, terminology, governance and document authority.",
+      "owns": [
+        "school charter",
+        "governance policies",
+        "terminology"
+      ],
+      "public_contracts": [
+        "handbook governance contract"
+      ],
+      "implementation_roots": [
+        "docs",
+        "config"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "technical-curriculum",
+      "name": "Technical Curriculum",
+      "responsibility": "Own kihon, combinations, kata, bunkai and training-stage progression as structured canonical content.",
+      "owns": [
+        "curriculum stages",
+        "technical syllabus"
+      ],
+      "public_contracts": [
+        "curriculum content model"
+      ],
+      "implementation_roots": [
+        "docs"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "partner-practice",
+      "name": "Partner Practice & Drills",
+      "responsibility": "Own kumite, distance, timing, movement, adaptive drills and partner-practice guidance.",
+      "owns": [
+        "drill catalog",
+        "practice progressions"
+      ],
+      "public_contracts": [
+        "practice module contract"
+      ],
+      "implementation_roots": [
+        "docs"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "teaching-system",
+      "name": "Teaching & Assessment",
+      "responsibility": "Own lesson plans, class formats, assessment rubrics, instructor development and home-practice guidance.",
+      "owns": [
+        "lesson plan",
+        "assessment rubric",
+        "instructor guidance"
+      ],
+      "public_contracts": [
+        "teaching content contract"
+      ],
+      "implementation_roots": [
+        "docs",
+        "config"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "safety-safeguarding",
+      "name": "Safety & Safeguarding",
+      "responsibility": "Own safety requirements, supervision, conduct, injury-risk guidance and participant-protection material.",
+      "owns": [
+        "safety rules",
+        "safeguarding guidance"
+      ],
+      "public_contracts": [
+        "safety policy contract"
+      ],
+      "implementation_roots": [
+        "docs",
+        "config",
+        "tests"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "offline-reader",
+      "name": "Offline Reader Application",
+      "responsibility": "Present the full handbook with navigation, search, bookmarks and reading history without becoming a second source of educational truth.",
+      "owns": [
+        "navigation",
+        "search index",
+        "bookmark state",
+        "reading position"
+      ],
+      "public_contracts": [
+        "reader state contract"
+      ],
+      "implementation_roots": [
+        "kungen_app.rpr",
+        "config",
+        "tests"
+      ],
+      "depends_on": []
+    }
+  ],
+  "canonical_records": {
+    "api_contracts": "Curriculum terminology, teaching methodology and safeguarding rules remain canonical in the authored Markdown handbook and referenced policy documents.",
+    "domain_data": "Curriculum stages, drills, kata/bunkai material, lesson plans, assessment rubrics and governance records remain content records with provenance.",
+    "settings": "Reader preferences, bookmarks and reading position remain separate from canonical educational content and are saved by stable document anchors.",
+    "project_history": "Handbook revisions, learner annotations, reading progress and curriculum history remain recoverable without editing the canonical source as a side effect.",
+    "provenance": "Authorship, source citations, review state, revision, terminology version and translation source remain attached to handbook materials."
+  },
+  "compatibility": {
+    "policy": "temporary_facade_until_migration_complete",
+    "aliases": [
+      {
+        "legacy_name": "config/.portfolio/task.json",
+        "canonical_target": ".portfolio/task.json",
+        "status": "active",
+        "removal_gate": "Retire only after local portfolio workflows and task tooling read the root .portfolio/task.json path and CI proves no remaining dependency on the config-prefixed record."
+      }
+    ],
+    "preserve_public_contracts": true
+  },
+  "migration": {
+    "current_phase": "inventory_and_target_mapping",
+    "phases": [
+      {
+        "id": "inventory_and_target_mapping",
+        "exit_criteria": [
+          "Every existing entry point, module, caller and source of truth is inventoried.",
+          "Canonical owners and data/settings/history locations are named without guessing legacy aliases."
+        ]
+      },
+      {
+        "id": "module_extraction",
+        "exit_criteria": [
+          "Each responsibility has one canonical module and versioned public contract.",
+          "Moved implementation preserves observable behavior and product boundaries."
+        ]
+      },
+      {
+        "id": "compatibility_routing",
+        "exit_criteria": [
+          "Known old entry points route to canonical modules through thin facades.",
+          "No compatibility facade maintains an independent implementation or state store."
+        ]
+      },
+      {
+        "id": "parity_verification",
+        "exit_criteria": [
+          "Normal, boundary, failure, persistence and recovery cases pass parity tests.",
+          "API/ABI, serialized data and user settings remain compatible or have reversible migrations."
+        ]
+      },
+      {
+        "id": "legacy_cleanup",
+        "exit_criteria": [
+          "All callers are migrated and the cleanup gate has recorded evidence.",
+          "Superseded implementations and aliases are removed without deleting user data or history."
+        ]
+      },
+      {
+        "id": "complete",
+        "exit_criteria": [
+          "All required modules are canonical, verified and documented.",
+          "No unverified legacy implementation or compatibility alias remains."
+        ]
+      }
+    ],
+    "cleanup_gate": [
+      "Repository-wide static and dynamic caller inventory finds no live references to the legacy implementation.",
+      "External consumers have migrated or completed a published deprecation window.",
+      "Parity and regression suites pass, including boundary, failure, restart and recovery cases.",
+      "Canonical APIs, ABI, data, settings, project files and historical records are validated after migration.",
+      "Rollback, backups and migration receipts are tested and identify exact source and destination revisions.",
+      "Build files, CI, packaging, examples and documentation no longer depend on the retired path."
+    ],
+    "destructive_cleanup_authorized": false
+  },
+  "invariants": [
+    "The user-facing product remains complete; consolidation does not remove supported workflows.",
+    "Each business or technical capability has one canonical module owner and one source of truth.",
+    "Public APIs, ABI, stable IDs and serialized formats remain compatible until a versioned migration completes.",
+    "User data, settings, project state and history are preserved and recoverable throughout migration.",
+    "Legacy aliases are thin temporary facades and never fork implementation or persisted state.",
+    "Physical cleanup is denied until caller, parity, persistence, rollback and release checks are evidenced."
+  ]
+}
