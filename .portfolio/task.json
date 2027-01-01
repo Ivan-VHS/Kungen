@@ -2,9 +2,10 @@
   "schema_version": 1,
   "task_id": "2027-01-01-hyr-zig-native-profile",
   "repository": "Ivan-VHS/Kungen",
-  "contribution": "Add an instructor-led timing-literacy module based on integer frame observations, uncertainty and safeguarding; no software toolchain is imposed on students.",
+  "contribution": "Provide a safe instructor-led movement and timing content handoff for HopeYouRise authoring tools, keeping educational lesson content separate from game combat state or automated fighting logic.",
   "deliverables": [
-    "docs/HYR_FRAME_TIMING_OBSERVATION_MODULE_V1.md"
+    "docs/HYR_FRAME_TIMING_OBSERVATION_MODULE_V1.md",
+    "docs/HYR_EDITOR_MOVEMENT_AUTHORING_MODULE_V1.md"
   ],
   "evidence": "GitHub commit 516a604e9b2b5b4d78976e283651dc5c230aeda3edbc1cdc00e39623149e05d5 adds docs/HYR_FRAME_TIMING_OBSERVATION_MODULE_V1.md on the repository default branch. The local portfolio contribution is recorded; cross-repository Zig CI and final package verification remain pending.",
   "status": "implemented"
