@@ -1,0 +1,45 @@
+{
+  "schema": "kungen.hyr-cinematic-visual-comfort-quiz.v1",
+  "title": "Cinematic Visual Comfort Review",
+  "questions": [
+    {
+      "id": "simulation-clock",
+      "prompt": "Which clock must remain authoritative when render quality changes?",
+      "choices": [
+        "Variable GPU frame time",
+        "Fixed simulation tick",
+        "Camera animation clock"
+      ],
+      "answer": "Fixed simulation tick"
+    },
+    {
+      "id": "motion-accessibility",
+      "prompt": "Which accessibility behavior is required for camera shake and motion blur?",
+      "choices": [
+        "Always enabled at cinematic strength",
+        "User-adjustable with reduced-motion options",
+        "Only disabled in low preset"
+      ],
+      "answer": "User-adjustable with reduced-motion options"
+    },
+    {
+      "id": "combat-readability",
+      "prompt": "What should happen when bloom or particles obscure a hit-confirm cue?",
+      "choices": [
+        "Keep the effect for spectacle",
+        "Raise the effect intensity",
+        "Reduce/clamp the effect and preserve the gameplay cue"
+      ],
+      "answer": "Reduce/clamp the effect and preserve the gameplay cue"
+    },
+    {
+      "id": "replay",
+      "prompt": "Does slow-motion replay alter authoritative combat state?",
+      "choices": [
+        "Yes",
+        "No; it changes presentation only"
+      ],
+      "answer": "No; it changes presentation only"
+    }
+  ]
+}
