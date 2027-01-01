@@ -1,5 +1,7 @@
 # Kungen — Product Completion Profile (2027)
 
+
+> **Portfolio baseline:** [Free Toolchain and Product Quality Standard — 2027](https://github.com/Ivan-VHS/Reaper/blob/docs/free-toolchain-standard-2027/docs/FREE_TOOLCHAIN_AND_PRODUCT_QUALITY_2027.md). The shared contract owns default free toolchains, release evidence and common security gates; this profile defines the product-specific implementation.
 **Product boundary:** Martial-arts school handbook, curriculum and offline reader. The handbook's reviewed Markdown and source/provenance records are authoritative; the Tk reader is a local, read-only presentation tool.
 
 ## Primary toolchain
