@@ -9,7 +9,7 @@
     "minimum_unnecessary_amplitude_without_losing_mechanics",
     "low_travel_is_contextual_not_a_forced_deep_stance",
     "short_diagonal_steps_change_position_without_twisting_a_fixed_knee",
-    "boxing_and_muay_thai_are_supporting_sources_not_replacements_for_the_core",
+    "karate_technical_content_is_the_only_active_style_input",
     "every_action_has_a_controlled_return_and_zanshin"
   ],
   "domains": [
@@ -104,15 +104,15 @@
       ]
     },
     {
-      "id": "KUN-UKM",
-      "key": "falling_and_throwing",
-      "name_ru": "Падения и бросковые основы",
+      "id": "KUN-SR",
+      "key": "karate_close_range_and_exit",
+      "name_ru": "Короткая дистанция и безопасный выход",
       "includes": [
-        "ukemi",
-        "nage-waza",
-        "kuzushi"
-      ],
-      "access": "instructor_only_mats"
+        "maai_boundary",
+        "taisabaki_exit",
+        "kamae_recovery",
+        "controlled_stop"
+      ]
     }
   ],
   "curriculum_layers": [
@@ -145,8 +145,8 @@
       "purpose": "footwork, line change and spatial position"
     },
     {
-      "id": "motaseta",
-      "purpose": "separate partner-contact and close-range boundary module"
+      "id": "karate_close_range",
+      "purpose": "karate-only distance management, protective position, safe disengagement and return to kamae"
     },
     {
       "id": "shinsa",
@@ -221,9 +221,9 @@
     },
     {
       "id": "SIG-06",
-      "name": "boxing and Muay Thai support grammar",
-      "description": "selected guard, short hand combinations, rhythm and kicking coordination may enrich Renkei without replacing the Shotokan backbone",
-      "status": "supporting_source_not_lineage_claim"
+      "name": "Kata-to-Kihon transfer",
+      "description": "Use selected kata passages to revisit established Kihon, verify movement quality and return to controlled Kamae; no imported discipline techniques.",
+      "status": "authorial_curriculum_method"
     }
   ]
 }

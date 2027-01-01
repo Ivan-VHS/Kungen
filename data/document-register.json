@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-30",
   "source_commit": "f644aaadb92ba14748eb1a03253d1ddf35e2cbdb855b78f9877a2a0a6892eebf",
-  "description": "Every tracked Markdown document in KUNGEN. The class identifies the document role; status describes its lifecycle. Active does not mean externally recognized or internally ratified.",
+  "description": "Canonical KUNGEN handbook sources and explicitly maintained archive records. The class identifies document role; status describes lifecycle. Active does not mean externally recognized or internally ratified.",
   "status_semantics": {
     "active": "Current working source or reference in the repository; does not imply ratification.",
     "draft": "Proposal or normative project awaiting applicable review and approval.",
@@ -52,6 +52,13 @@
       "classification": "canonical",
       "status": "active",
       "owner": "docs/curriculum/annual-program.md"
+    },
+    {
+      "path": "docs/curriculum/karate-core-syllabus.md",
+      "area": "docs/curriculum",
+      "classification": "canonical",
+      "status": "active",
+      "owner": "docs/curriculum/karate-core-syllabus.md"
     },
     {
       "path": "docs/curriculum/kungen-18-week-cycle.md",
@@ -168,9 +175,9 @@
     {
       "path": "docs/method/adaptive-taijutsu.md",
       "area": "docs/method",
-      "classification": "supporting",
-      "status": "active",
-      "owner": "docs/method/core-methodology.md"
+      "classification": "archive",
+      "status": "archive",
+      "owner": "docs/method/kungen-karate-style-standard.md"
     },
     {
       "path": "docs/method/architecture.md",
@@ -215,6 +222,13 @@
       "owner": "docs/method/five-boundary-conditions.md"
     },
     {
+      "path": "docs/method/karate-movement-and-maai.md",
+      "area": "docs/method",
+      "classification": "canonical",
+      "status": "active",
+      "owner": "docs/method/karate-movement-and-maai.md"
+    },
+    {
       "path": "docs/method/kata-and-bunkai.md",
       "area": "docs/method",
       "classification": "canonical",
@@ -250,6 +264,13 @@
       "owner": "docs/method/kungen-18-principles.md"
     },
     {
+      "path": "docs/method/kungen-karate-style-standard.md",
+      "area": "docs/method",
+      "classification": "canonical",
+      "status": "active",
+      "owner": "docs/method/kungen-karate-style-standard.md"
+    },
+    {
       "path": "docs/method/kuse.md",
       "area": "docs/method",
       "classification": "canonical",
@@ -266,9 +287,9 @@
     {
       "path": "docs/method/motaseta.md",
       "area": "docs/method",
-      "classification": "canonical",
-      "status": "active",
-      "owner": "docs/method/motaseta.md"
+      "classification": "archive",
+      "status": "archive",
+      "owner": "docs/method/kungen-karate-style-standard.md"
     },
     {
       "path": "docs/method/nine-functional-profiles.md",
@@ -297,6 +318,13 @@
       "classification": "canonical",
       "status": "active",
       "owner": "docs/method/resolve-control.md"
+    },
+    {
+      "path": "docs/method/selective-combat-synthesis.md",
+      "area": "docs/method",
+      "classification": "archive",
+      "status": "archive",
+      "owner": "docs/method/kungen-karate-style-standard.md"
     },
     {
       "path": "docs/method/shoreline-and-conifer.md",
@@ -444,6 +472,13 @@
       "classification": "canonical",
       "status": "active",
       "owner": "docs/reference/sources.md"
+    },
+    {
+      "path": "docs/research/comparative-martial-arts-150.md",
+      "area": "docs/research",
+      "classification": "archive",
+      "status": "archive",
+      "owner": "docs/method/kungen-karate-style-standard.md"
     },
     {
       "path": "docs/rules/competition-framework.md",

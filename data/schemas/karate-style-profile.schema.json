@@ -1,0 +1,238 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Ivan-VHS/Kungen/blob/main/data/schemas/karate-style-profile.schema.json",
+  "title": "KUNGEN Karate Style Profile",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "name",
+    "status",
+    "style_domain",
+    "description",
+    "historical_context",
+    "technical_basis",
+    "active_scope",
+    "comparative_research",
+    "practice",
+    "excluded_from_active_curriculum",
+    "claims",
+    "evidence_policy"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "id": {
+      "const": "kungen-karate-style"
+    },
+    "name": {
+      "const": "KUNGEN"
+    },
+    "status": {
+      "const": "independent_authored_karate_school"
+    },
+    "style_domain": {
+      "const": "karate"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "historical_context": {
+      "type": "object",
+      "required": [
+        "region",
+        "role",
+        "lineage_claimed",
+        "notes"
+      ],
+      "properties": {
+        "region": {
+          "type": "string"
+        },
+        "role": {
+          "const": "historical_and_cultural_context_only"
+        },
+        "lineage_claimed": {
+          "const": false
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "technical_basis": {
+      "type": "object",
+      "required": [
+        "style",
+        "role",
+        "federation_affiliation_claimed"
+      ],
+      "properties": {
+        "style": {
+          "const": "Shotokan"
+        },
+        "role": {
+          "const": "primary_technical_and_pedagogical_reference"
+        },
+        "federation_affiliation_claimed": {
+          "const": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "active_scope": {
+      "type": "object",
+      "required": [
+        "policy",
+        "curriculum",
+        "taxonomy_domains",
+        "authorial_methods"
+      ],
+      "properties": {
+        "policy": {
+          "const": "karate_only"
+        },
+        "curriculum": {
+          "type": "array",
+          "const": [
+            "kihon",
+            "kata",
+            "bunkai",
+            "renkei",
+            "maai",
+            "taisabaki",
+            "kumite",
+            "shinsa"
+          ]
+        },
+        "taxonomy_domains": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "authorial_methods": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "comparative_research": {
+      "type": "object",
+      "required": [
+        "policy",
+        "may_supply_active_techniques",
+        "may_supply_curriculum_requirements",
+        "archive_path"
+      ],
+      "properties": {
+        "policy": {
+          "const": "archive_only"
+        },
+        "may_supply_active_techniques": {
+          "const": false
+        },
+        "may_supply_curriculum_requirements": {
+          "const": false
+        },
+        "archive_path": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "practice": {
+      "type": "object",
+      "required": [
+        "home",
+        "pads",
+        "kumite",
+        "stop_signal"
+      ],
+      "properties": {
+        "home": {
+          "const": "non_contact_only"
+        },
+        "pads": {
+          "type": "string"
+        },
+        "kumite": {
+          "type": "string"
+        },
+        "stop_signal": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "excluded_from_active_curriculum": {
+      "type": "array",
+      "uniqueItems": true,
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "claims": {
+      "type": "object",
+      "required": [
+        "ancient_lineage",
+        "continuous_lineage",
+        "jka_affiliation",
+        "external_federation_recognition",
+        "instructor_accreditation"
+      ],
+      "properties": {
+        "ancient_lineage": {
+          "const": false
+        },
+        "continuous_lineage": {
+          "const": false
+        },
+        "jka_affiliation": {
+          "const": false
+        },
+        "external_federation_recognition": {
+          "const": false
+        },
+        "instructor_accreditation": {
+          "const": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "evidence_policy": {
+      "type": "object",
+      "required": [
+        "historical_claims",
+        "traditional_terminology",
+        "authorial_methods",
+        "technical_candidates"
+      ],
+      "properties": {
+        "historical_claims": {
+          "type": "string"
+        },
+        "traditional_terminology": {
+          "type": "string"
+        },
+        "authorial_methods": {
+          "type": "string"
+        },
+        "technical_candidates": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

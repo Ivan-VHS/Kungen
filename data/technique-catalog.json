@@ -2,7 +2,7 @@
   "schema_version": 1,
   "system": "Kungen",
   "status": "draft-catalog",
-  "editorial_note": "Все записи — кандидаты номенклатуры. Новые 148 элементов Low Transition Study представляют авторские бесконтактные учебные вариации видимых мотивов эскиза, а не 148 подтверждённых исторических боевых техник. Требуется очная преподавательская проверка названий, формы и допуска.",
+  "editorial_note": "Karate-only candidate catalogue. The retained KUN-MO identifiers now denote karate balance, kamae recovery and maai exit studies; historical IDs stay stable.",
   "principles": [
     "individual_technique_before_combination",
     "broad_technique_catalogue",
@@ -246,33 +246,33 @@
     },
     {
       "id": "KUN-MO-001",
-      "category": "grappling-principle",
-      "name_ru": "Нарушение равновесия",
-      "term": "kuzushi",
-      "practice": "instructor_only",
+      "category": "distance",
+      "name_ru": "Контроль равновесия в стойке",
+      "term": "stance-balance-control",
+      "practice": "solo_safe_low_amplitude",
       "status": "candidate",
-      "language_status": "requires_lineage_review",
-      "note": "Только на матах и под контролем."
+      "language_status": "kungen_authored_term",
+      "note": "Авторское упражнение карате на устойчивость в dachi и управляемое распределение веса; не включает нарушение равновесия партнёра."
     },
     {
       "id": "KUN-MO-002",
-      "category": "falling",
-      "name_ru": "Безопасное падение",
-      "term": "ukemi",
-      "practice": "instructor_only",
+      "category": "movement",
+      "name_ru": "Восстановление kamae после смещения",
+      "term": "kamae-recovery",
+      "practice": "solo_safe_low_amplitude",
       "status": "candidate",
-      "language_status": "requires_lineage_review",
-      "note": "Не осваивать на бытовом покрытии."
+      "language_status": "kungen_authored_term",
+      "note": "Бесконтактное перемещение карате с возвращением в устойчивое положение; выполнять на ровной безопасной поверхности."
     },
     {
       "id": "KUN-MO-003",
-      "category": "throw-category",
-      "name_ru": "Бросковые техники",
-      "term": "nage-waza",
-      "practice": "instructor_only",
+      "category": "movement",
+      "name_ru": "Выход с короткой дистанции",
+      "term": "maai-exit",
+      "practice": "solo_non_contact_after_instruction",
       "status": "candidate",
-      "language_status": "requires_lineage_review",
-      "note": "Категория для методического описания; не домашнее упражнение."
+      "language_status": "kungen_authored_term",
+      "note": "Короткий шаг, восстановление дистанции и kamae; без захватов, подсечек, бросков или падений."
     },
     {
       "id": "KUN-MV-004",
