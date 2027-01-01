@@ -1,18 +1,10 @@
 <!-- Kungen README · English · top-tier repository identity v1 -->
+<!-- Kungen / editorial README identity 2027 -->
 <div align="center">
-<img src="docs/visual-atlas/assets/kungen-hero.svg" alt="Kungen karate school visual identity" width="100%" />
-<img src="docs/assets/editorial/kungen-brandboard-v3.svg" alt="Kungen visual identity and editorial brand board" width="49%" />
-<img src="docs/assets/editorial/kungen-three-movement-profiles.svg" alt="Kungen three movement profiles" width="49%" />
-
-# Kungen — Karate School, Curriculum & Methodology Handbook
-
-**An independently authored Shotokan-based handbook for practice, teaching, safety and governance.**
-
-[English](README.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [简体中文](README.zh-CN.md)
-
-<img src="https://img.shields.io/badge/Discipline-Karate-171717?style=for-the-badge" alt="Karate handbook" />
-<img src="https://img.shields.io/badge/Foundation-Okinawan%20Shotokan-d4af37?style=for-the-badge" alt="Shotokan foundation" />
-<img src="https://img.shields.io/badge/Reader-Reaper%20%28.rpr%29-171717?style=for-the-badge" alt="Reaper offline reader" />
+<img src="docs/brand/readme-cover-2027.svg" alt="Kungen editorial identity cover" width="100%" />
+<h1>Kungen — Karate School, Curriculum &amp; Methodology Handbook</h1>
+<p><strong>An independently authored Shotokan-based handbook for practice, teaching, safety and governance.</strong></p>
+<p><a href="README.md">English</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.zh-CN.md">简体中文</a></p>
 </div>
 
 ## Overview
@@ -68,3 +60,11 @@ Contributions should preserve provenance and distinguish documented material fro
 ---
 
 <sub>Maintained by [Ivan-VHS](https://github.com/Ivan-VHS). The handbook describes an independently authored methodology and does not imply unverified lineage or accreditation.</sub>
+
+## Visual identity and evidence
+
+The cover is an editorial identity asset, not a photograph of a class or a live lesson. Curriculum diagrams, movement profiles and brand boards are explanatory material. Any training photograph or video still must have documented permission, context and date; it must not imply certification, lineage or affiliation that the handbook does not establish. Safety guidance and qualified supervision remain more important than visual presentation.
+
+---
+
+> 以礼立身，以恒精进。
