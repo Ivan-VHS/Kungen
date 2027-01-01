@@ -1,0 +1,36 @@
+# Rift Warden timing lesson — Reaper practice contract
+# This source grades timing tuples; it does not read a controller or modify a game.
+
+export craft rift_lesson_parry_class(delta_ms) {
+    when kind(delta_ms) != "number" or delta_ms % 1 != 0 or delta_ms < 0 { yield "invalid" }
+    when delta_ms <= 110 { yield "perfect" }
+    when delta_ms <= 240 { yield "normal" }
+    when delta_ms <= 360 { yield "late" }
+    yield "miss"
+}
+
+export craft rift_lesson_answer_valid(question_id, answer) {
+    when kind(question_id) != "text" or kind(answer) != "text" { yield false }
+    when question_id == "perfect-upper-bound" { yield answer == "110" }
+    when question_id == "normal-lower-bound" { yield answer == "111" }
+    when question_id == "late-upper-bound" { yield answer == "360" }
+    when question_id == "aperture-width" { yield answer == "20" }
+    when question_id == "boss-attack-interval" { yield answer == "45" }
+    yield false
+}
+
+export craft rift_lesson_score(answers) {
+    when kind(answers) != "list" or size(answers) != 5 { yield [] }
+    make ids := [
+        "perfect-upper-bound", "normal-lower-bound", "late-upper-bound",
+        "aperture-width", "boss-attack-interval"
+    ]
+    vary score := 0
+    vary index := 0
+    each answer in answers {
+        when not rift_lesson_answer_valid(ids[index], answer) { yield [] }
+        change score := score + 1
+        change index := index + 1
+    }
+    yield [score, 5]
+}
