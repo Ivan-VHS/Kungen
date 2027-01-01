@@ -34,8 +34,7 @@ Kungen 将学校身份、方法论、课程体系和运营指南整合为一个�
 Kungen 提供原生 Tk/ttk 阅读器。在仓库根目录运行：
 
 ```bash
-python -m pip install -r requirements.txt
-python kungen_app.py
+reaper kungen_app.rpr
 ```
 
 阅读器根据 mkdocs.yml 建立章节树，在本地 Markdown 资料中搜索，并将书签与最近阅读记录保存在用户本地配置目录。Markdown 是规范来源；阅读器为只读模式，不依赖浏览器或 WebView。
@@ -43,14 +42,13 @@ python kungen_app.py
 ## 构建文档网站
 
 ```bash
-python -m pip install -r requirements.txt
-mkdocs serve
+文档发布流程迁移至 Reaper；Markdown 仍是规范内容源。
 ```
 
 执行严格的生产构建：
 
 ```bash
-mkdocs build --strict
+reaper reaper/operations/publish_handbook.rpr
 ```
 
 ## 方法论与来源
