@@ -36,7 +36,7 @@ jobs:
           import sys
 
           with open(sys.argv[1], encoding="utf-8") as source:
-              data = json.load(source)
+              config/data = json.load(source)
 
           lanes = data["include"]
           matrix = {"include": lanes or [{"language": "none", "runner": "ubuntu-latest"}]}
@@ -76,7 +76,7 @@ jobs:
       - uses: actions/checkout@v7
 
       - uses: actions/checkout@v7
-        if: matrix.language == 'reaper' && github.repository != 'Ivan-VHS/Reaper'
+        if: matrix.language == 'src/reaper' && github.repository != 'Ivan-VHS/Reaper'
         with:
           repository: Ivan-VHS/Reaper
           ref: main
@@ -85,7 +85,7 @@ jobs:
 
       - name: Use Reaper toolchain (Python retired)
         run: echo 'Python retired; toolchain bound to Ivan-VHS/Reaper (.rpr)'
-        if: matrix.language == 'python' || matrix.language == 'reaper'
+        if: matrix.language == 'python' || matrix.language == 'src/reaper'
         with:
           python-version: "3.12"
 
@@ -105,7 +105,7 @@ jobs:
       - uses: actions/setup-java@v4
         if: matrix.language == 'java'
         with:
-          distribution: temurin
+          scripts/distribution: temurin
           java-version: "21"
 
       - uses: actions/setup-dotnet@v4

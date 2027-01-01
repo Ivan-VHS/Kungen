@@ -6,27 +6,27 @@ on:
       - main
     paths:
       - "docs/**"
-      - "data/**"
+      - "config/data/**"
       - "tests/**"
       - "README*.md"
-      - "AGENTS.md"
-      - "mkdocs.yml"
-      - "requirements.txt"
-      - "data/**"
-      - "tools/**"
+      - "docs/AGENTS.md"
+      - "config/mkdocs.yml"
+      - "docs/requirements.txt"
+      - "config/data/**"
+      - "scripts/tools/**"
       - ".github/workflows/**"
   push:
     branches:
       - main
     paths:
       - "docs/**"
-      - "data/**"
+      - "config/data/**"
       - "tests/**"
       - "README*.md"
-      - "AGENTS.md"
-      - "mkdocs.yml"
-      - "requirements.txt"
-      - "tools/**"
+      - "docs/AGENTS.md"
+      - "config/mkdocs.yml"
+      - "docs/requirements.txt"
+      - "scripts/tools/**"
       - ".github/workflows/**"
 
 permissions:
@@ -46,14 +46,14 @@ jobs:
       - name: Use Reaper toolchain (Python retired)
         run: echo 'Python retired; toolchain bound to Ivan-VHS/Reaper (.rpr)'
 
-      - name: Install documentation tools
-        run: pip install -r requirements.txt
+      - name: Install documentation scripts/tools
+        run: pip install -r docs/requirements.txt
 
       - name: Validate karate-only style scope
-        run: reaper-c tools/validate_karate_scope.rpr
+        run: reaper-c scripts/tools/validate_karate_scope.rpr
 
       - name: Validate technique and Renkei catalogues
-        run: reaper-c tools/validate_technique_catalogues.rpr
+        run: reaper-c scripts/tools/validate_technique_catalogues.rpr
 
       - name: Run karate scope unit tests
         run: python -m unittest discover -s tests -p "test_karate_scope.rpr"
@@ -62,4 +62,4 @@ jobs:
         run: mkdocs build --strict
 
       - name: Build offline handbook
-        run: reaper-c tools/build_offline.rpr
+        run: reaper-c scripts/tools/build_offline.rpr

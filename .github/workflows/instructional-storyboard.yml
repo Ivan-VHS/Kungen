@@ -4,12 +4,12 @@ on:
   push:
     branches: [main, "feat/**"]
     paths:
-      - "reaper/video/**"
+      - "src/reaper/video/**"
       - "tests/reaper_instructional_storyboard.rpr"
       - ".github/workflows/instructional-storyboard.yml"
   pull_request:
     paths:
-      - "reaper/video/**"
+      - "src/reaper/video/**"
       - "tests/reaper_instructional_storyboard.rpr"
       - ".github/workflows/instructional-storyboard.yml"
   workflow_dispatch:
@@ -44,14 +44,14 @@ jobs:
           PYTHONPATH: ${{ github.workspace }}/_deps/Reaper
         run: |
           set -euo pipefail
-          python -m reaper --check reaper/video/storyboard.rpr
-          python -m reaper --check tests/reaper_instructional_storyboard.rpr
-          python -m reaper tests/reaper_instructional_storyboard.rpr | tee storyboard-treewalk.txt
+          python -m src/reaper --check src/reaper/video/storyboard.rpr
+          python -m src/reaper --check tests/reaper_instructional_storyboard.rpr
+          python -m src/reaper tests/reaper_instructional_storyboard.rpr | tee storyboard-treewalk.txt
           grep -qx "KUNGEN_INSTRUCTIONAL_STORYBOARD_V1:PASS" storyboard-treewalk.txt
       - name: Execute the same contracts in bytecode VM
         env:
           PYTHONPATH: ${{ github.workspace }}/_deps/Reaper
         run: |
           set -euo pipefail
-          python -m reaper --engine vm tests/reaper_instructional_storyboard.rpr | tee storyboard-vm.txt
+          python -m src/reaper --engine vm tests/reaper_instructional_storyboard.rpr | tee storyboard-vm.txt
           grep -qx "KUNGEN_INSTRUCTIONAL_STORYBOARD_V1:PASS" storyboard-vm.txt
