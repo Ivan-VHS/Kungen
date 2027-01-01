@@ -1,0 +1,11 @@
+import "provider_adapter_v1.rpr" as adapter
+assert(adapter["provider_call"]("handbook.reader-admission", [true, true, true]) == "allow-offline-reader-workflow")
+assert(adapter["provider_call"]("learning.progress-record-decision", [true, false, false]) == "deny-learner-consent")
+assert(adapter["provider_call"]("unknown.operation", []) == ["ERR", "KUNGEN_PROVIDER_UNKNOWN_OPERATION"])
+# Every registered operation must be recognized and reject wrong arity before invoking project code.
+assert(adapter["provider_call"]("handbook.reader-admission", [null, null, null, null]) == ["ERR", "KUNGEN_PROVIDER_ARGUMENT_COUNT"])
+assert(adapter["provider_call"]("handbook.content-review-report", [null, null, null, null, null]) == ["ERR", "KUNGEN_PROVIDER_ARGUMENT_COUNT"])
+assert(adapter["provider_call"]("learning.drill-admission", [null, null]) == ["ERR", "KUNGEN_PROVIDER_ARGUMENT_COUNT"])
+assert(adapter["provider_call"]("learning.session-plan", [null, null]) == ["ERR", "KUNGEN_PROVIDER_ARGUMENT_COUNT"])
+assert(adapter["provider_call"]("learning.progress-record-decision", [null, null, null, null]) == ["ERR", "KUNGEN_PROVIDER_ARGUMENT_COUNT"])
+emit "Kungen Reaper provider adapter tests: PASS"
