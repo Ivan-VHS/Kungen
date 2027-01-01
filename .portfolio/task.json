@@ -1,11 +1,23 @@
 {
   "schema_version": 1,
-  "task_id": "2027-01-01-hyr-reaper-runtime-expansion-v2",
+  "task_id": "2027-01-01-duck-zero-na-portfolio-gate",
   "repository": "Ivan-VHS/Kungen",
-  "contribution": "Create a safeguarded instructor-led learning module about fixed simulation ticks, animation timing and frame observation, separate from game combat state, automated ranking and student pressure.",
+  "contribution": "Add an instructor-led curriculum provenance workshop that separates sourced facts, observations and interpretations, with consent, safeguarding and non-biometric review boundaries.",
   "deliverables": [
-    "docs/HYR_RUNTIME_V2_FRAME_TIMING_LESSON.md"
+    "training/PORTFOLIO_EVIDENCE_PROVENANCE_LESSON_V1.md"
   ],
-  "evidence": "GitHub commit dc81abb202e4e99b7ae876a79cf4269134417a4b55f6d3c5b870c37fbbd284bb adds the timing lesson. It requires no software installation and does not alter the school curriculum's safeguarding boundary.",
+  "evidence": "Artifact commit 58b092b79ffdb04a374a7373f7cacf4b8f8ccdc62a9920c327b13ec430a6a188 on feat/2027-01-01-duck-zero-na-portfolio-gate; GitHub content fetch plus four required-section assertions passed for provenance, safeguarding, revision-specific review and outcome-claim limits.",
+  "verification": {
+    "source_commit": "58b092b79ffdb04a374a7373f7cacf4b8f8ccdc62a9920c327b13ec430a6a188",
+    "branch": "feat/2027-01-01-duck-zero-na-portfolio-gate",
+    "checks": [
+      {
+        "name": "curriculum lesson structure and safeguarding assertions",
+        "command": "GitHub fetch_file + required-section content assertions",
+        "result": "passed"
+      }
+    ],
+    "portfolio_gate": "pending"
+  },
   "status": "implemented"
 }
