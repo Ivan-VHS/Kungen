@@ -1,0 +1,91 @@
+{
+  "schema": "reaper.repository-provider.v1",
+  "version": 1,
+  "repository": "Ivan-VHS/Kungen",
+  "repository_id": "kungen",
+  "owner_role": "curriculum-and-knowledge",
+  "authoritative_runtime": "Kungen authored curriculum corpus, MkDocs documentation site and editorial workflow",
+  "native_authority_boundary": "Kungen remains authoritative for karate methodology, source provenance, safety, safeguarding, assessment and publication. Reaper may search and compose plans but cannot invent or certify curriculum content.",
+  "provider_abi": {
+    "name": "ReaperRepositoryProviderV1",
+    "abi_version": 1,
+    "contract_version": 1
+  },
+  "dispatch": {
+    "register": "reaper_repository_provider_register_v1",
+    "call": "reaper_repository_call_v1",
+    "unregister": "reaper_repository_provider_unregister_v1"
+  },
+  "capabilities": [
+    "school-identity",
+    "karate-curriculum",
+    "kihon-and-kata-reference",
+    "bunkai-and-kumite",
+    "lesson-planning",
+    "assessment",
+    "instructor-development",
+    "safeguarding",
+    "editorial-governance"
+  ],
+  "operations": [
+    {
+      "id": "curriculum.search",
+      "required_effects": [
+        "state.read"
+      ],
+      "max_payload_bytes": 32768
+    },
+    {
+      "id": "curriculum.validate",
+      "required_effects": [
+        "state.read"
+      ],
+      "max_payload_bytes": 32768
+    },
+    {
+      "id": "training.progress.read",
+      "required_effects": [
+        "state.read"
+      ],
+      "max_payload_bytes": 16384
+    },
+    {
+      "id": "lesson.plan",
+      "required_effects": [
+        "state.write"
+      ],
+      "max_payload_bytes": 32768
+    },
+    {
+      "id": "assessment.build",
+      "required_effects": [
+        "state.write"
+      ],
+      "max_payload_bytes": 32768
+    },
+    {
+      "id": "safeguarding.check",
+      "required_effects": [
+        "state.read"
+      ],
+      "max_payload_bytes": 16384
+    },
+    {
+      "id": "curriculum.publish",
+      "required_effects": [
+        "state.write",
+        "publish"
+      ],
+      "max_payload_bytes": 32768
+    }
+  ],
+  "provider_state": "contract_only",
+  "runtime_registration": "not_registered",
+  "safety": {
+    "effects_are_allowlists_not_grants": true,
+    "explicit_grant_required": true,
+    "imported_source_is_never_auto_executed": true,
+    "provider_callback_is_trusted_native_code": true,
+    "owner_approval_required_for_mutation": true
+  }
+}
