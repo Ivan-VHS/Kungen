@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kungen.crown-four-micro-lesson.v1.schema",
+  "title": "Kungen CROWN FOUR micro-lesson",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "game_id",
+    "title",
+    "duration_minutes",
+    "learning_style",
+    "objectives",
+    "rules",
+    "stages",
+    "assessment",
+    "completion",
+    "privacy",
+    "audience"
+  ],
+  "properties": {
+    "schema": {
+      "const": "kungen.crown-four-micro-lesson.v1"
+    },
+    "game_id": {
+      "const": "crown-four"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "duration_minutes": {
+      "const": 3
+    },
+    "learning_style": {
+      "const": "observe-guided-practice-recall"
+    },
+    "objectives": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "rules": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "lesson",
+          "visual_hint"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "lesson": {
+            "type": "string"
+          },
+          "visual_hint": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "stages": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "duration_seconds",
+          "mode",
+          "task",
+          "success",
+          "feedback"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "duration_seconds": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "mode": {
+            "enum": [
+              "observe",
+              "guided-practice",
+              "independent-recall"
+            ]
+          },
+          "task": {
+            "type": "string"
+          },
+          "success": {
+            "type": "string"
+          },
+          "feedback": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "assessment": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "question",
+          "answers",
+          "correct_index"
+        ],
+        "properties": {
+          "question": {
+            "type": "string"
+          },
+          "answers": {
+            "type": "array",
+            "minItems": 2
+          },
+          "correct_index": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "completion": {
+      "type": "object"
+    },
+    "privacy": {
+      "type": "object"
+    },
+    "audience": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}
