@@ -1,0 +1,13 @@
+import "../curriculum/reaper/rift_warden_timing.rpr" as lesson
+
+assert(lesson["rift_lesson_parry_class"](110) == "perfect", "110 ms is perfect")
+assert(lesson["rift_lesson_parry_class"](111) == "normal", "111 ms is normal")
+assert(lesson["rift_lesson_parry_class"](240) == "normal", "240 ms is normal")
+assert(lesson["rift_lesson_parry_class"](241) == "late", "241 ms is late")
+assert(lesson["rift_lesson_parry_class"](360) == "late", "360 ms is late")
+assert(lesson["rift_lesson_parry_class"](361) == "miss", "361 ms misses")
+make answers := ["110", "111", "360", "20", "45"]
+assert(lesson["rift_lesson_score"](answers) == [5, 5], "complete timing quiz scores five")
+assert(lesson["rift_lesson_score"](["110", "111", "999", "20", "45"]) == [],
+    "invalid quiz response is rejected")
+emit "RIFT_WARDEN_KUNGEN_TIMING_LESSON:PASS"
