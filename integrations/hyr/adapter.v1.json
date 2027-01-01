@@ -1,0 +1,41 @@
+{
+  "schema": "hope-you-rise.ecosystem-adapter.v1",
+  "version": 1,
+  "product": "HopeYouRise",
+  "repository": "Ivan-VHS/Kungen",
+  "role": "training-practice-scenario-and-session-data",
+  "status": "contract-only",
+  "capabilities": [
+    "structured-practice-scenarios",
+    "timing-and-distance-observation",
+    "session-load-governance",
+    "coach-feedback-metadata"
+  ],
+  "consumes": [
+    "Training objective and participant consent",
+    "Bounded exercise schedule",
+    "Non-sensitive aggregate session observations"
+  ],
+  "produces": [
+    "Practice scenario descriptors",
+    "Repeatable timing and distance fixtures",
+    "Session review records"
+  ],
+  "authority_boundary": {
+    "world_authority": "none",
+    "can_mutate_hyr_world": false,
+    "can_execute_model_output": false,
+    "device_access": "none",
+    "network_access": false
+  },
+  "implementation": [
+    "training/experience_v1.rpr",
+    "training/neural_learning_advisor_v1.rpr",
+    "reaper-ops/training_load_governor.rpr",
+    "docs/method/maai-and-initiative.md"
+  ],
+  "verification": [
+    "Run Kungen training experience and training catalog policy tests",
+    "Keep practice scenarios separate from live game combat authority"
+  ]
+}
