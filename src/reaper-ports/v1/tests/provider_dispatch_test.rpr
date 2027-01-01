@@ -1,0 +1,17 @@
+import "../provider_dispatch.rpr" as provider
+
+make learning_practice_record_valid := provider["provider_dispatch"]("learning.practice_record_valid", [45,5,true,true])
+assert(learning_practice_record_valid[0] == "reaper.provider-result.v1" and learning_practice_record_valid[3] == "ok" and learning_practice_record_valid[4] == true, "learning.practice_record_valid failed")
+make learning_stage_unlock_allowed := provider["provider_dispatch"]("learning.stage_unlock_allowed", [2,8,8,true,true])
+assert(learning_stage_unlock_allowed[0] == "reaper.provider-result.v1" and learning_stage_unlock_allowed[3] == "ok" and learning_stage_unlock_allowed[4] == true, "learning.stage_unlock_allowed failed")
+make learning_partner_practice_allowed := provider["provider_dispatch"]("learning.partner_practice_allowed", [true,true,true,true])
+assert(learning_partner_practice_allowed[0] == "reaper.provider-result.v1" and learning_partner_practice_allowed[3] == "ok" and learning_partner_practice_allowed[4] == true, "learning.partner_practice_allowed failed")
+make learning_content_source_label := provider["provider_dispatch"]("learning.content_source_label", ["primary-source"])
+assert(learning_content_source_label[0] == "reaper.provider-result.v1" and learning_content_source_label[3] == "ok" and learning_content_source_label[4] == "sourced-reference", "learning.content_source_label failed")
+make learning_progress_valid := provider["provider_dispatch"]("learning.progress_valid", [3,4,true])
+assert(learning_progress_valid[0] == "reaper.provider-result.v1" and learning_progress_valid[3] == "ok" and learning_progress_valid[4] == true, "learning.progress_valid failed")
+make bad_arity := provider["provider_dispatch"]("learning.practice_record_valid", [])
+assert(bad_arity[3] == "error" and bad_arity[4] == "invalid-arity", "argument count must be checked")
+make unknown := provider["provider_dispatch"]("unknown.operation", [])
+assert(unknown[3] == "error" and unknown[4] == "unknown-operation", "unknown operation must fail closed")
+emit "KUNGEN_REAPER_PROVIDER_DISPATCH_V1:PASS"
