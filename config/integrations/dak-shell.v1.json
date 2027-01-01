@@ -1,0 +1,30 @@
+{
+  "schema": "dak.shell.peer-integration.v1",
+  "version": 1,
+  "repository": "Ivan-VHS/Kungen",
+  "owner": "Ivan-VHS/Kungen",
+  "role": "offline-help-reference",
+  "surface": "Optional help and curriculum reference panel",
+  "status": "contract-prepared-adapter-verification-required",
+  "platforms": [
+    "desktop"
+  ],
+  "capabilities": [
+    "Read-only terminology/curriculum content",
+    "Offline documentation attribution"
+  ],
+  "authority": "read-only",
+  "verification": [
+    "reaper kungen_app.rpr"
+  ],
+  "non_goals": [
+    "No user assessment or dojo management",
+    "No unverified accreditation claims"
+  ],
+  "contract_rules": [
+    "Expose only versioned public APIs and bounded outputs.",
+    "Catalogue presence is not proof of executable capability.",
+    "Do not mark runtime adapters verified until named tests pass.",
+    "Preserve the repository product identity and single-owner boundaries."
+  ]
+}
