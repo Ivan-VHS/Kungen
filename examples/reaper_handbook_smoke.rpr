@@ -1,0 +1,26 @@
+import "../reaper-migration/handbook_reader.v1.rpr" as reader
+
+make kihon := reader["handbook_entry"](
+    "kihon-basics", "Kihon foundation", "Curriculum", "curriculum/kihon.rpr",
+    "Basic techniques, stances, transitions and movement principles.", "foundation"
+)
+make kata := reader["handbook_entry"](
+    "kata-study", "Kata and Bunkai", "Curriculum", "curriculum/kata.rpr",
+    "Formal sequences and applied interpretations.", "intermediate"
+)
+assert(kihon[0] and kata[0], "local handbook records validate")
+assert(not reader["handbook_entry"]("bad", "Bad", "Curriculum", "../outside", "Unsafe", "x")[0], "path traversal is rejected")
+
+make results := reader["search_handbook"]([kihon[1], kata[1]], "bunkai", "all")
+assert(results[0] and size(results[1]) == 1 and results[1][0][1] == "kata-study", "handbook search matches the selected topic")
+make filtered := reader["search_handbook"]([kihon[1], kata[1]], "", "Curriculum")
+assert(filtered[0] and size(filtered[1]) == 2, "category filtering preserves matching entries")
+
+make state := reader["reader_state"]("kata-study", "curriculum/kata.rpr", 45, true)
+assert(state[0] and state[1][0] == "kungen.reader-state.v1", "reader position and bookmark are typed")
+assert(not reader["reader_state"]("kata-study", "../outside", 45, true)[0], "reader state cannot escape local handbook root")
+
+make action := reader["reader_navigation"](kata[1], "kihon-basics")
+assert(action[0] and action[1][0] == "reaper.web.host-action.v1", "reader navigation is a host-owned local action")
+
+emit "Kungen Reaper handbook checks passed"
