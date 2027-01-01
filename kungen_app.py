@@ -5,7 +5,10 @@ provides a native Tk/ttk reader; it does not render a website or start a server.
 """
 from __future__ import annotations
 
+import ctypes
 import json
+import os
+import sys
 import re
 import tkinter as tk
 from pathlib import Path
@@ -343,6 +346,13 @@ class KungenReader(tk.Tk):
         path = _inside_docs(relative_path)
         if path is None:
             self.status.set(f"Unavailable page: {relative_path}")
+            return
+        if path not in self.pages:
+            self.status.set(f"Unavailable page: {relative_path}")
+            return
+        page_index = self.pages.index(path)
+        if not _zig_validate_catalog_span(page_index, 1, len(self.pages)):
+            self.status.set(f"Invalid catalog range: {relative_path}")
             return
         try:
             markdown = path.read_text(encoding="utf-8")
