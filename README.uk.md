@@ -1,18 +1,10 @@
 <!-- Kungen README · Українська · top-tier repository identity v1 -->
+<!-- Kungen / editorial README identity 2027 -->
 <div align="center">
-<img src="docs/visual-atlas/assets/kungen-hero.svg" alt="Kungen karate school visual identity" width="100%" />
-<img src="docs/assets/editorial/kungen-brandboard-v3.svg" alt="Kungen visual identity and editorial brand board" width="49%" />
-<img src="docs/assets/editorial/kungen-three-movement-profiles.svg" alt="Kungen three movement profiles" width="49%" />
-
-# Kungen — посібник школи карате, навчальної програми та методології
-
-**Самостійно укладений посібник на основі Шотокан для практики, викладання, безпеки й управління школою.**
-
-[English](README.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [简体中文](README.zh-CN.md)
-
-<img src="https://img.shields.io/badge/Discipline-Karate-171717?style=for-the-badge" alt="Karate handbook" />
-<img src="https://img.shields.io/badge/Foundation-Okinawan%20Shotokan-d4af37?style=for-the-badge" alt="Shotokan foundation" />
-<img src="https://img.shields.io/badge/Reader-Reaper%20%28.rpr%29-171717?style=for-the-badge" alt="Reaper offline reader" />
+<img src="docs/brand/readme-cover-2027.svg" alt="Kungen editorial identity cover" width="100%" />
+<h1>Kungen — посібник школи карате, навчальної програми та методології</h1>
+<p><strong>Самостійно укладений посібник на основі Шотокан для практики, викладання, безпеки й управління школою.</strong></p>
+<p><a href="README.md">English</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.zh-CN.md">简体中文</a></p>
 </div>
 
 ## Огляд
@@ -68,3 +60,11 @@ Contributions should preserve provenance and distinguish documented material fro
 ---
 
 <sub>Maintained by [Ivan-VHS](https://github.com/Ivan-VHS). The handbook describes an independently authored methodology and does not imply unverified lineage or accreditation.</sub>
+
+## Візуальна айдентика та докази
+
+Обкладинка є редакційним елементом айдентики, а не фотографією заняття чи живого уроку. Схеми навчальної програми, профілі рухів і брендборди є пояснювальними матеріалами. Для будь-якого фото або відеокадру тренування потрібні зафіксовані дозвіл, контекст і дата; зображення не повинно натякати на сертифікацію, спадкоємність школи чи афіліацію, яких посібник не підтверджує. Безпека й кваліфікований нагляд важливіші за презентацію.
+
+---
+
+> 以礼立身，以恒精进。
